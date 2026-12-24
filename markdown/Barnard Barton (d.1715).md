@@ -1,5 +1,6 @@
 ---
 title: "Barnard Barton (d.1715)"
+type: person
 ---
 
 - Signed his name 'Barnard'

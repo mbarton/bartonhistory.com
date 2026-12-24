@@ -1,5 +1,6 @@
 ---
 title: "Table of Content"
+type: page
 ---
 
 # Table of Content

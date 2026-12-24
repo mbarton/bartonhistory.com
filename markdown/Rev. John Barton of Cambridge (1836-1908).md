@@ -1,5 +1,6 @@
 ---
 title: "Rev. John Barton of Cambridge (1836-1908)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandfather.

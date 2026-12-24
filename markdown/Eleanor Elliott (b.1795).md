@@ -1,5 +1,6 @@
 ---
 title: "Eleanor Elliott (b.1795)"
+type: person
 ---
 
 - Born 13 November 1795, daughter of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md) and [Eling Venn (1758-1843)](Eling%20Venn%20%281758-1843%29.md).

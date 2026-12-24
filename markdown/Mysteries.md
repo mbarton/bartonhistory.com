@@ -1,5 +1,6 @@
 ---
 title: "Mysteries"
+type: page
 ---
 
 Here is my [[DBHB's](Living%20connections.md#David%20Barton)] list of the biggest outstanding questions (though I'm sure other Barton family historians may disagree) about the history of this branch of the Barton family:

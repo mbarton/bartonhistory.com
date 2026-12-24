@@ -1,5 +1,6 @@
 ---
 title: "Thornhaugh, Croydon"
+type: place
 ---
 
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=51.36912111621171~-0.073268582152477&sty=s&draggable=true&v=2&dir=0&eo=0&where1=51.3813%2C+-0.0543&q=51.3813%2C+-0.0543&pp=undefined~undefined&emid=4b0cfa23-72b0-974a-ee0c-b843c9c3d8ec&w=800&h=400)

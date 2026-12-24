@@ -1,5 +1,6 @@
 ---
 title: "*Dougan 1826"
+type: page
 ---
 
 A report written by [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md), and after his death submitted by his daughter [Mary Stephen Dougan](Mary%20Stephen%20Dougan%20%281804-1881%29.md) can be found in \

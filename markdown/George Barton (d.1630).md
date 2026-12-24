@@ -1,5 +1,6 @@
 ---
 title: "George Barton (d.1630)"
+type: person
 ---
 
 - Possibly the father of [Barnard Barton (d.1715)](Barnard%20Barton%20%28d.1715%29.md)?

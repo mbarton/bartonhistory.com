@@ -1,5 +1,6 @@
 ---
 title: "*Hudson 1999"
+type: page
 ---
 
 <u>**“The Raj; an Eye-Witness History of the British in India”, Roger Hudson ed., The Folio Society, London, 1999**</u>

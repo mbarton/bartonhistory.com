@@ -1,5 +1,6 @@
 ---
 title: "Tesie Moule (1882-1905)"
+type: person
 ---
 
 - Born 17 November 1882, eldest daughter of [Rev. Handley Moule (1841-1920)](Rev.%20Handley%20Moule%20%281841-1920%29.md) and [Mary Elliott (b.1844)](Mary%20Elliott%20%28b.1844%29.md).

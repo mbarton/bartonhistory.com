@@ -1,5 +1,6 @@
 ---
 title: "*Wheatley 1903"
+type: page
 ---
 
 **<u>Bonnie Prince Charlie in Cumberland (1903)</u> by J. A. Wheatley** (online [here](http://www.yourphotocard.com/Ascanius/documents/Bonnie%20Prince%20Charlie%20in%20Cumberland.pdf) and in Google Books - but not readable - [here](http://books.google.co.uk/books?id=JweJtQAACAAJ)).

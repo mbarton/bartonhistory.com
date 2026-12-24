@@ -1,5 +1,6 @@
 ---
 title: "East Leigh House, Havant"
+type: place
 ---
 
 - Later home of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md), and after him [Rev. Joseph Barton (1829-1905)](Rev.%20Joseph%20Barton%20%281829-1905%29.md) until his death.

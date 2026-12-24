@@ -1,5 +1,6 @@
 ---
 title: "Molly Causton (b.1871)"
+type: person
 ---
 
 - Born 30 December 1871, sixth child of [Josephina Barton (b.1840)](Josephina%20Barton%20%28b.1840%29.md) and [Rev. Tom Causton (1835-1899)](Rev.%20Tom%20Causton%20%281835-1899%29.md).

@@ -1,5 +1,6 @@
 ---
 title: "Charles Elliott the cabinet-maker (1752-1832)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x5 grandfather.

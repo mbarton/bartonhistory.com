@@ -1,5 +1,6 @@
 ---
 title: "Mary Anne Carter (1831-1911)"
+type: person
 ---
 
 - Married, on 11 May 1865, [Edward Barton (1828-1913)](Edward%20Barton%20%281828-1913%29.md).

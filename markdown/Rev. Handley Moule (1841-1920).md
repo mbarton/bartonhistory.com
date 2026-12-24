@@ -1,5 +1,6 @@
 ---
 title: "Rev. Handley Moule (1841-1920)"
+type: person
 ---
 
 - Born 23 December 1841, son of Rev. Henry Moule (1801-1880).

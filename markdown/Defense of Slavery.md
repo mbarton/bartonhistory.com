@@ -1,5 +1,6 @@
 ---
 title: "Defense of Slavery"
+type: page
 ---
 
 So many of my ancestors were brave critics of African slavery, that I find a certain grim fascination in reading various public *defenses* of the practice. How exactly did these people publicly defend the indefensible?

@@ -1,5 +1,6 @@
 ---
 title: "Mary Carty Farrell (1907-1999)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s grandmother.

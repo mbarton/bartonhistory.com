@@ -1,5 +1,6 @@
 ---
 title: "*Chronicles of Boileau"
+type: page
 ---
 
 <u>**The Chronicles of the Family of Boileau** known as de Castelnau de la Garde et de Sainte-Croix de Boiriac. Digby Whicher Boileau, Thomas Whicher Boileau and Peter Mudie Boileau.</u>

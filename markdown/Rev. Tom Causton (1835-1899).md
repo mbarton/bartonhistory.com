@@ -1,5 +1,6 @@
 ---
 title: "Rev. Tom Causton (1835-1899)"
+type: person
 ---
 
 - Born 14 April 1835, son of Rev. Thomas Henry Causton.

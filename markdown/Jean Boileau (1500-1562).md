@@ -1,5 +1,6 @@
 ---
 title: "Jean Boileau (1500-1562)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x11 grandfather.

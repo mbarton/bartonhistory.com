@@ -1,5 +1,6 @@
 ---
 title: "Sir Charles Alfred Elliott (1835-1911)"
+type: person
 ---
 
 - Born 8 December 1835, son of [Rev. Henry Venn Elliott (1792-1865)](Rev.%20Henry%20Venn%20Elliott%20%281792-1865%29.md) and [Julia Ann Marshall (1809-1841)](Julia%20Ann%20Marshall%20%281809-1841%29.md).

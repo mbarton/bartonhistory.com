@@ -1,5 +1,6 @@
 ---
 title: "*Billy Barton Diary and Letters"
+type: page
 ---
 
 # Table of Contents

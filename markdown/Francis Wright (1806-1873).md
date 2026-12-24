@@ -1,5 +1,6 @@
 ---
 title: "Francis Wright (1806-1873)"
+type: person
 ---
 
 - Born 21 December 1806, son of [John Wright (1758-1840)](John%20Wright%20%281758-1840%29.md) and [Elizabeth Beresford (1762-1833)](Elizabeth%20Beresford%20%281762-1833%29.md).

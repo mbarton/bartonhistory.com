@@ -1,5 +1,6 @@
 ---
 title: "John Broadbent (1796-1880)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x3 grandfather.

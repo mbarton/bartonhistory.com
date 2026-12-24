@@ -1,5 +1,6 @@
 ---
 title: "Antoine Boileau (d.1530)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x12 grandfather.

@@ -1,5 +1,6 @@
 ---
 title: "St. Mary's Church, Tattingstone"
+type: place
 ---
 
 [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) was rector here for 38 years from ~1837.

@@ -1,5 +1,6 @@
 ---
 title: "Barton (hamlet & parish)"
+type: place
 ---
 
 The tiny Cumbrian hamlet of [Barton](http://en.wikipedia.org/wiki/Barton,_Cumbria) is only 11 miles SSE of [Ivegill](Ivegill.md) (see purple pin in map below). The [parish](Parishes%20of%20Cumberland%20and%20Westmorland.md) of Barton, on the other hand was quite sizeable (green outline). A [numbers of pieces of land](Ormside%20Hall.md#hartsop-hall--barton-parish-connections) that once belonged to the Barton family of [Ormside Hall](Ormside%20Hall.md) (red marker) all fell within the parish of Barton, and this provides a convincing explanation for both the origin of the parish's name and its particular extent.

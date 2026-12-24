@@ -1,5 +1,6 @@
 ---
 title: "47 Portland Place, London"
+type: place
 ---
 
 - The home of [Charles Elliott (1776-1856)](Charles%20Elliott%20%281776-1856%29.md).

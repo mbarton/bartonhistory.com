@@ -1,5 +1,6 @@
 ---
 title: "*Dalston parish records"
+type: page
 ---
 
 <u>**The Parish registers of Dalston, Cumberland (1893)**, edited with an introduction and indexes by James Wilson. Vol.1 : Baptisms, 1570-1678; marriages, 1570-1678; burials, 1570-1678</u> (online [here](http://www.mesarfhc.org/books/Dalston%20Parish%20Registers/942.85-D1%20V26w%20v.1.pdf))\

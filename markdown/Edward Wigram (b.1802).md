@@ -1,5 +1,6 @@
 ---
 title: "Edward Wigram (b.1802)"
+type: person
 ---
 
 - Born 30 September 1802, son of [Sir Robert Wigram (1744-1830)](Sir%20Robert%20Wigram%20%281744-1830%29.md) and [Eleanor Watts](Eleanor%20Watts.md).

@@ -1,5 +1,6 @@
 ---
 title: "Baptismal water from the Jordan"
+type: page
 ---
 
 From [\*Memoirs of Emily Elliott p11](_Memoirs%20of%20Emily%20Elliott.md#11):

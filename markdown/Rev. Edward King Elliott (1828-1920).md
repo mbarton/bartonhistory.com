@@ -1,5 +1,6 @@
 ---
 title: "Rev. Edward King Elliott (1828-1920)"
+type: person
 ---
 
 - Born 5 September 1828, eldest son of [Rev. Edward Bishop Elliott (1793-1875)](Rev.%20Edward%20Bishop%20Elliott%20%281793-1875%29.md) and his first wife Mary King.

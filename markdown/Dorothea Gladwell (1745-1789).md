@@ -1,5 +1,6 @@
 ---
 title: "Dorothea Gladwell (1745-1789)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x5 grandmother.

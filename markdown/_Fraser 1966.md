@@ -1,5 +1,6 @@
 ---
 title: "*Fraser 1966"
+type: page
 ---
 
 **<u>The Cumberland and Westmorland Lay Subsidies for 1332 (1966)</u> by C. M. Fraser, Article 8 in "Transactions of the Cumberland and Westmorland Antiquarian Society, new series, 66 (1966), p131-158**

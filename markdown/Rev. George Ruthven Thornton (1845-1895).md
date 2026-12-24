@@ -1,5 +1,6 @@
 ---
 title: "Rev. George Ruthven Thornton (1845-1895)"
+type: person
 ---
 
 - Born 23 March 1845, son of [Rev. Spencer Ruthven Thornton (1813-1850)](Rev.%20Spencer%20Ruthven%20Thornton%20%281813-1850%29.md) and [Caroline Adelaide Dupre (1815-1898)](Caroline%20Adelaide%20Dupre%20%281815-1898%29.md).

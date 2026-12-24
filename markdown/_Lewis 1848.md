@@ -1,5 +1,6 @@
 ---
 title: "*Lewis 1848"
+type: page
 ---
 
 <u>**A Topographical Dictionary of England (1848)** edited by Samuel Lewis</u> (online [here](http://www.british-history.ac.uk/source.aspx?pubid=445))

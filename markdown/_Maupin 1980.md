@@ -1,5 +1,6 @@
 ---
 title: "*Maupin 1980"
+type: page
 ---
 
 <u>**Prologue, by Armistead Jones Maupin**</u>, revised edition 1980, privately published.

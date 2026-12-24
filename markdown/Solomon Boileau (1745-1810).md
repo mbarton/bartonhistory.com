@@ -1,5 +1,6 @@
 ---
 title: "Solomon Boileau (1745-1810)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x5 grandfather.

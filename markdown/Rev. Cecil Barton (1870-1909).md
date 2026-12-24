@@ -1,5 +1,6 @@
 ---
 title: "Rev. Cecil Barton (1870-1909)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great grandfather.

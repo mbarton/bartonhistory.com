@@ -1,5 +1,6 @@
 ---
 title: "Ann Woodrouffe Smith (1791-1821)"
+type: person
 ---
 
 - Born 1791, daughter of Thomas Woodrouffe (later Thomas Woodrouffe Smith) and Anne Reynolds.

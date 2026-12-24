@@ -1,5 +1,6 @@
 ---
 title: "*Jackson 1892"
+type: page
 ---
 
 <u>**Papers and pedigrees mainly relating to Cumberland and Westmorland (1892)**, by William Jackson</u> (online [here](http://www.archive.org/details/papersandpedigr00jackgoog)).

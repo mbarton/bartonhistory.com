@@ -1,5 +1,6 @@
 ---
 title: "Lucy Barton (1808-1903)"
+type: person
 ---
 
 - Daughter of [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md) and Lucy Jesup (d.1808)

@@ -1,5 +1,6 @@
 ---
 title: "Robert Barton (1893-1916)"
+type: person
 ---
 
 - Eldest son of [Albert Edward Barton (1861-1932)](Albert%20Edward%20Barton%20%281861-1932%29.md) and his first wife Margaret.

@@ -1,5 +1,6 @@
 ---
 title: "*Broadbent 1976"
+type: page
 ---
 
 # Table of Contents

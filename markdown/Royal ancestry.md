@@ -1,5 +1,6 @@
 ---
 title: "Royal ancestry"
+type: page
 ---
 
 # Table of Contents

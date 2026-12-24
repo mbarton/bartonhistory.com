@@ -1,5 +1,6 @@
 ---
 title: "*Transactions CWAAS v6 1882"
+type: page
 ---
 
 <u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical. <u>Volume 6, 1881</u> is available online [here](http://www.archive.org/details/transactionscum09ferggoog). An extract of interest is reproduced below:

@@ -1,5 +1,6 @@
 ---
 title: "William Barton (1700-1763)"
+type: person
 ---
 
 - Ancestor of the coach-building Bartons of Carlisle, with descendants in Somerset and in the US.

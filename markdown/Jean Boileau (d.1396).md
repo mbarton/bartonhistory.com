@@ -1,5 +1,6 @@
 ---
 title: "Jean Boileau (d.1396)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x16 grandfather.

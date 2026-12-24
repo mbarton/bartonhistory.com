@@ -1,5 +1,6 @@
 ---
 title: "Frances May Egerton"
+type: person
 ---
 
 - Daughter of [Sir Robert Egerton K.C.S.I.](http://en.wikipedia.org/wiki/Grey_Egerton_Baronets)

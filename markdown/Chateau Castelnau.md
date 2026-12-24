@@ -1,5 +1,6 @@
 ---
 title: "Chateau Castelnau"
+type: place
 ---
 
 Once called Castelnau-de-la-Garde (now called Chateau Castelnau-Valence), in southern France near Uzès.\

@@ -1,5 +1,6 @@
 ---
 title: "Margaret Susan Monro (1898-1987)"
+type: person
 ---
 
 - Born 19 May 1898, eldest daughter of [Isabel Mary Young (b.1870)](Isabel%20Mary%20Young%20%28b.1870%29.md) and [Archibald Vere Monro](Archibald%20Vere%20Monro.md).

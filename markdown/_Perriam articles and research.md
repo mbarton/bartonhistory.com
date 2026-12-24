@@ -1,5 +1,6 @@
 ---
 title: "*Perriam articles and research"
+type: page
 ---
 
 # Table of Contents

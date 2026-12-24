@@ -1,5 +1,6 @@
 ---
 title: "Chrissie Barton (b.1874)"
+type: person
 ---
 
 - Born 31 July 1874, daughter of [Rev. Gerard Barton (1834-1889)](Rev.%20Gerard%20Barton%20%281834-1889%29.md) and Elizabeth Hazard.

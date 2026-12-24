@@ -1,5 +1,6 @@
 ---
 title: "Ellinor Josephina Barton (1857-1940)"
+type: person
 ---
 
 - Born 27 July 1857, eldest daughter of [Rev. Joseph Barton (1829-1905)](Rev.%20Joseph%20Barton%20%281829-1905%29.md) and [Ellinor Taylor (1832-1862)](Ellinor%20Taylor%20%281832-1862%29.md).

@@ -1,5 +1,6 @@
 ---
 title: "Lt. Col. Ted Barton (1897-1971)"
+type: person
 ---
 
 - My father's 'Uncle Ted'.

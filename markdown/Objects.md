@@ -1,5 +1,6 @@
 ---
 title: "Objects"
+type: page
 ---
 
 1. [\*Emily Dougan's 1856 Sketchbook](_Emily%20Dougan%27s%201856%20Sketchbook.md)

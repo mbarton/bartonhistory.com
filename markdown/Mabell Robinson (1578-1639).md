@@ -1,5 +1,6 @@
 ---
 title: "Mabell Robinson (1578-1639)"
+type: person
 ---
 
 - Married to [Sr Barnard Barton (d.1633)](Sr%20Barnard%20Barton%20%28d.1633%29.md)

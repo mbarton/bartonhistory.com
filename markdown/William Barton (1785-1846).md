@@ -1,5 +1,6 @@
 ---
 title: "William Barton (1785-1846)"
+type: person
 ---
 
 - Born 19 August 1785, son of [Robert Barton (1747-1795)](Robert%20Barton%20%281747-1795%29.md) and [Mary Richardson (1746-1821)](Mary%20Richardson%20%281746-1821%29.md).

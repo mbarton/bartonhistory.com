@@ -1,5 +1,6 @@
 ---
 title: "Sir William Mackworth Young (b.1840)"
+type: person
 ---
 
 - Born 15 August 1840, son of Sir George Young.

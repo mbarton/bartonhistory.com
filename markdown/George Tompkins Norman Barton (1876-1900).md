@@ -1,5 +1,6 @@
 ---
 title: "George Tompkins Norman Barton (1876-1900)"
+type: person
 ---
 
 - Born 20 April 1876, son of [Rev. Joseph Barton (1829-1905)](Rev.%20Joseph%20Barton%20%281829-1905%29.md) and [Susan Wilhelmina Sullivan (1844-1927)](Susan%20Wilhelmina%20Sullivan%20%281844-1927%29.md).

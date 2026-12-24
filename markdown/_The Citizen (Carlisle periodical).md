@@ -1,5 +1,6 @@
 ---
 title: "*The Citizen (Carlisle periodical)"
+type: page
 ---
 
 <u>**The Citizen**</u> was a Carlisle periodical printed and published by G. Irwin of English Street. Issues 2-27 (1828-1830) are collected and bound in a single volume available online [here](http://books.google.co.uk/books?id=GtgfAAAAMAAJ).

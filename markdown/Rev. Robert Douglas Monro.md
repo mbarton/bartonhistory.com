@@ -1,5 +1,6 @@
 ---
 title: "Rev. Robert Douglas Monro"
+type: person
 ---
 
 - Son of Rev. Robert Monro.

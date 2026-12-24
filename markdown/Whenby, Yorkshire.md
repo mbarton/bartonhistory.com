@@ -1,5 +1,6 @@
 ---
 title: "Whenby, Yorkshire"
+type: place
 ---
 
 The village of Whenby sits on the plains between York and the North York moors. It is about 89 miles SE of [Ivegill](Ivegill.md).

@@ -1,5 +1,6 @@
 ---
 title: "Vyvian Barton (b.1893)"
+type: person
 ---
 
 - Born 28 June 1893, second daughter of [Arthur Elliott Barton (1864-1931)](Arthur%20Elliott%20Barton%20%281864-1931%29.md) and [Lilian Wyatt (b.1870)](Lilian%20Wyatt%20%28b.1870%29.md).

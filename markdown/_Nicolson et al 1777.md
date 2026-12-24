@@ -1,5 +1,6 @@
 ---
 title: "*Nicolson et al 1777"
+type: page
 ---
 
 <u>**The history and antiquities of the counties of Westmorland and Cumberland” (1777)**, by Joseph Nicolson, Richard Burn, William Nicolson, Daniel Scott, & Henry Hornyold-Strickland</u>

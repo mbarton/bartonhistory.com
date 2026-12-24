@@ -1,5 +1,6 @@
 ---
 title: "*Transactions CWAAS v9 1888"
+type: page
 ---
 
 <u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical.<u>Volume 9, 1888</u> is available online [here](http://www.archive.org/details/transactionscum02socigoog). Extracts of interest are reproduced below:

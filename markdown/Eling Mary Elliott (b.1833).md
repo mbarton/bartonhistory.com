@@ -1,5 +1,6 @@
 ---
 title: "Eling Mary Elliott (b.1833)"
+type: person
 ---
 
 - Born 21 April 1833, daughter of [Rev. Edward Bishop Elliott (1793-1875)](Rev.%20Edward%20Bishop%20Elliott%20%281793-1875%29.md) and Mary King.

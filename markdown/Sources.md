@@ -1,5 +1,6 @@
 ---
 title: "Sources"
+type: page
 ---
 
 1. [\*ABH research notes](_ABH%20research%20notes.md)

@@ -1,5 +1,6 @@
 ---
 title: "*Memoirs of Emily Elliott"
+type: page
 ---
 
 <u>**Memoirs of [Emily Eugenia Barton nee Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md)**</u>.

@@ -1,5 +1,6 @@
 ---
 title: "*Red family tree book"
+type: page
 ---
 
 This unpublished handwritten notebook, with the words 'The Family Tree' embossed on the red leather cover, contains family trees, names and dates for a large number of Bartons, Elliotts and associated families. Most of it is written in the same handwriting, but there are additions in various other hands.

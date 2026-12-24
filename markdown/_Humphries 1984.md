@@ -1,5 +1,6 @@
 ---
 title: "*Humphries 1984"
+type: page
 ---
 
 <u>**Twelve Bobbins Spinning; the story surrounding a horizontal flax wheel invented by Bernard Barton c.1766 (1984)** by Andrew Humphries</u> is a 20-page pamphlet outlining the invention of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md).

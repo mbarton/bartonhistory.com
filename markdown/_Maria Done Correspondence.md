@@ -1,5 +1,6 @@
 ---
 title: "*Maria Done Correspondence"
+type: page
 ---
 
 # Table of Contents

@@ -1,5 +1,6 @@
 ---
 title: "John Dougan (1765-1826)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 grandfather.

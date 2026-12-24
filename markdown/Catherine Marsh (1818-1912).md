@@ -1,5 +1,6 @@
 ---
 title: "Catherine Marsh (1818-1912)"
+type: person
 ---
 
 - Born 15 September 1818, daughter of [Rev. William Marsh (1775-1864)](http://en.wikipedia.org/wiki/William_Marsh) and Maria Chowne Tilson (1776-1833).

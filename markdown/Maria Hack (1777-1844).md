@@ -1,5 +1,6 @@
 ---
 title: "Maria Hack (1777-1844)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 half-aunt.

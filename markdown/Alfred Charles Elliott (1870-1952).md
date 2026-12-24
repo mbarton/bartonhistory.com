@@ -1,5 +1,6 @@
 ---
 title: "Alfred Charles Elliott (1870-1952)"
+type: person
 ---
 
 - Born 20 September 1870, son of [Sir Charles Alfred Elliott (1835-1911)](Sir%20Charles%20Alfred%20Elliott%20%281835-1911%29.md) and [Louisa Jane Dumbell (1841-1879)](Louisa%20Jane%20Dumbell%20%281841-1879%29.md).

@@ -1,5 +1,6 @@
 ---
 title: "Dorothy Cunliffe (b.1884)"
+type: person
 ---
 
 - Married [Bill Barton (1877-1952)](Bill%20Barton%20%281877-1952%29.md), having been engaged in 1905.

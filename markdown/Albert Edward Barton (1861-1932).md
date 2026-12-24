@@ -1,5 +1,6 @@
 ---
 title: "Albert Edward Barton (1861-1932)"
+type: person
 ---
 
 - Son of [Edward Barton (1828-1913)](Edward%20Barton%20%281828-1913%29.md) and [Mary Anne Carter (1831-1911)](Mary%20Anne%20Carter%20%281831-1911%29.md)

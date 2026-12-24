@@ -1,5 +1,6 @@
 ---
 title: "*Dictionary of National Biography"
+type: page
 ---
 
 <u>**The Dictionary of National Biography**</u> has carried articles on a number of members of the family, in various editions.

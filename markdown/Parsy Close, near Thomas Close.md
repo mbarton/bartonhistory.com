@@ -1,5 +1,6 @@
 ---
 title: "Parsy Close, near Thomas Close"
+type: place
 ---
 
 The will of [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md):

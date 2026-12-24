@@ -1,5 +1,6 @@
 ---
 title: "*Slave Trade Minutes 1787-1788"
+type: page
 ---
 
 <u>**Fair Minute book of the [London Committee for the Abolition of the Slave Trade](http://en.wikipedia.org/wiki/Committee_for_the_Abolition_of_the_Slave_Trade) 1787-1788.**</u>

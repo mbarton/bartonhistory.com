@@ -1,5 +1,6 @@
 ---
 title: "*Barton 1910"
+type: page
 ---
 
 <u>**John Barton, a Memoir (1910)** by [Cecil Edward Barton](Rev.%20Cecil%20Barton%20%281870-1909%29.md)</u>, published by Hodder and Stoughton. It is listed online [here](http://books.google.co.uk/books?id=PTTPIwAACAAJ) but sadly cannot be viewed.

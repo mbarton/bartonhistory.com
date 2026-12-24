@@ -1,5 +1,6 @@
 ---
 title: "*Mannix & Whellan 1847"
+type: page
 ---
 
 <u>**History, Gazetteer and Directory of Cumberland (1847)** by Mannix & Whellan</u>.

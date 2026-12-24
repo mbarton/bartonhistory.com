@@ -1,5 +1,6 @@
 ---
 title: "Etienne Boileau"
+type: person
 ---
 
 - Claimed as an ancestor of [Jean Boileau (d.1396)](Jean%20Boileau%20%28d.1396%29.md) - supposedly his great great grandfather - making him [DBHB](Living%20connections.md#David%20Barton)'s great x20 grandfather.

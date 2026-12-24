@@ -1,5 +1,6 @@
 ---
 title: "Places"
+type: page
 ---
 
 1. [47 Portland Place, London](47%20Portland%20Place%2C%20London.md)

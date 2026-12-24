@@ -1,5 +1,6 @@
 ---
 title: "*Cecil & Esther's wedding photos, 1896"
+type: page
 ---
 
 [![Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg](../files/Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20SMALL.jpg "Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg")](Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20LARGE.jpg.md)

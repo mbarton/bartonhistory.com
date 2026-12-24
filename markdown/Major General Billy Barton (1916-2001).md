@@ -1,5 +1,6 @@
 ---
 title: "Major General Billy Barton (1916-2001)"
+type: person
 ---
 
 - First cousin of [Ronald Barton (1901-1986)](Ronald%20Barton%20%281901-1986%29.md)

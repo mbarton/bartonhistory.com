@@ -1,5 +1,6 @@
 ---
 title: "Josephina Rickman (1808-1892)"
+type: person
 ---
 
 - Born 1808, daughter of Quakers Joseph Rickman (d.1808) and Sarah Rickman, who were second cousins.

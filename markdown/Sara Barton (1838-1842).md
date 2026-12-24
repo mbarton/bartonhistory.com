@@ -1,5 +1,6 @@
 ---
 title: "Sara Barton (1838-1842)"
+type: person
 ---
 
 - Born 1838, daughter of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).

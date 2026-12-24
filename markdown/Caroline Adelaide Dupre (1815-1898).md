@@ -1,5 +1,6 @@
 ---
 title: "Caroline Adelaide Dupre (1815-1898)"
+type: person
 ---
 
 - Born 3 June 1815, daughter of [James Dupre (1778-1870)](James%20Dupre%20%281778-1870%29.md) and [Madeline Maxwell (1780-1818)](Madeline%20Maxwell%20%281780-1818%29.md).

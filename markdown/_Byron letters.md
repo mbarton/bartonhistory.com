@@ -1,5 +1,6 @@
 ---
 title: "*Byron letters"
+type: page
 ---
 
 <u>The Works of Lord Byron, Letters and Journals Vol. 2</u>, (online [here](http://etext.lib.virginia.edu/toc/modeng/public/ByrLet2.html) and [here](http://www.archive.org/details/8blj210))

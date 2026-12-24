@@ -1,5 +1,6 @@
 ---
 title: "Robert de Barton, King's clerk (13th-14thC)"
+type: person
 ---
 
 - Earliest recorded Barton in Cumbria?

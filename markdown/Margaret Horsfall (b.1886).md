@@ -1,5 +1,6 @@
 ---
 title: "Margaret Horsfall (b.1886)"
+type: person
 ---
 
 - Known as 'Meg' or 'Maggie'.

@@ -1,5 +1,6 @@
 ---
 title: "Ive Bank, Ivegill"
+type: place
 ---
 
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.78040427279739~-2.9182007831420833&sty=s&draggable=true&v=2&eo=0&where1=54.778647%2C+-2.908459&pp=54.778647~-2.908459&emid=aabfef3d-d056-5a3a-1750-c2b649cc7282&w=800&h=300)

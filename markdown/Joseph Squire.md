@@ -1,5 +1,6 @@
 ---
 title: "Joseph Squire"
+type: person
 ---
 
 - [DBHB](Living%20descendants.md#David%20Barton)'s great x5 grandfather.

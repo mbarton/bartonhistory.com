@@ -1,5 +1,6 @@
 ---
 title: "*Richmond 1747"
+type: page
 ---
 
 The following document, found amongst [\*ABH research notes](_ABH%20research%20notes.md), appears to relate to property at [Ivegill](Ivegill.md), possibly [Ive Bank](Ive%20Bank%2C%20Ivegill.md):

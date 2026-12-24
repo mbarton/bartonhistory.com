@@ -1,5 +1,6 @@
 ---
 title: "Nicholas Boileau (d.1657)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x9 grandfather

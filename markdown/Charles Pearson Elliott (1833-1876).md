@@ -1,5 +1,6 @@
 ---
 title: "Charles Pearson Elliott (1833-1876)"
+type: person
 ---
 
 - Born 10 December 1833, second child and eldest son of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md).

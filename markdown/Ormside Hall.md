@@ -1,5 +1,6 @@
 ---
 title: "Ormside Hall"
+type: place
 ---
 
 Great Ormside is only 24 miles SE of [Ivegill](Ivegill.md).

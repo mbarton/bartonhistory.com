@@ -1,5 +1,6 @@
 ---
 title: "Online resources"
+type: page
 ---
 
 **General reference**

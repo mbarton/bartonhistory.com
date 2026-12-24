@@ -1,5 +1,6 @@
 ---
 title: "Arthur Elliott Barton (1864-1931)"
+type: person
 ---
 
 - Born 12 October 1864, eldest son of [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md).

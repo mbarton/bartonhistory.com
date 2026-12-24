@@ -1,5 +1,6 @@
 ---
 title: "Emily Frances Barton (b.&d.1860)"
+type: person
 ---
 
 - Born 17 March 1860, only daughter of [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and his first wife [Catherine Wigram (1831-1860)](Catherine%20Wigram%20%281831-1860%29.md).

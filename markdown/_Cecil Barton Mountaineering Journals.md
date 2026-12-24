@@ -1,5 +1,6 @@
 ---
 title: "*Cecil Barton Mountaineering Journals"
+type: page
 ---
 
 # Table of Contents

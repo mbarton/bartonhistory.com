@@ -1,5 +1,6 @@
 ---
 title: "Lestock Robert Reid (1799-1878)"
+type: person
 ---
 
 - Born 12 August 1799, son of [Anne Boileau (1769-1854)](Anne%20Boileau%20%281769-1854%29.md) and [John Reid](John%20Reid.md).

@@ -1,5 +1,6 @@
 ---
 title: "William Barton (1737-1818)"
+type: person
 ---
 
 - Born 1737 (according to Richard Hargreaves), eldest surviving son of [William Barton (1700-1763)](William%20Barton%20%281700-1763%29.md) and [Frances Setree](Frances%20Setree.md)

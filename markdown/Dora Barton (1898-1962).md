@@ -1,5 +1,6 @@
 ---
 title: "Dora Barton (1898-1962)"
+type: person
 ---
 
 - Born 27 December 1898, daughter of [Rev. Cecil Barton (1870-1909)](Rev.%20Cecil%20Barton%20%281870-1909%29.md) and [Esther Broadbent (1873-1959)](Esther%20Broadbent%20%281873-1959%29.md).

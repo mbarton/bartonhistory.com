@@ -1,5 +1,6 @@
 ---
 title: "Bernard Barton the Quaker poet (1784-1849)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 half-uncle.

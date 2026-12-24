@@ -1,5 +1,6 @@
 ---
 title: "To Do list"
+type: page
 ---
 
 I have a lot of material to add to this site, and I'm adding it in a very slapdash and random manner, based on whatever drifts into my attention. But here is my current 'to do' list for the site, in no particular order. More items doubtless to be added as they come to me.

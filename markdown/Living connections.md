@@ -1,5 +1,6 @@
 ---
 title: "Living connections"
+type: page
 ---
 
 **Whether you are a descendant of the people on this site, or an unrelated but interested family researcher, it'd be nice to add you to this page. Do please contact me: Dave Barton, by [email](mailto:dbhbarton+history1@googlemail.com).**

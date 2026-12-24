@@ -1,5 +1,6 @@
 ---
 title: "Guillaume Boileau (1420-1494)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x13 grandfather.

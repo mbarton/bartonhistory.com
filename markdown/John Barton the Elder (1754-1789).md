@@ -1,5 +1,6 @@
 ---
 title: "John Barton the Elder (1754-1789)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 grandfather.

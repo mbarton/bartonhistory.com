@@ -1,5 +1,6 @@
 ---
 title: "Fanny Rickman (1807-1842)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x3 grandmother.

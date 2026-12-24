@@ -1,5 +1,6 @@
 ---
 title: "Dora Nicholson (1844-1897)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandmother.

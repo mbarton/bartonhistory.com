@@ -1,5 +1,6 @@
 ---
 title: "Basil Edward Spragge (1851-1926)"
+type: person
 ---
 
 - Born 9 October 1851, son of [Francis Hoare Spragge (1815-1881)](Francis%20Hoare%20Spragge%20%281815-1881%29.md) and [Sarah Prickett (1812-1899)](Sarah%20Prickett%20%281812-1899%29.md).

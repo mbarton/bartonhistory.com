@@ -1,5 +1,6 @@
 ---
 title: "Frances Wright (1840-1914)"
+type: person
 ---
 
 - Born 1840, daughter of [Francis Wright (1806-1873)](Francis%20Wright%20%281806-1873%29.md) and [Selina FitzHerbert (1806-1888)](Selina%20FitzHerbert%20%281806-1888%29.md).

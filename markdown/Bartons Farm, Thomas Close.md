@@ -1,5 +1,6 @@
 ---
 title: "Bartons Farm, Thomas Close"
+type: place
 ---
 
 Property apparently left to [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) in the will of his mother [Ann (d.1748)](Ann%20%28d.1748%29.md).

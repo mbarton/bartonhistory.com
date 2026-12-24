@@ -1,5 +1,6 @@
 ---
 title: "Jackie Barton (1896-1904)"
+type: person
 ---
 
 - Born 22 May 1896, eldest son of [Rev. Jack Barton (1866-1941)](Rev.%20Jack%20Barton%20%281866-1941%29.md) and [Susan Thornton (1875-1958)](Susan%20Thornton%20%281875-1958%29.md).

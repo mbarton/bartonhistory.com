@@ -1,5 +1,6 @@
 ---
 title: "Major Harold Alfred Venn Elliott (1901-1981)"
+type: person
 ---
 
 - Son of [Alfred Charles Elliott (1870-1952)](Alfred%20Charles%20Elliott%20%281870-1952%29.md) and [Maud Beeching (d.1946)](Maud%20Beeching%20%28d.1946%29.md)

@@ -1,5 +1,6 @@
 ---
 title: "Alicia Boileau (1779-1851)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 grandmother.

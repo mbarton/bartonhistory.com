@@ -1,5 +1,6 @@
 ---
 title: "Clarissa Squire (1780-1830)"
+type: person
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 grandmother.

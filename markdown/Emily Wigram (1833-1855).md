@@ -1,5 +1,6 @@
 ---
 title: "Emily Wigram (1833-1855)"
+type: person
 ---
 
 - Born 1833, second daughter of [Edward Wigram (b.1802)](Edward%20Wigram%20%28b.1802%29.md) and [Catherine Smith](Catherine%20Smith.md).

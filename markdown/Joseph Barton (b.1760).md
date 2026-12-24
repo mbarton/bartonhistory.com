@@ -1,5 +1,6 @@
 ---
 title: "Joseph Barton (b.1760)"
+type: person
 ---
 
 - Born July 1760, son of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) and [Mary Porter (1732-1786)](Mary%20Porter%20%281732-1786%29.md).

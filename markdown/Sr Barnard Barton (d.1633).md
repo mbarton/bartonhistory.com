@@ -1,5 +1,6 @@
 ---
 title: "Sr Barnard Barton (d.1633)"
+type: person
 ---
 
 - Mysterious 'Sir Barnard Barton': was he really a 'Sir' and if so are there other records of him somewhere?

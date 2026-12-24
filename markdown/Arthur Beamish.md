@@ -1,5 +1,6 @@
 ---
 title: "Arthur Beamish"
+type: person
 ---
 
 - Married [Lucia Young (b.1894)](Lucia%20Young%20%28b.1894%29.md).

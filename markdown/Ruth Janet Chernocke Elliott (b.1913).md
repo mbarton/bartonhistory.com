@@ -1,5 +1,6 @@
 ---
 title: "Ruth Janet Chernocke Elliott (b.1913)"
+type: person
 ---
 
 - Born 9 October 1913, daughter of [Arthur Edward Elliott (b.1867)](Arthur%20Edward%20Elliott%20%28b.1867%29.md) and Janet Harriet Smith.

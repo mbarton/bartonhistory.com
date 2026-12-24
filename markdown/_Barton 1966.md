@@ -1,5 +1,6 @@
 ---
 title: "*Barton 1966"
+type: page
 ---
 
 <u>**Rise of a Royal Furniture-Maker (1966)** by Nicholas J. Barton</u> was an article published in two parts in [Country Life](http://en.wikipedia.org/wiki/Country_Life_(magazine)): part one in <u>February 10 1966, pp293-295</u>, and part two in <u>February 17 1966, pp361-362</u>.
