@@ -3,6 +3,7 @@ title: "Charlotte Elliott (1789-1871)"
 type: person
 birth_year: 1789
 death_year: 1871
+portrait: "../files/Charlotte%20Elliott%201789-1871%20from%20Country%20Life%20v139%20i3598%20article%20by%20NJB.jpg"
 ---
 
 - Born 18 March 1789, daughter of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md) and [Eling Venn (1758-1843)](Eling%20Venn%20%281758-1843%29.md).

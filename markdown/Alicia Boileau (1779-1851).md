@@ -3,6 +3,7 @@ title: "Alicia Boileau (1779-1851)"
 type: person
 birth_year: 1779
 death_year: 1851
+portrait: "../files/Alicia%20Boileau%20%281779-1851%29.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 grandmother.

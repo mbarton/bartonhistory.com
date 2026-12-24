@@ -1,6 +1,7 @@
 ---
 title: "General Edward Lake"
 type: person
+portrait: "../files/Colonel%20Lake.%20See%20EEE%20autobiography%20p39-40.jpg"
 ---
 
 - With his wife, friends of [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md) in India.

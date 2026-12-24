@@ -3,6 +3,7 @@ title: "Arthur Wilmot Elliott (1841-1862)"
 type: person
 birth_year: 1841
 death_year: 1862
+portrait: "../files/Emily%20Eugenia%20Elliott%20aged%2015%20and%20brother%20Arthur%2C%20by%20R%20A%20Heapy%201854.jpg"
 ---
 
 - Born 17 April 1841, youngest son of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md).

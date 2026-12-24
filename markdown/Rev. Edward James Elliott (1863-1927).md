@@ -3,6 +3,7 @@ title: "Rev. Edward James Elliott (1863-1927)"
 type: person
 birth_year: 1863
 death_year: 1927
+portrait: "../files/Edward%20James%20Elliott%20SMALL.JPG"
 ---
 
 - Born 6 October 1863, youngest son of [Rev. Edward King Elliott (1828-1920)](Rev.%20Edward%20King%20Elliott%20%281828-1920%29.md) and [Mary Elizabeth Richey](Mary%20Elizabeth%20Richey.md).

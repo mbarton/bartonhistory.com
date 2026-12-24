@@ -3,6 +3,7 @@ title: "Fanny Barton (1841-1878)"
 type: person
 birth_year: 1841
 death_year: 1878
+portrait: "../files/Fanny%20Barton%20b%201841%20m%20Rev%20C%20C%20Thornton.jpg"
 ---
 
 - Born 25 September 1841[[1]](#cite_note-1) , daughter of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).

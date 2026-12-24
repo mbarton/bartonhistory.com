@@ -2,6 +2,7 @@
 title: "Charles Boileau (d.1733)"
 type: person
 death_year: 1733
+portrait: "../files/Charles%20%28ii%29%20Boileau.JPG"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x7 grandfather.

@@ -3,6 +3,7 @@ title: "Rev. Charles Boileau Elliott (1803-1875)"
 type: person
 birth_year: 1803
 death_year: 1875
+portrait: "../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Barton%29%20CROPPED.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x3 grandfather.
