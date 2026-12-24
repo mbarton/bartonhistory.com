@@ -1,6 +1,8 @@
 ---
 title: "Rev. John Barton of Cambridge (1836-1908)"
 type: person
+birth_year: 1836
+death_year: 1908
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandfather.

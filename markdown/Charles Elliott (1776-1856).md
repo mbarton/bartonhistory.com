@@ -1,6 +1,8 @@
 ---
 title: "Charles Elliott (1776-1856)"
 type: person
+birth_year: 1776
+death_year: 1856
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 grandfather.

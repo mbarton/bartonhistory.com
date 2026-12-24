@@ -1,6 +1,8 @@
 ---
 title: "Rev. Charles Boileau Elliott (1803-1875)"
 type: person
+birth_year: 1803
+death_year: 1875
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x3 grandfather.

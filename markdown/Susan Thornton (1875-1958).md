@@ -1,6 +1,8 @@
 ---
 title: "Susan Thornton (1875-1958)"
 type: person
+birth_year: 1875
+death_year: 1958
 ---
 
 - Born 3 March 1875, daughter of [Henry Edward Thornton (1842-1926)](Henry%20Edward%20Thornton%20%281842-1926%29.md) and [Katherine Charlotte Grenfell (1842-1906)](Katherine%20Charlotte%20Grenfell%20%281842-1906%29.md).

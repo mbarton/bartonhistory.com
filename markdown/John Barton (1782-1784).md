@@ -1,6 +1,8 @@
 ---
 title: "John Barton (1782-1784)"
 type: person
+birth_year: 1782
+death_year: 1784
 ---
 
 - Born November 1782, first son of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md) and his first wife [Maria Done (1752-1784)](Maria%20Done%20%281752-1784%29.md).

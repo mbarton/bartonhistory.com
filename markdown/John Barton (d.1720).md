@@ -1,6 +1,7 @@
 ---
 title: "John Barton (d.1720)"
 type: person
+death_year: 1720
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x7 grandfather?

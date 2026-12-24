@@ -1,6 +1,8 @@
 ---
 title: "Emily Dougan (1806-1877)"
 type: person
+birth_year: 1806
+death_year: 1877
 ---
 
 - [DBHB](Living%20connections.md)'s great x3 grandmother.

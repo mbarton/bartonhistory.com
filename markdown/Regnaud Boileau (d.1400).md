@@ -1,6 +1,7 @@
 ---
 title: "Regnaud Boileau (d.1400)"
 type: person
+death_year: 1400
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x15 grandfather.

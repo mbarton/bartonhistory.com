@@ -1,6 +1,8 @@
 ---
 title: "Godfrey John Elliott Spragge (1905-1989)"
 type: person
+birth_year: 1905
+death_year: 1989
 ---
 
 - Born 29 January 1905, in Thetford, Norfolk, son of [Basil Edward Spragge (1851-1926)](Basil%20Edward%20Spragge%20%281851-1926%29.md) and [Anne Ingham Brook (b.1871)](Anne%20Ingham%20Brook%20%28b.1871%29.md).

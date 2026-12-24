@@ -1,6 +1,8 @@
 ---
 title: "Sir William Henry Broadbent (1835-1907)"
 type: person
+birth_year: 1835
+death_year: 1907
 ---
 
 - Born January 1835, eldest son of [John Broadbent (1796-1880)](John%20Broadbent%20%281796-1880%29.md) and [Esther Butterworth (1810-1879)](Esther%20Butterworth%20%281810-1879%29.md).

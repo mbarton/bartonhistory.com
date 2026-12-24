@@ -1,6 +1,8 @@
 ---
 title: "Ethel Emma Louise Reid (1860-1900)"
 type: person
+birth_year: 1860
+death_year: 1900
 ---
 
 - Born 29 September 1860, daughter of [Lestock Robert Reid (1799-1878)](Lestock%20Robert%20Reid%20%281799-1878%29.md) and [Jane Boileau](Jane%20Boileau.md).

@@ -1,6 +1,8 @@
 ---
 title: "Rev. Jack Barton (1866-1941)"
 type: person
+birth_year: 1866
+death_year: 1941
 ---
 
 - Born 22 September 1866, second son of [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md).

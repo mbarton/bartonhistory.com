@@ -1,6 +1,8 @@
 ---
 title: "Esther Butterworth (1810-1879)"
 type: person
+birth_year: 1810
+death_year: 1879
 ---
 
 - [DBHB](Living%20descendants.md#David Barton)'s great x3 grandmother.

@@ -1,6 +1,7 @@
 ---
 title: "Mary Elliott (b.1844)"
 type: person
+birth_year: 1844
 ---
 
 - Born 29 September 1844, youngest child of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md).

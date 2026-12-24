@@ -1,6 +1,8 @@
 ---
 title: "Helen Isabel Cane (1871-1953)"
 type: person
+birth_year: 1871
+death_year: 1953
 ---
 
 - Born 15 January 1871, youngest daughter of [Alicia Elliott (1832-1912)](Alicia%20Elliott%20%281832-1912%29.md) and [Rev. John Brettle Cane (1828-1896)](Rev.%20John%20Brettle%20Cane%20%281828-1896%29.md).

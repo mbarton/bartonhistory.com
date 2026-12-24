@@ -1,6 +1,8 @@
 ---
 title: "Julia Louisa Richey Elliott (1855-1905)"
 type: person
+birth_year: 1855
+death_year: 1905
 ---
 
 - Born 3 September 1855, second daughter of [Rev. Edward King Elliott (1828-1920)](Rev.%20Edward%20King%20Elliott%20%281828-1920%29.md) and [Mary Elizabeth Richey](Mary%20Elizabeth%20Richey.md).

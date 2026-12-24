@@ -1,6 +1,8 @@
 ---
 title: "William Pearson Elliott (1780-1802)"
 type: person
+birth_year: 1780
+death_year: 1802
 ---
 
 - Born 13 September 1780, second eldest son of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md) and [Sarah Ann Sherman (d.1784)](Sarah%20Ann%20Sherman%20%28d.1784%29.md).

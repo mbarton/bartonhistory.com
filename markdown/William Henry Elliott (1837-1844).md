@@ -1,6 +1,8 @@
 ---
 title: "William Henry Elliott (1837-1844)"
 type: person
+birth_year: 1837
+death_year: 1844
 ---
 
 - Born 14 December 1837, fourth child of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md).

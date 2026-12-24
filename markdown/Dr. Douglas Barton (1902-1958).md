@@ -1,6 +1,8 @@
 ---
 title: "Dr. Douglas Barton (1902-1958)"
 type: person
+birth_year: 1902
+death_year: 1958
 ---
 
 - Born 29 January 1902, youngest son of [Rev. Cecil Barton (1870-1909)](Rev.%20Cecil%20Barton%20%281870-1909%29.md) and [Esther Broadbent (1873-1959)](Esther%20Broadbent%20%281873-1959%29.md).

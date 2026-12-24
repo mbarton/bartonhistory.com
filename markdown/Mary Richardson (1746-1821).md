@@ -1,6 +1,8 @@
 ---
 title: "Mary Richardson (1746-1821)"
 type: person
+birth_year: 1746
+death_year: 1821
 ---
 
 - Daughter of John Richardson and Margaret Ewing?

@@ -1,6 +1,7 @@
 ---
 title: "Ann (d.1748)"
 type: person
+death_year: 1748
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x6 grandmother.

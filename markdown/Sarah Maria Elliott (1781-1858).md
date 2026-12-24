@@ -1,6 +1,8 @@
 ---
 title: "Sarah Maria Elliott (1781-1858)"
 type: person
+birth_year: 1781
+death_year: 1858
 ---
 
 - Born 27 September 1781, daughter of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md) and Sarah Ann Sherman (d.1784).

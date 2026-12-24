@@ -1,6 +1,7 @@
 ---
 title: "Jane Barton (b.1725)"
 type: person
+birth_year: 1725
 ---
 
 - Second daughter of [John Barton of Ivegill (d.1747)](John%20Barton%20of%20Ivegill%20%28d.1747%29.md) and [Ann (d.1748)](Ann%20%28d.1748%29.md).

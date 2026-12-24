@@ -1,6 +1,8 @@
 ---
 title: "Major-General Sir Edward Broadbent (1875-1944)"
 type: person
+birth_year: 1875
+death_year: 1944
 ---
 
 - Born 5 May 1875, second child and eldest son of [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) and [Dora Nicholson (1844-1897)](Dora%20Nicholson%20%281844-1897%29.md).

@@ -1,6 +1,7 @@
 ---
 title: "Thomas Henry Fitzpatrick (b.1866)"
 type: person
+birth_year: 1866
 ---
 
 - Born 2 August 1866, only son of [Anne Barton (1831-1921)](Anne%20Barton%20%281831-1921%29.md) and [Rev. Thomas Henry Fitzpatrick (d.1866)](Rev.%20Thomas%20Henry%20Fitzpatrick%20%28d.1866%29.md).

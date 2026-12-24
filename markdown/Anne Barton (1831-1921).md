@@ -1,6 +1,8 @@
 ---
 title: "Anne Barton (1831-1921)"
 type: person
+birth_year: 1831
+death_year: 1921
 ---
 
 - Born 15 May 1831, daughter of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).

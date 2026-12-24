@@ -1,6 +1,7 @@
 ---
 title: "Bertie Bowman Barton (d.1917)"
 type: person
+death_year: 1917
 ---
 
 - Son of [Thomas Barton (1833-1893)](Thomas%20Barton%20%281833-1893%29.md).

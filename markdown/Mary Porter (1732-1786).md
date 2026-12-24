@@ -1,6 +1,8 @@
 ---
 title: "Mary Porter (1732-1786)"
 type: person
+birth_year: 1732
+death_year: 1786
 ---
 
 - [DBHB](Living%20descendants.md#David Barton)'s great x5 grandmother.

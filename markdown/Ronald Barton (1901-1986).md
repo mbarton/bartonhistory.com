@@ -1,6 +1,8 @@
 ---
 title: "Ronald Barton (1901-1986)"
 type: person
+birth_year: 1901
+death_year: 1986
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s grandfather.

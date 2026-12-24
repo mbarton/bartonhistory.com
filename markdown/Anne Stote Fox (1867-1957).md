@@ -1,6 +1,8 @@
 ---
 title: "Anne Stote Fox (1867-1957)"
 type: person
+birth_year: 1867
+death_year: 1957
 ---
 
 - Born 16 March 1867, daughter of [Rev. Henry E. Fox](Rev.%20Henry%20E.%20Fox.md).

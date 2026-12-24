@@ -1,6 +1,8 @@
 ---
 title: "Elizabeth Barton (1822-1909)"
 type: person
+birth_year: 1822
+death_year: 1909
 ---
 
 - Eldest child of [William Barton (1785-1846)](William%20Barton%20%281785-1846%29.md) and [Mary Irving (1804-1890)](Mary%20Irving%20%281804-1890%29.md)

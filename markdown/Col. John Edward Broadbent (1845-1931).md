@@ -1,6 +1,8 @@
 ---
 title: "Col. John Edward Broadbent (1845-1931)"
 type: person
+birth_year: 1845
+death_year: 1931
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandfather.

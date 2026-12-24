@@ -1,6 +1,7 @@
 ---
 title: "Robert Barton (d.1588)"
 type: person
+death_year: 1588
 ---
 
 The [\*Cumbria archive service](_Cumbria%20archive%20service.md) holds the will of a Robert Barton of Dalston, dated 1588:

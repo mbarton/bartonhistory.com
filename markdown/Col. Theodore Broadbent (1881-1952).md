@@ -1,6 +1,8 @@
 ---
 title: "Col. Theodore Broadbent (1881-1952)"
 type: person
+birth_year: 1881
+death_year: 1952
 ---
 
 - Born 1881, youngest son of [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) and [Dora Nicholson (1844-1897)](Dora%20Nicholson%20%281844-1897%29.md).

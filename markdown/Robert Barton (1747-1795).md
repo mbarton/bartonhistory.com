@@ -1,6 +1,8 @@
 ---
 title: "Robert Barton (1747-1795)"
 type: person
+birth_year: 1747
+death_year: 1795
 ---
 
 - Son of [William Barton (1700-1763)](William%20Barton%20%281700-1763%29.md) and Frances Setree? According to Richard Hargreaves.

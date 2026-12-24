@@ -1,6 +1,7 @@
 ---
 title: "Edith Honor Lister Elliott (b.1903)"
 type: person
+birth_year: 1903
 ---
 
 - Daughter of [Arthur Edward Elliott (b.1867)](Arthur%20Edward%20Elliott%20%28b.1867%29.md) and Janet Harriet Smith

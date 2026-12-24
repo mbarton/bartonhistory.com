@@ -1,6 +1,7 @@
 ---
 title: "John Barton of Ivegill (d.1747)"
 type: person
+death_year: 1747
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x6 grandfather?

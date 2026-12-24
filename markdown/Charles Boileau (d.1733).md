@@ -1,6 +1,7 @@
 ---
 title: "Charles Boileau (d.1733)"
 type: person
+death_year: 1733
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x7 grandfather.

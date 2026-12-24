@@ -1,6 +1,8 @@
 ---
 title: "Elizabeth Horne (1760-1833)"
 type: person
+birth_year: 1760
+death_year: 1833
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 grandmother.

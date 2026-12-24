@@ -1,6 +1,8 @@
 ---
 title: "Pascoe St. Leger Grenfell (1798-1874)"
 type: person
+birth_year: 1798
+death_year: 1874
 ---
 
 - Born 5 November 1798, son of [Pascoe Grenfell (1761-1838)](Pascoe%20Grenfell%20%281761-1838%29.md) and [Georgiana St. Leger (d.1818)](Georgiana%20St.%20Leger%20%28d.1818%29.md).

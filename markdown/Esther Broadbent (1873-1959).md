@@ -1,6 +1,8 @@
 ---
 title: "Esther Broadbent (1873-1959)"
 type: person
+birth_year: 1873
+death_year: 1959
 ---
 
 - [DBHB](Living%20connections.md)'s great grandmother.

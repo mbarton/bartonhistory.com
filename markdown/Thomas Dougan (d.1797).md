@@ -1,6 +1,7 @@
 ---
 title: "Thomas Dougan (d.1797)"
 type: person
+death_year: 1797
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x5 grandfather.

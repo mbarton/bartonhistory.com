@@ -1,6 +1,8 @@
 ---
 title: "Simeon Boileau (1717-1767)"
 type: person
+birth_year: 1717
+death_year: 1767
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x6 grandfather.

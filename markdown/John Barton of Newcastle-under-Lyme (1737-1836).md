@@ -1,6 +1,8 @@
 ---
 title: "John Barton of Newcastle-under-Lyme (1737-1836)"
 type: person
+birth_year: 1737
+death_year: 1836
 ---
 
 - Born 1737, in Kirkmichael, Dumfries, Scotland.

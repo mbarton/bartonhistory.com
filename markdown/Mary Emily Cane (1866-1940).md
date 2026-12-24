@@ -1,6 +1,8 @@
 ---
 title: "Mary Emily Cane (1866-1940)"
 type: person
+birth_year: 1866
+death_year: 1940
 ---
 
 - Born 10 August 1866, eldest daughter of [Alicia Elliott (1832-1912)](Alicia%20Elliott%20%281832-1912%29.md) and [Rev. John Brettle Cane (1828-1896)](Rev.%20John%20Brettle%20Cane%20%281828-1896%29.md).

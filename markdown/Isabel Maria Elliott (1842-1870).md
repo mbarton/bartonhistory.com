@@ -1,6 +1,8 @@
 ---
 title: "Isabel Maria Elliott (1842-1870)"
 type: person
+birth_year: 1842
+death_year: 1870
 ---
 
 - Born 9 March 1842, daughter of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md).

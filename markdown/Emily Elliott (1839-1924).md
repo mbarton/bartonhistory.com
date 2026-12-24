@@ -1,6 +1,8 @@
 ---
 title: "Emily Elliott (1839-1924)"
 type: person
+birth_year: 1839
+death_year: 1924
 ---
 
 - [DBHB](Living%20connections.md)'s great x2 grandmother. Descendant of [William the Conqueror](Royal%20ancestry.md), through her [Boileau](Alicia%20Boileau%20%281779-1851%29.md) (Huguenot) heritage

@@ -1,6 +1,8 @@
 ---
 title: "Françoise de Vignolles (1643-1700)"
 type: person
+birth_year: 1643
+death_year: 1700
 ---
 
 - Born 2 November 1643, second child and eldest daughter of [Jacques de Vignolles (1609-1686)](Jacques%20de%20Vignolles%20%281609-1686%29.md) and of [Louise de Baschi d’Aubais (1618-1666)](http://familypedia.wikia.com/wiki/Louise_de_Baschi_(1618-1666))

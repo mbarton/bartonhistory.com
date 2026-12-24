@@ -1,6 +1,8 @@
 ---
 title: "Mabel Barton (1862-1915)"
 type: person
+birth_year: 1862
+death_year: 1915
 ---
 
 - Daughter of [Edward Barton (1828-1913)](Edward%20Barton%20%281828-1913%29.md) and [Mary Anne Carter (1831-1911)](Mary%20Anne%20Carter%20%281831-1911%29.md)

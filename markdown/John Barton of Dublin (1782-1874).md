@@ -1,6 +1,8 @@
 ---
 title: "John Barton of Dublin (1782-1874)"
 type: person
+birth_year: 1782
+death_year: 1874
 ---
 
 - Born in Newcastle-under-Lyme, Staffordshire, in 1782, son of [John Barton of Newcastle-under-Lyme (1737-1836)](John%20Barton%20of%20Newcastle-under-Lyme%20%281737-1836%29.md).

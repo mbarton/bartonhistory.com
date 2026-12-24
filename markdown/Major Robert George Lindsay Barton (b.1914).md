@@ -1,6 +1,7 @@
 ---
 title: "Major Robert George Lindsay Barton (b.1914)"
 type: person
+birth_year: 1914
 ---
 
 - Born 1914, eldest child of [Walter Lindsay Barton (1877-1952)](Walter%20Lindsay%20Barton%20%281877-1952%29.md) and [Mary 'Polinda' Murray (1887-1978)](Mary%20%27Polinda%27%20Murray%20%281887-1978%29.md).

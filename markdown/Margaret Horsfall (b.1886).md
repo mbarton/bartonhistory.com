@@ -1,6 +1,7 @@
 ---
 title: "Margaret Horsfall (b.1886)"
 type: person
+birth_year: 1886
 ---
 
 - Known as 'Meg' or 'Maggie'.
