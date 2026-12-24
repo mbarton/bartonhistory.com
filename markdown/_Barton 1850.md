@@ -1,5 +1,6 @@
 ---
 title: "*Barton 1850"
+type: page
 ---
 
 <u>**Memoir, Letters and Poems of [Bernard Barton](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md) (1850)** ed. Lucy Barton</u> (online [here](http://www.archive.org/details/memoirletterspoe00bartrich)).

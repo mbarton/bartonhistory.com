@@ -1,5 +1,6 @@
 ---
 title: "*Letters of Robert Frederick Dougan"
+type: page
 ---
 
 These letters were collected and reproduced by [Dougan Arthur Robert Elliott (1919-1994)](Dougan%20Arthur%20Robert%20Elliott%20%281919-1994%29.md), who wrote the introductory material. Dougan Elliott was the grandson of the letter-writer's nephew [Charles Pearson Elliott (1833-1876)](Charles%20Pearson%20Elliott%20%281833-1876%29.md). I'm grateful to [Charles Baron](Living%20connections.md#charles-baron) for sending this work my way. There are, it must be said, some inaccuracies in Dougan Elliott's introductory material. For one thing it is completely untrue that [John Dougan](John%20Dougan%20%281765-1826%29.md) 'owned the island of Tortola'!

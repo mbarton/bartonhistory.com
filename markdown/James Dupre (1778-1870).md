@@ -1,5 +1,8 @@
 ---
 title: "James Dupre (1778-1870)"
+type: person
+birth_year: 1778
+death_year: 1870
 ---
 
 - Born 30 June 1778, son of [Josias Dupre (1726-1780)](Josias%20Dupre%20%281726-1780%29.md) and [Rebella Alexander (1726-1785)](Rebella%20Alexander%20%281726-1785%29.md).

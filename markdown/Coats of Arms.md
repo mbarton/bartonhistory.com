@@ -1,5 +1,6 @@
 ---
 title: "Coats of Arms"
+type: page
 ---
 
 # Barton arms

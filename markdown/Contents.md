@@ -1,5 +1,6 @@
 ---
 title: "Contents"
+type: page
 ---
 
 # List of pages

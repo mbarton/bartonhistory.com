@@ -1,5 +1,6 @@
 ---
 title: "Katharine Isabel Monro"
+type: person
 ---
 
 - Born 27 Feb 1903

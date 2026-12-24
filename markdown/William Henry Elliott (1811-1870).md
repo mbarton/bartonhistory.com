@@ -1,5 +1,8 @@
 ---
 title: "William Henry Elliott (1811-1870)"
+type: person
+birth_year: 1811
+death_year: 1870
 ---
 
 - Born 18 September 1811, second son of [Charles Elliott (1776-1856)](Charles%20Elliott%20%281776-1856%29.md) and [Alicia Boileau (1779-1851)](Alicia%20Boileau%20%281779-1851%29.md).

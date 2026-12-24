@@ -1,5 +1,6 @@
 ---
 title: "*Smith 1878"
+type: page
 ---
 
 <u>**Annals of Smith of Cantley, Balby, and Doncaster, County York; Embracing Elaborate Pedigrees of the Connected Families and Biographical Notices of their More Eminent Members (1878)**, by Henry Ecroyd Smith</u> (online [here](http://www.archive.org/details/annalssmithcant00smitgoog)). A section of interest is extracted below:

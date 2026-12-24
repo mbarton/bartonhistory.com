@@ -1,5 +1,9 @@
 ---
 title: "Eling Venn (1758-1843)"
+type: person
+birth_year: 1758
+death_year: 1843
+portrait: "../files/Eling%20Venn%201758-1843%20from%20Country%20Life%20v139%20i3598%20article%20by%20NJB.jpg"
 ---
 
 - Born 7 February 1758, daughter of [Henry Venn (1725-1797)](http://en.wikipedia.org/wiki/Henry_Venn_(Clapham_Sect)).

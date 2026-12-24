@@ -1,5 +1,6 @@
 ---
 title: "*Transactions CWAALS n12 1887"
+type: page
 ---
 
 <u>**Transactions of the Cumberland & Westmorland Association for the Advancement of Literature & Science**</u>. <u>No 12, 1887</u> is available online [here](http://archive.org/details/transactionsofcu84cumb) (part of a set of issues). An extract of interest is reproduced below:

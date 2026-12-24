@@ -1,5 +1,6 @@
 ---
 title: "Holy Trinity Church, Cambridge"
+type: place
 ---
 
 [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) was vicar of [Holy Trinity Church, Cambridge](http://en.wikipedia.org/wiki/Holy_Trinity_Church,_Cambridge) from 1877-1894 and is still visible in a stained glass window there (see below).

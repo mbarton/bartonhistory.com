@@ -1,5 +1,9 @@
 ---
 title: "John Barton the Elder (1754-1789)"
+type: person
+birth_year: 1754
+death_year: 1789
+portrait: "../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 grandfather.

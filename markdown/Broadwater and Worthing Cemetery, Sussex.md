@@ -1,5 +1,6 @@
 ---
 title: "Broadwater and Worthing Cemetery, Sussex"
+type: place
 ---
 
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=50.82794291787994~-0.3773227925356526&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=f7cad818-b4f5-1c66-c234-61a51811859c&w=800&h=400)

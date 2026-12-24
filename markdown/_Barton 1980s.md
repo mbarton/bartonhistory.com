@@ -1,5 +1,6 @@
 ---
 title: "*Barton 1980s"
+type: page
 ---
 
 # Table of Contents

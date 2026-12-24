@@ -1,5 +1,6 @@
 ---
 title: "*Carlisle 18thC Quaker Minutes"
+type: page
 ---
 
 The following brief extracts are on loose leaf paper in the [\*NJB family archive](_NJB%20family%20archive.md):

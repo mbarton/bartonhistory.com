@@ -1,5 +1,8 @@
 ---
 title: "Charles Edward Elliot (1693-1763)"
+type: person
+birth_year: 1693
+death_year: 1763
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x6 grandfather.

@@ -1,5 +1,6 @@
 ---
 title: "*Griffiths 2001-2"
+type: page
 ---
 
 <u>**John Barton of Chichester, Stoughton and East Leigh 1789-1852 (2001-2)** by Ann Stilwell Griffiths</u> in <u>Chichester Local History #17 & #18</u>.

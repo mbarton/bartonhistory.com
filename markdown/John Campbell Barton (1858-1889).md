@@ -1,5 +1,8 @@
 ---
 title: "John Campbell Barton (1858-1889)"
+type: person
+birth_year: 1858
+death_year: 1889
 ---
 
 - Born 30 November 1858, son of [Rev. Joseph Barton (1829-1905)](Rev.%20Joseph%20Barton%20%281829-1905%29.md) and [Ellinor Taylor (1832-1862)](Ellinor%20Taylor%20%281832-1862%29.md).

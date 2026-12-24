@@ -1,5 +1,6 @@
 ---
 title: "*Stock 1899"
+type: page
 ---
 
 <u>**The history of the Church missionary society, its environment, its men and its work (1899)** by Eugene Stock</u>, in four volumes:

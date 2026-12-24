@@ -1,5 +1,6 @@
 ---
 title: "Parkwood Mills, Huddersfield"
+type: place
 ---
 
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=53.647046262323286~-1.8351738443915933&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=df05b67c-11a1-87e3-d33e-375218d6794c&w=800&h=400)

@@ -1,5 +1,6 @@
 ---
 title: "*Transactions CWAAS v9 1909"
+type: page
 ---
 
 <u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical. <u>Volume 9 (new series), 1909</u> has been scanned by Google (see [here](http://books.google.co.uk/books?id=5TtJAAAAMAAJ)) but is not available for full view. An extract of potential interest is visible in 'snippet view' only:

@@ -1,5 +1,7 @@
 ---
 title: "Rev. Thomas Henry Fitzpatrick (d.1866)"
+type: person
+death_year: 1866
 ---
 
 - Was a missionary in the Punjab from 1851-1864.

@@ -1,5 +1,6 @@
 ---
 title: "*Fitzgerald 1849"
+type: page
 ---
 
 **"Memoir of Bernard Barton"** and **"Death of Bernard Barton"** (1849) appear in <u>**Miscellanies of [Edward Fitzgerald](Famous%20friends.md#Edward Fitzgerald) (1904)**</u>, online [here](http://www.archive.org/details/miscellaniesedw00fitzgoog).

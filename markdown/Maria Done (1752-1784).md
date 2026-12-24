@@ -1,5 +1,9 @@
 ---
 title: "Maria Done (1752-1784)"
+type: person
+birth_year: 1752
+death_year: 1784
+portrait: "../files/Maria%20Done%20silhouette.jpg"
 ---
 
 - Born 'Mary Done' on 12 March 1752, daughter of [John Done (b.1720)](John%20Done%20%28b.1720%29.md) and [Ellen Bradbury (b.1721)](Ellen%20Bradbury%20%28b.1721%29.md).

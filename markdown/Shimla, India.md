@@ -1,5 +1,6 @@
 ---
 title: "Shimla, India"
+type: place
 ---
 
 [Shimla](http://en.wikipedia.org/wiki/Shimla) is the beautiful capital city of [Himachal Pradesh](http://en.wikipedia.org/wiki/Himachal_Pradesh) (province) in India, situated on the top of a ridge in the Himalayas. In 1864 the British Raj declared it their 'summer capital'. [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) lived here at least some of the time, though he would have called it 'Simla'. He and his children, including [Esther Broadbent (1873-1959)](Esther%20Broadbent%20%281873-1959%29.md), lived at Woodhall Cottage in [Longwood](http://en.wikipedia.org/wiki/Longwood,_Shimla) (see [below](Shimla%2C%20India.md#Woodhall)).

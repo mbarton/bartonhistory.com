@@ -1,5 +1,8 @@
 ---
 title: "Thomas Barton (1833-1893)"
+type: person
+birth_year: 1833
+death_year: 1893
 ---
 
 - Born ~1833, son of [William Barton (1785-1846)](William%20Barton%20%281785-1846%29.md) and [Mary Irving (1804-1890)](Mary%20Irving%20%281804-1890%29.md).

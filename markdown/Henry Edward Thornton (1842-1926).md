@@ -1,5 +1,8 @@
 ---
 title: "Henry Edward Thornton (1842-1926)"
+type: person
+birth_year: 1842
+death_year: 1926
 ---
 
 - Born 31 October 1842, son of [Rev. Spencer Ruthven Thornton (1813-1850)](Rev.%20Spencer%20Ruthven%20Thornton%20%281813-1850%29.md) and [Caroline Adelaide Dupre (1815-1898)](Caroline%20Adelaide%20Dupre%20%281815-1898%29.md).

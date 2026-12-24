@@ -1,5 +1,9 @@
 ---
 title: "Jacques Boileau (1626-1697)"
+type: person
+birth_year: 1626
+death_year: 1697
+portrait: "../files/Jacques%20%28ii%29%20Boileau.JPG"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x8 grandfather.

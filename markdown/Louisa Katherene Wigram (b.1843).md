@@ -1,5 +1,7 @@
 ---
 title: "Louisa Katherene Wigram (b.1843)"
+type: person
+birth_year: 1843
 ---
 
 - Born 15 July 1843, youngest daughter of [Edward Wigram (b.1802)](Edward%20Wigram%20%28b.1802%29.md) and [Catherine Smith](Catherine%20Smith.md).

@@ -1,5 +1,6 @@
 ---
 title: "Srinagar, India"
+type: place
 ---
 
 [Srinagar](http://en.wikipedia.org/wiki/Srinagar) is the capital of the most northern Indian state [Jammu and Kashmir](http://en.wikipedia.org/wiki/Jammu_and_Kashmir), and lies only 100 miles ENE of the Pakistani capital [Islamabad](http://en.wikipedia.org/wiki/Islamabad). The city lies on the [Jhelum River](http://en.wikipedia.org/wiki/Jhelum_River) next to the [Dal Lake](http://en.wikipedia.org/wiki/Dal_Lake)and is famous for its many waterways and houseboats. A large hill once called Takt-e-suleiman (now called Shankaracharya Hill) looms over the city, and on one summit sits the [Shankaracharya temple](http://en.wikipedia.org/wiki/Shankaracharya_temple).

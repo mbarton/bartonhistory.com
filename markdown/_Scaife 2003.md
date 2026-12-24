@@ -1,5 +1,6 @@
 ---
 title: "*Scaife 2003"
+type: page
 ---
 
 **<u>Occasional Booklet No 5: Pedigree & Patronage, the Scaifes of Winton Hall (2003)</u> by Dr. John Scaife**, available online through membership of the Scaife Study Group (of which Dr. Scaife is the chairman) at [www.scaifestudygroup.org.uk](http://www.scaifestudygroup.org.uk/).

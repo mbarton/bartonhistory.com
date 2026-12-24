@@ -1,5 +1,8 @@
 ---
 title: "Antoine Boileau (d.1530)"
+type: person
+death_year: 1530
+portrait: "../files/Antoine%20%28ii%29%20Boileau.JPG"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x12 grandfather.

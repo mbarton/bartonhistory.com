@@ -1,5 +1,6 @@
 ---
 title: "The Grange, Ivegill"
+type: place
 ---
 
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.77701872850951~-2.906886518520764&sty=s&draggable=true&v=2&eo=1&where1=54.7783305555556%2C+-2.90658611111111&pp=54.7783305555556~-2.90658611111111&emid=1878a675-23ca-abc0-85f0-50525d3065ff&w=800&h=300)

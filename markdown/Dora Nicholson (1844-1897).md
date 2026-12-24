@@ -1,5 +1,9 @@
 ---
 title: "Dora Nicholson (1844-1897)"
+type: person
+birth_year: 1844
+death_year: 1897
+portrait: "../files/Dora%20Broadbent%20nee%20Nicholson%20with%20her%20son%20Theo%20at%20%20Woodhall%20Cottage%20in%20Shimla%20India%2C%20~1887.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandmother.

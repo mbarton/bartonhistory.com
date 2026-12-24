@@ -1,5 +1,6 @@
 ---
 title: "*Pinckard 1806"
+type: page
 ---
 
 <u>**Notes on the West Indies: Written During the Expedition Under the Command of the Late General Sir Ralph Abercrombie (1806)** by George Pinckard</u> (in three volumes, online [here](http://www.archive.org/details/notesonwestindie01unse), [here](http://www.archive.org/details/notesonwestindie02unse) and [here](http://www.archive.org/details/notesonwestindie03unse))

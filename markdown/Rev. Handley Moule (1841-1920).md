@@ -1,5 +1,9 @@
 ---
 title: "Rev. Handley Moule (1841-1920)"
+type: person
+birth_year: 1841
+death_year: 1920
+portrait: "http://freepages.genealogy.rootsweb.ancestry.com/~fordingtondorset/Images/HandleyCarrGlynMoule.jpg"
 ---
 
 - Born 23 December 1841, son of Rev. Henry Moule (1801-1880).

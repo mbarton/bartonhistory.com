@@ -1,5 +1,8 @@
 ---
 title: "Mary Irving (1804-1890)"
+type: person
+birth_year: 1804
+death_year: 1890
 ---
 
 - Born ~29 May 1804, daughter of [Thomas Irving (b.1780)](Thomas%20Irving%20%28b.1780%29.md) and [Elizabeth Dodgson (b.1782)](Elizabeth%20Dodgson%20%28b.1782%29.md).

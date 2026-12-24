@@ -1,5 +1,7 @@
 ---
 title: "Hannah Frances Lister (b.1843)"
+type: person
+birth_year: 1843
 ---
 
 - Born 16 May 1843, daughter of John Samuel Lister.

@@ -1,5 +1,7 @@
 ---
 title: "Agnes Wright (d.1857)"
+type: person
+death_year: 1857
 ---
 
 - Daughter of [Francis Wright (1806-1873)](Francis%20Wright%20%281806-1873%29.md) and [Selina FitzHerbert (1806-1888)](Selina%20FitzHerbert%20%281806-1888%29.md).

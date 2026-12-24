@@ -1,5 +1,8 @@
 ---
 title: "Rev. John Martindale Speechly (1836-1898)"
+type: person
+birth_year: 1836
+death_year: 1898
 ---
 
 - Born 13 November 1836, son of Thomas Kelfull Speechly (1804-1884) and Sarah Bellers (1805-1842).

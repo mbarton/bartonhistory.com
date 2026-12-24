@@ -1,5 +1,9 @@
 ---
 title: "Rev. John Barton of Cambridge (1836-1908)"
+type: person
+birth_year: 1836
+death_year: 1908
+portrait: "../files/Holy%20Trinity%20Church%2C%20Cambridge%2C%20stained%20glass%20window%20left%20of%20altar%20showing%20Rev%20John%20Barton%20Detail.JPG"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandfather.

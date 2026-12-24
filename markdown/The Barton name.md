@@ -1,5 +1,6 @@
 ---
 title: "The Barton name"
+type: page
 ---
 
 # Meaning

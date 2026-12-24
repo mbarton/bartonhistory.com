@@ -1,5 +1,8 @@
 ---
 title: "Rev. John Brettle Cane (1828-1896)"
+type: person
+birth_year: 1828
+death_year: 1896
 ---
 
 - Born 15 December (?) 1828, eldest son of [Rev. Thomas Coats Cane (1800-1887)](Rev.%20Thomas%20Coats%20Cane%20%281800-1887%29.md) of [Brackenhurst](https://maps.google.co.uk/maps?rlz=1C1CHMP_en-GBGB364GB364&q=Brackenhurst&um=1&ie=UTF-8&sa=N&hl=en&tab=wl), Nottinghamshire, and [Mary Brettle (1804-1887)](Mary%20Brettle%20%281804-1887%29.md).

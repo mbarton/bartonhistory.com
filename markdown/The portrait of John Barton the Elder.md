@@ -1,5 +1,6 @@
 ---
 title: "The portrait of John Barton the Elder"
+type: page
 ---
 
 [![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg")](John%20Barton%20the%20Elder%201754-1789%201774%20portrait%20LARGE.jpg.md)\

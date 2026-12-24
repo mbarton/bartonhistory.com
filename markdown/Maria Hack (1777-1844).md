@@ -1,5 +1,9 @@
 ---
 title: "Maria Hack (1777-1844)"
+type: person
+birth_year: 1777
+death_year: 1844
+portrait: "../files/stephen%20hack%20and%20maria%20barton%201800%20SMALL.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 half-aunt.

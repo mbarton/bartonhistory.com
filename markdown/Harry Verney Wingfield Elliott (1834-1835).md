@@ -1,5 +1,8 @@
 ---
 title: "Harry Verney Wingfield Elliott (1834-1835)"
+type: person
+birth_year: 1834
+death_year: 1835
 ---
 
 - Born 28 December 1834 in [Nice, France](https://maps.google.co.uk/maps?f=q&source=s_q&hl=en&geocode=&q=nice,+france&sll=51.1844,-0.617466&sspn=0.052078,0.154324&gl=uk&ie=UTF8&hq=&hnear=Nice,+Alpes-Maritimes,+Provence-Alpes-C%C3%B4te+d'Azur,+France&ll=43.697169,7.266083&spn=0.25269,0.617294&z=11); third child of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md).

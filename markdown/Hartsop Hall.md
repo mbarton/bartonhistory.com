@@ -1,5 +1,6 @@
 ---
 title: "Hartsop Hall"
+type: place
 ---
 
 A working farm owned by the National Trust (see [www.hartsophallcottages.com](http://www.hartsophallcottages.com)).

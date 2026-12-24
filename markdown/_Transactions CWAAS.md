@@ -1,5 +1,6 @@
 ---
 title: "*Transactions CWAAS"
+type: page
 ---
 
 **Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society** is a long-standing local history periodical. A number of volumes are of interest and are available online. See the following articles for links and extracts:

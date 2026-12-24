@@ -1,5 +1,6 @@
 ---
 title: "*Transactions SEAMC v6 1788"
+type: page
 ---
 
 **<u>Transactions of the Society Instituted at London for the Encouragement of Arts, Manufactures and Commerce, Volume 6 (1788)</u>** is online as part of [this volume](http://www.archive.org/details/transactionsofso05royauoft).

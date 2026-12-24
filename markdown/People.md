@@ -1,5 +1,6 @@
 ---
 title: "People"
+type: page
 ---
 
 1. [Agnes Wright (d.1857)](Agnes%20Wright%20%28d.1857%29.md)

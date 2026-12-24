@@ -1,5 +1,6 @@
 ---
 title: "*Ronald Barton Diary and Letters"
+type: page
 ---
 
 [Ronald Barton (1901-1986)](Ronald%20Barton%20%281901-1986%29.md) began this diary on his 40th birthday, in the middle of World War 2. It is stylishly written and contains some wonderfully [haunting descriptions](_Ronald%20Barton%20Diary%20and%20Letters.md#february-9th-sunday) of blitz devastation. At this time, he was a copywriter (i.e. composing slogans) at the advertising firm S. H. Benson Ltd. (where [Dorothy L. Sayers](http://en.wikipedia.org/wiki/Dorothy_L._Sayers) had also worked as a copywriter from 1922-1931), which handled advertising for Guinness, amongst others. Some of Ronald's work on that campaign is [described in this diary](_Ronald%20Barton%20Diary%20and%20Letters.md#march-5th-wednesday), and also in [this 2009 Independent article](http://www.independent.co.uk/news/media/advertising/guinness-a-campaign-thats-been-brewing-for-80-years-1419144.html).

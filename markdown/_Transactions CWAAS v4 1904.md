@@ -1,5 +1,6 @@
 ---
 title: "*Transactions CWAAS v4 1904"
+type: page
 ---
 
 <u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical.<u>Volume 4 (new series), 1904</u> is available online [here](http://www.archive.org/details/transactionsofcu04cumb). An extract of interest is reproduced below:

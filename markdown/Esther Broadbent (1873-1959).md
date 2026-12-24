@@ -1,5 +1,9 @@
 ---
 title: "Esther Broadbent (1873-1959)"
+type: person
+birth_year: 1873
+death_year: 1959
+portrait: "../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughter%20Esther%20at%20Woodhall%20Cottage%20in%20Shimla%20India.jpg"
 ---
 
 - [DBHB](Living%20connections.md)'s great grandmother.

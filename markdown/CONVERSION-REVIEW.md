@@ -1,3 +1,8 @@
+---
+title: "Conversion review list"
+type: page
+---
+
 # Conversion review list
 
 Generated when converting 373 HTML pages to Markdown. Each section lists things in the original HTML that don't map cleanly to Markdown, with what the converter did and where they occur.

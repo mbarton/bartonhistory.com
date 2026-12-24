@@ -1,5 +1,8 @@
 ---
 title: "Bernard Barton of Carlisle (1728-1773)"
+type: person
+birth_year: 1728
+death_year: 1773
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x5 grandfather.

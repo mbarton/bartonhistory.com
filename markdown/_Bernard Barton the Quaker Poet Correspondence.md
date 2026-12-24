@@ -1,5 +1,6 @@
 ---
 title: "*Bernard Barton the Quaker Poet Correspondence"
+type: page
 ---
 
 # Table of Contents

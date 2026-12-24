@@ -1,5 +1,8 @@
 ---
 title: "Sir Robert Wigram (1744-1830)"
+type: person
+birth_year: 1744
+death_year: 1830
 ---
 
 - Born 30 January 1744, son of [John Wigram](John%20Wigram.md) and [Mary Clifford](Mary%20Clifford.md).

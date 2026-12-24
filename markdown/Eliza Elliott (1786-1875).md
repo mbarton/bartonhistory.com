@@ -1,5 +1,8 @@
 ---
 title: "Eliza Elliott (1786-1875)"
+type: person
+birth_year: 1786
+death_year: 1875
 ---
 
 - Born 26 October 1786, eldest daughter of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md) and his second wife [Eling Venn (1758-1843)](Eling%20Venn%20%281758-1843%29.md).

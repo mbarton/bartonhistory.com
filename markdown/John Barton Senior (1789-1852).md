@@ -1,5 +1,8 @@
 ---
 title: "John Barton Senior (1789-1852)"
+type: person
+birth_year: 1789
+death_year: 1852
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x3 grandfather.

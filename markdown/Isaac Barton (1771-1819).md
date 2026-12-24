@@ -1,5 +1,8 @@
 ---
 title: "Isaac Barton (1771-1819)"
+type: person
+birth_year: 1771
+death_year: 1819
 ---
 
 - Youngest son of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md).

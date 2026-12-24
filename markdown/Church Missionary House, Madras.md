@@ -1,5 +1,6 @@
 ---
 title: "Church Missionary House, Madras"
+type: place
 ---
 
 - Home of [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and his wife [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md) from 1871-1876.

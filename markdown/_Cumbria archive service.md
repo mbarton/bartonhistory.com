@@ -1,5 +1,6 @@
 ---
 title: "*Cumbria archive service"
+type: page
 ---
 
 Main website: <http://www.cumbria.gov.uk/archives/>\

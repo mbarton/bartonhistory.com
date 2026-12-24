@@ -1,5 +1,6 @@
 ---
 title: "*Emily Dougan's 1856 Sketchbook"
+type: page
 ---
 
 "*Our dear Mother, whose talent for sketching both with pencil and brush I have, I think, hardly mentioned, used sometimes to go out with her block & paints - and sitting down on a camp stool in an olive grove, or orange garden, or on a hill side, forget all home trouble while transmitting to paper the beauty of the scene around us. I was always her companion at these times & found out many years later,* *when I painted a few flowers for your Father, how very much I had learnt from watching her use of colour at these times.*" [\*Memoirs of Emily Elliott pp30-31](_Memoirs%20of%20Emily%20Elliott.md#30)

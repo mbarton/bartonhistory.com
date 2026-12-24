@@ -1,5 +1,6 @@
 ---
 title: "*Taylor 2012"
+type: page
 ---
 
 The following biography of [Rev. Edward King Elliott (1828-1920)](Rev.%20Edward%20King%20Elliott%20%281828-1920%29.md) was written by Mrs Christina Taylor, a member of the Friends of Broadwater and Worthing Cemetery ([www.fbwc.co.uk](http://www.fbwc.co.uk)) where Edward is interred. Christina has provided a great deal of information on this branch of the Elliott family, including the picture below. The article is reproduced with her permission; a shorter version is to be published by the Friends as part of a booklet on the cemetery residents. Christina asked me to add: "*we are very grateful to you for allowing us to use information from your website*".

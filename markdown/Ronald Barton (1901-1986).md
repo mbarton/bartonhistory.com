@@ -1,5 +1,9 @@
 ---
 title: "Ronald Barton (1901-1986)"
+type: person
+birth_year: 1901
+death_year: 1986
+portrait: "../files/Ronald%20Douglas%20Esther%20Ted%20Dora%20Barton.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s grandfather.

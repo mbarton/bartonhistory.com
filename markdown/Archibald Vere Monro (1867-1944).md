@@ -1,5 +1,8 @@
 ---
 title: "Archibald Vere Monro (1867-1944)"
+type: person
+birth_year: 1867
+death_year: 1944
 ---
 
 - Born 1867, son of Horace George Monro (1832-1920).

@@ -1,5 +1,8 @@
 ---
 title: "Anne Boileau (1769-1854)"
+type: person
+birth_year: 1769
+death_year: 1854
 ---
 
 - Born 7 November 1769, eldest surviving daughter of [Solomon Boileau (1745-1810)](Solomon%20Boileau%20%281745-1810%29.md) and Dorothea Gradwell.

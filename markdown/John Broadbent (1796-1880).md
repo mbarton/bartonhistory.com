@@ -1,5 +1,9 @@
 ---
 title: "John Broadbent (1796-1880)"
+type: person
+birth_year: 1796
+death_year: 1880
+portrait: "../files/John%20and%20Esther%20Broadbent.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x3 grandfather.

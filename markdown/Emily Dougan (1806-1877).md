@@ -1,5 +1,9 @@
 ---
 title: "Emily Dougan (1806-1877)"
+type: person
+birth_year: 1806
+death_year: 1877
+portrait: "../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Baron%20SMALL.JPG"
 ---
 
 - [DBHB](Living%20connections.md)'s great x3 grandmother.

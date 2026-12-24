@@ -1,5 +1,6 @@
 ---
 title: "William Barton of Beacon Hill"
+type: person
 ---
 
 - Baptised 1747?, son of John and Margaret Barton of Beaconside??

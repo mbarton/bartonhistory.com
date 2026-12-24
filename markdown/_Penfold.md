@@ -1,5 +1,6 @@
 ---
 title: "*Penfold"
+type: page
 ---
 
 A photocopy of these notes, labelled DX/113/21, was kindly provided by [Denis Perriam](_Perriam%20articles%20and%20research.md). They were handwritten by Cumbrian historian Henry Penfold as he interviewed [Robert Barton (1828-1917)](Robert%20Barton%20%281828-1917%29.md) in ~1900. The handwriting is very hard to read in places. I have done my best, but there do remain parts that make little sense:

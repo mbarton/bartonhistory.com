@@ -1,5 +1,6 @@
 ---
 title: "*Ferguson 1871"
+type: page
 ---
 
 <u>**Early Cumberland and Westmoreland Friends: A Series of Biographical Sketches of Early Members of the Society of Friends in those Counties (1871)**, Richard Saul Ferguson</u> (online [here](http://www.archive.org/details/earlycumberland00ferggoog)).

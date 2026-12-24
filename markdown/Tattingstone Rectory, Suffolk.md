@@ -1,5 +1,6 @@
 ---
 title: "Tattingstone Rectory, Suffolk"
+type: place
 ---
 
 - Home of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and childhood home of his daughter [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md).

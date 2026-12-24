@@ -1,5 +1,8 @@
 ---
 title: "Rev. Julius Marshall Elliott (1841-1869)"
+type: person
+birth_year: 1841
+death_year: 1869
 ---
 
 - Born 24 October 1841, son of [Rev. Henry Venn Elliott (1792-1865)](Rev.%20Henry%20Venn%20Elliott%20%281792-1865%29.md) and [Julia Ann Marshall (1809-1841)](Julia%20Ann%20Marshall%20%281809-1841%29.md).

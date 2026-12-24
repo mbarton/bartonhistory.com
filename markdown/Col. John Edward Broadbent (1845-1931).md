@@ -1,5 +1,9 @@
 ---
 title: "Col. John Edward Broadbent (1845-1931)"
+type: person
+birth_year: 1845
+death_year: 1931
+portrait: "../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughter%20Esther%20at%20Woodhall%20Cottage%20in%20Shimla%20India.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandfather.

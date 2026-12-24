@@ -1,5 +1,6 @@
 ---
 title: "Seymour Horan"
+type: person
 ---
 
 - Married [Molly Causton (b.1871)](Molly%20Causton%20%28b.1871%29.md).

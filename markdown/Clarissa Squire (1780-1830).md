@@ -1,5 +1,9 @@
 ---
 title: "Clarissa Squire (1780-1830)"
+type: person
+birth_year: 1780
+death_year: 1830
+portrait: "../files/Clarissa%20Dougan%20nee%20Squire.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 grandmother.

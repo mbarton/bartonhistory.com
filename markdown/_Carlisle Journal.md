@@ -1,5 +1,6 @@
 ---
 title: "*Carlisle Journal"
+type: page
 ---
 
 # Table of Contents

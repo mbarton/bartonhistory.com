@@ -1,5 +1,6 @@
 ---
 title: "Famous connections"
+type: page
 ---
 
 # Table of Contents

@@ -1,5 +1,8 @@
 ---
 title: "Catherine Wigram (1831-1860)"
+type: person
+birth_year: 1831
+death_year: 1860
 ---
 
 - Born 13 July 1831, daughter of [Edward Wigram (b.1802)](Edward%20Wigram%20%28b.1802%29.md) and [Catherine Smith](Catherine%20Smith.md).

@@ -1,5 +1,6 @@
 ---
 title: "*Correspondence of Mary Stephen Dougan"
+type: page
 ---
 
 # James Stephen to Mary Stephen Dougan, August 1831

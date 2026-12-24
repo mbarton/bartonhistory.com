@@ -1,5 +1,6 @@
 ---
 title: "Smithills Hall"
+type: place
 ---
 
 "*Smithills was home to the Bartons for almost 200 years, until in 1659 the hall and estate was passed by marriage to the Belasyse family.*" (from <http://www.boltonmuseums.org.uk/smithillshall/smithills-history/>)

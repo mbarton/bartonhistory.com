@@ -1,5 +1,6 @@
 ---
 title: "*Curwen 1932"
+type: page
 ---
 
 <u>**The Later Records relating to North Westmorland: or the Barony of Appleby (1932)** by John F Curwen</u> (online [here](http://www.british-history.ac.uk/source.aspx?pubid=310)).

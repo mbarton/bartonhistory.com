@@ -1,5 +1,6 @@
 ---
 title: "Editors FAQ"
+type: page
 ---
 
 # Table of Contents

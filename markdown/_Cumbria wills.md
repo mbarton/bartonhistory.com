@@ -1,5 +1,6 @@
 ---
 title: "*Cumbria wills"
+type: page
 ---
 
 <u>**Index to the wills proved in the Consistory court of Carlisle, 1661-1750 (1998)**; published by British Record Society</u> lists the following wills under 'Barton' and 'Burton' (the two names sometimes seem to get confused):\

@@ -1,5 +1,8 @@
 ---
 title: "Anna Maria Elliott (1837-1883)"
+type: person
+birth_year: 1837
+death_year: 1883
 ---
 
 - Born 3 September 1837, daughter of [Rev. Edward Bishop Elliott (1793-1875)](Rev.%20Edward%20Bishop%20Elliott%20%281793-1875%29.md) and [Harriet Emily Steele](Harriet%20Emily%20Steele.md).

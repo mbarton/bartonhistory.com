@@ -1,5 +1,6 @@
 ---
 title: "DNA"
+type: page
 ---
 
 The [Barton Historical Society](http://bartonsite.org/) administrates a [DNA project](http://www.worldfamilies.net/surnames/barton) for male Bartons to get their Y-chromosome haplotyped. If you don't know what that means, allow me to put my geneticist hat on and attempt an explanation...

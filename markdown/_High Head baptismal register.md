@@ -1,5 +1,6 @@
 ---
 title: "*High Head baptismal register"
+type: page
 ---
 
 The preface to volume 2 of the [\*Dalston parish records](_Dalston%20parish%20records.md) contains the following footnote on p.iii:

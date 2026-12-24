@@ -1,5 +1,6 @@
 ---
 title: "*Writings of John Barton Senior"
+type: page
 ---
 
 # Letter from [John Barton Senior](John%20Barton%20Senior%20%281789-1852%29.md) to his children, April 1850

@@ -1,5 +1,6 @@
 ---
 title: "*John Barton Senior Journals"
+type: page
 ---
 
 [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) created at least four hand-written journals of his thoughts and experiences. In the 1980s [Major Robert George Lindsay Barton (b.1914)](Major%20Robert%20George%20Lindsay%20Barton%20%28b.1914%29.md) had volumes 3 & 4 transcribed, and provided explanatory footnotes, as a companion piece to his [book](_Barton%201980s.md) about John. His transcripts are reproduced below, though his lengthy footnotes - many of which can now be replaced with more efficient hyperlinks - have for now been omitted.

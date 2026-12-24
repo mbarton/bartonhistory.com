@@ -1,5 +1,8 @@
 ---
 title: "Claude George Thornton (1776-1866)"
+type: person
+birth_year: 1776
+death_year: 1866
 ---
 
 - Born 20 January 1776, son of [Godfrey Thornton (1737-1805)](Godfrey%20Thornton%20%281737-1805%29.md) and [Jane Codin](Jane%20Codin.md).

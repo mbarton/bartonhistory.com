@@ -1,5 +1,6 @@
 ---
 title: "*Miscellaneous records"
+type: page
 ---
 
 #

@@ -1,5 +1,6 @@
 ---
 title: "*Transactions CWAAS v13 1895"
+type: page
 ---
 
 <u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical.<u>Volume 13, 1895</u> is available online [here](http://www.archive.org/details/transactionscum05ferggoog). An extract of interest is reproduced below:

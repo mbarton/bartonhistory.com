@@ -1,5 +1,8 @@
 ---
 title: "Frances Eliza Austen (1836-1864)"
+type: person
+birth_year: 1836
+death_year: 1864
 ---
 
 - Daughter of Rev. John Thomas Austen (1794-1876) and Charlotte Sophia Tilson (1804-1902), who married in 1834.

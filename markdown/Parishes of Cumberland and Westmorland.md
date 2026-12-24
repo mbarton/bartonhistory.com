@@ -1,5 +1,6 @@
 ---
 title: "Parishes of Cumberland and Westmorland"
+type: place
 ---
 
 The interactive map below shows the parishes around Ivegill. *Click on a coloured area to get the name of the parish. You can also drag the map with your mouse, and zoom in by double-clicking or by using the + button near the top left corner.*\

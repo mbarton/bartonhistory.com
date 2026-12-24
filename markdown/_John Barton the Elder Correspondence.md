@@ -1,5 +1,6 @@
 ---
 title: "*John Barton the Elder Correspondence"
+type: page
 ---
 
 # Table of Contents

@@ -1,5 +1,8 @@
 ---
 title: "Rev. Claude Cecil Thornton (1844-1921)"
+type: person
+birth_year: 1844
+death_year: 1921
 ---
 
 - Born 21 January 1844, son of [Rev. Spencer Ruthven Thornton (1813-1850)](Rev.%20Spencer%20Ruthven%20Thornton%20%281813-1850%29.md) and [Caroline Adelaide Dupre (1815-1898)](Caroline%20Adelaide%20Dupre%20%281815-1898%29.md).

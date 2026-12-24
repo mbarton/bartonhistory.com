@@ -1,5 +1,9 @@
 ---
 title: "Charles Arthur Boileau Elliott (1893-1917)"
+type: person
+birth_year: 1893
+death_year: 1917
+portrait: "../files/Charles%20Arthur%20Boileau%20Elliott%20and%20sister%20and%20father.jpg"
 ---
 
 - Born 9 February 1893, eldest son of [Charles Lister Boileau Elliott (1864-1940)](Charles%20Lister%20Boileau%20Elliott%20%281864-1940%29.md) and Katherine Peel O'Brien

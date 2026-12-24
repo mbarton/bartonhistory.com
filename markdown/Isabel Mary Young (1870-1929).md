@@ -1,5 +1,8 @@
 ---
 title: "Isabel Mary Young (1870-1929)"
+type: person
+birth_year: 1870
+death_year: 1929
 ---
 
 - Born 7 May 1870, only daughter of [Isabel Maria Elliott (1842-1870)](Isabel%20Maria%20Elliott%20%281842-1870%29.md) and [Sir William Mackworth Young (b.1840)](Sir%20William%20Mackworth%20Young%20%28b.1840%29.md).

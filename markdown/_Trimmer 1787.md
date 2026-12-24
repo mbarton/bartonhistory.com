@@ -1,5 +1,6 @@
 ---
 title: "*Trimmer 1787"
+type: page
 ---
 
 **<u>The Oeconomy of Charity or an Address to Ladies concerning Sunday Schools; the Establishment of School of Industry under Female Inspection; and the distribution of voluntary benefactions</u> (1787) by [Sarah Trimmer](http://en.wikipedia.org/wiki/Sarah_Trimmer)** (London, Longman T., Robinson G.G.J. & J., Johnson J.).

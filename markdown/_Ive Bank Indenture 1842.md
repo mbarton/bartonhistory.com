@@ -1,5 +1,6 @@
 ---
 title: "*Ive Bank Indenture 1842"
+type: page
 ---
 
 The current owners of [Ive Bank in Ivegill](Ive%20Bank%2C%20Ivegill.md) possess a number of old deeds for the property. The oldest of these documents is the following '[indenture](http://en.wikipedia.org/wiki/Indenture)' dated 1842, in which a **William Barton Monkhouse** purchases the freehold (for £195) from Thomas Lancaster (cattle dealer of Leeds). Lancaster seems to have inherited this freehold from his cousin Ruth, wife of John Topping, who had died childless having inherited Ive Bank from her father Thomas Collin. However it would appear that Frances Monkhouse (widow, and possibly the mother of William Barton Monkhouse) was already living on and farming the property at this time, suggesting that she and her family had been renting it but were now in a position to buy it outright.

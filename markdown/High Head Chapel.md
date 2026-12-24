@@ -1,5 +1,6 @@
 ---
 title: "High Head Chapel"
+type: place
 ---
 
 [[Embedded Google map]](https://maps.google.co.uk/maps?q=54.783807,-2.927744&num=1&t=h&sll=54.780699,-2.906449&sspn=0.051496,0.128059&gl=uk&ie=UTF8&ll=54.783786,-2.927728&spn=0.00735,0.034289&z=15&output=embed)

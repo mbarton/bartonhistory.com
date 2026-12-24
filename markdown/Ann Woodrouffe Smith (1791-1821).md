@@ -1,5 +1,9 @@
 ---
 title: "Ann Woodrouffe Smith (1791-1821)"
+type: person
+birth_year: 1791
+death_year: 1821
+portrait: "../files/john%20barton%20anne%20woodrouffe%20smith%201811%20SMALL.jpg"
 ---
 
 - Born 1791, daughter of Thomas Woodrouffe (later Thomas Woodrouffe Smith) and Anne Reynolds.

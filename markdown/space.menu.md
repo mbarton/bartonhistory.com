@@ -1,5 +1,6 @@
 ---
 title: "space.menu"
+type: page
 ---
 
 [Home](Home.md)\

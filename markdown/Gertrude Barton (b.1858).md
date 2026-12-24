@@ -1,5 +1,7 @@
 ---
 title: "Gertrude Barton (b.1858)"
+type: person
+birth_year: 1858
 ---
 
 - Born 22 January 1858, eldest daughter of [Rev. Gerard Barton (1834-1889)](Rev.%20Gerard%20Barton%20%281834-1889%29.md) and Elizabeth Hazard.

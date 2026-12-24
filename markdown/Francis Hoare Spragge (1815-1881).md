@@ -1,5 +1,8 @@
 ---
 title: "Francis Hoare Spragge (1815-1881)"
+type: person
+birth_year: 1815
+death_year: 1881
 ---
 
 - Born 18 July 1815 in Blandford, Dorset, son of [Eliza Elliott (1786-1875)](Eliza%20Elliott%20%281786-1875%29.md) and [Rev. Francis Roach Spragge (1782-1838)](Rev.%20Francis%20Roach%20Spragge%20%281782-1838%29.md).

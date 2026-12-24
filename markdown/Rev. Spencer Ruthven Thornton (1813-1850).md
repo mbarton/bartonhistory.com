@@ -1,5 +1,8 @@
 ---
 title: "Rev. Spencer Ruthven Thornton (1813-1850)"
+type: person
+birth_year: 1813
+death_year: 1850
 ---
 
 - Born 12 October 1813, son of [Claude George Thornton (1776-1866)](Claude%20George%20Thornton%20%281776-1866%29.md) and [Frances Anne Smith (1785-1862)](Frances%20Anne%20Smith%20%281785-1862%29.md).

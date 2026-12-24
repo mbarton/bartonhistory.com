@@ -1,5 +1,7 @@
 ---
 title: "Lilian Wyatt (b.1870)"
+type: person
+birth_year: 1870
 ---
 
 - Born 16 October 1870, daughter of Rev. J. L. Wyatt and ? Caldwell - the latter a daughter of [Bishop Robert Caldwell (1814–1891)](http://en.wikipedia.org/wiki/Robert_Caldwell).
