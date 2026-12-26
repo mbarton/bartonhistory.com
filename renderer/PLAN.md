@@ -129,6 +129,7 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
    - Rewrite local `../files/...` and equivalent source-relative media paths to `/files/...`.
    - Leave external HTTP(S), `mailto:`, existing `.html`, and fragment-only links intact.
    - Reject unsafe URL schemes and paths escaping the site root.
+   - **Render "red links":** when an internal `.md` link target does not exist in the source manifest, render the link with a `red-link` CSS class so it is visually distinguishable (similar to Wikipedia red links). The link text is preserved; only the styling changes. Missing targets continue to be recorded as diagnostics, not fatal errors.
    - Record missing page/media targets and unresolved fragments as diagnostics, not fatal errors initially.
 
 4. **Preserve anchor compatibility**
@@ -162,7 +163,7 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
 ## 8. Styling and static assets
 
 - Vendor a pinned `matcha.css` and its license instead of relying on a third-party CDN at runtime.
-- Add only the overrides needed for the site shell, readable long-form articles, responsive images, wide tables, navigation, and person metadata.
+- Add only the overrides needed for the site shell, readable long-form articles, responsive images, wide tables, navigation, person metadata, and red links (`.red-link` class for internal links to non-existent pages).
 - Use semantic HTML so Matcha provides most of the default typography and controls.
 - Ensure images scale down on small screens without changing their source files.
 - Serve correct MIME types for HTML, CSS, images, PDFs, and extensionless assets; use conservative caching until filenames can be fingerprinted.
@@ -184,6 +185,7 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
 - Front matter parsing, optional person fields, malformed input, and escaping.
 - GFM tables, hard breaks, raw underline/superscript, and heading IDs.
 - `.md` to `.html` rewriting with spaces, punctuation, Unicode, query strings, and fragments.
+- Red link rendering: internal `.md` links to non-existent pages receive the `red-link` CSS class; existing pages do not.
 - Local media path rewriting and external URL preservation.
 - DOMPurify attacks and regressions: scripts, event attributes, `javascript:`, unsafe embeds, and allowed legacy anchors/formatting.
 - Home/page/person rendering and duplicate-heading/portrait behavior.
@@ -245,7 +247,7 @@ npm run preview:worker  # local Wrangler preview; no public tunnel
 1. **Rendering model:** approve build-time rendering for both Node and Workers, rather than rendering Markdown on every request.
 2. **URLs:** preserve existing root-level `.html` filenames for the first release; clean URLs can be added later with redirects.
 3. **Internal report:** exclude `markdown/CONVERSION-REVIEW.md` from the public site by default.
-4. **Known content issues:** allow the initial build to warn about existing broken links/missing media instead of blocking on them.
+4. **Known content issues:** allow the initial build to warn about existing broken links/missing media instead of blocking on them; render internal links to non-existent pages with a `red-link` CSS class.
 5. **Release:** implement and locally verify Cloudflare support first, but do not deploy or replace GitHub Pages until a separate cutover review.
 
 ## 13. Definition of done
