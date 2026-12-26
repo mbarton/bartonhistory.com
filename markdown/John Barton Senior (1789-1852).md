@@ -68,8 +68,6 @@ Lived at [East Leigh House, Havant](East%20Leigh%20House%2C%20Havant.md).
 
 <u>**Hints for Improving the Condition of the Poor (1815) by John Barton** in The Philanthropist No 18, April 1815, p153</u> (online [here](http://books.google.co.uk/books?id=0FAAAAAAYAAJ&dq=%22Hints%20for%20Improving%20the%20Condition%20of%20the%20Poor%22&pg=PA153#v=onepage&q=%22Hints%20for%20Improving%20the%20Condition%20of%20the%20Poor%22&f=false))
 
-[[Embedded Google Books viewer]](http://books.google.co.uk/books?id=0FAAAAAAYAAJ&dq=%22Hints%20for%20Improving%20the%20Condition%20of%20the%20Poor%22&pg=PA153&output=embed)
-
 <u>**Observations on the Circumstances which Influence the Condition of the Labouring Classes of Society**</u>, 1817 ([link, but not readable](http://books.google.co.uk/books?id=hNQwqAAACAAJ)).
 
 <u>**An Inquiry into causes of the Progressive Depreciation of Agricultural Labour in Modern Times with Suggestions for its Remedy**</u>, 1820 ([link, but not readable](http://books.google.co.uk/books?id=lHMcqAAACAAJ)).
