@@ -9,8 +9,6 @@ location:
 - Home of [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and his wife [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md) from 1871-1876.
 - Madras is now known as [Chennai](http://en.wikipedia.org/wiki/Chennai).
 
-[View Larger Map](https://maps.google.co.uk/maps?f=q&source=embed&hl=en&geocode=&q=egmore,+chennai&sll=13.071755,80.257691&sspn=0.005769,0.009645&ie=UTF8&hq=&hnear=Egmore,+Chennai,+Tamil+Nadu,+India&t=h&ll=13.073124,80.257187&spn=0.024831,0.068579&z=14&iwloc=A)
-
 ![Church Mission House Madras India 1876 Rev John Barton in foreground William Mackworth Young and Emily Barton at windows.jpg](../files/Church%20Mission%20House%20Madras%20India%201876%20Rev%20John%20Barton%20in%20foreground%20William%20Mackworth%20Young%20and%20Emily%20Barton%20at%20windows.jpg "Church Mission House Madras India 1876 Rev John Barton in foreground William Mackworth Young and Emily Barton at windows.jpg")\
 [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) (in the [sola topee](http://en.wikipedia.org/wiki/Pith_helmet)) in front of Church Mission House, Madras. [Sir William Mackworth Young (b.1840)](Sir%20William%20Mackworth%20Young%20%28b.1840%29.md) and [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md) are looking out of the windows. Taken in early 1876.
 

@@ -8,10 +8,6 @@ location:
 
 [Ivegill](http://en.wikipedia.org/wiki/Ivegill) is a tiny village in Cumbria, situated on a stream (or [gill](http://en.wikipedia.org/wiki/Gill_(stream))) called the [Ive](http://en.wikipedia.org/wiki/River_Ive). It's also been known variously as Ive-Gill, Hyvegill, Hivegill, or High Head / Highead (these latter probably due to its proximity to [High Head Castle](http://en.wikipedia.org/wiki/High_head_castle)).
 
-[View Larger Map](https://maps.google.co.uk/maps?q=54.778663,-2.908394&num=1&t=h&sll=54.780699,-2.906449&sspn=0.051496,0.128059&gl=uk&ie=UTF8&ll=54.778663,-2.908459&spn=0.014702,0.068579&z=14&source=embed)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.77886298489646~-2.918297052383423&lvl=15&sty=s&where1=Ivegill%2C+Cumbria) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.77886298489646~-2.918297052383423&rtp=~pos.54.78064499795437_-2.905679941177368_Ivegill%2C+Cumbria&lvl=15&sty=s)
-
 <a id="Sites"></a>
 
 # Sites of interest

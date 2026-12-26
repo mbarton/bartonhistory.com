@@ -10,8 +10,6 @@ location:
 
 [Rev. Cecil Barton (1870-1909)](Rev.%20Cecil%20Barton%20%281870-1909%29.md) lived in Srinagar for several years with his young family, and was the vicar of All Saints Church, a church which still exists albeit in a more modern building.
 
-[View Larger Map](https://maps.google.co.uk/maps?f=q&source=embed&hl=en&geocode=&q=&sll=34.040712,74.807625&sspn=0.157039,0.308647&gl=uk&ie=UTF8&t=k&ll=34.066028,74.813805&spn=0.085322,0.274315&z=12)
-
 ![Srinagar from the Fateh Kadal.jpg](../files/Srinagar%20from%20the%20Fateh%20Kadal.jpg "Srinagar from the Fateh Kadal.jpg")\
 Srinagar from the [Fateh Kadal](http://www.india9.com/i9show/Fateh-Kadal-63215.htm) (bridge).
 
@@ -44,8 +42,6 @@ Interior of All Saints Church, Srinagar.
 The Barton house in Srinagar (near All Saints Church). [Cecil](Rev.%20Cecil%20Barton%20%281870-1909%29.md) and [Esther](Esther%20Broadbent%20%281873-1959%29.md) sit in the ponytrap in front of the house.
 
 The precise location of this house isn't yet known, but a commenter called Jehangir on [this Kashmiri blog](http://autarmota.blogspot.co.uk/2010/07/material-received-from-davis-barton.html) notes that "*In the year 1962 the J&K State Government leased out Revd. Biscoe's and Revd. Barton's residences situated at Sheikh Bagh, Srinagar, to the [C.M.S Tyndale Biscoe Memorial High School](http://biscoe.kauls.net/) for a period of 40 years.*" The location of this school is shown below:
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=34.07007379278853~74.81232905435003&lvl=17&sty=h&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=34.07007379278853~74.81232905435003&rtp=~pos.34.07007379278853_74.81232905435003_Your+location&lvl=17&sty=h&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=34.07007379278853~74.81232905435003&lvl=18&sty=b&form=LMLTEW)
 
 There is a [Panoramio photo](http://www.panoramio.com/photo/19420877) (below) taken in the same area which shows a building with the same style of wall and windows, but the photographer, Faisal Dedmari, who attended the Tyndale Biscoe School, thinks it is a different building entirely, and wasn't able to positively identify it or any other building as the Barton house.\
 [![external image 19420877.jpg](http://mw2.google.com/mw-panoramio/photos/medium/19420877.jpg "external image 19420877.jpg")](http://www.panoramio.com/photo/19420877)

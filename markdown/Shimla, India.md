@@ -10,8 +10,6 @@ location:
 
 Shimla (Simla) is also mentioned several times in the [memoir of Esther's mother-in-law Emily Elliott](_Memoirs%20of%20Emily%20Elliott.md), who travelled there with her husband [John](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md).
 
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=k&ll=31.104189,77.174642&spn=0.005512,0.017145&z=16&source=embed)
-
 ![Shimla, India with Christ Church prominently visible.jpg](../files/Shimla%2C%20India%20with%20Christ%20Church%20prominently%20visible.jpg "Shimla, India with Christ Church prominently visible.jpg")\
 Shimla with Christ Church prominently visible. Picture taken ~1887.\
 ![external image 13209483.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/13209483.jpg "external image 13209483.jpg")\

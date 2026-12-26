@@ -9,8 +9,6 @@ location:
 Once called Castelnau-de-la-Garde (now called Chateau Castelnau-Valence), in southern France near Uzès.\
 Purchased, in 1500, by [Antoine Boileau (d.1530)](Antoine%20Boileau%20%28d.1530%29.md).
 
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=h&ll=43.997006,4.239124&spn=0.003087,0.008572&z=17&source=embed)
-
 ![external image chateau.jpg](http://www.gites-gard-cevennes.com/web/chateau.jpg "external image chateau.jpg")\
 Chateau Castelnau-Valence (image from <http://www.gites-gard-cevennes.com/chateau.html>).
 

@@ -3,8 +3,6 @@ title: "Thornhaugh, Croydon"
 type: place
 ---
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=51.36912111621171~-0.073268582152477&lvl=14&sty=s&where1=51.3813%2C+-0.0543) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=51.36912111621171~-0.073268582152477&rtp=~pos.undefined_undefined_51.3813%2C+-0.0543&lvl=14&sty=s) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=51.36912111621171~-0.073268582152477&lvl=1&sty=b&where1=51.3813%2C+-0.0543)
-
 I haven't identified this yet. Presumably it is the name of a house, named after [Thornhaugh](http://en.wikipedia.org/wiki/Thornhaugh) in Cambridgeshire. It is mentioned in several family history documents (below) as "the Aunts' home". This probably means the spinster sisters [Elizabeth Barton (b.1832)](Elizabeth%20Barton%20%28b.1832%29.md) and [Emily Barton (1842-1927)](Emily%20Barton%20%281842-1927%29.md), who presumably moved there with their guardian '[Aunt Rick](Josephina%20Rickman%20%281808-1892%29.md)', who died in 1892 (her funeral was at Shirley just east of Croydon). Whoever lived there, they were evidently there as early as October 1890 and as late as Christmas 1902.
 
 # Mentions

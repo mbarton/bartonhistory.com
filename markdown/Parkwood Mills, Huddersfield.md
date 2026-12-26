@@ -6,8 +6,6 @@ location:
   lon: -1.843466
 ---
 
-[View Larger Map](http://www.bing.com/maps/?cp=53.647046262323286~-1.8351738443915933&sty=s&lvl=14&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=53.647046262323286~-1.8351738443915933&sty=s&lvl=14&rtp=~pos.53.647046262323286_-1.8351738443915933_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=sy71q7gvdbvr&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
 Parkwood Mills today (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 
 From [\*Broadbent 1976](_Broadbent%201976.md):\

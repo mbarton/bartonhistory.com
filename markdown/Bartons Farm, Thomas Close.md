@@ -8,8 +8,6 @@ location:
 
 Property apparently left to [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) in the will of his mother [Ann (d.1748)](Ann%20%28d.1748%29.md).
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.75519436892505~-2.883836030960083&lvl=15&sty=s&where1=Ivegill%2C+Cumbria) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.75519436892505~-2.883836030960083&rtp=~pos.54.78064499795437_-2.905679941177368_Ivegill%2C+Cumbria&lvl=15&sty=s)
-
 According to Andrew Humphries, most of the current buildings date to the 19th century, but there is one inscription that certainly seems older:
 
 ![Bartons Farm Thomas Close inscription.JPG](../files/Bartons%20Farm%20Thomas%20Close%20inscription.JPG "Bartons Farm Thomas Close inscription.JPG")\

@@ -6,8 +6,6 @@ location:
   lon: -0.377323
 ---
 
-[View Larger Map](http://www.bing.com/maps/?cp=50.827942917879938~-0.3773227925356526&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=50.827942917879938~-0.3773227925356526&sty=s&lvl=15&rtp=~pos.50.827942917879938_-0.3773227925356526_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=sg45r8gz1q0q&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
 All the information below was kindly provided by Mrs Christina Taylor of the The Friends of Broadwater & Worthing Cemetery ([www.fbwc.co.uk/](http://www.fbwc.co.uk/)).
 
 Broadwater & Worthing Cemetery is the final resting place of [Rev. Edward King Elliott (1828-1920)](Rev.%20Edward%20King%20Elliott%20%281828-1920%29.md) and his wife [Mary Elizabeth Richey](Mary%20Elizabeth%20Richey.md), their daughters [Julia Louisa Richey Elliott (1855-1905)](Julia%20Louisa%20Richey%20Elliott%20%281855-1905%29.md) and [Alice Joan Emily Elliott (1857-1950)](Alice%20Joan%20Emily%20Elliott%20%281857-1950%29.md), and son [Rev. Edward James Elliott (1863-1927)](Rev.%20Edward%20James%20Elliott%20%281863-1927%29.md), and the latter's wife [Edith Helen Willey](Edith%20Helen%20Willey.md) and son [Charteris Frederick Venn Richey Elliott (1901-1969)](Charteris%20Frederick%20Venn%20Richey%20Elliott%20%281901-1969%29.md).

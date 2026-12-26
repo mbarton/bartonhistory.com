@@ -10,8 +10,6 @@ location:
 
 A number of the family are [buried or have memorials here](http://www.gravestonephotos.com/public/cemetery.php?cemetery=84), including [Charles Elliott (1776-1856)](Charles%20Elliott%20%281776-1856%29.md) & [Alicia Boileau (1779-1851)](Alicia%20Boileau%20%281779-1851%29.md), [William Henry Elliott (1811-1870)](William%20Henry%20Elliott%20%281811-1870%29.md), [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) & [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md), [Arthur Wilmot Elliott (1841-1862)](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md), & [Charles Arthur Boileau Elliott (1893-1917)](Charles%20Arthur%20Boileau%20Elliott%20%281893-1917%29.md).
 
-[View Larger Map](https://maps.google.co.uk/maps?f=d&source=embed&saddr=&daddr=&hl=en&geocode=&sll=52.028838,1.112366&sspn=0.449508,1.234589&vpsrc=0&gl=uk&mra=mr&ie=UTF8&t=h&ll=51.990635,1.111872&spn=0.002643,0.008572&z=17)
-
 [![St Mary's church Tattingstone Suffolk](http://farm3.staticflickr.com/2549/4154798779_bdab95bdbe_z.jpg)](http://www.flickr.com/photos/brokentaco/4154798779/ "St Mary's church Tattingstone Suffolk by Brokentaco, on Flickr")
 
 # Monuments

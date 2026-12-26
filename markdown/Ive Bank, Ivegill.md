@@ -6,10 +6,6 @@ location:
   lon: -2.908459
 ---
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.78040427279739~-2.9182007831420833&lvl=15&sty=s&where1=54.778647%2C+-2.908459) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.78040427279739~-2.9182007831420833&rtp=~pos.54.778647_-2.908459_54.778647%2C+-2.908459&lvl=15&sty=s)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.78040427279739~-2.9182007831420833&lvl=15&sty=h&where1=54.778647%2C+-2.908459) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.78040427279739~-2.9182007831420833&rtp=~pos.%2054.778647_-2.908459_54.778647%2C+-2.908459&lvl=15&sty=h)
-
 It is something of a family tradition that my Barton ancestors lived in a house now called Ive Bank in [Ivegill](Ivegill.md), and this has been asserted in print as well:
 
 "*Thy cordial approval of [my brother John](John%20Barton%20Senior%20%281789-1852%29.md)'s hearty wish to bring us back to the simple habits of the olden time induces me to ask thee if I mentioned in either of my late letters the curious old papers he stumbled on in hunting through the repositories of our late excellent [spinster sister](Elizabeth%20Barton%20%281779-1838%29.md)? I quite forget whether I did or not; so I will not at a venture repeat all the items. But* *he found an inventory of the goods and chattels of our great-grandfather, [John Barton of Ive-Gill](John%20Barton%20of%20Ivegill%20%28d.1747%29.md), a little hamlet about five or seven miles from Carlisle; by which it seems our progenitor was one of those truly patriarchal personages, a Cumbrian statesman — living on his own little estate, and drawing from it all things needful for himself and his family.*\

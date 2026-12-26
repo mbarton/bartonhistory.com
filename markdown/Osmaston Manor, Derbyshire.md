@@ -6,8 +6,6 @@ location:
   lon: -1.701308
 ---
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=52.98298096833469~-1.7013084143392199&lvl=14&sty=s&where1=52.98313599172661%2C-1.702080890535509) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=52.98298096833469~-1.7013084143392199&rtp=~pos.52.98313599172661_-1.702080890535509_Your+location&lvl=14&sty=s)
-
 [![external image osmaston%20manor%201905.jpg](http://www.ashbourne-town.com/villages/osmaston/osmaston%20manor%201905.jpg "external image osmaston%20manor%201905.jpg")](http://www.ashbourne-town.com/villages/osmaston/index.html)\
 <http://www.ashbourne-town.com/villages/osmaston/index.html>.
 

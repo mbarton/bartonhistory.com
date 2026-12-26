@@ -12,8 +12,6 @@ The village of Whenby sits on the plains between York and the North York moors. 
 
 View [BartonHistory master map](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c09e55b3f4668d8a2&ie=UTF8&t=m&ll=54.055357,-0.995636&spn=0.322451,1.09726&z=10&source=embed) in a larger map
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.13820752672715~-0.9748241305351213&lvl=12&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.13820752672715~-0.9748241305351213&rtp=~pos.54.13820752672715_-0.9748241305351213_Your+location&lvl=12&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.13820752672715~-0.9748241305351213&lvl=18&sty=b&form=LMLTEW)
-
 # Sir John Barton, of Fryton and Steresby, Knight
 
 John Lisle's Stedman family history site ([www.stedmanfamily.org](http://%20http://www.stedmanfamily.org), and see also [here](http://johnlisle.org/steadman/tng/getperson.php?personID=I38594&tree=stedman_uk)) contains information on "**Sir John Barton, of Fryton and Steresby, Knight**", who died some time after 1310, having been granted, by [Edward I](http://en.wikipedia.org/wiki/Edward_I_of_England) in 1299, "*free warren, &c., in all his demeanes of Fryton, Holthorp, &c., Co. York.*"

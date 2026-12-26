@@ -23,6 +23,4 @@ The location of this 'Parcy Close' property is not 100% clear, but two fields, '
 
 [![Parsy Close-Up.jpg](../files/Parsy%20Close-Up.jpg "Parsy Close-Up.jpg")](Full%20Howes%20Estate%20map%20with%20Parsy%20Close.jpg.md)
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.751917517517704~-2.9002078342088766&lvl=15&sty=s&where1=Ivegill%2C+Cumbria&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.751917517517704~-2.9002078342088766&rtp=~pos.54.78064499795437_-2.905679941177368_Ivegill%2C+Cumbria&lvl=15&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.751917517517704~-2.9002078342088766&lvl=18&sty=b&where1=Ivegill%2C+Cumbria&form=LMLTEW)
-
 These fields, still there with the same boundaries, lie about 3/4 mile WSW of the farmhouse of [Bartons Farm, Thomas Close](Bartons%20Farm%2C%20Thomas%20Close.md). The will of the woman believed to be John's daughter-in-law, [Ann (d.1748)](Ann%20%28d.1748%29.md) - who was the sole beneficiary of her husband's will - leaves her heirs property at Thomas Close. Might these all be part of the same holdings?

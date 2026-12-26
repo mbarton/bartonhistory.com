@@ -8,8 +8,6 @@ location:
 
 [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) was vicar of [Holy Trinity Church, Cambridge](http://en.wikipedia.org/wiki/Holy_Trinity_Church,_Cambridge) from 1877-1894 and is still visible in a stained glass window there (see below).
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=52.205888888888886~0.12026388888889983&lvl=17&sty=h&where1=52.2058888888889%2C+0.120263888888889) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=52.205888888888886~0.12026388888889983&rtp=~pos.52.2058888888889_0.120263888888889_52.2058888888889%2C+0.120263888888889&lvl=17&sty=h) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=52.205888888888886~0.12026388888889983&lvl=1&sty=b&where1=52.2058888888889%2C+0.120263888888889)
-
 Above: Google Streetview of Holy Trinity Church, Cambridge (embedded by [Streetcities](http://www.streetcities.com/) )
 
 <a id="Stained glass"></a>
