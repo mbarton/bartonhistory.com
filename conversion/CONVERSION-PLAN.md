@@ -8,7 +8,7 @@
 |---|---|
 | Non-embed double-bracket constructs (128 items) | **Done** — PR #5 |
 | Embedded widgets (253 items, review-gated) | Outstanding — needs human review |
-| Raw HTML cleanup (`<u>`, `<sup>`, `<a id>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`: Done (7 ordinal suffixes retain in allowlist, 16 reference markers converted to plain text). `<a id>`: Done (461 converted from `<a name>`, needs allowlist). `<br>`: Outstanding |
+| Raw HTML cleanup (`<u>`, `<sup>`, `<a id>`, `<br>`) | **All done.** `<u>`: retain in allowlist. `<sup>`: 7 ordinal suffixes retain in allowlist. `<a id>`: 461 converted from `<a name>`, needs allowlist. `<br>`: all 5 removed. |
 | External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
 | Local image fixes (2 missing targets) | Outstanding |
 | Anchor convention and fragment cleanup | Outstanding |
@@ -30,7 +30,7 @@ The counts below come from a fresh pattern audit of `markdown/*.md`, excluding t
 | Raw `<u>` tags | 1,114 across 96 pages | **Decision: retain in HTML allowlist.** Renderer should style via CSS. |
 | Raw `<sup>` tags | 23 across 6 pages | **Done:** 7 ordinal suffixes retain `<sup>` in allowlist. 16 reference markers converted to plain text. |
 | Raw `<a name>` anchors | 461 across 42 pages | **Done:** Converted to `<a id>`. Must be in renderer HTML allowlist. |
-| Raw `<br>` tags | 5 across 2 pages | Manually rewrite the affected table cells or retain a narrow allowlist. |
+| Raw `<br>` tags | 5 across 2 pages | **Done:** All removed (replaced with punctuation/spaces). |
 | Map embeds | 149 across 69 pages | Inventory pins, routes, overlays, and other content; choose a treatment per map through human review. |
 | External Markdown images | 96 across 35 pages; 93 unique URLs on 30 hosts | Hold for human provenance/licensing review in [IMAGE-REVIEW.md](IMAGE-REVIEW.md) before any download or rewrite. |
 | Local Markdown images | 341 across 105 pages | Keep source-relative paths; fix the two missing targets. |
@@ -123,9 +123,11 @@ All 461 `<a name="…">` anchors have been converted to `<a id="…">` across 42
 
 The renderer should rewrite the `.md` pathname while preserving the fragment. The explicit ID convention (heading IDs vs inline `<a id>`) can be decided independently later; the current `<a id>` form works for both standalone and inline anchors without requiring content changes.
 
-### Table line breaks
+### Table line breaks — **Done**
 
-Manually review the five `<br>` tags in `markdown/_Dalston parish records.md` and `markdown/_Marx 1861-3.md`. Replace them with punctuation or rewritten cell content where possible; literal newlines cannot be used inside a GFM table row.
+All five `<br>` tags have been removed:
+- `_Dalston parish records.md`: 2 tags replaced with `; ` to separate entries within table cells
+- `_Marx 1861-3.md`: 3 tags in table headers replaced with spaces (e.g., `*Weekly pay*`)
 
 ## 3. Normalize images
 
@@ -175,7 +177,7 @@ Content cleanup should not move standard rendering behavior into one-off source 
 1. **~~Review inventories first:~~** prepare the per-map inventory and complete the external-image provenance/licensing table; obtain human decisions before changing the corresponding content. ** Outstanding.**
 2. **~~Mechanical markup cleanup:~~** convert regular non-embed links with a tested codemod, excluding maps, other review-gated embeds, and images; manually handle the exceptions. ** Done** (PR #5: 128 constructs resolved).
 3. **~~Anchor convention and fragment cleanup:~~** approve an explicit ID convention independently of automatic renderer slugs, then update targets and links and run a full fragment check. ** Done** (461 anchors converted from `<a name>` to `<a id>`; `<a id>` added to allowlist).
-4. **Raw formatting cleanup:** review underline and superscript by document meaning, then handle the five table `<br>` tags. ** Outstanding.**
+4. **~~Raw formatting cleanup:~~** review underline and superscript by document meaning, then handle the five table `<br>` tags. ** Done** (`<u>` retained in allowlist, `<sup>` partially retained, `<br>` all removed).
 5. **Approved embed and image changes:** implement only the recorded map, embed, and image decisions; repair the two missing local targets separately. ** Outstanding.**
 6. **Corpus validation:** repair remaining broken links and encoding issues, then scan for all forbidden or unreviewed constructs. ** Outstanding.**
 
@@ -189,7 +191,7 @@ Keep each workstream in a separate reviewable commit so content semantics can be
 - Legacy fragment IDs remain stable unless changed under the approved explicit anchor convention, independently of automatic renderer slugs.
 - Every external image has a recorded provenance/licensing review and approved treatment before modification; unresolved items remain unchanged and documented.
 - All local image targets exist or have documented exceptions.
-- Any remaining raw HTML is limited to a documented, minimal allowlist (`<u>`, `<sup>` for ordinal suffixes, `<a id>` for anchors, `<br>`).
+- Any remaining raw HTML is limited to a documented, minimal allowlist (`<u>`, `<sup>` for ordinal suffixes, `<a id>` for anchors).
 - All internal page, media, and fragment links pass validation or have documented exceptions.
 - Standard hard breaks and tables remain intact.
 - All 373 content pages remain present and render successfully in the future renderer.
