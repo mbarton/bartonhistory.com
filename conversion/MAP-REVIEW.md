@@ -25,7 +25,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Page | Line | Provider | Type | Lat | Lon | Status | Conflicts / notes |
 |---|---:|---|---|---:|---:|---|---|
 | Barton (hamlet & parish).md | 8 | Google | pins | 54.568081 | -2.622986 | pending | custom map …c19c65ecdc7b; viewport 54.568081,-2.622986, z=10; pins not in URL |
-| Barton (hamlet & parish).md | 12 | Bing | single | 54.624373 | -2.802294 | pending | cp vs pp differ (pp=54.071000, -2.784000) |
+| Barton (hamlet & parish).md | 12 | Bing | single | [54.624373](https://www.google.com/maps?q=54.624373,-2.802294) | [-2.802294](https://www.google.com/maps?q=54.624373,-2.802294) | pending | cp vs pp differ ([pp=54.071000, -2.784000](https://www.google.com/maps?q=54.071000,-2.784000)) |
 | Bernard Barton of Carlisle (1728-1773).md | 158 | Bing | single | 54.893450 | -2.937414 | pending |  |
 | Bernard Barton the Quaker poet (1784-1849).md | 39 | Google | single | 52.091683 | 1.314760 | pending |  |
 | Bernard Barton the Quaker poet (1784-1849).md | 43 | MapChannels | single | 52.091779 | 1.314781 | pending |  |
@@ -108,12 +108,12 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | _Memoirs of John Barton.md | 157 | Google | pins | 53.054422 | -3.982544 | pending | custom map …ab31428b328b; viewport 53.054422,-3.982544, z=8; pins not in URL |
 | _Memoirs of John Barton.md | 189 | Google | pins | 56.752723 | -4.020996 | pending | custom map …227437abcab9; viewport 56.752723,-4.020996, z=7; pins not in URL |
 | _Memoirs of John Barton.md | 251 | Bing | single | 51.520636 | -0.129848 | pending |  |
-| _Miscellaneous records.md | 57 | Bing | single | 54.631966 | -2.817609 | pending | cp vs pp differ (pp=54.630923, -2.839324) |
+| _Miscellaneous records.md | 57 | Bing | single | [54.631966](https://www.google.com/maps?q=54.631966,-2.817609) | [-2.817609](https://www.google.com/maps?q=54.631966,-2.817609) | pending | cp vs pp differ ([pp=54.630923, -2.839324](https://www.google.com/maps?q=54.630923,-2.839324)) |
 | _Miscellaneous records.md | 356 | Bing | single | 54.594536 | -2.626135 | pending |  |
 | _Miscellaneous records.md | 434 | Bing | single | 54.884297 | -2.963452 | pending |  |
-| _Miscellaneous records.md | 517 | Bing | single | 54.676914 | -2.808605 | pending | cp vs pp differ (pp=54.846281, -3.175875) |
-| _Miscellaneous records.md | 525 | Bing | single | 54.844082 | -3.166777 | pending | cp vs pp differ (pp=54.846281, -3.175875) |
-| _Nicolson et al 1777.md | 125 | Bing | single | 54.545178 | -2.484995 | pending | cp vs pp differ (pp=54.552770, -2.462250) |
+| _Miscellaneous records.md | 517 | Bing | single | [54.676914](https://www.google.com/maps?q=54.676914,-2.808605) | [-2.808605](https://www.google.com/maps?q=54.676914,-2.808605) | pending | cp vs pp differ ([pp=54.846281, -3.175875](https://www.google.com/maps?q=54.846281,-3.175875)) |
+| _Miscellaneous records.md | 525 | Bing | single | [54.844082](https://www.google.com/maps?q=54.844082,-3.166777) | [-3.166777](https://www.google.com/maps?q=54.844082,-3.166777) | pending | cp vs pp differ ([pp=54.846281, -3.175875](https://www.google.com/maps?q=54.846281,-3.175875)) |
+| _Nicolson et al 1777.md | 125 | Bing | single | [54.545178](https://www.google.com/maps?q=54.545178,-2.484995) | [-2.484995](https://www.google.com/maps?q=54.545178,-2.484995) | pending | cp vs pp differ ([pp=54.552770, -2.462250](https://www.google.com/maps?q=54.552770,-2.462250)) |
 | _Penfold.md | 12 | Bing | single | 54.849979 | -3.178601 | pending |  |
 | _Penfold.md | 16 | Bing | single | 55.096316 | -2.755959 | pending |  |
 | _Penfold.md | 22 | Bing | single | 54.845032 | -3.166434 | pending |  |
@@ -124,7 +124,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | _Penfold.md | 52 | Bing | single | 54.866491 | -2.931921 | pending |  |
 | _Penfold.md | 64 | Bing | single | 54.868990 | -2.962103 | pending |  |
 | _Penfold.md | 82 | Bing | single | 54.754754 | -2.882211 | pending |  |
-| _Penfold.md | 86 | Bing | single | 54.971981 | -2.939675 | pending | cp vs pp differ (pp=54.756611, -2.887361) |
+| _Penfold.md | 86 | Bing | single | [54.971981](https://www.google.com/maps?q=54.971981,-2.939675) | [-2.939675](https://www.google.com/maps?q=54.971981,-2.939675) | pending | cp vs pp differ ([pp=54.756611, -2.887361](https://www.google.com/maps?q=54.756611,-2.887361)) |
 | _Perriam articles and research.md | 30 | Bing | single | 54.888436 | -2.935478 | pending |  |
 | _Perriam articles and research.md | 34 | MapChannels | single | 54.890148 | -2.936617 | pending |  |
 | _Perriam articles and research.md | 120 | Bing | single | 54.892460 | -2.933472 | pending |  |
