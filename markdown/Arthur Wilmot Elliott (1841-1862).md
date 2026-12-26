@@ -95,7 +95,7 @@ LEFT: Arthur (aged 13) with his sister [Emily](Emily%20Elliott%20%281839-1924%29
 My parents visited G'Steig in 2011 and looked for his grave but could not find it.
 
 There is a memorial at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
-[[image:St Marys Tattingstone monuments/St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg width="663" height="1003"]]\
+![St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Arthur%20Wilmot%20Elliott.jpg "St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg")\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Arthur%20Wilmot%20Elliott&grave=13638&personid=20615).
 
 *SACRED TO THE MEMORY OF **ARTHUR WILMOT ELLIOTT**, YOUNGEST SON OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) M.A. F.R.S. RECTOR OF THIS PARISH, WHO [FEEL ASLEEP IN JESUS AT INTERLAKEN IN SWITZERLAND](_Memoirs%20of%20Emily%20Elliott.md#death-of-emilys-brother-arthur-in-switzerland-1862), ON THE 15TH AUGUST 1862, AGED 22 YEARS.*\
