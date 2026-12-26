@@ -2018,7 +2018,7 @@ On September 1st Billy records that he has served nine years in the Royal Marine
 
 *Been doing a damage control course in London all the week at 46 Collett Gardens behind St Pauls School. The course was extremely good value with Lectures from experienced officers and finally a film – two of Malta convoys and one of the Barham sinking & exploding – an incredible & ghastly sight.* [HMS Barham](http://en.wikipedia.org/wiki/HMS_Barham_(04)) a battleship built in 1913 was struck by three torpedoes from a U-boat and sank with a loss of 841 men in the Mediterranean on November 25th 1941
 
-[[Embedded YouTube video]](https://www.youtube.com/embed/3HSY94QVIss)
+[YouTube](https://www.youtube.com/watch?v=3HSY94QVIss)
 
 ## October 16th (Sunday)
 

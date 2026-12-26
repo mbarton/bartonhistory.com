@@ -19,7 +19,7 @@ portrait: "../files/Charlotte%20Elliott%201789-1871%20from%20Country%20Life%20v1
 
 Charlotte's best known hymn "[Just As I Am](http://en.wikipedia.org/wiki/Just_As_I_Am_(hymn))" was influential for evangelist [Billy Graham](http://en.wikipedia.org/wiki/Billy_Graham) who used its title for his [autobiography](http://www.amazon.co.uk/Just-Autobiography-Billy-Graham/dp/0060633875/ref=sr_1_1?s=books&ie=UTF8&qid=1303811824&sr=1-1). It was also performed by [Johnny Cash](http://en.wikipedia.org/wiki/Johnny_Cash) on his 1975 gospel album "[Johnny Cash Sings Precious Memories](http://en.wikipedia.org/wiki/Sings_Precious_Memories)", and again for his 2004 acoustic album "[My Mother's Hymn Book](http://en.wikipedia.org/wiki/Unearthed_(album)#Disc_4_.E2.80.94_My_Mother.27s_Hymn_Book)" (it is thus the last song on what he claimed to be his favourite album):
 
-[[Embedded Flash object]](http://www.youtube.com/v/RVemdiMoths&start=220&end=382)
+[YouTube](https://www.youtube.com/watch?v=RVemdiMoths&t=220s)
 
 [powered by Splicd.com](http://splicd.com)
 
