@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name><![CDATA[Ronald's tour of the blitz, 9 Feb 1941]]></name>
+    <description>See http://bartonhistory.wikispaces.com/%2ARonald+Barton+Diary+and+Letters</description>
+    <Style id="line-FF0000-5000-nodesc-normal">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-FF0000-5000-nodesc-highlight">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>7.5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-FF0000-5000-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-FF0000-5000-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-FF0000-5000-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Route through Blitzed London</name>
+        <styleUrl>#line-FF0000-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            -0.15784,51.51098,0
+            -0.15913,51.51331,0
+            -0.14694,51.51461,0
+            -0.13996,51.50799,0
+            -0.13479,51.50974,0
+            -0.13147,51.51039,0
+            -0.12848,51.51133,0
+            -0.1281,51.50977,0
+            -0.12735,51.50939,0
+            -0.12698,51.50774,0
+            -0.12248,51.51003,0
+            -0.11788,51.51173,0
+            -0.11374,51.51285,0
+            -0.11303,51.51336,0
+            -0.10909,51.51417,0
+            -0.10621,51.51416,0
+            -0.10299,51.51409,0
+            -0.10052,51.51372,0
+            -0.09975,51.51397,0
+            -0.09754,51.51421,0
+            -0.09647,51.51451,0
+            -0.089715,51.513363,0
+            -0.090079,51.512689,0
+            -0.088105,51.512448,0
+            -0.086582,51.512355,0
+            -0.085702,51.512034,0
+            -0.085144,51.511881,0
+            -0.082086,51.511607,0
+            -0.079479,51.512301,0
+            -0.0776,51.51324,0
+            -0.0767,51.51351,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

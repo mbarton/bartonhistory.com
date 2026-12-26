@@ -17,7 +17,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 ## Categories and conflicts
 
 - **Single location (79 embeds):** candidates for lat/long directives. Rows flagged with coordinate conflicts need review before conversion (the embed's own parameters disagree, or the same point is embedded twice on one page).
-- **Custom maps with pins (33 embeds, 16 distinct maps):** **CONFLICT** — the pins, outlines and labels live only on Google's servers and are not in the URL. A lat/long directive would capture only the viewport centre and lose the pins. Needs a decision: keep as a link to the custom map, or record in [IRRECOVERABLE.md](IRRECOVERABLE.md).
+- **Custom maps with pins (33 embeds, 16 distinct maps):** the pins, outlines and labels were **recovered as KML** into [custom-maps/](custom-maps/) (see its index for map names, new map IDs and embed locations). The remaining decision is representation: per-pin directives, a static map, or a link to the new `mid` embed — a single lat/long directive would still lose the pins.
 - **Regional overviews (5 embeds):** **CONFLICT** — lat/long captures only the centre; the regional extent (span/zoom) would be lost. Needs a decision: extend the directive with span/zoom, or keep as a link.
 
 ## Inventory

@@ -1,0 +1,687 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Ormside Barton Connections</name>
+    <description>http://bartonhistory.wikispaces.com/page/edit/Ormside%20Hall</description>
+    <Style id="icon-102-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/102-pink.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-102-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/102-pink.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-102">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-102-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-102-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-102-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/102-pink.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-102-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/102-pink.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-102-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-102-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-102-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-112-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/112-purple.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-112-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/112-purple.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-112-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-112-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-112-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-123-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/123-red-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-123-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/123-red-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-123">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-123-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-123-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-157-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/157-yellow-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-157-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/157-yellow-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-157-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-157-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-157-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-163-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/163-lightblue.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-163-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/163-lightblue.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-163-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-163-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-163-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-165-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/165-pink-pushpin.png</href>
+        </Icon>
+        <hotSpot x="10" xunits="pixels" y="31" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-165-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/165-pink-pushpin.png</href>
+        </Icon>
+        <hotSpot x="10" xunits="pixels" y="31" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-165-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-165-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-165-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-22-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-22-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-22">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-22-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-22-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-22-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-22-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-22-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-22-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-22-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FFFFFF-3000-3-nodesc-normal">
+      <LineStyle>
+        <color>ffffffff</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>03ffffff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="poly-FFFFFF-3000-3-nodesc-highlight">
+      <LineStyle>
+        <color>ffffffff</color>
+        <width>4.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>03ffffff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="poly-FFFFFF-3000-3-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FFFFFF-3000-3-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FFFFFF-3000-3-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Ormside Hall</name>
+        <description>http://bartonhistory.wikispaces.com/Ormside+Hall</description>
+        <styleUrl>#icon-123</styleUrl>
+        <Point>
+          <coordinates>
+            -2.462536,54.552622,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Breaks Hall / "Breeks Hall"]]></name>
+        <styleUrl>#icon-157-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.463083,54.519263,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Great Salkeld</name>
+        <styleUrl>#icon-157-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.698603,54.725289,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hartsop Hall</name>
+        <styleUrl>#icon-157-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.930506,54.500066,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Great Asby</name>
+        <styleUrl>#icon-22-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.495613,54.512886,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Little Ormside</name>
+        <styleUrl>#icon-22-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.453299,54.544713,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Patterdale</name>
+        <styleUrl>#icon-22-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.936783,54.535227,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sandwick</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/page/edit/Ormside%20Hall#Bartons:In 1528 Robert Barton "of Mekil Ormeshead esquire makes a settlement of his manors of Mekil Ormeshead and Littel Ormeshead, and his lands there, as also at Great Asby, Patterdale, Sandwyk, and Pullo, in the county of Westmorland, and his lands in Yorkshire and Northumberland, upon his cousin Henry Barton of Chempsforth in the county of Essex gentleman, remainder to Thomas Barton of Warcop, remainder to Andrew Barton of Smythylls in the county of Lancaster, remainder to John Barton of Whenby in the county of York in tail male, remainder to his own right heirs"]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.891936,54.570121,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Pooley Bridge / "Pullo"?]]></name>
+        <styleUrl>#icon-22-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.82074,54.612479,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Chelmsford / "Chempsforth"?]]></name>
+        <styleUrl>#icon-163-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            0.477905,51.736171,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Warcop</name>
+        <styleUrl>#icon-163-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.389891,54.534368,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Smithills Hall</name>
+        <styleUrl>#icon-163-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.455831,53.602654,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Whenby</name>
+        <styleUrl>#icon-163-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.0378,54.120414,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burneside Hall</name>
+        <styleUrl>#icon-163-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.755637,54.356731,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton parish boundary</name>
+        <styleUrl>#poly-FFFFFF-3000-3-nodesc</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -2.832928,54.605682,0
+                -2.847519,54.595936,0
+                -2.864685,54.576839,0
+                -2.876701,54.579025,0
+                -2.904854,54.571663,0
+                -2.935066,54.562706,0
+                -2.949486,54.562309,0
+                -3.02021,54.561115,0
+                -3.0233,54.545586,0
+                -3.02227,54.530048,0
+                -3.022614,54.497162,0
+                -2.993088,54.49736,0
+                -2.947426,54.482204,0
+                -2.915497,54.485798,0
+                -2.900391,54.486595,0
+                -2.881508,54.48819,0
+                -2.874298,54.494171,0
+                -2.877045,54.503742,0
+                -2.860222,54.509724,0
+                -2.852325,54.521481,0
+                -2.851295,54.536224,0
+                -2.843914,54.566292,0
+                -2.82177,54.58231,0
+                -2.786751,54.607571,0
+                -2.75156,54.623573,0
+                -2.745209,54.625759,0
+                -2.738514,54.62606,0
+                -2.735767,54.632221,0
+                -2.738171,54.63689,0
+                -2.739201,54.646427,0
+                -2.732334,54.648113,0
+                -2.728386,54.649704,0
+                -2.729416,54.65189,0
+                -2.723408,54.65308,0
+                -2.722721,54.65477,0
+                -2.724953,54.654869,0
+                -2.725983,54.656258,0
+                -2.728386,54.657349,0
+                -2.733364,54.655762,0
+                -2.732334,54.653973,0
+                -2.735596,54.651791,0
+                -2.744007,54.651394,0
+                -2.748985,54.651295,0
+                -2.753963,54.648212,0
+                -2.752762,54.646923,0
+                -2.755165,54.646229,0
+                -2.75671,54.649109,0
+                -2.760143,54.649803,0
+                -2.764091,54.647617,0
+                -2.76907,54.646427,0
+                -2.770271,54.64444,0
+                -2.766838,54.642651,0
+                -2.773876,54.638977,0
+                -2.780228,54.642948,0
+                -2.783661,54.642651,0
+                -2.784519,54.641064,0
+                -2.789154,54.640564,0
+                -2.790871,54.637981,0
+                -2.801256,54.636543,0
+                -2.810097,54.632023,0
+                -2.812757,54.625561,0
+                -2.817049,54.621685,0
+                -2.817822,54.618904,0
+                -2.821941,54.612541,0
+                -2.832928,54.605682,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Barton hamlet</name>
+        <styleUrl>#icon-165-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.797415,54.630332,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>St. James Church, Ormside</name>
+        <description>http://bartonhistory.wikispaces.com/Ormside+Hall#Ormside Church</description>
+        <styleUrl>#icon-102</styleUrl>
+        <Point>
+          <coordinates>
+            -2.463191,54.553154,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton church</name>
+        <styleUrl>#icon-102-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.795398,54.629847,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton House</name>
+        <styleUrl>#icon-102-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.802715,54.619649,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Hall Farm</name>
+        <styleUrl>#icon-102-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.808487,54.619835,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Hall</name>
+        <styleUrl>#icon-102-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.809925,54.618207,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Park</name>
+        <styleUrl>#icon-102-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.825031,54.592356,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Fell</name>
+        <styleUrl>#icon-102-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.82795,54.583802,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ive Bank, Ivegill</name>
+        <styleUrl>#icon-112-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.908394,54.778638,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bartons Farm, Thomas Close</name>
+        <styleUrl>#icon-112-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.882334,54.754703,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
