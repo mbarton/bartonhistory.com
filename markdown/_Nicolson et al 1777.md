@@ -285,10 +285,10 @@ Ibid the fame to Lancc^t Lancafter afordaid and Michael Hadibn, in whofe\
 dependents or affignees refpeflively thi fame ftiH contioaes^
 
 In the year 1304 (which was the gy Ed..i.) upoa the death of WiSiamJt\
-CÂ§ririggcn&oi at Barton, Join the foo of Sir Hngbie Ltrmtber knight (as ia\
-^orefaid) was prefeoted to the fiud reÂ£h>ry by the aforefiud Sir John de Lan^\
+C§ririggcn&oi at Barton, Join the foo of Sir Hngbie Ltrmtber knight (as ia\
+^orefaid) was prefeoted to the fiud re£h>ry by the aforefiud Sir John de Lan^\
 â€¢caftre fon of Roger. Ami upon ^Jus paironatus iilued and an inquifitton there-\
-4ipon taken, the jurors find, that the Â£ud reftory is worth cwummius arms 40/\
+4ipon taken, the jurors find, that the £ud reftory is worth cwummius arms 40/\
 a year, be&ks the portion whkh the prior and convent of Wartre have in the\
 fame, which is taated at 12/: 4nd fo they ia^, that it is poruonary, but not\
 {tenftoaarjr. They fiiid alfo, that Roger deLancaftre, father of the faid John,\
@@ -301,7 +301,7 @@ was inftituted notwithftanding his minority, having a difpenfation for the &me\
 from popeCtoncot the fifth. Seven years after this, being then fubdeacon,\
 he was allowed by the bifhc^ to foltow his ftudies abroad for thrdie years\*
 
-In the year 1318, the appropriation of the church of Barton by the Â£tid\
+In the year 1318, the appropriation of the church of Barton by the £tid\
 Sir John to the priory of Wartre was confirmed by the btfhop of Carlifle; on\
 condition, that the vicar have a full third of the whole reveniie and bear all\
 ordinary charges, the prior and convent bearing the extraordinary. And there\
@@ -315,7 +315,7 @@ And two years after this, viz. in 1 322, on the refigrvition of the faid Gilbert
 de Sandale, William de Elvington was inftituted on the prefentation of the faid\
 prior and convent,
 
-3 F Â« In
+3 F « In
 
 ^04 PARrSH OF BARTOK\*
 
@@ -323,7 +323,7 @@ In 1335, oaWiUiatndeElvington'srefignation, the prior and convent pre\*\
 fented one of their own canons IVilliam de Kyrkton. .
 
 In 13459 on his refignation, John de Fenton was prefented and inftituted as\
-beÂ£breÂ«
+be£bre«
 
 In X3549 on the refignation of one John de Sberborn^ the prior and convene\
 prefent Robtri de Ferhy, And In the fame year, on his- refignation, J^bn de\
@@ -337,7 +337,7 @@ ullerarius of their convent to the vicarage of Bfluton-\*.
 In 1476, Robert Wrefyl was vicar of Barton.
 
 In 1 541, Lancelot Lancafter of Sockbridgeefquire, and Michael Hadfon of\
-Barton gencleman,^ purchafed (asaforefaid) the reÂ£tory of Barton; and upon\
+Barton gencleman,^ purchafed (asaforefaid) the re£tory of Barton; and upon\
 a vacancy in 1566, there was a difpute between the (aidljancelot and George\
 Hudfon fon of the faid Michael concerning the prefeotation, by which it may\
 feem that at the time of the putchafe it had not been fettled between them\
@@ -351,7 +351,7 @@ on the nominatton.of the laid Sir John Hudlbn the vicar, with the appro^\
 bationof Edmund Lancaifter efquirc and George Hudfon gendeman, propri-\
 etors of, the reftory, according to a late.compromife to that purpofe.
 
-In 1 608, on the death ot the iaid John Hudfon, Lancelot DaweSj M. AÂ«\
+In 1 608, on the death ot the iaid John Hudfon, Lancelot DaweSj M. A«\
 was inftituted, on the prefentation for this turn of: John Fetherfton gentleman ;\
 yet at the fame time George Hudfon clerk was. prefented by Edmund Lan^\
 cafterof Sockbridge and Thomas Carleton of Carleton efquires, claimants for\
@@ -402,7 +402,7 @@ chel; Moreft)y, Orphcur, Crackenthorp.
 Upon a brafs plate in the chancel is the following infcriptiOn :
 
 " Hie jacet Francifca Dawes, filia Thomae Flecher de Strickland, armigeri,\
-\*Â« natu maxima; perquam charifllma quidem et perdilefta uxor Lanceloii\
+\*« natu maxima; perquam charifllma quidem et perdilefta uxor Lanceloii\
 '^ Dawes de Barton-Kirke, generofi. Quas huic mundo, fpe multo melioris^
 
 - 23\*\* Feb. valedixit: Anno setatis fuse 23. Annoque D"| 1673,
@@ -444,9 +444,9 @@ waft'
 
 ^eft PARISH OF BARTON,
 
-was alfo reÂ£tor of Aiby, and prebendary oi Carliilc. He was bom m Ais\
+was alfo re£tor of Aiby, and prebendary oi Carliilc. He was bom m Ais\
 parifh, educated at Queen's college in Oxford where he was fellow, and after-\
-WBfds took the degree of doÂ£tor of divtnify in one of the Scotch ^niverfitics.
+WBfds took the degree of do£tor of divtnify in one of the Scotch ^niverfitics.
 
 The faid Dr. Dawes purchased the Hudlbn motety of the itftorial tithes i\
 which defcended to his nephew Thomas Dawes ; whofe fon JLancelot fold part\
@@ -473,7 +473,7 @@ The SCHOOL at Barton was founded by Gerard Langbaine, D. D. provoft of\
 celot Dawes, in the year 1649.
 
 Dr. Langbaine gave to it 3a/. He aUb purchaled an eftate at Culgaith of\
-the then value of ao/ a year ; 10/ whereof were to go to bind out two apÂ«\
+the then value of ao/ a year ; 10/ whereof were to go to bind out two ap«\
 prentices within Barton parifli, the reft to the ufe of the fchooh
 
 Dr. Dawes gave 25/^ and alfo aoi yearly to the faid fchool^ out of the tithes\
@@ -518,7 +518,7 @@ lords of any of the manors that we can find.
 In the 15 Ed. 2. Robert de Barton wasoneof the jurors upon the inquifition?\
 on the forfeiture of Roger lord Clifford.
 
-And in the 19 Ed. 1. Robert de Barton was knight of the (hire for WellÂ«\
+And in the 19 Ed. 1. Robert de Barton was knight of the (hire for Well«\
 morland.
 
 And there was a family of Bartons at Ormftead ; whofe arms were, Azure^\
@@ -526,7 +526,7 @@ a bend within 3 harts heads Or \ which ieems to argue that they fprung from\
 Hartfop in this parifli.
 
 The lords of this tnanor of very old \\mt were the Lancafbrrs barons of\
-Kendal \ one branch c^ which family (as we have Ihewed) fettled at SockÂ«\
+Kendal \ one branch c^ which family (as we have Ihewed) fettled at Sock«\
 bridge. But the manor of Barton went out of the name of Lancafter, to the\
 Multons of Gilfland. With the heireis of Gilfland it came to the Dacres.
 
@@ -560,7 +560,7 @@ The
 
 407
 
-4oÂ« PARISH OF BARTON. (Ui.lkswater.)
+4o« PARISH OF BARTON. (Ui.lkswater.)
 
 The water which Supplies this lake^ at its higheft fource, fprings at Kitk-\
 fton\*fell in the manor of Hartfop. Thence it runs, on the eaft (ide of Hartfop-\
@@ -575,10 +575,10 @@ mile into this great lake. In the courfe of which lake there are three remark-\
 able iflands; i. Cherry ifland, fo called from a cherry tree anciently growing\
 there, diftant from the head of UUefwater about a mile and a half. 2. Wall\*\
 holme, over againft Stybarrow -, fo called from its having been anciently walled\
-about; diftant from Cherry ifland ^ix>ut 4:wo bowlhots. 3Â« Houfe-holme,\
+about; diftant from Cherry ifland ^ix>ut 4:wo bowlhots. 3« Houfe-holme,\
 about a quarter of a mile below ; fo called probably from fome houfe thereon\
 formerly. From hence the water turns in a bow above two miles to a crag\
-near How-Down. TJience direÂ£lly north-weft to Dun-Mallard, 3 miles in\
+near How-Down. TJience dire£lly north-weft to Dun-Mallard, 3 miles in\
 length, and in breadth near one mile. And there the lake ending, the river\
 Tc-aflumes its name; and lb running by Sockbridge, Yanwath, Brougham\
 caftle, and. Hornby, it empties itfelf into the ri^erEdeo\*
@@ -674,10 +674,10 @@ Vol. I. 3 G perhaps
 
 perhaps there have been deer alfo in this dale ; for there is a place in it called\
 Glmara Park. â€” In the head of the dale, is a rocky mountain called Eagles-\
-â‚¬rÂ» i and eagles to this day frequent and breed in the mountains thereabouts.
+â‚¬r» i and eagles to this day frequent and breed in the mountains thereabouts.
 
 Higher up, about a mile fouth from the chapel, isBe^Aikt fo c^aUcd from\
-its fituatioD V where there are about ten famiioa^ Â«h6 Jbokl of Gf ayftock caftk\
+its fituatioD V where there are about ten famiioa^ «h6 Jbokl of Gf ayftock caftk\
 in Cumberland. . - j
 
 VII.
@@ -685,7 +685,7 @@ VII.
 MkitriNOALi is b deBominated probably from mother ^ciea of beails of\
 senary, namely, the martefn^ valuable fox its fun Manwoo^i ia his Treatife\
 on the Foneft Ijiws, which wta fifft publifhed Jo the reign of aueen Elizabeth,\
-^aki^g of the iciarterbÂ» fays, of tbeie we have noj^eat number in tbeforefts\
+^aki^g of the iciarterb» fays, of tbeie we have noj^eat number in tbeforefts\
 on the fouch fide of Trent, but yet in the county oJTWcftmorland in Marten\*\
 date there ave maiiy. This place ia feparatcd from Patterdak by an high hill\
 called Bonntale ^probably from the likecaufe).
@@ -697,7 +697,7 @@ oir III 10^ oiof the marquis fee.
 Manindaie hoa a imaU ebitpH. aboMt 5 miles diftant from the church to-\
 walda the ibmii-trteft. The Moient endowment whereof is 2/ 15 x 4^/ yearly\
 paid by the infaaidtama. In J^6^, Kichard fiirkec, curate there, left by bis\
-^in io#/tÂ»Â«hi8 chapd, >in the hmda of 4trufteesÂ» and as thefe die away,\
+^in io#/t»«hi8 chapd, >in the hmda of 4truftees» and as thefe die away,\
 others are to be ckollirn. 4if the furvivoriS: ^^ whereof were added to an aug^\
 liMntfiitioii of 200/by lotigivfa by the govexiiora of queen Anne\*s bounty^\
 and an eftate purchafed therewith m Martindale; and the other 50/ remain io\
@@ -709,20 +709,20 @@ Mr. MacM, wbofe account ^aa iaken about 100 years ^gp, fays, that the\
 Gumtt is always put in by the vicar's appointment, ^r by his ^probation.
 
 But amonm the Efcheats in the 39 Eliz. it is found, that Anthony Tatts\
-ytvtxiwx mÂ» feilcd, in the bailiwick and chapclry of Martindale within the ba-\
+ytvtxiwx m» feilcd, in the bailiwick and chapclry of Martindale within the ba-\
 rony of Barton, of all the tithes there, tc^ther with the title of donation and\
 Domftiacion of the ftipendiary prieft in the chapel of Martindale, which hepur-\
-dbafed of Â£dwavd Stadbope eiquire in the 35 Eliz. and which the iaid Edward\
+dbafed of £dwavd Stadbope eiquire in the 35 Eliz. and which the iaid Edward\
 Stanhope purchafed of Robecc Cheyney gentleman and Winifred his wife and\
 0lher# in the MElis. And in the 10 Cha. u it was founds that William\
 Bcilher died ieitedof two^ parts in fhree to be divided of the faid tithes, do-\
 nation, and nomination ; and that Anne wife of John Davis was his daughter\
 and liar.
 
-The manor, Jike as of BartonÂ» came from the Multons by marriage to the\
+The manor, Jike as of Barton» came from the Multons by marriage to the\
 Dacftss ^wd now by purchaie belapgs to the aforefaid Edward HafTel efquire.
 
-NÂ«ve is a kind of forefl;, repi(H)i(hed with red and fallow deer^ and there
+N«ve is a kind of forefl;, repi(H)i(hed with red and fallow deer^ and there
 
 are tenMts wjio are bound to aOift the lord in burning and turning the red deer
 
@@ -732,7 +732,7 @@ on the tc^ of the mouataiiis to the forcft^ whom they cnUJlronesi and they
 
 P:AAIS^ItO? BAJLTOt^ i^H^wp^L^^ ^il
 
-have fbr their fMitii Sil for tMrjr foor of kbotniO $k or othÂ«r liquor. Ti^y\
+have fbr their fMitii Sil for tMrjr foor of kbotniO $k or oth«r liquor. Ti^y\
 are to appetv- upyBii iammoiiM aod if they jdQ npc, thqr aii^ finable for It at\
 the court baron â™¦.
 
@@ -743,13 +743,13 @@ of the name): Their arms were; Argeifi:, abendAzure, 2 bars Gules.
 
 . VIIL ' ' '-â– â– ',
 
-Pootfy, Â«viij#ge at; the loot of XJUcfwater, takcth its n?tme trndoaAtc^Bf\
+Pootfy, «viij#ge at; the loot of XJUcfwater, takcth its n?tme trndoaAtc^Bf\
 fi-om that gr^c ft^\ or lake, ft is p)ea&ndy Ctu^te ; hayings beddes |!fae enx-\
 belU(h9^BC$ of .^9od and water, a great acceflion of beauty n^otn DuH-mllard\
-bill (fo.cafled frofia thercfo'rt or wild fowl thiiher from the lÂ«ke) qn the op^\
+bill (fo.cafled frofia thercfo'rt or wild fowl thiiher from the l«ke) qn the op^\
 polite fide of th^ water in the county of Cumberland, belonging to the afore^\
 faid Edward Haflel efquire^ who hath a fair eftate near adjoining. Unto thi^\
-biU Pooley Is ooAoc^tcd by anhaodfome fioBe bridge lately ereAed^ where anÂ«\
+biU Pooley Is ooAoc^tcd by anhaodfome fioBe bridge lately ereAed^ where an«\
 cid^tly was only a ftaak for. ftopping thew^ter for the fake of fifhing\* and a\
 paflage oa the furfaoe 0^ the (lank.i.
 
@@ -763,7 +763,7 @@ tenements to freehold of the earl of Suflex about a century ago.
 
 IX.
 
-The manor of Socksridce CDotains m it the hamlets of BockM^e^ 7iÂ»eJ^\
+The manor of Socksridce CDotains m it the hamlets of BockM^e^ 7i»eJ^\
 mndSlvr^. . ,.- '
 
 The vin^ of SocMHd^e lies weft ftom the churtb, Mi contwu abotit tg\
@@ -870,7 +870,7 @@ Cbriftophec Pickering,, who was afterwards married to Cyprian Hilton of Bur-\
 ton efquire v Another fon^ called Henry \*, and fix daughters.
 
 Thomas Dudley^ fon of Edmund, married a daughter of Middleton of Car-\
-lifle \*, and bad iflfue, Edmund who died without iflueÂ» Chriftopher, Mary,\
+lifle \*, and bad iflfue, Edmund who died without iflue» Chriftopher, Mary,\
 and Catharine.
 
 Chriftopher Dudley^ fon of Thomas, married fir(t Elizabeth daughter of\
@@ -892,8 +892,8 @@ agreeable profpe(5t ) and at a diftance hath the appearance of a fmall caftle.\
 Over the gaie there hath been a chapel. And at the fouth corner there hath\
 been an handfome tower, with turrets and battlements.
 
-About a mile fouth from the hall, at the end of Yanwath wood, oppofite toÂ»\
-Lowther hall, is an ancient round fortification, Â« called, C^/f Sleads.
+About a mile fouth from the hall, at the end of Yanwath wood, oppofite to»\
+Lowther hall, is an ancient round fortification, « called, C^/f Sleads.
 
 Eamont bridge is a fmall village, containing about i^ families, moft of them\
 eultomary tenants It is fo called from a fair ftone bridge over the rivrr Ea\*\
@@ -906,16 +906,16 @@ tpwanls the building, or perhaps rathec rebuilding of this, bridge:. , In . the 
 
 giftcrr
 
-4J4 3Â»ARISH OP BAltTON. {YANWint afid Brim^)
+4J4 3»ARISH OP BAltTON. {YANWint afid Brim^)
 
 giftcr of Thomas Lfanglcy bifhop of Durhim (in tfic pofleflton of tbe dean\
 and chapter o( Durham), who t^as alfo iord chancellor, and cardinal, and (as\
 it feemcth) the pope's legate, there is an indulgence of 40 days, to any of\
-his diocefe, or of other diocefes, whofe diocefans mould confirm the Â£ime, who\
+his diocefe, or of other diocefes, whofe diocefans mould confirm the £ime, who\
 (hould contribute towards the building of this bridge \*â€¢
 
 Near this vill, are two curious monuments of antiquity. One on die loath\
-fide thereof, called Mayhrcu^b cafiU^ almofl: in the fliape of an faorle lhoeÂ» havÂ»\
+fide thereof, called Mayhrcu^b cafiU^ almofl: in the fliape of an faorle lhoe» hav»\
 iqg the entrance on the eaft fide leading into an area 88 yards in diameter. It\
 hath confiRed of one fingle rampier of ftones, of which the rubbifli now lies\
 jooTe in ruinst partly grown over with wood. Many of the larger ftones were\
@@ -937,25 +937,25 @@ PARISH OF CLIFTON.
 /"^LiFTON is faid to have been fo called from two very remarkable cl^s above\
 ^^ which ii ftands, on the eaft iidc of the river Lowther ; one, of hand ftone\
 like marble, about half a mile fouth- weft from the church ; the other, of a\
-fine free ftoneÂ» about half a mile weft from the church, and is called Cat-fear^\
+fine free ftone» about half a mile weft from the church, and is called Cat-fear^\
 from a number of wild cats frequenting that place formerly.
 
 The parifh is bounded on the north and eaft by the parifh of Brougham, on\
 the fouth by the parifli of Lowther, and on the weft by Yanwath in the pariih
 
-â€¢ Upiverfia fafn^ae malris eccleiias fi]it$Â» ad quos praefcntes litcrac pervcncrint, Thomas peronC-\
-fione divina Dunelmenns cpifcopu?, falutem in omnium falvatore. Inter caeeera opera pictaiii^ codÂ«\
+â€¢ Upiverfia fafn^ae malris eccleiias fi]it$» ad quos praefcntes litcrac pervcncrint, Thomas peronC-\
+fione divina Dunelmenns cpifcopu?, falutem in omnium falvatore. Inter caeeera opera pictaiii^ cod«\
 ftruftioni pontiom, viarunv, et calcetoram fobrnilrc, ex qeibus folutiB ct difruptis fcu coaTraafa\
 eveniunc frequenter difpendia corporamy et ^ricula animarum, opus caritaiivum non modicutn\
 tejjstamos. De Dei igttur omnipotentis imiDeRfa jnifericordia ac beattiiros virginis Maris matris\
-fuÂ», ac beatorum Petri ct Pauli apoftolorum eius, ct fanfti Cuthberti patroni noftri confriibris jJo-\
-riofi, onriniumqac ranflorum mentis ct precious oonfidentesÂ» omaibus parocManis ix>aris, et aliis\
+fu», ac beatorum Petri ct Pauli apoftolorum eius, ct fanfti Cuthberti patroni noftri confriibris jJo-\
+riofi, onriniumqac ranflorum mentis ct precious oonfidentes» omaibus parocManis ix>aris, et aliis\
 quorum dioce(ani banc noftram indulgcntiam ratam habuerint, de peccatis iuis vcre pOBniteotibus,\
 contrttisi et confefiis, qui ad conArudtioncm laovi pontis lapidei Toper et de ultra aquam de Amot in\
 parochia de Penreth Karliolenfis diocefcos aliqua de bonis fibi a Deo collatis grata contulerinr, fen\
 quovis roodo aflignavcrint fubfidia caritati?, quadraginta diet indulgentiae concedimos per prasfertei\
 pro noftro bencplacito duraturas: Daias apud mancrium w)ftrttm At Aoklaad qointo die Aprilis\
-Anno Domini 1^125, ct nÂ«ftÂ«e ccniecrationii 19,
+Anno Domini 1^125, ct n«ft«e ccniecrationii 19,
 
 of
 
@@ -976,7 +976,7 @@ yearly penfion of one mark. â€” ^Vvhen this penfion was given, the fmtilAef
 the pari(h (rendered more tncon(iderable by the incurfions of the Scots) pro\<^\
 bably faved it from a total appropriation, as in feveral other like ctfins; whereas\
 the large ones fekk>m efeaped, iuch as Kendal, Kirkby Lonfijale^ Kirkby Ste-\
-phen, Brough, St. Â£iaureace\*s and St. Michael's Appleby, Morlaod ^sd BartOQÂ»\
+phen, Brough, St. £iaureace\*s and St. Michael's Appleby, Morlaod ^sd BartOQ»\
 which laft was appropriated to this fame priory of Wartre.
 
 In 1314, on the refignation of HimyJeCarJiol^ reftor of CliflOfi, T\* deC^l^\
@@ -995,7 +995,7 @@ ktcd by bifhop Appleby.
 In X465, on the refignation of Thomas fyrty Sir Richard Show was collated\
 by bifliop Scroop.
 
-In 1566, on the death of Sir Thomas Etkriom oeÂ£br \<^ Clifton, John Wf^\
+In 1566, on the death of Sir Thomas Etkriom oe£br \<^ Clifton, John Wf^\
 herghf M. A. was inftituted by -bifliop Soft, on a prefentation by Tboaift;^\
 Carleton gentleman and Thomas Wilfon yeoman, who claimed as aOignce^\
 under a grant made by bifbop Oglethorp.
