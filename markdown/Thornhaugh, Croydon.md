@@ -1,9 +1,6 @@
 ---
 title: "Thornhaugh, Croydon"
 type: place
-location:
-  lat: 51.369121
-  lon: -0.073269
 ---
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=51.36912111621171~-0.073268582152477&lvl=14&sty=s&where1=51.3813%2C+-0.0543) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=51.36912111621171~-0.073268582152477&rtp=~pos.undefined_undefined_51.3813%2C+-0.0543&lvl=14&sty=s) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=51.36912111621171~-0.073268582152477&lvl=1&sty=b&where1=51.3813%2C+-0.0543)
