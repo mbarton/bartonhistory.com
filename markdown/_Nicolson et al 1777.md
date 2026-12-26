@@ -37,7 +37,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 # xlix-li
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n57)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n57/mode/2up)
 
 "*In the next place, within a quarter of a year after this, we meet with a list of the gentlemen of both counties called out by [Sir Thomas Wharton](http://en.wikipedia.org/wiki/Thomas_Wharton,_1st_Baron_Wharton) upon some further service of the borders, which shews who were the principal gentlemen of that time subject to border service, and what was the proportionable value of their respective estates: viz.*\
 *The names of such as were sent for by Sir Thomas Wharton's letter 34 Hen. 8 **1543**.*\
@@ -118,7 +118,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 # p286
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n430)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n430/mode/2up)
 
 "*There is yet extant a grant under the signature of this Henry lord Clifford, which was found amongst the evidences belonging to the lords of the manor of Ormeshead, dated Nov. 4. in the 20 Hen. 7.* [**1504**] *whereby the said Henry lord Clifford, Westmorland, and Vescy, in consideration of the releasing by **Robert Barton lord of the manor of Ormeshead*** [Ormside](_Nicolson%20et%20al%201777.md#513) *all right and title to an Intack called **Luckmanflat**, grants and releases to the said Robert Barton and his heirs, all that ground, feeding, pasture, and common, from the said Intack dike nuke over the street england [England: an old word, signifying ‘over against’] Stanbarr leas dike, joining to a pasture at the head of Stanbarr gill, and from thence england the same to Ravenstandale way, and over it till england the outside of **Bradmyre**, as the sike descendeth from towards the **Rutter** unto a great stone lying without the dike, where the lands of the aforesaid lord and the lands of the said Robert and the Rutter bounders meet. In witness whereof, the said lord patteth both his seal and sign manual (thus):*"
 
@@ -130,7 +130,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 # pp327-328
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n471)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n471/mode/2up)
 
 "*In the 31 Hen. 6.* [1452] *on a dispute about a way to the water at Rutter-beck, which had been granted by the lords of the manor of Ormeshead to the tenants of the chantry of St. Mary in **Appleby**, between Sir John Lambe, chaplain, otherwise called the chantry priest of the chapel or chantry of our lady in Appleby, and Robert Langhorne, Thomas Sowerby, John Warthecupp, and Robert Smith, for themselves and all the residue of the said Sir John's tenants in the town of Appleby, of the one part, and **John Barton esquire lord of the manor of Ormside**, of the other part; the same was referred to the arbitration of Sir William Stowe, knight, and commander of the mount of St. John, Sir Robert Lowther of Lowther knight, Richard Ristwald of Appleby gentleman, and Rowland Barton of Newcastle upon Туne clerk: Who awarded, that the said Sir John's tenants in Appleby shall have easment and liberty of driving their kine (but no other cattle) with a herd, at noon time, during the summer season only, over the west end of Braidmyre sike, and so over **Braidmyre** to **Rutter-beck**; and the said herd to drive them within the compass of a shot of a burdbolt of the Birk-hill dike; and the said kine to stay in the said Rutter-beck, until the said herd might set two specks on his shoes; and then to drive them back again the same way : and the said tenants to pay for the same, on the feast of St. Dunstan* [May 19] *yearly, for every cow 2d.*\
 *About 2 years after, the said John Barton esquire made a rental for the watergate of the cows of the tenants in Appleby; by which it appears, that the number of tenants was 77, and the number of cows 95.*"
@@ -139,7 +139,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 # p349
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n492)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n492/mode/2up)
 
 "*In the 30 Hen. 8.* [1538] *On a dispute between Hugh Machell of Crakanthorp gentleman, and John Richardson of Scattergate, a commission was issued out of chancery, directed to Ambrose Machell, Henry Barton, and Thomas Rose, gentlemen, to make inquiry and settle the dispute about a house in Batelbarghe*"
 
@@ -147,7 +147,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 # p405
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n547)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n547/mode/2up)
 
 "*The CHURCH* [of the parish of Barton] *is a low but large building, having two rows of pillars in the body of it. In the middle, between the body of the church and the chancel, is a fair stone tower, but with low, flat battlements.*
 
@@ -157,7 +157,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 # p407
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n549)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n549/mode/2up)
 
 "***Concerning the manor of Barton; we find several of old time of the name de Barton, who seem to have been a considerable family in this parish*** [the parish of Barton]***, but not lords of any of the manors that we can find.***\
 *In the 15 Ed. 2.* [1322] *[Robert de Barton](Robert%20de%20Barton%2C%20King%27s%20clerk%20%2813th-14thC%29.md) was one of the jurors upon the inquisition on the forfeiture of Roger lord Clifford.*\
@@ -174,7 +174,7 @@ See also [\*Transactions CWAAS v6 1882 p105](_Transactions%20CWAAS%20v6%201882.m
 
 # p408
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n550)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n550/mode/2up)
 
 "*At the head of the said water, above Patterdale, lies the manor of Hartsop, probably so denominated from abounding with deer anciently.*
 
@@ -186,7 +186,7 @@ See also [\*Transactions CWAAS v6 1882 p105](_Transactions%20CWAAS%20v6%201882.m
 
 # p513
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n655)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n655/mode/2up)
 
 "***Ormside is a corruption (as most of the names of places and persons have been corrupted in ignorant times) of Ormes-head, or (which is the same) Ormesheved**: And had its name probably from some owner of the name of Orme. Orme, governor of Appleby castle (father of Cospatric), who lived in the reign of king Henry the second, we have often had occasion to mention. That this place had its name from him, we cannot affirm : but rather it seems to have been from some other of the name before that time.*"
 
@@ -196,7 +196,7 @@ See also [\*Transactions CWAAS v6 1882 p105](_Transactions%20CWAAS%20v6%201882.m
 
 # pp515-517
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyandantiq00burngoog?ui=embed#mode/2up/page/n657)
+[Internet Archive](https://archive.org/details/historyandantiq00burngoog/page/n657/mode/2up)
 
 "*In the 8 Hen. 4.* [1406] ***John de Barton and Alice his wife** made the settlement aforesaid of the manor of Ormesheved.*\
 *In the 10 Hen. 5.* [1422] *Nicolas de Radcliff and Elizabeth his wife (daughter of John de Derwentwater) held the manor of Ormeshead, in right of the said Elizabeth.*\

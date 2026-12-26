@@ -9,7 +9,7 @@ type: page
 
 # p68
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionscum02socigoog?ui=embed#mode/2up/page/n88)
+[Internet Archive](https://archive.org/details/transactionscum02socigoog/page/n88/mode/2up)
 
 "[From the Sebergham parish registers:]\
 *1709 Aug.7. Bern Barton and ........ Stanwick, M.*"\
@@ -25,7 +25,7 @@ Sebergham is a village less than 4 miles WSW of [Ivegill](Ivegill.md), the other
 
 # p88
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionscum02socigoog?ui=embed#mode/2up/page/n108)
+[Internet Archive](https://archive.org/details/transactionscum02socigoog/page/n108/mode/2up)
 
 "*APPENDIX VI.*\
 <u>*Schoolmasters of Sebergham, Welton, by Rev. J. Stubbs.*</u>\
@@ -51,7 +51,7 @@ Sebergham is a village less than 4 miles WSW of [Ivegill](Ivegill.md), the other
 
 # pp246-248
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionscum02socigoog?ui=embed#mode/2up/page/n283)
+[Internet Archive](https://archive.org/details/transactionscum02socigoog/page/n283/mode/2up)
 
 "<u>*HIGHHEAD & IVEGILL.*</u>
 

@@ -3,11 +3,9 @@ title: "*Transactions CWAAS v6 1882"
 type: page
 ---
 
-<u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical. <u>Volume 6, 1881</u> is available online [here](http://www.archive.org/details/transactionscum09ferggoog). An extract of interest is reproduced below:
+<u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical. <u>Volume 6, 1881</u> is available online [here](https://archive.org/details/transactionscum09ferggoog/page/n131/mode/2up). An extract of interest is reproduced below:
 
 **p105**
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionscum09ferggoog?ui=embed#mode/2up/page/n131)
 
 "*11.-- Barton, as in Machel's notes below, impaling Braithwaite.*"
 

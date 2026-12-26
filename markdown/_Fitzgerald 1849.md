@@ -7,7 +7,7 @@ type: page
 
 # pp212-216
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/miscellaniesedw00fitzgoog?ui=embed#mode/2up/page/n226)
+[Internet Archive](https://archive.org/details/miscellaniesedw00fitzgoog/page/n226/mode/2up)
 
 "*(From a Letter of [Bernard Barton](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md))*
 
@@ -33,7 +33,7 @@ type: page
 
 # pp240-244
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/miscellaniesedw00fitzgoog?ui=embed#mode/2up/page/n254)
+[Internet Archive](https://archive.org/details/miscellaniesedw00fitzgoog/page/n254/mode/2up)
 
 "*(From the Ipswich Journal, February 24, 1849)*
 

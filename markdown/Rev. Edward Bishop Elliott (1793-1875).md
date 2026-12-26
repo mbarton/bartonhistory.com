@@ -15,8 +15,6 @@ death_year: 1875
 
 (online [here](http://www.archive.org/details/horaeapocalyptic02elli))
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/horaeapocalyptic02elli?ui=embed#mode/2up)
-
 # Portrait
 
 A photographic portrait of Edward Bishop Elliott in the 1860s is in the collection of the National Portrait Gallery (see [here](http://www.npg.org.uk/collections/search/portraitLarge/mw147813/Edward-Bishop-Elliott)):\

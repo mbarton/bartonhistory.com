@@ -29,6 +29,4 @@ death_year: 1905
 
 Her life and premature death are the subject of a terribly sad little book by her father (and mother):
 
-<u>**The School of Suffering (1907)** by [Handley Moule](Rev.%20Handley%20Moule%20%281841-1920%29.md)</u> (online [here](http://www.archive.org/details/schoolsuffering00moulgoog)).
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/schoolsuffering00moulgoog?ui=embed#page/n11/mode/2up)
+<u>**The School of Suffering (1907)** by [Handley Moule](Rev.%20Handley%20Moule%20%281841-1920%29.md)</u> (online [here](https://archive.org/details/schoolsuffering00moulgoog/page/n11/mode/2up)).

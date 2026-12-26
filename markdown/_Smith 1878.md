@@ -7,7 +7,7 @@ type: page
 
 # pp241-245
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/annalssmithcant00smitgoog?ui=embed#mode/2up/page/n258)
+[Internet Archive](https://archive.org/details/annalssmithcant00smitgoog/page/n258/mode/2up)
 
 "*BARTON OF CARLISLE.*
 

@@ -9,7 +9,7 @@ type: page
 
 # p63
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofcunsvol5cumb?ui=embed#mode/2up/page/63)
+[Internet Archive](https://archive.org/details/transactionsofcunsvol5cumb/page/63/mode/2up)
 
 "*Roger de Clifford was the son and heir of Robert de Clifford, who is mentioned in the third petition. "He was attainted of treason," say Nicolson and Burn, (i., p. 277), "in the 15 Ed. II. [1322] ... for adhering to Thomas earl of Lancaster."*\
 *Thomas, Earl of Lancaster, led the baronial opposition to Edward II.; he was captured at Boroughbridge and executed March 22, 1321-22; and so the date of this petition will lie between 1322 and July, 1323, as we gather from Mr. Whitwell's notes.*\
@@ -24,7 +24,7 @@ See also [\*Nicolson et al 1777 p407](_Nicolson%20et%20al%201777.md#407).\
 
 # p88
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofcunsvol5cumb?ui=embed#mode/2up/page/88)
+[Internet Archive](https://archive.org/details/transactionsofcunsvol5cumb/page/88/mode/2up)
 
 "*Shield of Arms at Barton Church.*
 
@@ -35,13 +35,13 @@ See [Barton arms](Barton%20arms.md).\
 
 # p96
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofcunsvol5cumb?ui=embed#mode/2up/page/96)
+[Internet Archive](https://archive.org/details/transactionsofcunsvol5cumb/page/96/mode/2up)
 
 "*Of Highhead, in Dalston parish, valued in 1739 at £13, [Nicolson and Burn](_Nicolson%20et%20al%201777.md) say that a license was granted in 1358 to build a chapel and have a chaplain, but that it had never been made parochial: they christened and buried at the mother church, and holy communion was administered at the chapel by the vicar (of Dalston) every Maundy Thursday. In Bishop Nicolson's time there was sometimes a curate at Highhead, sometimes a reader. On June 7, 1707, it appears by the bishop's register that Wm. Pool, A.M., deacon, was licensed as curate and schoolmaster, but he did not remain there, for on Aug. 7, 1707, the bishop records in his diary, " Mr Kanier, with ye new reader of High- Head, who was sent, with a Letter, to sue for Mr Miller's concurrence"; and on October 1, 1707, Sam. Kelph (literate) was licensed schoolmaster and reader. He was afterwards, in 1726, ordained deacon as curate of Allhallows. **In 1713, Bernard Barton was licensed as reader and schoolmaster, and in 1715 Bernard Barton, of Ivegill, was ordained deacon; no fresh license was issued to him.** In 1721 Wm. Miles was ordained deacon and licensed as schoolmaster and curate. In 1724 the bishop's register contains a nomination by the trustees of High-Head chapel of Isaac Wilson to be schoolmaster and reader : this is followed by the bishop's certificate that he had subscribed the declaration prescribed in the Act of Uniformity. On June 10, 1745, Joseph Hudson; M.A., was licensed as curate ; on Sept. 23, 1745, Joseph Blaine, clerk, was licensed; in 1746 Thomas Stack, literate, was ordained deacon ; and in 1749, John Scott, literate; he was ordained priest in 1752. This and Mungrisdale (mentioned below) are the only cases which I have noticed at that period of such a chapelry giving a title to priest's orders.*"\
 <a id="197"></a>
 
 # p197
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofcunsvol5cumb?ui=embed#mode/2up/page/197)
+[Internet Archive](https://archive.org/details/transactionsofcunsvol5cumb/page/197/mode/2up)
 
 "[October 1673] *Given then to **Thomas Barton** youngest sonne of **Mr Robert Barton of the Breeks** Two Shillings and six pence 0.2.6*"

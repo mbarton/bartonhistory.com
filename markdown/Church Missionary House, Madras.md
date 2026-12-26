@@ -33,6 +33,4 @@ type: place
 
 ---
 
-See also <http://www.archive.org/details/churchinmadrasbe03penn>:
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/churchinmadrasbe03penn?ui=embed#page/228/mode/2up)
+See also <https://archive.org/details/churchinmadrasbe03penn/page/228/mode/2up>.
