@@ -472,7 +472,7 @@ They are reproduced here in order to make them readily searchable, and so that I
 
 # Deborah Robinson to Bernard Barton, March 1824
 
-[This covering letter, <u>not</u> published in "[Memoirs, Letters and Poems of Bernard Barton (1850)](_Barton%201850.md)", accompanied a copy of the [letter from Bernard’s father John Barton to John Bell](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-mr-john-bell-april-1775), and a copy of it was found in [\*ABH research notes](_ABH%20research%20notes.md) - probably given to Andrew by [NJB](Living%20descendants.md#Nicholas%20Barton).]
+[This covering letter, <u>not</u> published in "[Memoirs, Letters and Poems of Bernard Barton (1850)](_Barton%201850.md)", accompanied a copy of the [letter from Bernard’s father John Barton to John Bell](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-mr-john-bell-april-1775), and a copy of it was found in [\*ABH research notes](_ABH%20research%20notes.md) - probably given to Andrew by [NJB](Living%20connections.md#Nicholas%20Barton).]
 
 *Cockermouth 5th 3d 1824*
 
