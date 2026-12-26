@@ -3,15 +3,13 @@ title: "*Pinckard 1806"
 type: page
 ---
 
-<u>**Notes on the West Indies: Written During the Expedition Under the Command of the Late General Sir Ralph Abercrombie (1806)** by George Pinckard</u> (in three volumes, online [here](http://www.archive.org/details/notesonwestindie01unse), [here](http://www.archive.org/details/notesonwestindie02unse) and [here](http://www.archive.org/details/notesonwestindie03unse))
+<u>**Notes on the West Indies: Written During the Expedition Under the Command of the Late General Sir Ralph Abercrombie (1806)** by George Pinckard</u> (in three volumes, online [here](https://archive.org/details/notesonwestindie01unse/page/n5/mode/2up), [here](http://www.archive.org/details/notesonwestindie02unse) and [here](http://www.archive.org/details/notesonwestindie03unse))
 
 I am indebted to David Alston ([www.spanglefish.com/slavesandhighlanders](http://www.spanglefish.com/slavesandhighlanders/index.asp)) for bringing this book to my attention.
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/notesonwestindie01unse?ui=embed#page/n5/mode/2up)
-
 Volume 2 describes with admiration the kindness with which [Thomas Dougan (d.1797)](Thomas%20Dougan%20%28d.1797%29.md) treated his slaves:
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/notesonwestindie02unse?ui=embed#page/202/mode/2up)
+[Internet Archive](https://archive.org/details/notesonwestindie02unse/page/202/mode/2up)
 
 ## pp202-209
 
@@ -55,4 +53,4 @@ Volume 2 describes with admiration the kindness with which [Thomas Dougan (d.179
 *The conduct of Mr. Osborn to his slaves, and, indeed, of many others I might mention, is also very highly commendable. The negroes at Arcadia have much cause of contentment; their happiness and welfare being guarded with a parental care. Were*\
 *all masters kind and humane as Mr. Dougan, and his neighbour, slavery might have few enemies; and the peasants of Europe, amidst their boasted freedom, might sigh, in vain, for the happiness enjoyed by slaves!"*
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/notesonwestindie03unse?ui=embed#page/n5/mode/2up)
+[Internet Archive](https://archive.org/details/notesonwestindie03unse/page/n5/mode/2up)

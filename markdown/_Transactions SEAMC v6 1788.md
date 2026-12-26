@@ -9,4 +9,4 @@ The 'Society for the Encouragement of Arts, Manufactures and Commerce', formed i
 
 # pp229-231
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofso05royauoft?ui=embed#mode/2up/page/229)
+[Internet Archive](https://archive.org/details/transactionsofso05royauoft/page/229/mode/2up)

@@ -34,8 +34,6 @@ Details about her father and family are also given at <http://www.thepeerage.com
 
 <u>**The Life and Friendships of Catherine Marsh (1917)** by Lucy Elizabeth Marshall O'Rorke</u>, (online [here](http://www.archive.org/details/lifefriendshipso00ororiala))
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/lifefriendshipso00ororiala?ui=embed#mode/2up)
-
 The following sections are the main ones of relevance concerning the Elliott family:
 
 ## pp203-204:
@@ -109,13 +107,9 @@ The following sections are the main ones of relevance concerning the Elliott fam
 
 <u>**English Hearts and English Hands: or, The Railway and the Trenches (1848)** by Catherine Marsh</u> (online [here](http://www.archive.org/details/englishheartseng00marsrich))
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/englishheartseng00marsrich?ui=embed#mode/2up)
-
 <u>**The Victory Won; a Brief Memorial of the Last Days of G. Reeve. (1860)** by Catherine Marsh</u> (online [here](http://books.google.co.uk/books?id=mH0DAAAAQAAJ&pg=PR1))
 
 <u>**Memorials of Captain Hedley Vicars, Ninety-Seventh Regiment (1856)** by Catherine Marsh</u> (online [here](http://www.archive.org/details/memorialsofcapta00mars))
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/memorialsofcapta00mars?ui=embed#mode/2up)
 
 <a id="Life of William Marsh"></a>\
 <u>**The Life of the Rev. William Marsh D.D. (1868)** by Catherine Marsh</u> (online [here](http://books.google.co.uk/books?id=K0gBAAAAQAAJ&pg=PR3))

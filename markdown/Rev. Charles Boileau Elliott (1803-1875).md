@@ -218,16 +218,10 @@ Lived at [Tattingstone Rectory, Suffolk](Tattingstone%20Rectory%2C%20Suffolk.md)
 
 # Books
 
-<u>**Letters from the North of Europe; or A Journal of Travels in Holland, Denmark, Norway, Sweden, Finland, Russia, Prussia and Saxony (1833)** by Charles Boileau Elliott</u> (online [here](http://www.archive.org/details/lettersfromnort01elligoog))
+<u>**Letters from the North of Europe; or A Journal of Travels in Holland, Denmark, Norway, Sweden, Finland, Russia, Prussia and Saxony (1833)** by Charles Boileau Elliott</u> (online [here](https://archive.org/details/lettersfromnort01elligoog/page/n10/mode/2up))
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/lettersfromnort01elligoog?ui=embed#page/n10/mode/2up)
-
-<u>**Travels in the Three Great Empires of Austria, Russia and Turkey (1838)** by Charles Boileau Elliott</u> (volume 1 online [here](http://www.archive.org/details/travelsinthreeg02elligoog), volume 2 online [here](http://www.archive.org/details/travelsinthreeg00elligoog))\
+<u>**Travels in the Three Great Empires of Austria, Russia and Turkey (1838)** by Charles Boileau Elliott</u> (volume 1 online [here](https://archive.org/details/travelsinthreeg02elligoog/page/n15/mode/2up), volume 2 online [here](https://archive.org/details/travelsinthreeg00elligoog/page/n8/mode/2up))\
 <a id="Travels in Europe"></a>
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/travelsinthreeg02elligoog?ui=embed#page/n15/mode/2up)
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/travelsinthreeg00elligoog?ui=embed#page/n8/mode/2up)
 
 Also:
 

@@ -141,8 +141,4 @@ Mrs Trimmer published a revised version with the same name, in two volumes, in 1
 
 There is no sign in this version of any mention of Bernard Barton or his spinning wheel, much less of the invaluable appendix information which allowed the wheel to be reconstructed (see [\*Humphries 1984](_Humphries%201984.md)).
 
-Volume 1 of this 1801 version is online [here](http://www.archive.org/details/oeconomycharity01trimgoog) and volume 2 is online [here](http://www.archive.org/details/oeconomycharity00trimgoog).
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/oeconomycharity01trimgoog?ui=embed#page/n8/mode/2up)
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/oeconomycharity00trimgoog?ui=embed#page/n6/mode/2up)
+Volume 1 of this 1801 version is online [here](https://archive.org/details/oeconomycharity01trimgoog/page/n8/mode/2up) and volume 2 is online [here](https://archive.org/details/oeconomycharity00trimgoog/page/n6/mode/2up).

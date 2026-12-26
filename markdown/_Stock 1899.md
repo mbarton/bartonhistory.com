@@ -14,23 +14,23 @@ There are numerous family members mentioned in this work; too many to extract. S
 
 # Vol 1, xviii
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm01stoc?ui=embed#mode/2up/page/n23)
+[Internet Archive](https://archive.org/details/historyofchurchm01stoc/page/n23/mode/2up)
 
 # Vol 1, p41
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm01stoc?ui=embed#mode/2up/page/n79)
+[Internet Archive](https://archive.org/details/historyofchurchm01stoc/page/n79/mode/2up)
 
 # Vol 1, p70
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm01stoc?ui=embed#mode/2up/page/70)
+[Internet Archive](https://archive.org/details/historyofchurchm01stoc/page/70/mode/2up)
 
 # Vol 1, p266
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm01stoc?ui=embed#mode/2up/page/266)
+[Internet Archive](https://archive.org/details/historyofchurchm01stoc/page/266/mode/2up)
 
 # Vol 1, p284
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm01stoc?ui=embed#mode/2up/page/284)
+[Internet Archive](https://archive.org/details/historyofchurchm01stoc/page/284/mode/2up)
 
 ---
 
@@ -38,32 +38,32 @@ There are numerous family members mentioned in this work; too many to extract. S
 
 # Vol 2, p42
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/42)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/42/mode/2up)
 
 # Vol 2, pp55-56
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/55)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/55/mode/2up)
 
 # Vol 2, p68
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/68)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/68/mode/2up)
 
 # Vol 2, p274
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/274)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/274/mode/2up)
 
 # Vol 2, p515
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/515)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/515/mode/2up)
 
 # Vol 2, p520
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/520)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/520/mode/2up)
 
 # Vol 2, p531
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/531)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/531/mode/2up)
 
 # Vol 2, p550
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/historyofchurchm02stoc?ui=embed#mode/2up/page/550)
+[Internet Archive](https://archive.org/details/historyofchurchm02stoc/page/550/mode/2up)

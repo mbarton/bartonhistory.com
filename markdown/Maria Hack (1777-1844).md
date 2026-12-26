@@ -54,25 +54,25 @@ I am indebted to Iola Mathews for the following comprehensive list:
 4. <u>**Winter Evenings, or Tales of Travellers (1818-1824)** by Maria Hack</u>. Published by Harvey & Darton, London in 4 volumes: 1818, 1819, vol 3, 1820, 1824. New edition with illustrations 1840, 1853. It ran to six editions in England. An American edition was published in 1851 by Appleton, Philadelphia. Also published in 1870 by Strahan and Co, 56 Ludgate Hill, London. These four volumes were republished in 1877 under new titles, (see 21 below.) The Journal of Education, April 1831, said: ‘Mrs Hack has had the happy art of condensing all that is interesting and amusing in the best narratives of voyagers and travellers.’
 5. <u>**Grecian Stories, taken from the works of eminent historians (1819)** by Maria Hack</u>. Published by Harvey & Darton, London. 2nd ed 1824. There was also an 1821 edition adapted for the use of schools.
 
-   [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/grecianstories00cogoog?ui=embed#mode/2up)
+   [Internet Archive](https://archive.org/details/grecianstories00cogoog/mode/2up)
 6. <u>**English stories, first series, illustrating events and characters between the accession of Alfred and the death of John (1820)** by Maria Hack</u>. Published by Harvey & Darton, London. Republished 1839 etc. Also revised edition 1872.
 
-   [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/storiesfromengl00hackgoog?ui=embed#mode/2up)
+   [Internet Archive](https://archive.org/details/storiesfromengl00hackgoog/mode/2up)
 7. <u>**English stories, second series, between the accession of Henry the Third and the death of Henry the Sixth (1820)** by Maria Hack</u>. Published by Harvey & Darton, London.
 8. <u>**Harry Beaufoy; or the Pupil of Nature (1821)** by Maria Hack</u>. Published by Harvey & Darton, London. 2nd ed 1824. 3rd edition 1830. Also published in 2010 in POD format. The Journal of Education, April 1831, said of Harry Beaufoy, ‘In this little volume the mechanism of the human frame is explained so simply and so clearly, that children of ten years old can fully understand and take an interest...’
 
-   [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/harrybeaufoyorp00unkngoog?ui=embed#mode/2up)
+   [Internet Archive](https://archive.org/details/harrybeaufoyorp00unkngoog/mode/2up)
 9. <u>**Familiar Illustrations of the Principal Evidences and Design of Christianity (1824)** by Maria Hack</u>. Published in London.
 10. <u>**English stories, third series, Reformation under the Tudor princes (1825)** by Maria Hack</u>. Published by Harvey & Darton, London. The Journal of Education, April 1831, said, ‘These volumes impart correct historical knowledge, and at the same time convey beautiful lessons of morality, the highest and best use of history.’
 11. <u>**Oriental fragments (1828)** by Maria Hack</u>. Published by Harvey & Darton, London. The preface says this book attempts to make the Scriptures more interesting to children, by illustrating the customs, manners and natural history of Eastern countries from passages in the writing of travellers to the East and from ‘Jewish, Heathen and Mahammedan authors.’
 
-    [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/orientalfragmen00hackgoog?ui=embed#mode/2up)
+    [Internet Archive](https://archive.org/details/orientalfragmen00hackgoog/mode/2up)
 12. <u>**Geological sketches and glimpses of the ancient Earth (1832)** by Maria Hack</u>. Published by Harvey & Darton, London. Republished 1839.
 
-    [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/geologicalsketc00hackgoog?ui=embed#mode/2up)
+    [Internet Archive](https://archive.org/details/geologicalsketc00hackgoog/mode/2up)
 13. <u>**Lectures at home (1834)** by Maria Hack</u>. Published by Darton & Harvey, London. Dedicated to her daughter Mary and her companions.
 
-    [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/lecturesathomed00hackgoog?ui=embed#mode/2up)
+    [Internet Archive](https://archive.org/details/lecturesathomed00hackgoog/mode/2up)
 14. <u>**The Christian Ordinances of Baptism and the Lord’s Supper not Typical Rites (1837)** by Maria Hack</u>. Published in London.
 15. <u>**Stories of animals, first series, for children 5-7 years (1822; 2nd edition)** by Maria Hack</u>. 5th edition 1887. Also in 2009 in POD format.
 
@@ -87,5 +87,5 @@ I am indebted to Iola Mathews for the following comprehensive list:
 - <u>**Travels in hot and cold lands (1877)** by Maria Hack</u>. Published by Daldy, Isbister & Co, London.
 - <u>**Adventures by land and sea (1877)** by Maria Hack</u>. Published by Daldy, Isbister & Co, London. Also by Routledge & Sons, London, 1879.
 
-  [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/adventuresbylan00hackgoog?ui=embed#mode/2up/page/n2)
+  [Internet Archive](https://archive.org/details/adventuresbylan00hackgoog/page/n2/mode/2up)
 - <u>**In land and ice deserts (1877)** by Maria Hack</u>.

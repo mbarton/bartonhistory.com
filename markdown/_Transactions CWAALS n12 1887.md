@@ -3,11 +3,9 @@ title: "*Transactions CWAALS n12 1887"
 type: page
 ---
 
-<u>**Transactions of the Cumberland & Westmorland Association for the Advancement of Literature & Science**</u>. <u>No 12, 1887</u> is available online [here](http://archive.org/details/transactionsofcu84cumb) (part of a set of issues). An extract of interest is reproduced below:
+<u>**Transactions of the Cumberland & Westmorland Association for the Advancement of Literature & Science**</u>. <u>No 12, 1887</u> is available online [here](https://archive.org/details/transactionsofcu84cumb/page/60/mode/2up) (part of a set of issues). An extract of interest is reproduced below:
 
 **p60**
-
-[[Embedded Internet Archive book viewer]](http://archive.org/stream/transactionsofcu84cumb?ui=embed#page/60/mode/2up)
 
 "*Some accounts of the '45 represent the prince as having made his entry into Carlisle on November 17. But it is clearly shown by his household book that he spent that Sunday in Brampton. It may therefore have been on that day that he received the keys of Carlisle from the deputy-mayor and the corporation. The late Mr. G. Hetherington, of Brampton, who died in 1881, aged eighty-three, told me that he had often heard his grandmother, Elizabeth Smith, who died in 1813, aged eighty-nine, describe the crowd and commotion in High Cross Street, Brampton, on that occasion.*
 

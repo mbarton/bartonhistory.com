@@ -9,10 +9,10 @@ Parish registers for [Barton](Barton%20%28hamlet%20%26%20parish%29.md) were publ
 "***Anne Barton** of Sockbridge Mill, Spinster*" 27 April 1717 [Burials p78]\
 "***George Barton** s. of Eliz: **Todd** Widow (late Scholough)*" 25 February 1791 [Baptisms p49]
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/registersofparis00bart?ui=embed#mode/2up/page/49)
+[Internet Archive](https://archive.org/details/registersofparis00bart/page/49/mode/2up)
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/registersofparis00bart?ui=embed#mode/2up/page/71)
+[Internet Archive](https://archive.org/details/registersofparis00bart/page/71/mode/2up)
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/registersofparis00bart?ui=embed#mode/2up/page/78)
+[Internet Archive](https://archive.org/details/registersofparis00bart/page/78/mode/2up)
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/registersofparis00bart?ui=embed#mode/2up/page/152)
+[Internet Archive](https://archive.org/details/registersofparis00bart/page/152/mode/2up)

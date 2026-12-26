@@ -3,11 +3,9 @@ title: "*Transactions CWAAS v7 1884"
 type: page
 ---
 
-<u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical. <u>Volume 7, 1884</u> is available online [here](http://www.archive.org/details/transactionsofcu07cumb). An extract of interest is reproduced below:
+<u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical. <u>Volume 7, 1884</u> is available online [here](https://archive.org/details/transactionsofcu07cumb/page/171/mode/2up). An extract of interest is reproduced below:
 
 **pp171-172**
-
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofcu07cumb?ui=embed#mode/2up/page/171)
 
 From Article XVI: **"Seven Volumes of Dalston Parish Registers" by M. E. Kuper (read at Dalston Church, August 22nd 1883),** pp156-220\
 [N.B. This article is mentioned in the 1889 [memoir](_Memoirs%20of%20John%20Barton.md) of [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) who tells us a bit more about M.E.Kuper:\

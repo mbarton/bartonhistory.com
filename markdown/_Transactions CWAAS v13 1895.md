@@ -7,7 +7,7 @@ type: page
 
 # p117
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionscum05ferggoog?ui=embed#mode/2up/page/n168)
+[Internet Archive](https://archive.org/details/transactionscum05ferggoog/page/n168/mode/2up)
 
 "[From the registers of the parish of Westward]\
 *1754. [Bernard Barton](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) & [Mary Porter](Mary%20Porter%20%281732-1786%29.md) from the parish of Dalston Jany 13 (married).*"

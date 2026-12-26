@@ -7,7 +7,7 @@ type: page
 
 # pp316-317
 
-[[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofcu04cumb?ui=embed#mode/2up/page/316)
+[Internet Archive](https://archive.org/details/transactionsofcu04cumb/page/316/mode/2up)
 
 "*<u>Sir Edward [Radcliffe], bart., 1622-d. 1663</u>*\
 *On his accession Sir Edward, with his brothers Francis and Cuthbert, enfranchised for the sum of £1441 his sixty Keswick tenants, among whom were Joseph Hechstetter, the head of the German miners, and Joseph Hechstetter's father-in-law, John Banks, father of the lawyer Sir John Banks. But his chief attention was devoted to the enlargement and rebuilding of his mansion at Dilston, which had already been begun in the time of his father.*\
