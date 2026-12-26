@@ -4,7 +4,7 @@
 
 ## Status
 
-All **253 `[[Embedded …]](…)` constructs across 101 pages** were present in `markdown/` in their original Wikispaces form at the time of writing. **Update 2026-12-26:** the 8 Google Books viewers have been removed as embeds. Where a "(online [here](…))" link to the same book existed, it was made page-specific using the embed's `pg=` target and the embed line was removed (7 cases; `John Barton Senior`'s here-link already matched). `Maria Hack (1777-1844).md` had no here-link, so its embed remains as a `[Google Books](…)` link. **Update 2026-12-26 (Internet Archive):** the 87 Internet Archive book viewer embeds have also been removed. 17 prose links to the same books were made page-specific (`https://archive.org/details/<id>/page/<n>/mode/2up`) and their embed lines removed; 4 more embeds matched book-level prose links and were removed; the remaining 66 became `[Internet Archive](…)` links (books with several embedded pages keep their prose link book-level). Two prose links that were not "[here]" links were treated the same way: the bare "See also" link in `Church Missionary House, Madras.md` and the book-title link in `_Ronald Barton Diary and Letters.md`. **Update 2026-12-26 (YouTube):** the 7 YouTube video embeds have also been removed, each kept as a `[YouTube](…)` link to the canonical `https://www.youtube.com/watch?v=<id>` URL in the same position (prose flow unchanged; no here-links existed for these). **151 constructs remain** (149 maps, 1 Flash, 1 Dipity). Original counts matched the plan exactly:
+All **253 `[[Embedded …]](…)` constructs across 101 pages** were present in `markdown/` in their original Wikispaces form at the time of writing. **Update 2026-12-26:** the 8 Google Books viewers have been removed as embeds. Where a "(online [here](…))" link to the same book existed, it was made page-specific using the embed's `pg=` target and the embed line was removed (7 cases; `John Barton Senior`'s here-link already matched). `Maria Hack (1777-1844).md` had no here-link, so its embed remains as a `[Google Books](…)` link. **Update 2026-12-26 (Internet Archive):** the 87 Internet Archive book viewer embeds have also been removed. 17 prose links to the same books were made page-specific (`https://archive.org/details/<id>/page/<n>/mode/2up`) and their embed lines removed; 4 more embeds matched book-level prose links and were removed; the remaining 66 became `[Internet Archive](…)` links (books with several embedded pages keep their prose link book-level). Two prose links that were not "[here]" links were treated the same way: the bare "See also" link in `Church Missionary House, Madras.md` and the book-title link in `_Ronald Barton Diary and Letters.md`. **Update 2026-12-26 (YouTube):** the 7 YouTube video embeds have also been removed, each kept as a `[YouTube](…)` link to the canonical `https://www.youtube.com/watch?v=<id>` URL in the same position (prose flow unchanged; no here-links existed for these). **Update 2026-12-26 (Flash object):** the Flash object in `Charlotte Elliott (1789-1871).md` (a YouTube video reference with start/end times) has also been removed, kept as a `[YouTube](…)` link with the start time preserved (`t=220s`; the end time cannot be expressed in a plain link). **150 constructs remain** (149 maps, 1 Dipity). Original counts matched the plan exactly:
 
 | Type | Embeds | Pages |
 |---|---:|---:|
@@ -12,9 +12,9 @@ All **253 `[[Embedded …]](…)` constructs across 101 pages** were present in 
 | Internet Archive book viewers | 0 remaining (87 embeds removed) | 33 |
 | Google Books viewers | 0 remaining (8 embeds removed; here-links made page-specific) | 7 |
 | YouTube videos | 0 remaining (7 embeds removed) | 3 |
-| Flash object | 1 | 1 |
+| Flash object | 0 remaining (1 embed removed) | 1 |
 | Dipity timeline | 1 | 1 |
-| **Total** | **151 remaining** (253 originally) | **101** |
+| **Total** | **150 remaining** (253 originally) | **101** |
 
 ## Cross-check against CONVERSION-REVIEW.md
 
@@ -268,7 +268,7 @@ Two **pins maps** also match their page's subject exactly:
 
 Related but **not** exact page matches (person/source pages mapping an associated place — same conversion consideration may apply): Edward Wigram (home address), John Barton the Elder, William Barton of Beacon Hill, The portrait of John Barton the Elder (Carlisle), _Dalston parish records (Dalston), _Nicolson et al 1777 (Ormside Hall), _Transactions CWAAS v6 1882 (Burneside Hall), v9 1888 (Sebergham), v13 1895 (Westward), _Wheatley 1903, _Memoirs of John Barton (Stoughton; Keppel Street), Thomas Dougan (Georgetown, Guyana — possible burial place per page text), _Dougan 1826 (Tortola), Robert Barton (1893-1916) (Roubaix).
 
-## Other embeds (2 remaining, none converted)
+## Other embeds (1 remaining, none converted)
 
 All URLs match CONVERSION-REVIEW.md one-to-one (see cross-check above); the review lists every URL.
 
@@ -277,7 +277,7 @@ All URLs match CONVERSION-REVIEW.md one-to-one (see cross-check above); the revi
 | Internet Archive book viewer | 87 embeds removed | 33 | 17 prose links made page-specific, 4 book-level matches removed, 66 kept as `[Internet Archive](…)` links to canonical `archive.org/details/<id>/page/<n>/mode/2up` URLs |
 | Google Books viewer | 8 embeds removed | 7 | Here-links made page-specific, embed lines removed; Maria Hack embed kept as `[Google Books](…)` link (no here-link existed) |
 | YouTube video | 7 embeds removed | 3 | Kept as `[YouTube](…)` links to canonical `youtube.com/watch?v=<id>` URLs |
-| Flash object | 1 | 1 | `Charlotte Elliott (1789-1871).md` L22 — `youtube.com/v/RVemdiMoths&start=220&end=382`; the Flash player is long dead, but the URL still references a YouTube video with start/end times |
+| Flash object | 1 embed removed | 1 | Kept as `[YouTube](…)` link with start time preserved (`t=220s`) |
 | Dipity timeline | 1 | 1 | `Timeline.md` L6 — dipity.com is defunct |
 
 Per-page breakdown:
@@ -285,12 +285,12 @@ Per-page breakdown:
 - **Internet Archive (87 embeds removed):** per-page breakdown unchanged from the review above; treatment summarized in Status.
 - **Google Books (8 embeds removed):** Catherine Marsh (1818-1912).md (2); Françoise de Vignolles (1643-1700).md; _Dougan 1826.md; _Penfold.md; _The Citizen (Carlisle periodical).md; John Barton Senior (1789-1852).md — here-links made page-specific, embed lines removed. `Maria Hack (1777-1844).md` had no here-link, so its embed remains as a `[Google Books](…)` link.
 - **YouTube (7 embeds removed):** _Billy Barton Diary and Letters.md; _Memoirs of Emily Elliott.md; _Ronald Barton Diary and Letters.md (5) — all kept as `[YouTube](…)` links
-- **Flash (1):** Charlotte Elliott (1789-1871).md
+- **Flash (1 embed removed):** Charlotte Elliott (1789-1871).md — kept as a `[YouTube](…)` link
 - **Dipity (1):** Timeline.md
 
 ## Observations for the decision step
 
-1. **Dead services:** MapChannels (21 embeds), the legacy Google `/maps/ms` pins embeds (33), Dipity (1) and the Flash object (1) cannot render today. For these, the decision is essentially "plain link vs. static reconstruction" — the interactive original is gone.
+1. **Dead services:** MapChannels (21 embeds), the legacy Google `/maps/ms` pins embeds (33) and Dipity (1) cannot render today. For these, the decision is essentially "plain link vs. static reconstruction" — the interactive original is gone.
 2. **Pins content is only in the msid:** for the 16 custom Google maps, the pins/outlines/labels exist only on Google's servers. If any of those maps still exist, a link to the current Google My Maps viewer (`google.com/maps/d/viewer?mid=…`) might work; otherwise a static reconstruction would need the pin data recreated by hand.
 3. **Exact-match flags above** (32 single-location embeds + 2 pins maps on place pages) are the safest candidates for plain-link conversion.
 4. **Duplicate pairs:** 9 pages carry both a Bing and a MapChannels embed of the same point; one per page would suffice for a link.
