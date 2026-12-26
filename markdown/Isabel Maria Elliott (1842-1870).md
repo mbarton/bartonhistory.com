@@ -15,4 +15,4 @@ death_year: 1870
 
 With [Sir William Mackworth Young (b.1840)](Sir%20William%20Mackworth%20Young%20%28b.1840%29.md):
 
-1. [Isabel Mary Young (b.1870)](Isabel%20Mary%20Young%20%28b.1870%29.md).
+1. [Isabel Mary Young (b.1870)](Isabel%20Mary%20Young%20%281870-1929%29.md).

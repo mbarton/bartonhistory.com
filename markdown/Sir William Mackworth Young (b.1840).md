@@ -18,7 +18,7 @@ William Mackworth Young in 1876 (aged 36), in the garden of the Church Mission H
 
 With [Isabel Maria Elliott (1842-1870)](Isabel%20Maria%20Elliott%20%281842-1870%29.md):
 
-1. [Isabel Mary Young (b.1870)](Isabel%20Mary%20Young%20%28b.1870%29.md).
+1. [Isabel Mary Young (b.1870)](Isabel%20Mary%20Young%20%281870-1929%29.md).
 
 With [Frances May Egerton](Frances%20May%20Egerton.md):
 
