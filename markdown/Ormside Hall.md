@@ -17,7 +17,7 @@ Great Ormside is only 24 miles SE of [Ivegill](Ivegill.md).
 ![external image 383197_3961e9f4.jpg](http://s0.geograph.org.uk/photos/38/31/383197_3961e9f4.jpg "external image 383197_3961e9f4.jpg")\
 Ormside Hall (from <http://www.geograph.org.uk/photo/383197>)
 
-<a name="Bartons"></a>
+<a id="Bartons"></a>
 
 # Bartons of Ormside
 
@@ -30,8 +30,8 @@ In 1422 a "*Nicolas de Radcliff and Elizabeth his wife (daughter of John de Derw
 In 1452 **John de Barton** and his wife **Katherine** own Ormside. At this time there was a dispute over a right of way through their lands ([p328](_Nicolson%20et%20al%201777.md#328)).
 
 In 1504 **Robert Barton** is described as "*lord of the manor of Ormeshead*" [Ormside] ([p286](_Nicolson%20et%20al%201777.md#286)).\
-<a name="Farflung"></a>\
-In 1528 **Robert Barton** "*of Mekil Ormeshead esquire makes a settlement of his manors of Mekil* <sup>1</sup> *Ormeshead and Littel Ormeshead, and his lands there, as also at [Great Asby](http://www.bing.com/maps/?v=2&cp=54.51093754942931~-2.4938209056854332&lvl=14&dir=0&sty=s&eo=0&form=LMLTCC)**, Patterdale* <sup>2</sup>*, [Sandwyk](http://www.bing.com/maps/?v=2&cp=54.56806032313401~-2.895272970199585&lvl=14&dir=0&sty=s&eo=0&where1=Sandwick%2C%20Cumbria&form=LMLTCC), and Pullo* <sup>2</sup>*, in the county of Westmorland, and his lands in Yorkshire and Northumberland, upon **his cousin Henry Barton of Chempsforth*** <sup>3</sup> *in the county of Essex gentleman, remainder to **Thomas Barton of [Warcop](http://www.bing.com/maps/?v=2&cp=54.5363763544444~-2.392476797103882&lvl=15&dir=0&sty=s&eo=0&where1=Sandwick%2C%20Cumbria&form=LMLTCC)*** <sup>4</sup>*, remainder to **Andrew Barton of Smythylls*** <sup>5</sup> *in the county of Lancaster, remainder to **John Barton of [Whenby](Whenby%2C%20Yorkshire.md)*** <sup>6</sup> *in the county of York [in tail](http://en.wikipedia.org/wiki/Fee_tail) male, remainder to his own right heirs. And the said Henry covenants, that he shall not be married nor affied*[?] *to no woman by the sacrament of matrimony, without the assent and consent of the said Robert.*"
+<a id="Farflung"></a>\
+In 1528 **Robert Barton** "*of Mekil Ormeshead esquire makes a settlement of his manors of Mekil* 1 *Ormeshead and Littel Ormeshead, and his lands there, as also at [Great Asby](http://www.bing.com/maps/?v=2&cp=54.51093754942931~-2.4938209056854332&lvl=14&dir=0&sty=s&eo=0&form=LMLTCC)**, Patterdale* 2*, [Sandwyk](http://www.bing.com/maps/?v=2&cp=54.56806032313401~-2.895272970199585&lvl=14&dir=0&sty=s&eo=0&where1=Sandwick%2C%20Cumbria&form=LMLTCC), and Pullo* 2*, in the county of Westmorland, and his lands in Yorkshire and Northumberland, upon **his cousin Henry Barton of Chempsforth*** 3 *in the county of Essex gentleman, remainder to **Thomas Barton of [Warcop](http://www.bing.com/maps/?v=2&cp=54.5363763544444~-2.392476797103882&lvl=15&dir=0&sty=s&eo=0&where1=Sandwick%2C%20Cumbria&form=LMLTCC)*** 4*, remainder to **Andrew Barton of Smythylls*** 5 *in the county of Lancaster, remainder to **John Barton of [Whenby](Whenby%2C%20Yorkshire.md)*** 6 *in the county of York [in tail](http://en.wikipedia.org/wiki/Fee_tail) male, remainder to his own right heirs. And the said Henry covenants, that he shall not be married nor affied*[?] *to no woman by the sacrament of matrimony, without the assent and consent of the said Robert.*"
 
 1. 'Mekil' is a Middle English word meaning 'great', which now persists mainly in the Scots phrase '*many a mickle maks a muckle*' (or its more sensible form '*mony a little makes a mickle*').
 2. Andrew Lancaster points out some striking connections about Patterdale and Pullo - see [below](Ormside%20Hall.md#hartsop-hall--barton-parish-connections).

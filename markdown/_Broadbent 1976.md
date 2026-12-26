@@ -445,7 +445,7 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 *This long letter may be thought rather stern and mandatory, but [William](Sir%20William%20Henry%20Broadbent%20%281835-1907%29.md) was older than John by ten years, and the latter had only been in India a few weeks when it was written.*
 
 *As time went on, not only did [William](Sir%20William%20Henry%20Broadbent%20%281835-1907%29.md)'s family grow, May, John F. H., Walter, Gertrude and Madeleine, but at last finances began to improve, and he was able to indulge his passion for walking in several parts of the Continent, but especially in Switzerland, where he loved to climb mountains. He was fortunate in being able on his holidays to shake off almost immediately his perpetual burden of overwork, and return refreshed.*\
-<a name="Royal appointment"></a>
+<a id="Royal appointment"></a>
 
 *It is not my intention to dwell on all the medical honours which [William](Sir%20William%20Henry%20Broadbent%20%281835-1907%29.md) received as his career advanced, nor am I qualified to do so; it is enough to say that he reached the top of his profession. But his connection with the royal family is of general interest.*
 

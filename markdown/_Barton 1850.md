@@ -9,13 +9,13 @@ Contains (pp13-42) the '[Memoir of Bernard Barton](_Fitzgerald%201849.md)' writt
 
 [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/memoirletterspoe00bartrich?ui=embed#mode/2up/page/n5)
 
-<a name="43-146"></a>
+<a id="43-146"></a>
 
 # pp43-146
 
 [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/memoirletterspoe00bartrich?ui=embed#mode/2up/page/n48)
 
-<a name="149-190"></a>
+<a id="149-190"></a>
 
 # pp149-190
 

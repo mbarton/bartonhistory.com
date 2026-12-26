@@ -5,7 +5,7 @@ type: page
 
 <u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical.<u>Volume 9, 1888</u> is available online [here](http://www.archive.org/details/transactionscum02socigoog). Extracts of interest are reproduced below:
 
-<a name="68"></a>
+<a id="68"></a>
 
 # p68
 
@@ -21,7 +21,7 @@ Sebergham is a village less than 4 miles WSW of [Ivegill](Ivegill.md), the other
 
 [View Larger Map](https://maps.google.co.uk/maps?q=Sebergham&ie=UTF8&hl=en&hq=&hnear=Sebergham,+Carlisle,+Cumbria,+United+Kingdom&t=h&ll=54.767424,-3.000641&spn=0.058824,0.274315&z=12&iwloc=A&source=embed)
 
-<a name="88"></a>
+<a id="88"></a>
 
 # p88
 
@@ -47,7 +47,7 @@ Sebergham is a village less than 4 miles WSW of [Ivegill](Ivegill.md), the other
 *‘His irregular and unclerical conduct at length reached the ears of his diocesan, and he was dismissed from his curacy at Sebergham, but not suspended from the exercise of his functions. His worthy principal (the late Mr. Sheepshanks) parted with his curate with great reluctance, for he had a high opinion of his literary abilities, and of the general integrity of his character. He was also under the necessity of resigning the village Grammar School, which he had long taught with reputation. To him, and to the late Rev. Josiah Relph, Sebergham was indebted for that preeminence in classical literature which long distinguished it; and if the present people of Sebergham be not, like their predecessors, a race of scholars, they may at least in the pride of ancestry, say "Trojani fuimus."'*\
 *Sanderson’s Remains p. 100."*
 
-<a name="246-248"></a>
+<a id="246-248"></a>
 
 # pp246-248
 

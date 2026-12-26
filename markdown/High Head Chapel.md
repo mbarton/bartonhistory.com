@@ -20,18 +20,18 @@ High Head chapel, now a private house, was a chapel in the grounds of the now-ru
 *ANNO DOMINI 1682.*" ....\
 *"Whellan (p. i66), correctly describing the chapel as “a plain and somewhat mean-looking building”, incorrectly says it was “erected in 1836 upon the site of an older building”. The present vicar of Ivegill and Highhead, Canon Phillips, says it was “not rebuilt but only restored in 1836”, and that old inhabitants remember it as having before that time “an open roof, and seats facing one another”.* [\*Transactions v9 1888 pp246-247](_Transactions%20CWAAS%20v9%201888.md#246-248)
 
-<a name="Plaque"></a>\
+<a id="Plaque"></a>\
 **The plaque**\
 ![HighHeadChapelPlaque.jpg](../files/HighHeadChapelPlaque.jpg "HighHeadChapelPlaque.jpg")\
 (Photo courtesy of Malcolm Barton)
 
 *"A tablet on the outside of the east wall has an undated inscription, but evidently belonging to the same time as that over the door :*\
-*C R ESQ E H ESQ* <sup>[1]</sup>\
-*CHRISTOPHER ROBINSON CHARLES HALIN* <sup>[2]</sup> *ROBERT*\
+*C R ESQ E H ESQ* [1]\
+*CHRISTOPHER ROBINSON CHARLES HALIN* [2] *ROBERT*\
 *HARRISON JOHN MONCKHOUSE HUGH IRELAND*\
 *JOHN MAYSON ROWLAND SIMPSON THOMAS*\
 *BRUMELL THOMAS HARRISON JOHN BRISCOE*\
-*GEORGE CLARKE **BERN : BARTON*** <sup>[3]</sup> ***JOHN BARTON*** <sup>[4]</sup>\
+*GEORGE CLARKE **BERN : BARTON*** [3] ***JOHN BARTON*** [4]\
 *H R.*" [\*Transactions v9 1888 pp246-247](_Transactions%20CWAAS%20v9%201888.md#246-248)
 
 1. i.e. CHRISTOPHER RICHMOND ESQ EDWARD HASELL ESQ as on the door inscription described above. The Richmonds were the owners of [High Head Castle](http://en.wikipedia.org/wiki/High_Head_Castle) at this time.
@@ -39,7 +39,7 @@ High Head chapel, now a private house, was a chapel in the grounds of the now-ru
 3. 'BERN : BARTON' is almost certainly [Bernard Barton (d.1715)](Bernard%20Barton%20%28d.1715%29.md) since a signature on a document relating to the restoration (see below) matches the signature on his will.
 4. The exact identity of John Barton (whose name is on the lower margin of the plaque as if an afterthought) is more difficult to establish with certainty because the name is repeated across multiple generations, but may very well be [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md).
 
-<a name="Bell"></a>
+<a id="Bell"></a>
 
 # The bell
 
@@ -51,14 +51,14 @@ High Head chapel, now a private house, was a chapel in the grounds of the now-ru
 
 The letters "IB" are just like those in the inscription above the door at [Ive Bank in Ivegill](Ive%20Bank%2C%20Ivegill.md), and thus might refer to [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md).
 
-<a name="Document"></a>
+<a id="Document"></a>
 
 # The document
 
 ![HighHeadChapelDocument.jpg](../files/HighHeadChapelDocument.jpg "HighHeadChapelDocument.jpg")\
 A document dated 1682 and relating to the restoration of High Head chapel contains the signatures or marks of the men on the plaque (plus one more.. a James Leey?)
 
-<a name="Register"></a>
+<a id="Register"></a>
 
 # The register
 

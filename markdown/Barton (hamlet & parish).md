@@ -16,7 +16,7 @@ View [Ormside Barton Connections](https://maps.google.co.uk/maps/ms?msa=0&msid=2
 ![external image 279418_ead410b3.jpg](http://s0.geograph.org.uk/photos/27/94/279418_ead410b3.jpg "external image 279418_ead410b3.jpg")\
 St Michael's Church, Barton (from <http://www.geograph.org.uk/photo/279418>). There is a [coat of arms on the church which may be connected with the Barton family](Coats%20of%20Arms.md).
 
-<a name="Bartons"></a>
+<a id="Bartons"></a>
 
 # Bartons of Barton
 

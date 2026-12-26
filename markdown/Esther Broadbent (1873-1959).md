@@ -47,7 +47,7 @@ From left to right: [Jessie](Jessie%20Barton%20%281874-1955%29.md), [Jack](Rev.%
 
 "*When autumn came we began to look forward to the return of [Cecil](Rev.%20Cecil%20Barton%20%281870-1909%29.md) and his **wife** and son [Ted](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md) - and were thankful when they safely arrived on Sunday evening November 13th. Cecil's calm and Esther's pluck carried them thro a long and anxious journey; and after six weeks quiet rest, dear Esther gave us twin-granddaughters, on December 27, who were christened in February '99, and called '[Dora](Dora%20Barton%20%281898-1962%29.md) and Joan'. They were a great joy to their dear **Mother** and me, tho' of course a great handful; and we were rejoiced to give them a home* *for three months, especially as Esther's [own dear mother](Dora%20Nicholson%20%281844-1897%29.md) was gone aloft, and [Colonel Broadbent](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) had not then retired from Indian life, so they had no Home in England this year but ours.*" [pp113-114](_Memoirs%20of%20Emily%20Elliott.md#113)
 
-<a name="Children"></a>
+<a id="Children"></a>
 
 # Children
 

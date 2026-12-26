@@ -9,13 +9,13 @@ death_year: 1715
 - Possibly the brother of [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md).
 - Member of the committee that restored nearby [High Head chapel](High%20Head%20Chapel.md) in ~1682.
 
-<a name="Birth"></a>
+<a id="Birth"></a>
 
 # Birth
 
 No record of Barnard's birth has yet been found, but based on the ages of his children (below) he was likely born between about 1650 and 1667. Therefore it quite feasible that he was the brother of [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md) who seems to have been born between about 1662 and 1673.
 
-<a name="Children"></a>
+<a id="Children"></a>
 
 # Children
 
@@ -31,14 +31,14 @@ The will below, which in all likelihood lists his children in chronological orde
 Although he would therefore have been quite young (between 18 and 24 in 1713), Barnard's son Bernard *may* be the one mentioned in [\*Transactions CWAAS v5 1905 p96](_Transactions%20CWAAS%20v5%201905.md#96): "*In 1713, Bernard Barton was licensed as reader and schoolmaster, and in 1715 Bernard Barton, of Ivegill, was ordained deacon; no fresh license was issued to him.*"\
 It might also be the same man whose marriage is recorded in the Sebergham parish registers: "*1709 Aug.7. Bern Barton and ........ Stanwick, M.*" (see [\*Transactions CWAAS v9 1888 p68](_Transactions%20CWAAS%20v9%201888.md#68))
 
-<a name="Burial"></a>
+<a id="Burial"></a>
 
 # Burial record
 
 The [\*Dalston parish records](_Dalston%20parish%20records.md) include this entry (v2 p237):\
 "*1715 Novemb 14 Barnard Barton of Hivegill buried*"
 
-<a name="Will"></a>
+<a id="Will"></a>
 
 # Will and testament
 

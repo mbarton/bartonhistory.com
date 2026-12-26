@@ -14,7 +14,7 @@ portrait: "../files/Jackie%20Jack%20and%20John%20Barton.jpg"
 ![Jackie Jack and John Barton.jpg](../files/Jackie%20Jack%20and%20John%20Barton.jpg "Jackie Jack and John Barton.jpg")\
 Jack with his father [John](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and son [Jackie](Jackie%20Barton%20%281896-1904%29.md), ~1901.
 
-<a name="Children"></a>
+<a id="Children"></a>
 
 # Children
 

@@ -25,7 +25,7 @@ Stained glass window and plaque at [Holy Trinity Church, Cambridge](Holy%20Trini
 
 John wrote a [memoir](_Memoirs%20of%20John%20Barton.md), and much of his later life is also described in the [memoir of his wife Emily](_Memoirs%20of%20Emily%20Elliott.md). A [biography of John](_Barton%201910.md) was written by his son [Cecil](Rev.%20Cecil%20Barton%20%281870-1909%29.md) and published posthumously. He has also appeared in the [Dictionary of National Biography](_Dictionary%20of%20National%20Biography.md#).
 
-<a name="Children"></a>
+<a id="Children"></a>
 
 # Children
 

@@ -31,7 +31,7 @@ Also in the [\*Dalston parish records](_Dalston%20parish%20records.md), v1 p186:
 "*1639 October Margrat the daughter of barnard barton buryed the 30th day*".\
 Thus her daughter Margrat/**Margaret** died a little over a month before her mother. This is born out by her will (below) which mentions "*all the goods of my daughter margaret Barton Late* *deceased*". The same will also mentions a son **John Barton** (Mabell's executor) and another daughter **Elizabeth** (who married a **David Couper** and had a daughter **Marge**).
 
-**<a name="Will and testament"></a>Will and testament**
+**<a id="Will and testament"></a>Will and testament**
 
 The will of Mabell Barton is available from the [\*Cumbria archive service](_Cumbria%20archive%20service.md). It is tricky to read, but my best efforts follow:
 

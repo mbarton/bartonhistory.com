@@ -9,7 +9,7 @@ Obviously one shouldn't share too much personal information on the internet, but
 
 ---
 
-<a name="David Barton"></a>
+<a id="David Barton"></a>
 
 # Dr. David B. H. Barton
 
@@ -17,7 +17,7 @@ Obviously one shouldn't share too much personal information on the internet, but
 
 ---
 
-<a name="Nicholas Barton"></a>
+<a id="Nicholas Barton"></a>
 
 # Nicholas J. Barton
 
@@ -25,7 +25,7 @@ Obviously one shouldn't share too much personal information on the internet, but
 
 ---
 
-<a name="Malcolm Barton"></a>
+<a id="Malcolm Barton"></a>
 
 # Malcolm D. Barton
 
@@ -33,14 +33,14 @@ Obviously one shouldn't share too much personal information on the internet, but
 
 ---
 
-<a name="Andrew Beamish"></a>\
+<a id="Andrew Beamish"></a>\
 **Andrew G. Beamish**\
 ![agbeamish.jpg](../files/agbeamish.jpg "agbeamish.jpg")\
 Andrew is a grandson of [Isabel Mary Young (1870-1929)](Isabel%20Mary%20Young%20%281870-1929%29.md), and great-grandson of [Isabel Maria Elliott (1842-1870)](Isabel%20Maria%20Elliott%20%281842-1870%29.md). He also knew third cousin [Nick Barton](Living%20connections.md#Nicholas%20Barton) when they were both growing up in Hampstead Garden Suburb pre-war. Andrew became an actuary and emigrated to Canada, where he is retired, living in [Waterloo, Ontario](https://maps.google.co.uk/maps?q=waterloo,+ontario&ie=UTF8&hq=&hnear=Waterloo,+Waterloo+Regional+Municipality,+Ontario,+Canada&gl=uk&ll=43.480826,-80.535278&spn=2.200184,4.938354&z=8), and enjoys dabbling in family tree stuff. He is one of the editors of this site.
 
 ---
 
-<a name="Charles Baron"></a>
+<a id="Charles Baron"></a>
 
 # Charles Baron
 
@@ -51,7 +51,7 @@ Contact him through his membership page [here](http://www.wikispaces.com/user/vi
 
 ---
 
-<a name="Iola Mathews"></a>
+<a id="Iola Mathews"></a>
 
 # Iola Mathews
 
@@ -60,7 +60,7 @@ Iola (née Hack) lives in [Melbourne, Australia](https://maps.google.co.uk/maps?
 
 ---
 
-<a name="Sarah Bailey"></a>
+<a id="Sarah Bailey"></a>
 
 # Sarah Bailey
 
@@ -69,7 +69,7 @@ Sarah lives in [Adelaide, Australia](https://maps.google.co.uk/maps?q=Adelaide&l
 
 ---
 
-<a name="Laurel Rockliff"></a>
+<a id="Laurel Rockliff"></a>
 
 # Laurel Rockliff
 
@@ -78,7 +78,7 @@ Sarah lives in [Adelaide, Australia](https://maps.google.co.uk/maps?q=Adelaide&l
 
 ---
 
-<a name="Jenny Hardy"></a>
+<a id="Jenny Hardy"></a>
 
 # Jenny Hardy
 
@@ -86,7 +86,7 @@ Sarah lives in [Adelaide, Australia](https://maps.google.co.uk/maps?q=Adelaide&l
 
 ---
 
-<a name="Tina Woodhead"></a>
+<a id="Tina Woodhead"></a>
 
 # Tina Woodhead
 

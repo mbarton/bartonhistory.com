@@ -5,7 +5,7 @@ type: page
 
 <u>**The Later Records relating to North Westmorland: or the Barony of Appleby (1932)** by John F Curwen</u> (online [here](http://www.british-history.ac.uk/source.aspx?pubid=310)).
 
-<a name="189-194"></a>
+<a id="189-194"></a>
 
 # pp189-194
 
@@ -51,7 +51,7 @@ type: page
 "*<u>[Ormside Hall](Ormside%20Hall.md)</u>.*\
 *The seat of the **Barton family** until they sold it, temp. Queen Elizabeth* [meaning 'in the reign of Queen Elizabeth I', i.e. 1558-1603]*, to Sir Christopher Pickering, who died in 1620, from whom it passed to Cyprian Hylton, who died in 1652. The history of the building, which clearly started as a small peel tower in the 14th century, is unknown. Since 1811 the embattled roof has been taken off and a slated gable erected in its place. The Hall faces the church and forms three sides of a quadrangle, there are a number of arched stone passages, but the rooms possess no features of interest.*"\
 [More on Ormside Hall and its occupants can be found in [\*Nicolson et al 1777](_Nicolson%20et%20al%201777.md) [p513](_Nicolson%20et%20al%201777.md#513) and [pp515-517](_Nicolson%20et%20al%201777.md#515-517), which is probably Curwen's primary source.]\
-<a name="256-277"></a>
+<a id="256-277"></a>
 
 # pp256-277
 

@@ -8,7 +8,7 @@ birth_year: 1760
 - Brother of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md).
 - Moved to [Dundalk, Ireland](https://maps.google.co.uk/maps?hl=en&q=dundalk+ireland&ie=UTF8&hq=&hnear=Dundalk,+County+Louth,+Ireland&gl=uk&ei=NjHRTPfoF4SRswbkpNiSCw&sqi=2&ved=0CCIQ8gEwAA&ll=54.007769,-6.399536&spn=1.64314,4.938354&z=8), and worked in the bleaching business there.
 
-<a name="Mentions"></a>
+<a id="Mentions"></a>
 
 # Mentions
 
@@ -21,7 +21,7 @@ From [John Barton to William Roscoe, October 1787 (R.C.249)](_John%20Barton%20th
 From [John Barton to William Roscoe, January 1788 (R.C.252B)](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-january-1788-rc252b):\
 "*I intended to have wrote a longer letter but my Brothers **Jo.** & [Isaac](Isaac%20Barton%20%281771-1819%29.md) are just arrived and interrupt me. They are both on their way to Ireland. --- Adieu, my dear Friend, Pray come & see me if possible, if not write soon. ----*"
 
-<a name="Letters"></a>
+<a id="Letters"></a>
 
 # Letters
 
