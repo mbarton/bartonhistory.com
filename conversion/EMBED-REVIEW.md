@@ -27,6 +27,8 @@ Already plain links / resolved in the review, no embed action needed: the Twitte
 
 ## Maps (149 embeds on 69 pages — original inventory; 32 exact-match embeds since moved to front matter coordinates)
 
+The remaining 117 embeds are tracked in [MAP-REVIEW.md](MAP-REVIEW.md), including proposed directive coordinates and the pins/regional categories that need decisions.
+
 ### A. Single location — 111 embeds
 
 The URL encodes exactly one point or one place (a pushpin, a place query, or a tightly-centered view).

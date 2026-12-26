@@ -1,0 +1,143 @@
+# Map conversion tracker
+
+**Date:** 2026-12-26 · **Scope:** the 117 remaining map embeds after the place-page front matter work (see [EMBED-REVIEW.md](EMBED-REVIEW.md)).
+
+## Strategy
+
+Convert each map embed into an inline directive with coordinates, e.g.:
+
+```
+:::location lat=54.123456 lon=-2.123456
+```
+
+This is a custom Markdown directive — the renderer must support it (or an allowlisted HTML equivalent such as `<location lat="…" lon="…">`); until then the directive is inert text. Conversion is renderer-gated per the conversion plan. When an embed is converted, its orphaned widget helper links (`View Larger Map`, `Get Directions`, `View Bird's Eye`) should be removed too, as was done for the place pages.
+
+**Progress: 0 of 117 converted.** Line numbers below are as of this file's creation.
+
+## Categories and conflicts
+
+- **Single location (79 embeds):** candidates for lat/long directives. Rows flagged with coordinate conflicts need review before conversion (the embed's own parameters disagree, or the same point is embedded twice on one page).
+- **Custom maps with pins (33 embeds, 16 distinct maps):** **CONFLICT** — the pins, outlines and labels live only on Google's servers and are not in the URL. A lat/long directive would capture only the viewport centre and lose the pins. Needs a decision: keep as a link to the custom map, or record in [IRRECOVERABLE.md](IRRECOVERABLE.md).
+- **Regional overviews (5 embeds):** **CONFLICT** — lat/long captures only the centre; the regional extent (span/zoom) would be lost. Needs a decision: extend the directive with span/zoom, or keep as a link.
+
+## Inventory
+
+| Page | Line | Provider | Type | Lat | Lon | Status | Conflicts / notes |
+|---|---:|---|---|---:|---:|---|---|
+| Barton (hamlet & parish).md | 8 | Google | pins | 54.568081 | -2.622986 | pending | custom map …c19c65ecdc7b; viewport 54.568081,-2.622986, z=10; pins not in URL |
+| Barton (hamlet & parish).md | 12 | Bing | single | 54.624373 | -2.802294 | pending | cp vs pp differ (pp=54.071000, -2.784000) |
+| Bernard Barton of Carlisle (1728-1773).md | 158 | Bing | single | 54.893450 | -2.937414 | pending |  |
+| Bernard Barton the Quaker poet (1784-1849).md | 39 | Google | single | 52.091683 | 1.314760 | pending |  |
+| Bernard Barton the Quaker poet (1784-1849).md | 43 | MapChannels | single | 52.091779 | 1.314781 | pending |  |
+| Bertie Bowman Barton (d.1917).md | 15 | Bing | single | 54.891465 | -2.911349 | pending |  |
+| Col. John Edward Broadbent (1845-1931).md | 29 | Bing | single | 53.652431 | -1.845806 | pending |  |
+| Edward Wigram (b.1802).md | 11 | Google | single | 51.513603 | -0.161276 | pending |  |
+| Elizabeth Barton (1822-1909).md | 12 | Bing | single | 54.892357 | -2.932136 | pending |  |
+| Elizabeth Barton (1822-1909).md | 32 | Bing | single | 54.849935 | -3.178844 | pending |  |
+| Elizabeth Barton (1822-1909).md | 36 | MapChannels | single | 54.850108 | -3.177146 | pending |  |
+| Holy Trinity Church, Cambridge.md | 38 | MapChannels | single | 52.195964 | 0.122798 | pending |  |
+| John Barton of Dublin (1782-1874).md | 13 | Google | regional | 55.065000 | -3.596649 | pending | regional view, span=0.313775,0.547943, z=10; extent not captured by lat/long |
+| John Barton of Dublin (1782-1874).md | 17 | Google | regional | 53.348912 | -6.275940 | pending | regional view, span=0.654169,1.095886, z=9; extent not captured by lat/long |
+| John Barton of Newcastle-under-Lyme (1737-1836).md | 15 | Google | single | 53.010032 | -2.223015 | pending |  |
+| John Barton of Newcastle-under-Lyme (1737-1836).md | 19 | Google | regional | 55.065000 | -3.596649 | pending | regional view, span=0.313775,0.547943, z=10; extent not captured by lat/long |
+| John Barton of Newcastle-under-Lyme (1737-1836).md | 29 | Google | regional | 54.179316 | -6.333618 | pending | regional view, span=0.320681,0.547943, z=10; extent not captured by lat/long |
+| John Barton of Newcastle-under-Lyme (1737-1836).md | 33 | Google | single | 53.236249 | -1.424446 | pending |  |
+| John Barton the Elder (1754-1789).md | 74 | Google | single | 51.503186 | -0.094500 | pending |  |
+| Mary Irving (1804-1890).md | 14 | Bing | single | 54.849979 | -3.178601 | pending |  |
+| Mary Irving (1804-1890).md | 18 | Bing | single | 55.096316 | -2.755959 | pending |  |
+| Mary Irving (1804-1890).md | 30 | Google | single | 54.892545 | -2.933940 | pending |  |
+| Mary Irving (1804-1890).md | 34 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L30 |
+| Mary Richardson (1746-1821).md | 20 | Bing | single | 54.950927 | -2.734748 | pending |  |
+| Ormside Hall.md | 70 | Bing | single | 54.519607 | -2.464381 | pending |  |
+| Ormside Hall.md | 83 | Bing | single | 54.516593 | -2.933075 | pending |  |
+| Ormside Hall.md | 87 | Bing | single | 54.612438 | -2.821495 | pending |  |
+| Ormside Hall.md | 93 | Google | pins | 54.574450 | -2.603760 | pending | custom map …c19c65ecdc7b; viewport 54.57445,-2.60376, z=10; pins not in URL |
+| Parishes of Cumberland and Westmorland.md | 9 | Google | pins | 54.784850 | -2.925110 | pending | custom map …b256e9504fa3; viewport 54.78485,-2.92511, z=11; pins not in URL |
+| Places.md | 34 | Google | pins | 31.052934 | 6.328125 | pending | custom map …5b3f4668d8a2; viewport 31.052934,6.328125, z=2; pins not in URL |
+| Rev. Cecil Barton (1870-1909).md | 57 | Bing | single | 50.714864 | -2.999416 | pending |  |
+| Rev. Edward King Elliott (1828-1920).md | 14 | Google | single | 50.828764 | -0.374050 | pending |  |
+| Rev. Gerard Barton (1834-1889).md | 20 | Bing | single | 52.524407 | 1.169573 | pending |  |
+| Robert Barton (1747-1795).md | 17 | Bing | single | 54.845117 | -3.166613 | pending |  |
+| Robert Barton (1747-1795).md | 21 | MapChannels | single | 54.845106 | -3.165369 | pending |  |
+| Robert Barton (1828-1917).md | 14 | Bing | single | 54.892357 | -2.932136 | pending |  |
+| Robert Barton (1828-1917).md | 39 | Bing | single | 54.971744 | -2.939412 | pending |  |
+| Robert Barton (1828-1917).md | 43 | Bing | single | 55.058210 | -2.923404 | pending |  |
+| Robert Barton (1893-1916).md | 25 | Google | regional | 50.694283 | 3.186722 | pending | regional view, span=0.130488,0.54863, z=11; extent not captured by lat/long |
+| Robert de Barton, King's clerk (13th-14thC).md | 37 | Bing | single | 54.166658 | -0.913112 | pending |  |
+| Robert de Barton, King's clerk (13th-14thC).md | 41 | Bing | single | 54.129813 | -1.047764 | pending |  |
+| Smithills Hall.md | 12 | Bing | single | 53.603405 | -2.456560 | pending |  |
+| The Barton name.md | 14 | Google | pins | 53.383328 | -4.262695 | pending | custom map …7a55ced5c4d9; viewport 53.383328,-4.262695, z=5; pins not in URL |
+| The portrait of John Barton the Elder.md | 27 | Bing | single | 54.893755 | -2.934708 | pending |  |
+| Thomas Barton (1833-1893).md | 13 | Bing | single | 54.891465 | -2.911349 | pending |  |
+| Thomas Dougan (d.1797).md | 13 | Google | single | 6.787353 | -58.182564 | pending |  |
+| Whenby, Yorkshire.md | 11 | Google | pins | 54.055357 | -0.995636 | pending | custom map …5b3f4668d8a2; viewport 54.055357,-0.995636, z=10; pins not in URL |
+| William Barton (1785-1846).md | 22 | Bing | single | 54.892460 | -2.933472 | pending |  |
+| William Barton (1785-1846).md | 26 | MapChannels | single | 54.892189 | -2.930802 | pending |  |
+| William Barton (1785-1846).md | 36 | Bing | single | 54.892129 | -2.932584 | pending |  |
+| William Barton (1785-1846).md | 40 | MapChannels | single | 54.892340 | -2.932730 | pending |  |
+| William Barton of Beacon Hill.md | 50 | Bing | single | 54.787392 | -2.899415 | pending |  |
+| _Broadbent 1976.md | 88 | Google | pins | 53.655576 | -1.837120 | pending | custom map …e6a518ca6652; viewport 53.655576,-1.83712, z=14; pins not in URL |
+| _Broadbent 1976.md | 135 | MapChannels | single | 53.654126 | -1.849121 | pending |  |
+| _Broadbent 1976.md | 151 | MapChannels | single | 53.647937 | -1.843466 | pending |  |
+| _Broadbent 1976.md | 225 | MapChannels | single | 53.652202 | -1.845833 | pending |  |
+| _Broadbent 1976.md | 472 | MapChannels | single | 51.512421 | -0.149717 | pending |  |
+| _Broadbent 1976.md | 785 | Google | pins | 25.799891 | 76.464844 | pending | custom map …d107869ec674; viewport 25.799891,76.464844, z=4; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 63 | Google | pins | 34.045832 | 75.205536 | pending | custom map …2d60acfffec8; viewport 34.045832,75.205536, z=10; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 115 | Google | pins | 34.045832 | 74.965553 | pending | custom map …2d60acfffec8; viewport 34.045832,74.965553, z=12; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 140 | Google | pins | 34.073706 | 75.086746 | pending | custom map …2d60acfffec8; viewport 34.073706,75.086746, z=12; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 158 | Google | pins | 34.141646 | 75.148201 | pending | custom map …2d60acfffec8; viewport 34.141646,75.148201, z=12; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 177 | Google | pins | 34.132268 | 75.222359 | pending | custom map …2d60acfffec8; viewport 34.132268,75.222359, z=12; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 199 | Google | pins | 34.100292 | 75.300293 | pending | custom map …2d60acfffec8; viewport 34.100292,75.300293, z=13; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 237 | Google | pins | 34.123316 | 75.353165 | pending | custom map …2d60acfffec8; viewport 34.123316,75.353165, z=13; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 249 | Google | pins | 34.076408 | 75.361748 | pending | custom map …2d60acfffec8; viewport 34.076408,75.361748, z=13; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 274 | Google | pins | 34.091478 | 75.415821 | pending | custom map …2d60acfffec8; viewport 34.091478,75.415821, z=13; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 309 | Google | pins | 34.119337 | 75.463371 | pending | custom map …2d60acfffec8; viewport 34.119337,75.463371, z=14; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 325 | Google | pins | 34.099012 | 75.431099 | pending | custom map …2d60acfffec8; viewport 34.099012,75.431099, z=13; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 337 | Google | pins | 34.087924 | 75.465603 | pending | custom map …2d60acfffec8; viewport 34.087924,75.465603, z=13; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 347 | Google | pins | 34.070436 | 75.396338 | pending | custom map …2d60acfffec8; viewport 34.070436,75.396338, z=14; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 368 | Google | pins | 34.018803 | 75.332909 | pending | custom map …2d60acfffec8; viewport 34.018803,75.332909, z=12; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 382 | Google | pins | 33.938803 | 75.298920 | pending | custom map …2d60acfffec8; viewport 33.938803,75.29892, z=11; pins not in URL |
+| _Cecil Barton Mountaineering Journals.md | 399 | Google | pins | 33.913734 | 74.973450 | pending | custom map …2d60acfffec8; viewport 33.913734,74.97345, z=10; pins not in URL |
+| _Dalston parish records.md | 11 | Google | single | 54.841431 | -2.984161 | pending |  |
+| _Dougan 1826.md | 13 | Bing | single | 18.428393 | -64.610455 | pending |  |
+| _Emily Dougan's 1856 Sketchbook.md | 14 | Google | pins | 48.166085 | 8.525391 | pending | custom map …56d2c61a1a16; viewport 48.166085,8.525391, z=5; pins not in URL |
+| _Memoirs of Emily Elliott.md | 590 | Google | pins | 10.876465 | 78.112793 | pending | custom map …8301f8ac4499; viewport 10.876465,78.112793, z=6; pins not in URL |
+| _Memoirs of Emily Elliott.md | 905 | Google | pins | 44.527843 | 8.876953 | pending | custom map …9c7e4db860bb; viewport 44.527843,8.876953, z=5; pins not in URL |
+| _Memoirs of John Barton.md | 75 | Google | single | 50.896537 | -0.861740 | pending |  |
+| _Memoirs of John Barton.md | 125 | Google | pins | 54.648413 | -2.911377 | pending | custom map …1b74d44c5ae2; viewport 54.648413,-2.911377, z=8; pins not in URL |
+| _Memoirs of John Barton.md | 157 | Google | pins | 53.054422 | -3.982544 | pending | custom map …ab31428b328b; viewport 53.054422,-3.982544, z=8; pins not in URL |
+| _Memoirs of John Barton.md | 189 | Google | pins | 56.752723 | -4.020996 | pending | custom map …227437abcab9; viewport 56.752723,-4.020996, z=7; pins not in URL |
+| _Memoirs of John Barton.md | 251 | Bing | single | 51.520636 | -0.129848 | pending |  |
+| _Miscellaneous records.md | 57 | Bing | single | 54.631966 | -2.817609 | pending | cp vs pp differ (pp=54.630923, -2.839324) |
+| _Miscellaneous records.md | 356 | Bing | single | 54.594536 | -2.626135 | pending |  |
+| _Miscellaneous records.md | 434 | Bing | single | 54.884297 | -2.963452 | pending |  |
+| _Miscellaneous records.md | 517 | Bing | single | 54.676914 | -2.808605 | pending | cp vs pp differ (pp=54.846281, -3.175875) |
+| _Miscellaneous records.md | 525 | Bing | single | 54.844082 | -3.166777 | pending | cp vs pp differ (pp=54.846281, -3.175875) |
+| _Nicolson et al 1777.md | 125 | Bing | single | 54.545178 | -2.484995 | pending | cp vs pp differ (pp=54.552770, -2.462250) |
+| _Penfold.md | 12 | Bing | single | 54.849979 | -3.178601 | pending |  |
+| _Penfold.md | 16 | Bing | single | 55.096316 | -2.755959 | pending |  |
+| _Penfold.md | 22 | Bing | single | 54.845032 | -3.166434 | pending |  |
+| _Penfold.md | 26 | Bing | single | 54.958024 | -2.719727 | pending |  |
+| _Penfold.md | 40 | Google | single | 54.892545 | -2.933940 | pending |  |
+| _Penfold.md | 44 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L40 |
+| _Penfold.md | 48 | Google | single | 54.890499 | -2.922192 | pending |  |
+| _Penfold.md | 52 | Bing | single | 54.866491 | -2.931921 | pending |  |
+| _Penfold.md | 64 | Bing | single | 54.868990 | -2.962103 | pending |  |
+| _Penfold.md | 82 | Bing | single | 54.754754 | -2.882211 | pending |  |
+| _Penfold.md | 86 | Bing | single | 54.971981 | -2.939675 | pending | cp vs pp differ (pp=54.756611, -2.887361) |
+| _Perriam articles and research.md | 30 | Bing | single | 54.888436 | -2.935478 | pending |  |
+| _Perriam articles and research.md | 34 | MapChannels | single | 54.890148 | -2.936617 | pending |  |
+| _Perriam articles and research.md | 120 | Bing | single | 54.892460 | -2.933472 | pending |  |
+| _Perriam articles and research.md | 124 | MapChannels | single | 54.892189 | -2.930802 | pending |  |
+| _Perriam articles and research.md | 134 | Bing | single | 54.892129 | -2.932584 | pending |  |
+| _Perriam articles and research.md | 138 | MapChannels | single | 54.892340 | -2.932730 | pending |  |
+| _Perriam articles and research.md | 238 | Bing | single | 54.888436 | -2.935478 | pending | duplicate of L30 |
+| _Ronald Barton Diary and Letters.md | 19 | Google | pins | 51.592429 | -0.280151 | pending | custom map …771672acf026; viewport 51.592429,-0.280151, z=10; pins not in URL |
+| _Ronald Barton Diary and Letters.md | 23 | MapChannels | single | 51.580816 | -0.176840 | pending |  |
+| _Ronald Barton Diary and Letters.md | 516 | Google | pins | 51.511180 | -0.117915 | pending | custom map …8c93840d8dcb; viewport 51.51118,-0.117915, z=?; pins not in URL |
+| _Ronald Barton Diary and Letters.md | 1001 | Google | single | 51.562779 | -0.180175 | pending |  |
+| _Transactions CWAAS v13 1895.md | 17 | Google | single | 54.793956 | -3.130417 | pending |  |
+| _Transactions CWAAS v6 1882.md | 16 | Bing | single | 54.356625 | -2.756090 | pending |  |
+| _Transactions CWAAS v9 1888.md | 20 | Google | single | 54.767424 | -3.000641 | pending |  |
+| _Wheatley 1903.md | 13 | Bing | single | 54.958024 | -2.719727 | pending |  |
+| index.md | 18 | Google | pins | 54.638876 | -2.697144 | pending | custom map …50677cb5b8b0; viewport 54.638876,-2.697144, z=9; pins not in URL |
