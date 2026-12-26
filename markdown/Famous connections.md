@@ -43,7 +43,7 @@ type: page
 
 [Famous family members](#famous-family-members)
 
-Even discounting some distant [royal ancestry](royal%20ancestry.md), many of the ancestors on this site have connections to some well known names:
+Even discounting some distant [royal ancestry](Royal%20ancestry.md), many of the ancestors on this site have connections to some well known names:
 
 <a id="Thomas Pennant"></a>
 

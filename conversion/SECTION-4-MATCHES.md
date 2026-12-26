@@ -14,7 +14,7 @@ Potential matches between missing page names and existing pages, with confidence
 
 **Total potential matches:** 27
 
-**Fixed (rows 1–11):** Link URLs updated from missing page to existing page. 44 link replacements across 12 markdown files.
+**Fixed (rows 1–11, 13–14):** Link URLs updated from missing page to existing page. 46 link replacements across 14 markdown files. Rows 13–14 were capitalization fixes.
 
 | # | Missing page | Existing page | Confidence | In GEDCOM? | Reason | Status |
 |---|-------------|---------------|------------|------------|--------|--------|
@@ -30,8 +30,8 @@ Potential matches between missing page names and existing pages, with confidence
 | 10 | Catherine Wigram (d.1860) | Catherine Wigram (1831-1860) | medium |  | Dates not directly comparable | **Fixed** |
 | 11 | Clarissa Squire (d.1830) | Clarissa Squire (1780-1830) | medium |  | Dates not directly comparable | **Fixed** |
 | 12 | John Barton (b.1676) | John Barton (d.1720) | medium | Yes | Birth year (1676) compatible with death year (1720) | |
-| 13 | Living Connections | Living connections | medium |  | Missing page has no dates | |
-| 14 | royal ancestry | Royal ancestry | medium |  | Missing page has no dates | |
+| 13 | Living Connections | Living connections | medium |  | Missing page has no dates | **Fixed** (capitalization) |
+| 14 | royal ancestry | Royal ancestry | medium |  | Missing page has no dates | **Fixed** (capitalization) |
 | 15 | Elizabeth Barton (1862-1870) | Elizabeth Barton (b.1832) | low | Yes | Different birth years (1862 vs 1832) | |
 | 16 | Elizabeth Barton (1862-1870) | Elizabeth Barton (1822-1909) | low | Yes | Different birth years (1862 vs 1822) | |
 | 17 | Elizabeth Barton (1862-1870) | Elizabeth Barton (1779-1838) | low | Yes | Different birth years (1862 vs 1779) | |
