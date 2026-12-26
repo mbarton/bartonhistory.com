@@ -5,7 +5,7 @@ birth_year: 1755
 death_year: 1836
 ---
 
-- Born 5 October 1755[[1]](#cite_note-1) , eldest daughter of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md).
+- Born 5 October 1755[1](#cite_note-1) , eldest daughter of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md).
 - Sister of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md).
 - Married Robert Faulder, a London bookseller and friend of her brother John.
 - Died 24 March 1836, in London, aged 80.

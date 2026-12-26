@@ -6,7 +6,7 @@ death_year: 1889
 portrait: "../files/Gerard%20Barton%20b%201834%20m%20Eliza%20Harard.jpg"
 ---
 
-- Born 19 September 1834[[1]](#cite_note-1) , son of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).
+- Born 19 September 1834[1](#cite_note-1) , son of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).
 - Married Elizabeth Hazard.
 - Lived at [Fundenhall, Norfolk](https://maps.google.co.uk/maps?q=Fundenhall,+Norfolk&ie=UTF8&hq=&hnear=Fundenhall,+Norwich,+Norfolk,+United+Kingdom&gl=uk&ei=vSIBTfL2M4fJhAe2sIDuBw&oi=geocode_result&ved=0CBkQ8gEwAA&z=13).
 - Died October 1889, aged 55.
