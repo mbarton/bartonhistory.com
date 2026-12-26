@@ -286,7 +286,9 @@ Track of all broken internal links: pages that don't exist and files that are mi
 
 ## Missing files
 
-| # | Missing file | Referenced from |
-|---|-------------|-----------------|
-| 1 | Dora Broadbent nee Nicholson with her son Theo at  Woodhall Cottage in Shimla India, ~1887.jpg | `Dora Nicholson (1844-1897).md:19` |
-| 2 | mdbarton.jpg | `Living connections.md:32` |
+**Both fixed:** Filename mismatches corrected.
+
+| # | Missing file | Referenced from | Status |
+|---|-------------|-----------------|--------|
+| 1 | Dora Broadbent nee Nicholson with her son Theo at Woodhall Cottage in Shimla India, ~1887.jpg | `Dora Nicholson (1844-1897).md:19` | **Fixed** — double space in URL corrected |
+| 2 | mdbarton.jpg | `Living connections.md:32` | **Fixed** — extension case `.jpg` → `.JPG` |
