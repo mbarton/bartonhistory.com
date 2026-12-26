@@ -1,15 +1,14 @@
 ---
 title: "Huguenot Cemetery, Dublin"
 type: place
+location:
+  lat: 53.338681
+  lon: -6.254885
 ---
 
 The [Dublin Boileaus](Simeon%20Boileau%20%281717-1767%29.md) are buried in the [Huguenot](http://en.wikipedia.org/wiki/Huguenot) Cemetery on Merrion Row in [Dublin](http://en.wikipedia.org/wiki/Dublin) (also known as the "French cemetery"). A list of the surnames of all individuals buried there can be found through <http://www.huguenotsinireland.com/huguenotburial.html>. The cemetery has its own Wikipedia entry [here](http://en.wikipedia.org/wiki/Huguenot_cemetery,_Dublin).
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?hl=en&ie=UTF8&t=h&ll=53.338681,-6.254885&spn=0.00048,0.002146&z=19&output=embed)
-
 [View Larger Map](https://maps.google.co.uk/maps?hl=en&ie=UTF8&t=h&ll=53.338681,-6.254885&spn=0.00048,0.002146&z=19&source=embed)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-6.255164&y=53.33855&z=16&t=0&c=1&s=0&b=58&p=4&m=0&j=1&k=1&v=1)
 
 # Boileau Burial Plot
 

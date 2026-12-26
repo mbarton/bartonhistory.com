@@ -1,9 +1,10 @@
 ---
 title: "Osmaston Manor, Derbyshire"
 type: place
+location:
+  lat: 52.982981
+  lon: -1.701308
 ---
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=52.98298096833469~-1.7013084143392199&sty=s&draggable=true&v=2&dir=0&eo=0&q=osmaston+derbyshire&pp=52.98313599172661~-1.702080890535509&emid=08bf6204-7893-5b95-a421-15322e1873cd&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=52.98298096833469~-1.7013084143392199&lvl=14&sty=s&where1=52.98313599172661%2C-1.702080890535509) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=52.98298096833469~-1.7013084143392199&rtp=~pos.52.98313599172661_-1.702080890535509_Your+location&lvl=14&sty=s)
 

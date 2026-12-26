@@ -1,13 +1,12 @@
 ---
 title: "Ive Bank, Ivegill"
 type: place
+location:
+  lat: 54.780404
+  lon: -2.918201
 ---
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.78040427279739~-2.9182007831420833&sty=s&draggable=true&v=2&eo=0&where1=54.778647%2C+-2.908459&pp=54.778647~-2.908459&emid=aabfef3d-d056-5a3a-1750-c2b649cc7282&w=800&h=300)
-
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.78040427279739~-2.9182007831420833&lvl=15&sty=s&where1=54.778647%2C+-2.908459) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.78040427279739~-2.9182007831420833&rtp=~pos.54.778647_-2.908459_54.778647%2C+-2.908459&lvl=15&sty=s)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.78040427279739~-2.9182007831420833&sty=h&draggable=true&v=2&eo=0&where1=54.778647%2C+-2.908459&pp=54.778647~-2.908459&emid=%20aabfef3d-d056-5a3a-1750-c2b649cc7282&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.78040427279739~-2.9182007831420833&lvl=15&sty=h&where1=54.778647%2C+-2.908459) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.78040427279739~-2.9182007831420833&rtp=~pos.%2054.778647_-2.908459_54.778647%2C+-2.908459&lvl=15&sty=h)
 

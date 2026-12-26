@@ -1,11 +1,12 @@
 ---
 title: "East Leigh House, Havant"
 type: place
+location:
+  lat: 50.865935
+  lon: -0.961692
 ---
 
 - Later home of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md), and after him [Rev. Joseph Barton (1829-1905)](Rev.%20Joseph%20Barton%20%281829-1905%29.md) until his death.
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=50.865935034532434~-0.9616922929847931&sty=h&draggable=true&v=2&eo=0&emid=5632a158-ddb7-3b12-d774-bfe68edf75b7&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=50.865935034532434~-0.9616922929847931&lvl=17&sty=h) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=50.865935034532434~-0.9616922929847931&rtp=~pos.50.865935034532434_-0.9616922929847931_Your+location&lvl=17&sty=h) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=50.865935034532434~-0.9616922929847931&lvl=1&sty=b)
 

@@ -1,6 +1,9 @@
 ---
 title: "Ormside Hall"
 type: place
+location:
+  lat: 54.549957
+  lon: -2.463194
 ---
 
 Great Ormside is only 24 miles SE of [Ivegill](Ivegill.md).
@@ -9,8 +12,6 @@ Great Ormside is only 24 miles SE of [Ivegill](Ivegill.md).
 
 "*<u>Ormside Hall</u>.*\
 *The seat of the **Barton family** until they sold it, temp. Queen Elizabeth* [meaning 'in the reign of Queen Elizabeth I', i.e. 1558-1603]*, to Sir Christopher Pickering, who died in 1620, from whom it passed to Cyprian Hylton, who died in 1652. The history of the building, which clearly started as a small peel tower in the 14th century, is unknown. Since 1811 the embattled roof has been taken off and a slated gable erected in its place. The Hall faces the church and forms three sides of a quadrangle, there are a number of arched stone passages, but the rooms possess no features of interest.*" [\*Curwen 1932](_Curwen%201932.md#189-194) [pp189-194](_Curwen%201932.md#189-194)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.54995745978187~-2.463194137573254&sty=s&draggable=true&v=2&eo=0&where1=Ormside+Hall%2C+United+Kingdom&pp=54.55277~-2.46225&emid=7dac9b92-35c6-c5f8-d10d-7e01b4569e5a&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.54995745978187~-2.463194137573254&lvl=14&sty=s&where1=Ormside+Hall%2C+United+Kingdom) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.54995745978187~-2.463194137573254&rtp=~pos.54.55277_-2.46225_Ormside+Hall%2C+United+Kingdom&lvl=14&sty=s)
 

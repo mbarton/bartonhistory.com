@@ -1,9 +1,10 @@
 ---
 title: "Broadwater and Worthing Cemetery, Sussex"
 type: place
+location:
+  lat: 50.827943
+  lon: -0.377323
 ---
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=50.82794291787994~-0.3773227925356526&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=f7cad818-b4f5-1c66-c234-61a51811859c&w=800&h=400)
 
 [View Larger Map](http://www.bing.com/maps/?cp=50.827942917879938~-0.3773227925356526&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=50.827942917879938~-0.3773227925356526&sty=s&lvl=15&rtp=~pos.50.827942917879938_-0.3773227925356526_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=sg45r8gz1q0q&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
 

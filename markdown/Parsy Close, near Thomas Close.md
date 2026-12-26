@@ -1,6 +1,9 @@
 ---
 title: "Parsy Close, near Thomas Close"
 type: place
+location:
+  lat: 54.751918
+  lon: -2.900208
 ---
 
 The will of [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md):
@@ -19,8 +22,6 @@ The location of this 'Parcy Close' property is not 100% clear, but two fields, '
 :
 
 [![Parsy Close-Up.jpg](../files/Parsy%20Close-Up.jpg "Parsy Close-Up.jpg")](Full%20Howes%20Estate%20map%20with%20Parsy%20Close.jpg.md)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.751917517517704~-2.9002078342088766&sty=s&draggable=true&v=2&dir=0&eo=0&where1=Ivegill%2C+Cumbria&q=Ivegill%2C+Cumbria&form=LMLTEW&pp=54.78064499795437~-2.905679941177368&emid=94ee2c30-73b3-3d58-ea5c-0256d97ad45b&w=400&h=600)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.751917517517704~-2.9002078342088766&lvl=15&sty=s&where1=Ivegill%2C+Cumbria&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.751917517517704~-2.9002078342088766&rtp=~pos.54.78064499795437_-2.905679941177368_Ivegill%2C+Cumbria&lvl=15&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.751917517517704~-2.9002078342088766&lvl=18&sty=b&where1=Ivegill%2C+Cumbria&form=LMLTEW)
 
