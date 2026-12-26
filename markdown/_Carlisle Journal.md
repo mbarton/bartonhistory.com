@@ -85,7 +85,7 @@ Advert for Tweeddale & Barton: 'since commencement week or two before coach for 
 
 # 1 November 1834, p3
 
-"Birth on Sunday last [Mrs William Barton](Mary%20Irving%20%281804-1890%29.md), Crescent, a son." [[William Barton (1834-1856)](William%20Barton%20%281834-1856%29.md)]
+"Birth on Sunday last [Mrs William Barton](Mary%20Irving%20%281804-1890%29.md), Crescent, a son." [William Barton (1834-1856)](William%20Barton%20%281834-1856%29.md)
 
 # 20 July 1839, p2
 

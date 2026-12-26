@@ -78,11 +78,11 @@ The only mention Maria makes of her education was her failure to learn shorthand
 
 Samuel Heald died the following year. The cause of his death is not known but consumption and smallpox were the most common fatal diseases in Liverpool at that time. The young widow, now Martha Heald, married two years later on June 20th 1771 Thomas Bewley a Quaker merchant living near Carlisle at Rockcliffe.
 
-There were times when Maria returned to the family base at Norley in Cheshire where they has all been born and where her stepfather may have continued to live, but Maria’s earliest surviving letter dated 15th November 1771, records a long ride on horseback from Liverpool to Rockcliffe, where she stayed for some weeks with the newly married Mr. and Mrs. Bewley. [The book on ‘The Bewleys of Cumberland’ published in 1904 includes extensive family trees both in Cumberland and Ireland. Senior branches of the family lived in notable houses but our Thomas was probably of the statesman/yeoman class from a junior branch and the most likely Thomas was one born in 1736 for whom a ‘Castle Sowerby’ reference was given. There is no reference in the published family tree to either his marriage or any children, but his great grandfather was a close friend of George Fox founder of the Quakers who spent some years imprisoned in Carlisle gaol]. This seems to be the first time she had travelled to Rockcliffe for she describes her four day journey to her friend Jenny Lightfoot. Although she was riding with a servant Isaac, they missed their way after leaving Kendal taking the wrong turnpike road. They had left early enough to have reached Boroughbridge for breakfast, and rode on to Rockcliffe arriving very tired a little after nine in the evening but a day earlier than expected. [[Letter to Jenny Lightfoot November 15th 1771](_Maria%20Done%20Correspondence.md#maria-done-to-jenny-lightfoot-november-1771). This letter was addressed to Jenny Lightfoot at Calder Abbey, which would have been the substantial house built from part of the ruins of the abbey]
+There were times when Maria returned to the family base at Norley in Cheshire where they has all been born and where her stepfather may have continued to live, but Maria’s earliest surviving letter dated 15th November 1771, records a long ride on horseback from Liverpool to Rockcliffe, where she stayed for some weeks with the newly married Mr. and Mrs. Bewley. [The book on ‘The Bewleys of Cumberland’ published in 1904 includes extensive family trees both in Cumberland and Ireland. Senior branches of the family lived in notable houses but our Thomas was probably of the statesman/yeoman class from a junior branch and the most likely Thomas was one born in 1736 for whom a ‘Castle Sowerby’ reference was given. There is no reference in the published family tree to either his marriage or any children, but his great grandfather was a close friend of George Fox founder of the Quakers who spent some years imprisoned in Carlisle gaol]. This seems to be the first time she had travelled to Rockcliffe for she describes her four day journey to her friend Jenny Lightfoot. Although she was riding with a servant Isaac, they missed their way after leaving Kendal taking the wrong turnpike road. They had left early enough to have reached Boroughbridge for breakfast, and rode on to Rockcliffe arriving very tired a little after nine in the evening but a day earlier than expected. [Letter to Jenny Lightfoot November 15th 1771](_Maria%20Done%20Correspondence.md#maria-done-to-jenny-lightfoot-november-1771). This letter was addressed to Jenny Lightfoot at Calder Abbey, which would have been the substantial house built from part of the ruins of the abbey
 
 Rockcliffe proved to be popular with Maria. By June 1772 she was writing to a friend:-
 
-*‘this place is become so verry verry pleasing to me that I can scarsely tell how to quit it, & can even think of Norley without a sigh, this sweet air agrees with me extremely well, & seems to have become almost Natural to me, …’* [[Letter to Betty Griffies June 26th 1772. R.C. 1255](_Maria%20Done%20Correspondence.md#maria-done-to-betty-griffies-june-1772-rc1255)]
+*‘this place is become so verry verry pleasing to me that I can scarsely tell how to quit it, & can even think of Norley without a sigh, this sweet air agrees with me extremely well, & seems to have become almost Natural to me, …’* [Letter to Betty Griffies June 26th 1772. R.C. 1255](_Maria%20Done%20Correspondence.md#maria-done-to-betty-griffies-june-1772-rc1255)
 
 Jenny Lightfoot had asked Maria to send her a poem and Maria sends her a few lines in praise of Jenny’s cousin Scott ‘*that amiable woman,*’ as a form of 'Thank you.’
 
@@ -127,13 +127,13 @@ Maria’s friends had high opinions of her too. Jenny Griffies writing to her si
 
 *‘I think were I to live constant with Miss Done I shou’d learn Humility ( you will say a Qualification I stands very much in need of) : when I first view her, then take a inward view of myself, I sink into nothing. That I could ever arrive at half the good sense she is Mistress of –’*
 
-[[Letter from Jenny to Betty Griffies dated April 30th 1772. R.C.2765](_Maria%20Done%20Correspondence.md#jenny-griffies-to-betty-griffies-april-1772-rc2765). Jenny was quite a spirited lady and records a delightful moment riding home in a one horse carriage from Carlisle to Rockcliffe, *“in a one-horse carriage, a very snug one, that just held Miss Sally, Miss Molly, & me. A gentleman passed a pretty Compt on us ‘that we were the best zoo. – he had seen in the whole country’, so guess the name of our carriage.”*]
+[Letter from Jenny to Betty Griffies dated April 30th 1772. R.C.2765](_Maria%20Done%20Correspondence.md#jenny-griffies-to-betty-griffies-april-1772-rc2765). Jenny was quite a spirited lady and records a delightful moment riding home in a one horse carriage from Carlisle to Rockcliffe, *“in a one-horse carriage, a very snug one, that just held Miss Sally, Miss Molly, & me. A gentleman passed a pretty Compt on us ‘that we were the best zoo. – he had seen in the whole country’, so guess the name of our carriage.”*
 
 And in a letter written a few weeks later:-
 
 *‘I had ever the tenderest regard for our dear Miss Molly, but ‘tis by this visit much heightened. In her, my Betty, have we the happiness of finding the sincere friend, the agreeable companion, and the accomplish’d woman whose conversation ever conveys both instruction and pleasure’ –*
 
-[[Letter from Jenny to Betty Griffies dated June 27th 1772. R.C. 2766](_Maria%20Done%20Correspondence.md#jenny-griffies-to-betty-griffies-june-1772-rc2766)]
+[Letter from Jenny to Betty Griffies dated June 27th 1772. R.C. 2766](_Maria%20Done%20Correspondence.md#jenny-griffies-to-betty-griffies-june-1772-rc2766)
 
 Was Maria entirely without fault? Many of Maria’s letters to her friends do apologise at some length for not having been written earlier. One example that reflects on her Quaker life is that written to Jenny Lightfoot written in early 1772.
 
@@ -318,7 +318,7 @@ As late as 1774 Maria dedicated a poem to Roscoe, perhaps her final one, ‘On P
 *To brighter worlds show thou the glorious road,*\
 *And be thy life as moral as thy song.’*
 
-[[‘Annals of Smith of Cantley, Balby, and Doncaster, County York; embracing Elaborate Pedigrees of the connected Families and Biographical Notices of their More Elaborate Eminent Members’ by Henry Ecroyd Smith.’ 1878](_Smith%201878.md) p.241]
+[‘Annals of Smith of Cantley, Balby, and Doncaster, County York; embracing Elaborate Pedigrees of the connected Families and Biographical Notices of their More Elaborate Eminent Members’ by Henry Ecroyd Smith.’ 1878](_Smith%201878.md) p.241
 
 A later letter but undated to Betty Griffies who was visiting London is equally poignant:
 
@@ -332,13 +332,13 @@ One other also made miserable at this time was Frank Holden, Roscoe’s friend a
 
 *‘ fondly sitting by the divine Miss D’ .*
 
-[[Undated letter from Frank Holden to Roscoe R.C. 2054](_Maria%20Done%20Correspondence.md#frank-holden-to-william-roscoe-rc2054-extract)]
+[Undated letter from Frank Holden to Roscoe R.C. 2054](_Maria%20Done%20Correspondence.md#frank-holden-to-william-roscoe-rc2054-extract)
 
 However in a later letter written from Glasgow Frank has recovered his spirits.
 
 *‘I congratulate thee on thy good success in falling out of love with Miss D. I know it will not hurt thee much even at present & will no Doubt do thee good hereafter, more than thou canst imagine – Nothing, My dear Lad, cramps a promising Genius so much as particular Attachments in such a case improvement can only flow from one or two sources.’*
 
-[[Undated letter from Frank Holden to Roscoe R.C. 2056](_Maria%20Done%20Correspondence.md#frank-holden-to-william-roscoe-rc2056-extract)]
+[Undated letter from Frank Holden to Roscoe R.C. 2056](_Maria%20Done%20Correspondence.md#frank-holden-to-william-roscoe-rc2056-extract)
 
 So it seems that Maria was looking at a future in retirement and spinsterhood whereas William Roscoe who had already shown ability in writing and in sketching, had studied Literature and the Arts and was to bring ‘Culture to Liverpool,’ the second most important city in the country. He wrote a biography of the Medici family. He collected an outstanding library, (which had to be sold when a bank in which he had become involved went bankrupt.) He collected paintings many of which sold in auction became the foundation of the current Walker Art Gallery. In America he was best known as a botanist. He became a Member of Parliament and supported the Abolition of the Slave Trade in a city in which it could hardly make him popular with slave traders or those sailors employed by them.
 
@@ -380,7 +380,7 @@ John Barton’s plans to become a clergyman reached as far as Newcastle where Jo
 
 *‘Well done John! if your sermons shall be proportionable to your letters, they will be unfashionable, but very acceptable to the judicious; as I doubt not, the former, like the latter, will be replete with just humour and good sense. I read and laugh, & laugh and read; and am all along entertained with the manner in which every paragraph is wrought up, the ground and the flowers being just what one w’d wish, and what may naturally be expected, from an ingenious artist, very happy shall we be to have you as a member of our family; I will furnish you wth plenty of Beef and Mutton; and Mr Lowthion sais whilst others eat turnips and carrots, or such like gross vegetable food, you shall be feed in a more refined and elegant manner, by having a dish of Latin-Greek or Hewbrew Roots served up every day; by wch you’ll become so fat & plump & sleek, and rubicund, that you may gracefully fill the stall of a Prebendary or a Dean, and then you may grow lean and meager again by eating venison and drinking Claret.’*
 
-[[September 9th 1774 to Mr Barton, English Street, Carlisle from the Forth Newcastle](_John%20Barton%20the%20Elder%20Correspondence.md#a-charnley-to-john-barton-september-1774). Mr Lowthian was John’s teacher, and in so far as we know that he owned engraved silver tableware he was a gentleman. He appears to have had relations in Cockermouth and Penrith and John’s father probably knew the family before sending him there. It seems that Anna Charnley married Mr Lowthian in 1775.]
+[September 9th 1774 to Mr Barton, English Street, Carlisle from the Forth Newcastle](_John%20Barton%20the%20Elder%20Correspondence.md#a-charnley-to-john-barton-september-1774). Mr Lowthian was John’s teacher, and in so far as we know that he owned engraved silver tableware he was a gentleman. He appears to have had relations in Cockermouth and Penrith and John’s father probably knew the family before sending him there. It seems that Anna Charnley married Mr Lowthian in 1775.
 
 There are indications that despite his reluctance John Barton was involved in the running of the Barton and Hodgson ‘manufactory’, although he had two younger brothers [Joseph](Joseph%20Barton%20%28b.1760%29.md) and [Isaac](Isaac%20Barton%20%281771-1819%29.md). Joseph is known to have become involved in the bleaching business.
 
@@ -431,7 +431,7 @@ John Barton’s lengthy plea to John Bell had been rejected. One can only assume
 
 At the next Carlisle Monthly meeting of the Quakers on October 20th 1775 Maria was officially disowned by the Society.
 
-*“a denial given forth at this meeting against Mary Done for marrying one not in unity by a Priest the same to be read as usual.”* [[Minute book of Carlisle Society of Friends](_John%20Barton%20the%20Elder%20Correspondence.md#carlisle-quaker-minutes-20-october-1775).]
+*“a denial given forth at this meeting against Mary Done for marrying one not in unity by a Priest the same to be read as usual.”* [Minute book of Carlisle Society of Friends](_John%20Barton%20the%20Elder%20Correspondence.md#carlisle-quaker-minutes-20-october-1775).
 
 Five weeks after the wedding John Barton has gone on business to see his future partner George Brumell in Newcastle [There is a record of a Quaker George Brumell of Scotby dying at the age of 72 in 1850. Maria records her sister Sally returning from there to Rockcliffe and its closeness to Carlisle so there is a chance this reference is to William Brumell’s son]. Maria addresses [a letter](_John%20Barton%20the%20Elder%20Correspondence.md#maria-done-to-john-barton-february-1776) in very different style to her husband from that she used to her friends.
 
@@ -451,9 +451,9 @@ The immediate family were once again united, but neither Maria nor John were acc
 
 *-- I do, do evr’y thing in my power to make myself easy & cheerful during this absence -- & that I am more so than I expected to be – let not any thoughts of me , that are painful, intrude on any pleasure thou mayest enjoy. enjoy it all my Dear Barton, enjoy evr’y thing that thy journey can afford of pleasure, or entertainment, & on Thy return we shall share, & enjoy it over again together.-- I promise myself no small degree of pleasure & Amazement , from my Brother Joe’s Journal, if he persevere (as I hope he will) in the Continuance of it* [This seems more likely to refer to Joseph, John’s brother than John Holmes. The Journal would probably have given us much more information on the family]*. Mrs Brumell was kind enough to sit an hour or two last night with us, & I have likewise had Mrs Irwin and Miss Thomson to Tea – I know it is of Consequence to a happiness dearer to me than my own that I shou’d be easy & cheerful – but why do I say “my own” I have -- I can have no property of this sort --- whoever pretends to self –derived & indeprivable happiness – I at least shou’d “forbear a boast so vain”.*
 
-[[Letter dated February 1777](_John%20Barton%20the%20Elder%20Correspondence.md#maria-done-to-john-barton-february-1777)]
+[Letter dated February 1777](_John%20Barton%20the%20Elder%20Correspondence.md#maria-done-to-john-barton-february-1777)
 
-On February 16th 1777 Maria gave birth to their first child who was called Maria after herself. [[Maria Hack 1777- 1844](Maria%20Hack%20%281777-1844%29.md). She married Stephen Hack and they had ten children.] In [October](_John%20Barton%20the%20Elder%20Correspondence.md#carlisle-quaker-minutes-24-october-1777) Maria requested “*by a paper writing*” to be re-instated as a member of the Society of Friends, “*it appearing to us that she was sorry to have been married in the way she was by a priest. [“The Anglican church was suffering from.... a surfeit of material prosperity. The Anglican Church with its decorous but uninspiring services had become an affair of ‘Hassocks, footboards and lolling cushions” Bryant. Age of Elegance.]*” Her request was accepted, “*under a hope that she may be more exemplary in future and become a useful member of the Society*.” [[Robert Barton’s unpublished biography of John Barton](_Barton%201980s.md) page 5.]
+On February 16th 1777 Maria gave birth to their first child who was called Maria after herself. [Maria Hack 1777- 1844](Maria%20Hack%20%281777-1844%29.md). She married Stephen Hack and they had ten children. In [October](_John%20Barton%20the%20Elder%20Correspondence.md#carlisle-quaker-minutes-24-october-1777) Maria requested “*by a paper writing*” to be re-instated as a member of the Society of Friends, “*it appearing to us that she was sorry to have been married in the way she was by a priest. [“The Anglican church was suffering from.... a surfeit of material prosperity. The Anglican Church with its decorous but uninspiring services had become an affair of ‘Hassocks, footboards and lolling cushions” Bryant. Age of Elegance.]*” Her request was accepted, “*under a hope that she may be more exemplary in future and become a useful member of the Society*.” [Robert Barton’s unpublished biography of John Barton](_Barton%201980s.md) page 5.
 
 At the same meeting John asked to become a Quaker.
 
@@ -467,9 +467,9 @@ Two years later there was further good news. John Barton records in a letter dat
 
 *Ah! My friend, how affecting are these trials (and) how deep the impression which they make on a heart susceptible of any thing that is tender or serious. And yet, strange paradox! ( to some at least) we hardly wish to (be) exempted from the painfull we complain of. Such is the kind, mysterious constitution of nature that on some occasions, our very sorrows administer to our most heartfelt & exalted pleasures. How many tender but latent affections are called forth in the midst of these afflictions! In fact, I believe, that were we totally exempted from them we should infallibly become callous, unfeeling, and barbarous...*
 
-[[R.C.219](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-july--august-1779-rc219) ‘written in a hurry’]
+[R.C.219](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-july--august-1779-rc219) ‘written in a hurry’
 
-In April 1780 it appears that John Barton made a business arrangement with his partner Thomas Hodgson, that the latter should be solely responsible for the bleaching business carried out in the Bleaching Fields. [Carlisle history. April 25th 1780] Calico manufacture did not involve bleaching. In a letter he describes himself as a calico printer. [[To William Roscoe Carlisle 24th August 1782.](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-august-1782-rc229)]
+In April 1780 it appears that John Barton made a business arrangement with his partner Thomas Hodgson, that the latter should be solely responsible for the bleaching business carried out in the Bleaching Fields. [Carlisle history. April 25th 1780] Calico manufacture did not involve bleaching. In a letter he describes himself as a calico printer. [To William Roscoe Carlisle 24th August 1782.](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-august-1782-rc229)
 
 Maria writes in an [undated letter](_John%20Barton%20the%20Elder%20Correspondence.md#maria-done-to-john-barton-1781-a) about this time
 
@@ -537,7 +537,7 @@ The final paragraph reminds us of the relationship between the Barton and Roscoe
 
 *I beg my best Comps to Mr Clarkman in wch my wife joins me; as she also does in dear love to you and Mrs. Roscoe.*
 
-[[R.C. 230](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-september-1782-rc230)]
+[R.C. 230](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-september-1782-rc230)
 
 Maria was to write to him on (Thursday) [September 12th](_John%20Barton%20the%20Elder%20Correspondence.md#maria-done-to-john-barton-september-1782). The year is illegible but 1782 would make the best sense. :-
 
@@ -579,7 +579,7 @@ A [letter written by Maria’s eldest sister Martha](_Maria%20Done%20Corresponde
 
 *M.Bewley*
 
-[[Ref 920 ROS 269](_Maria%20Done%20Correspondence.md#martha-done-bewley-to-william-roscoe-february-1784-rc293)]
+[Ref 920 ROS 269](_Maria%20Done%20Correspondence.md#martha-done-bewley-to-william-roscoe-february-1784-rc293)
 
 Maria was thirty one when she died.
 

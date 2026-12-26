@@ -46,7 +46,7 @@ Emily travelled widely with her husband and one of her sketchbooks survives. One
 # Memorials
 
 At [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
-[[image:St Marys Tattingstone monuments/St Marys Tattingstone vault stone.jpg width="716" height="876"]]\
+![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg")\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Alicia%20Elliott&grave=13642&personid=20623).
 
 *In this Vault repose the mortal remains of [ALICIA](Alicia%20Boileau%20%281779-1851%29.md) the beloved wife of [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
@@ -56,8 +56,8 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *Also of **EMILY GERTRUDE**, his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
 Also at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
-[[image:St Marys Tattingstone monuments/St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg]]\
-Image courtesy of Charles Sale, [[@<http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles> Boileau Elliott&grave=13641&personid=20620|www.gravestonephotos.com]].
+![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg")\
+Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Boileau%20Elliott&grave=13641&personid=20620).
 
 *Sacred TO THE MEMORY OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md), FORMERLY OF THE BENGAL CIVIL SERVICE, M.A. F.R.S. AND FOR 38 YEARS RECTOR OF THIS PARISH.*\
 *BORN AT CALCUTTA, FEBY 16TH 1803, DIED AT GENEVA, JULY 1ST 1875.*\

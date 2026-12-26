@@ -6,8 +6,8 @@ death_year: 1878
 portrait: "../files/Fanny%20Barton%20b%201841%20m%20Rev%20C%20C%20Thornton.jpg"
 ---
 
-- Born 25 September 1841[[1]](#cite_note-1) , daughter of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).
-- Married (on 10 July 1866 at Croydon in Surrey)[[2]](#cite_note-2) , [Rev. Claude Cecil Thornton (1844-1921)](Rev.%20Claude%20Cecil%20Thornton%20%281844-1921%29.md).
+- Born 25 September 1841[1](#cite_note-1) , daughter of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).
+- Married (on 10 July 1866 at Croydon in Surrey)[2](#cite_note-2) , [Rev. Claude Cecil Thornton (1844-1921)](Rev.%20Claude%20Cecil%20Thornton%20%281844-1921%29.md).
 - Died in 1878, aged 37.
 
 ![Fanny Barton b 1841 m Rev C C Thornton.jpg](../files/Fanny%20Barton%20b%201841%20m%20Rev%20C%20C%20Thornton.jpg "Fanny Barton b 1841 m Rev C C Thornton.jpg")

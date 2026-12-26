@@ -1,6 +1,19 @@
 # Markdown conversion cleanup plan
 
-**Status:** Proposed; no content cleanup has been applied yet.
+**Status:** In progress. Non-embed double-bracket constructs (128 items) have been resolved. Embedded widgets, raw HTML cleanup, image normalization, and link repair remain outstanding.
+
+## Progress
+
+| Workstream | Status |
+|---|---|
+| Non-embed double-bracket constructs (128 items) | **Done** — PR #5 |
+| Embedded widgets (253 items, review-gated) | Outstanding — needs human review |
+| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | Outstanding |
+| External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
+| Local image fixes (2 missing targets) | Outstanding |
+| Anchor convention and fragment cleanup | Outstanding |
+| Broken link repair (396 items) | Outstanding |
+| Encoding fixes (mojibake) | Outstanding |
 
 ## Purpose
 
@@ -21,7 +34,8 @@ The counts below come from a fresh pattern audit of `markdown/*.md`, excluding t
 | Map embeds | 149 across 69 pages | Inventory pins, routes, overlays, and other content; choose a treatment per map through human review. |
 | External Markdown images | 96 across 35 pages; 93 unique URLs on 30 hosts | Hold for human provenance/licensing review in [IMAGE-REVIEW.md](IMAGE-REVIEW.md) before any download or rewrite. |
 | Local Markdown images | 341 across 105 pages | Keep source-relative paths; fix the two missing targets. |
-| Double-bracket Wikispaces markup | 381 across 122 pages | Convert regular non-embed markup after review; handle maps, other embeds, and images through their specific review gates. |
+| Double-bracket Wikispaces markup (non-embed) | ~~381 across 122 pages~~ **0 remaining** | **Done:** all 128 non-embed constructs resolved (94 double-wrapped links, 21 @ links, 7 image tags, 6 miscellaneous). |
+| Double-bracket Wikispaces markup (embeds) | 253 across 101 pages | Review-gated: maps, Internet Archive, Google Books, YouTube, Flash, Dipity require human review before conversion. |
 
 The only actual raw HTML element types found in the content pages are `<u>`, `<sup>`, `<a>`, and `<br>`. Other angle-bracket-looking strings, such as `\<xtld` in the journals, are escaped OCR noise rather than HTML.
 
@@ -60,14 +74,16 @@ No map content will be changed without that review.
 
 Review the Internet Archive, Google Books, YouTube, Flash, and Dipity items individually as well. An ordinary link is suitable only after confirming that it preserves the required information. Do not restore old embed behavior by default; any interactive exception must be explicitly approved, sanitized, and documented.
 
-### Other double-bracket constructs
+### Other double-bracket constructs — **Done**
 
-- **94 double-wrapped links across 26 pages:** change `[[label](url)]` to `[label](url)`.
-- **21 Wikispaces `@` links across 9 pages:** convert to normal links; inspect malformed URLs manually.
-- **7 wiki image tags across 5 pages:** review them before converting to standard Markdown images and move any sizing requirements to CSS.
-- **6 miscellaneous constructs across 5 pages:** includes four old footnote references and two malformed/double-wrapped links; clean these manually.
+All 128 non-embed double-bracket constructs have been resolved:
 
-Use a tested codemod for the regular forms, followed by a corpus scan that fails on any unreviewed `[[…]]` remainder.
+- **94 double-wrapped links across 26 pages:** ~~change `[[label](url)]` to `[label](url)`.~~ **Fixed.**
+- **21 Wikispaces `@` links across 9 pages:** ~~convert to normal links; inspect malformed URLs manually.~~ **Fixed.**
+- **7 wiki image tags across 5 pages:** ~~review them before converting to standard Markdown images and move any sizing requirements to CSS.~~ **Fixed.** Width/height attributes removed; sizing to be handled by renderer CSS.
+- **6 miscellaneous constructs across 5 pages:** ~~includes four old footnote references and two malformed/double-wrapped links; clean these manually.~~ **Fixed.**
+
+Corpus scan confirms zero non-embed `[[…]]` constructs remain. The 253 `[[Embedded …]](…)` constructs are tracked separately above and remain review-gated.
 
 ## 2. Clean up raw HTML by meaning
 
@@ -157,12 +173,12 @@ Content cleanup should not move standard rendering behavior into one-off source 
 
 ## Suggested implementation order
 
-1. **Review inventories first:** prepare the per-map inventory and complete the external-image provenance/licensing table; obtain human decisions before changing the corresponding content.
-2. **Mechanical markup cleanup:** convert regular non-embed links with a tested codemod, excluding maps, other review-gated embeds, and images; manually handle the exceptions.
-3. **Anchor convention and fragment cleanup:** approve an explicit ID convention independently of automatic renderer slugs, then update targets and links and run a full fragment check.
-4. **Raw formatting cleanup:** review underline and superscript by document meaning, then handle the five table `<br>` tags.
-5. **Approved embed and image changes:** implement only the recorded map, embed, and image decisions; repair the two missing local targets separately.
-6. **Corpus validation:** repair remaining broken links and encoding issues, then scan for all forbidden or unreviewed constructs.
+1. **~~Review inventories first:~~** prepare the per-map inventory and complete the external-image provenance/licensing table; obtain human decisions before changing the corresponding content. ** Outstanding.**
+2. **~~Mechanical markup cleanup:~~** convert regular non-embed links with a tested codemod, excluding maps, other review-gated embeds, and images; manually handle the exceptions. ** Done** (PR #5: 128 constructs resolved).
+3. **Anchor convention and fragment cleanup:** approve an explicit ID convention independently of automatic renderer slugs, then update targets and links and run a full fragment check. ** Outstanding.**
+4. **Raw formatting cleanup:** review underline and superscript by document meaning, then handle the five table `<br>` tags. ** Outstanding.**
+5. **Approved embed and image changes:** implement only the recorded map, embed, and image decisions; repair the two missing local targets separately. ** Outstanding.**
+6. **Corpus validation:** repair remaining broken links and encoding issues, then scan for all forbidden or unreviewed constructs. ** Outstanding.**
 
 Keep each workstream in a separate reviewable commit so content semantics can be reviewed independently from mechanical transformations.
 

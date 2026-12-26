@@ -56,7 +56,7 @@ Contact him through his membership page [here](http://www.wikispaces.com/user/vi
 # Iola Mathews
 
 ![imathews.jpg](../files/imathews.jpg "imathews.jpg")\
-Iola (née Hack) lives in [Melbourne, Australia](https://maps.google.co.uk/maps?q=melbourne&ie=UTF8&hq=&hnear=Melbourne+Victoria,+Australia&gl=uk&ll=-37.892196,143.10791&spn=8.823696,19.753418&z=6), and is a great-great-great granddaughter of the writer [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.md). Iola is a journalist and [[@<http://www.amazon.co.uk/s/ref=ntt_athr_dp_sr_1?_encoding=UTF8&search-alias=books-uk&field-author=Iola> Mathews|author]] and is currently writing a biography of her great-great grandfather John Barton Hack (1805-1884) who was a pioneer in South Australia.
+Iola (née Hack) lives in [Melbourne, Australia](https://maps.google.co.uk/maps?q=melbourne&ie=UTF8&hq=&hnear=Melbourne+Victoria,+Australia&gl=uk&ll=-37.892196,143.10791&spn=8.823696,19.753418&z=6), and is a great-great-great granddaughter of the writer [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.md). Iola is a journalist and [author](http://www.amazon.co.uk/s/ref=ntt_athr_dp_sr_1?_encoding=UTF8&search-alias=books-uk&field-author=Iola%20Mathews) and is currently writing a biography of her great-great grandfather John Barton Hack (1805-1884) who was a pioneer in South Australia.
 
 ---
 

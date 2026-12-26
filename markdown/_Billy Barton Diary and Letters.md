@@ -665,7 +665,7 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 
 [Malcolm Barton](Living%20connections.md#Malcolm%20Barton) 2011
 
-[[pdf version](http://bartonhistory.wikispaces.com/page/pdf/%2ABilly+Barton+Diary+and+Letters)]
+[pdf version](http://bartonhistory.wikispaces.com/page/pdf/%2ABilly+Barton+Diary+and+Letters)
 
 ---
 
@@ -706,7 +706,7 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 
 ## August 25th (Friday)
 
-*Sitting quite happily in the office doing nothing in particular when the phone rang & Sgt Adams told me I was under orders for HMS Enterprise* [[HMS Enterprise](http://en.wikipedia.org/wiki/HMS_Enterprise_(D52)) was an Emerald class Light Cruiser built by John Brown at Clydebank and launched in 1919. In the 1930s she was fitted with a twin 6” turret which allowed her bridge to be fitted further forward and topped by a director tower, a new design copied by later Classes.] *date of embarkation unknown! I started getting things ready straight away in case I should receive immediate orders. I put everything that wasn’t absolutely necessary in Bacchus & went home after lunch. I got there at 3.30 and of course Mother guessed what had happened. I put all my things away & had tea and a rather tearful farewell & then I got a man from Hollingsworth garage to drive me back to Chatham & take the car back to Hastings and put it out of action till further notice. Spent the evening feeling rather depressed, telegraphed Molly & then went to a flick.*
+*Sitting quite happily in the office doing nothing in particular when the phone rang & Sgt Adams told me I was under orders for HMS Enterprise* [HMS Enterprise](http://en.wikipedia.org/wiki/HMS_Enterprise_(D52)) was an Emerald class Light Cruiser built by John Brown at Clydebank and launched in 1919. In the 1930s she was fitted with a twin 6” turret which allowed her bridge to be fitted further forward and topped by a director tower, a new design copied by later Classes. *date of embarkation unknown! I started getting things ready straight away in case I should receive immediate orders. I put everything that wasn’t absolutely necessary in Bacchus & went home after lunch. I got there at 3.30 and of course Mother guessed what had happened. I put all my things away & had tea and a rather tearful farewell & then I got a man from Hollingsworth garage to drive me back to Chatham & take the car back to Hastings and put it out of action till further notice. Spent the evening feeling rather depressed, telegraphed Molly & then went to a flick.*
 
 ## August 26th (Saturday)
 
@@ -740,7 +740,7 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 
 ## September 6th (Wednesday)
 
-*Guns gave me a little instruction in gunnery & the new spotting rules which are very different from the ones I used to know in Ramillies.* [[HMS Ramillies](http://en.wikipedia.org/wiki/HMS_Ramillies_(07)) a Revenge class battleship was built in 1916. She was modified but was still slower than other vessels in the fleet. Billy was serving on her in 1937 and part of 1938.]
+*Guns gave me a little instruction in gunnery & the new spotting rules which are very different from the ones I used to know in Ramillies.* [HMS Ramillies](http://en.wikipedia.org/wiki/HMS_Ramillies_(07)) a Revenge class battleship was built in 1916. She was modified but was still slower than other vessels in the fleet. Billy was serving on her in 1937 and part of 1938.
 
 ## September 8th (Friday)
 
@@ -760,7 +760,7 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 
 ## September 18th (Monday)
 
-*Terrific flap in the evening – submarine reported by the flag boom, boats to be fitted with depth charges and go out on patrol. We got the pinnace all set and then we were told it was a false alarm! The Courageous* [[HMS Courageous](http://en.wikipedia.org/wiki/HMS_Courageous_(50)), built in 1916 as a First Class Cruiser, was rebuilt as an aircraft carrier 1924 -1928 and could carry up to 48 planes. She was sunk by U-29 with the loss of 500 of the 1190 lives.] *was sunk this morning by a submarine. The latest reports are that 450 men have been accounted for, but it is rather a disaster.*
+*Terrific flap in the evening – submarine reported by the flag boom, boats to be fitted with depth charges and go out on patrol. We got the pinnace all set and then we were told it was a false alarm! The Courageous* [HMS Courageous](http://en.wikipedia.org/wiki/HMS_Courageous_(50)), built in 1916 as a First Class Cruiser, was rebuilt as an aircraft carrier 1924 -1928 and could carry up to 48 planes. She was sunk by U-29 with the loss of 500 of the 1190 lives. *was sunk this morning by a submarine. The latest reports are that 450 men have been accounted for, but it is rather a disaster.*
 
 ## September 23rd (Saturday)
 
@@ -1289,7 +1289,7 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 [The diary for this year is not available. However a very long letter closely typed on 13 pages of octavo to his mother survives and is dated 28th May 1941.]
 
 *I’ll go back to the night of 1st/2nd May to start the story. We were then steaming aimlessly up and down a mythical line looking for goodness knows what and kidding ourselves that we were serving our King and Country in time of war when we received orders to proceed to “—“*[The name was omitted because the letter would be censored. It was Fao in Iraq, better known now as [Al-Faw](http://en.wikipedia.org/wiki/Al-Faw,_Iraq) a marshy area on the Shatt-al-Arab which is still in dispute with Iran and a point where Iranian forces invaded Iraq in 1986.] *with all despatch. One can hardly call “—“a place because you can’t see any land however hard you look, but the land isn’t very far off actually.*\
-*On Sunday May 4th at 0615 a messenger brought me a signal, “Enterprise is to land a Party consisting of ... under command of Captain, Royal Marines. Boy oh Boy, did I leap for joy! I hadn’t the faintest idea what it was all about but to do a bit of soldiering for a bit was just my idea of heaven at that particular time. The signal said, “Take rations for 7 days”. The ship* [[HMS Cockchafer](http://en.wikipedia.org/wiki/HMS_Cockchafer_(1915)). An Insect Class river gunboat launched in 1916.] *that was ferrying us to our destination didn’t arrive till 1000 and by then we were all set for the big Event. It was a two hour trip so when I’d got all the men settled down under an awning eating a dinner of bully beef and dog biscuits, I went for’d with Anson the only other Officer in our party and the skipper explained what was happening. I never got any orders until I had been there two or three days... by the time I got them I had already down everything – and a good bit more besides. It was great fun having no orders as I simply did exactly as I pleased.*
+*On Sunday May 4th at 0615 a messenger brought me a signal, “Enterprise is to land a Party consisting of ... under command of Captain, Royal Marines. Boy oh Boy, did I leap for joy! I hadn’t the faintest idea what it was all about but to do a bit of soldiering for a bit was just my idea of heaven at that particular time. The signal said, “Take rations for 7 days”. The ship* [HMS Cockchafer](http://en.wikipedia.org/wiki/HMS_Cockchafer_(1915)). An Insect Class river gunboat launched in 1916. *that was ferrying us to our destination didn’t arrive till 1000 and by then we were all set for the big Event. It was a two hour trip so when I’d got all the men settled down under an awning eating a dinner of bully beef and dog biscuits, I went for’d with Anson the only other Officer in our party and the skipper explained what was happening. I never got any orders until I had been there two or three days... by the time I got them I had already down everything – and a good bit more besides. It was great fun having no orders as I simply did exactly as I pleased.*
 
 [The Landing party of 120 men was going to a depot for ships working on the river. The Officers and management were all English, but the locals had deserted and the party was tasked with protecting the base and persuading the locals to return to work]
 
@@ -1337,7 +1337,7 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 
 [The new Journal starts on Friday January 23 1942 with the ominous words, *“Still no bombs, what a marvel!”* Where was HMS Enterprise?]
 
-*The convoy entered Bankha Strait* [[Bangka Strait](https://maps.google.com/maps?q=-2.5425,105.743333&ie=UTF8&ll=-2.5425,105.743408&spn=1.506347,2.469177&z=9) takes a little finding on a map but it separates Java from Bangka Island about 250 miles south east of Singapore]*. It’s a muddy sort of strait about ten miles wide but a very narrow channel. We were supposed to have aircraft fighter protection but I haven’t seen any!*
+*The convoy entered Bankha Strait* [Bangka Strait](https://maps.google.com/maps?q=-2.5425,105.743333&ie=UTF8&ll=-2.5425,105.743408&spn=1.506347,2.469177&z=9) takes a little finding on a map but it separates Java from Bangka Island about 250 miles south east of Singapore*. It’s a muddy sort of strait about ten miles wide but a very narrow channel. We were supposed to have aircraft fighter protection but I haven’t seen any!*
 
 ##
 
@@ -1503,11 +1503,11 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 
 ## May 6th, 1942 (Wednesday)
 
-*We’ve been patrolling up & down off the NE of Madagascar covering a force of ours* [[Operation Ironclad](http://en.wikipedia.org/wiki/Operation_Ironclad). Hundreds of British soldiers were killed in this operation] *which has landed at Diego Suarez on the N tip of Madagascar. They’ve got Ramillies, Indom, Illustrious, Devonshire & Hermione. They landed at 9.0 yesterday forenoon & met opposition but they seem to have been fairly successful except that on the news tonight they were finding “heavier opposition”. The ‘Old Crocks Force’ of 3 old destroyers, Dragon, Caledon, Emerald, us & Reso left the remainder of the fleet this evening to go to Mombasa & refuel.*
+*We’ve been patrolling up & down off the NE of Madagascar covering a force of ours* [Operation Ironclad](http://en.wikipedia.org/wiki/Operation_Ironclad). Hundreds of British soldiers were killed in this operation *which has landed at Diego Suarez on the N tip of Madagascar. They’ve got Ramillies, Indom, Illustrious, Devonshire & Hermione. They landed at 9.0 yesterday forenoon & met opposition but they seem to have been fairly successful except that on the news tonight they were finding “heavier opposition”. The ‘Old Crocks Force’ of 3 old destroyers, Dragon, Caledon, Emerald, us & Reso left the remainder of the fleet this evening to go to Mombasa & refuel.*
 
 ## May 8th (Friday)
 
-*Arrived Mombasa about 10. Before we had even secured I was given a signal addressed to myself from Surg. Lt Barton, [HMS Birmingham](http://en.wikipedia.org/wiki/HMS_Birmingham_(C19))! Michael Barton* [Michael Barton a son of [Guy Douglas Barton](Guy%20Barton%20%281875-1947%29.md) and a year older 1915-1962] *– who I don’t think I’ve met since we were page boys at Marjorie’s wedding!* [[Marjorie](Emily%20Marjory%20Barton%20%28b.1897%29.md) the daughter of Dr [Frederick Barton](Fred%20Barton%20%281868-1929%29.md) who married the Reverend Lionel Howe] *I went over to Birmingham at 1830 & met Michael & had a very good evening discussing both shop & the family. They went to the Falklands twice, but try as he could he couldn’t get hold of Arthur except by cable!*
+*Arrived Mombasa about 10. Before we had even secured I was given a signal addressed to myself from Surg. Lt Barton, [HMS Birmingham](http://en.wikipedia.org/wiki/HMS_Birmingham_(C19))! Michael Barton* [Michael Barton a son of [Guy Douglas Barton](Guy%20Barton%20%281875-1947%29.md) and a year older 1915-1962] *– who I don’t think I’ve met since we were page boys at Marjorie’s wedding!* [Marjorie](Emily%20Marjory%20Barton%20%28b.1897%29.md) the daughter of Dr [Frederick Barton](Fred%20Barton%20%281868-1929%29.md) who married the Reverend Lionel Howe *I went over to Birmingham at 1830 & met Michael & had a very good evening discussing both shop & the family. They went to the Falklands twice, but try as he could he couldn’t get hold of Arthur except by cable!*
 
 ## May 16th (Saturday)
 
@@ -1895,7 +1895,7 @@ Celebrations continued with a dance at the Savoy, a further visit to the theatre
 
 ## April 10th (Saturday)
 
-*Sent for by B/M, “Look at this” & gives me a chit – “To Commandant from A.C. – understood from G.O.C. R.M.D (General Officer Commanding Royal Marines Depot ) that Capt. Barton applied to C.O. 3rd R.M. for a job ..... strongly deprecated & will not countenance .... Beat his bottom.” B/M goes on, “You’ve been appointed to HMS Nigeria.”* [[HMS Nigeria](http://en.wikipedia.org/wiki/HMS_Nigeria) had been on the famous Malta convoy [Operation Pedestal](http://en.wikipedia.org/wiki/Operation_Pedestal) when struck by two torpedoes from an Italian aircraft. Her place was taken by [HMS Charybdis](http://en.wikipedia.org/wiki/HMS_Charybdis_(88)) and she was escorted back to Gibraltar for temporary repairs before being taken to Charleston for a refit] *Temperature two thousand & 69 below zero. Hauled before Brigadier & given official blast. B/M apologised and said he’d explain the whole story to Brig. Feeling like hell & livid with rage – who’s the rat behind it. Nigeria is refitting in the States, due to complete end of May & return here to recommission. Detachment formed up here a week ago. Decided not to tell M till weekend was over.*
+*Sent for by B/M, “Look at this” & gives me a chit – “To Commandant from A.C. – understood from G.O.C. R.M.D (General Officer Commanding Royal Marines Depot ) that Capt. Barton applied to C.O. 3rd R.M. for a job ..... strongly deprecated & will not countenance .... Beat his bottom.” B/M goes on, “You’ve been appointed to HMS Nigeria.”* [HMS Nigeria](http://en.wikipedia.org/wiki/HMS_Nigeria) had been on the famous Malta convoy [Operation Pedestal](http://en.wikipedia.org/wiki/Operation_Pedestal) when struck by two torpedoes from an Italian aircraft. Her place was taken by [HMS Charybdis](http://en.wikipedia.org/wiki/HMS_Charybdis_(88)) and she was escorted back to Gibraltar for temporary repairs before being taken to Charleston for a refit *Temperature two thousand & 69 below zero. Hauled before Brigadier & given official blast. B/M apologised and said he’d explain the whole story to Brig. Feeling like hell & livid with rage – who’s the rat behind it. Nigeria is refitting in the States, due to complete end of May & return here to recommission. Detachment formed up here a week ago. Decided not to tell M till weekend was over.*
 
 ## April 12th (Monday)
 
@@ -1940,7 +1940,7 @@ Celebrations continued with a dance at the Savoy, a further visit to the theatre
 [Billy found that no arrangements has been made to feed the party on the long journey to Charleston and that the conductor in the U.S. Navy section of the train had only sufficient for their own. He gave the conductor a message to be passed to the stationmaster at Richmond to provide food for 220 British Naval Ratings arriving at 9.30.]\
 *We arrived & the first person I saw was the Stationmaster who said he was giving us a dining car. Stout Fellah! They gave us quite a good breakfast & lunch. As the day wore on it got hotter & hotter until it was as bad as Bombay before the Monsoon.*
 
-*We eventually arrived at Charleston at 1915. Rather as I expected there wasn’t a soul in sight so I got everything and everybody unloaded. We rang up every conceivable number we could think of but nobody was interested, so I jumped into a taxi & went down to the dockyard & walked to the Ship lying in a basin astern of the Arethusa (newly arrived with a fish in her).* [[HMS Arethusa](http://en.wikipedia.org/wiki/HMS_Arethusa_(26)) a light cruiser built at Chatham in 1933 was badly damaged by torpedo on a Malta convoy sailing from Alexandria losing 156 men in November 1942.]
+*We eventually arrived at Charleston at 1915. Rather as I expected there wasn’t a soul in sight so I got everything and everybody unloaded. We rang up every conceivable number we could think of but nobody was interested, so I jumped into a taxi & went down to the dockyard & walked to the Ship lying in a basin astern of the Arethusa (newly arrived with a fish in her).* [HMS Arethusa](http://en.wikipedia.org/wiki/HMS_Arethusa_(26)) a light cruiser built at Chatham in 1933 was badly damaged by torpedo on a Malta convoy sailing from Alexandria losing 156 men in November 1942.
 
 [Billy finally met the Commander and lorries were sent to fetch the party.]
 
@@ -2016,7 +2016,7 @@ On September 1st Billy records that he has served nine years in the Royal Marine
 
 ## October 2nd, 1943 (Saturday)
 
-*Been doing a damage control course in London all the week at 46 Collett Gardens behind St Pauls School. The course was extremely good value with Lectures from experienced officers and finally a film – two of Malta convoys and one of the Barham sinking & exploding – an incredible & ghastly sight.* [[HMS Barham](http://en.wikipedia.org/wiki/HMS_Barham_(04)) a battleship built in 1913 was struck by three torpedoes from a U-boat and sank with a loss of 841 men in the Mediterranean on November 25th 1941]
+*Been doing a damage control course in London all the week at 46 Collett Gardens behind St Pauls School. The course was extremely good value with Lectures from experienced officers and finally a film – two of Malta convoys and one of the Barham sinking & exploding – an incredible & ghastly sight.* [HMS Barham](http://en.wikipedia.org/wiki/HMS_Barham_(04)) a battleship built in 1913 was struck by three torpedoes from a U-boat and sank with a loss of 841 men in the Mediterranean on November 25th 1941
 
 [[Embedded YouTube video]](https://www.youtube.com/embed/3HSY94QVIss)
 

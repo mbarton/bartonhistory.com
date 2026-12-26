@@ -27,7 +27,7 @@ type: page
 *John Barton inherited his mathematical ability from his father who wrote 'A Treatise of Mensuration' in 1771. Sometimes John would not accept a mathematical formula without working it out for himself. He began by writing the essays, 'Capital and Revenue' and 'Capital and Currency', in 1816, but his best known papers are:*
 
 1. *'[Observations on the Circumstances which Influence the Condition of the Labouring Classes of Society](http://books.google.co.uk/books?id=hNQwqAAACAAJ).' (1817)*
-2. *'[An Inquiry into](http://books.google.co.uk/books?id=lHMcqAAACAAJ)* [[causes of](http://books.google.co.uk/books?id=lHMcqAAACAAJ)] *[the Progressive Depreciation of Agricultural Labour in Modern Times with Suggestions for its Remedy](http://books.google.co.uk/books?id=lHMcqAAACAAJ).' (1820)*
+2. *'[An Inquiry into](http://books.google.co.uk/books?id=lHMcqAAACAAJ)* [causes of](http://books.google.co.uk/books?id=lHMcqAAACAAJ) *[the Progressive Depreciation of Agricultural Labour in Modern Times with Suggestions for its Remedy](http://books.google.co.uk/books?id=lHMcqAAACAAJ).' (1820)*
 3. *'[A Statement of the Consequences likely to Ensue from our Growing Excess of Population if not Remedied by Colonisation](http://books.google.co.uk/books?id=V2NOewAACAAJ).' (1830)*
 4. *' [An Inquiry into the Expediency of the Existing Restrictions on the Importation of Foreign Corn with Observations on the Present Social and Political Prospects of Great Britain](http://books.google.co.uk/books?id=puJLtQAACAAJ).' (1833). (Short title 'In Defence of the Corn Laws.') Karl Marx must have read these papers, as he refers to John Barton in Das Kapital.*
 

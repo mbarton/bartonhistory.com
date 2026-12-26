@@ -15,7 +15,7 @@ type: page
 
 [Chapter 5: John's First Marriage and his First Political Work](#chapter-5-johns-first-marriage-and-his-first-political-work)
 
-[[Extracts on Conditions in Georgian Britain]](#extracts-on-conditions-in-georgian-britain)
+[Extracts on Conditions in Georgian Britain](#extracts-on-conditions-in-georgian-britain)
 
 [Chapter 6: The United Kingdom in John's Life Time](#chapter-6-the-united-kingdom-in-johns-life-time)
 
