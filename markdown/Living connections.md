@@ -29,7 +29,7 @@ Obviously one shouldn't share too much personal information on the internet, but
 
 # Malcolm D. Barton
 
-![mdbarton.jpg](../files/mdbarton.jpg "mdbarton.jpg")A grandson of [Rev. Jack Barton (1866-1941)](Rev.%20Jack%20Barton%20%281866-1941%29.md). Malcolm lives in [Bath, UK](https://maps.google.co.uk/maps?f=q&source=s_q&hl=en&geocode=&q=Bath,+UK&sll=52.63477,-1.129519&sspn=1.840227,4.938354&gl=uk&ie=UTF8&hq=&hnear=Bath,+United+Kingdom&ll=51.382067,-2.356567&spn=0.946249,2.469177&z=9). He was a history teacher and for 12 years the headmaster of a preparatory school, but is now retired.
+![mdbarton.jpg](../files/mdbarton.JPG "mdbarton.jpg")A grandson of [Rev. Jack Barton (1866-1941)](Rev.%20Jack%20Barton%20%281866-1941%29.md). Malcolm lives in [Bath, UK](https://maps.google.co.uk/maps?f=q&source=s_q&hl=en&geocode=&q=Bath,+UK&sll=52.63477,-1.129519&sspn=1.840227,4.938354&gl=uk&ie=UTF8&hq=&hnear=Bath,+United+Kingdom&ll=51.382067,-2.356567&spn=0.946249,2.469177&z=9). He was a history teacher and for 12 years the headmaster of a preparatory school, but is now retired.
 
 ---
 

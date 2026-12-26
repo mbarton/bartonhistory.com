@@ -22,7 +22,7 @@ portrait: "../files/Joseph%20Barton%201829-1905.jpg"
 
 With [Ellinor Taylor (1832-1862)](Ellinor%20Taylor%20%281832-1862%29.md):
 
-1. [Ellinor Josephina Barton (b.1857)](Ellinor%20Josephina%20Barton%20%28b.1857%29.md)
+1. [Ellinor Josephina Barton (b.1857)](Ellinor%20Josephina%20Barton%20%281857-1940%29.md)
 2. [John Campbell Barton (1858-1889)](John%20Campbell%20Barton%20%281858-1889%29.md)
 3. [Major Charles Gerard Barton (1860-1919)](Major%20Charles%20Gerard%20Barton%20%281860-1919%29.md)
 4. [Alice Matilda Barton (b.1862)](Alice%20Matilda%20Barton%20%28b.1862%29.md)

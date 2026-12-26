@@ -5,7 +5,7 @@ type: page
 
 <u>**Twelve Bobbins Spinning; the story surrounding a horizontal flax wheel invented by Bernard Barton c.1766 (1984)** by Andrew Humphries</u> is a 20-page pamphlet outlining the invention of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md).
 
-[Full text reproduced with the permission of the author, whose contact details can be found [here](http://common-threads.org.uk/). Andrew has given me all his old [research notes](_ABH%20research%20notes.md), and also a number of spare printed copies of 'Twelve Bobbins', and I can post one to you if you [contact me](Living%20descendants.md#David Barton).]
+[Full text reproduced with the permission of the author, whose contact details can be found [here](http://common-threads.org.uk/). Andrew has given me all his old [research notes](_ABH%20research%20notes.md), and also a number of spare printed copies of 'Twelve Bobbins', and I can post one to you if you [contact me](Living%20connections.md#David Barton).]
 
 *"Saw at Mr.Bernard Barton's a pleasing sight of twelve little industrious girls spinning at once at a horizontal wheel which set twelve bobbins in motion; yet so contrived that should any accident happen to one the motion of that one might be stopped without any impediment to the others". Thus Thomas Pennant, traveller, described the wheel. (From 'A Tour of Scotland' - Carlisle, 28th May, 1772).*
 

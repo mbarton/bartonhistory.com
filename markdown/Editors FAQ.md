@@ -163,7 +163,7 @@ Google's brilliant [Streetview](https://maps.google.co.uk/intl/en/help/maps/stre
 
 ---
 
-# Are you on my [Living Connections](Living%20Connections.md) page?
+# Are you on my [Living Connections](Living%20connections.md) page?
 
 If not, I'd really like to add you, or have you add yourself. Send me the picture and I'll host it on my Dropbox so it doesn't get lost. I'm intending to order this page roughly by relatedness (to me), with more distant relatives lower down the page, and unrelated family researchers below them.
 
