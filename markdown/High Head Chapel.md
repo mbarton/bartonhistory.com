@@ -26,12 +26,12 @@ High Head chapel, now a private house, was a chapel in the grounds of the now-ru
 (Photo courtesy of Malcolm Barton)
 
 *"A tablet on the outside of the east wall has an undated inscription, but evidently belonging to the same time as that over the door :*\
-*C R ESQ E H ESQ* <sup>[1]</sup>\
-*CHRISTOPHER ROBINSON CHARLES HALIN* <sup>[2]</sup> *ROBERT*\
+*C R ESQ E H ESQ* [1]\
+*CHRISTOPHER ROBINSON CHARLES HALIN* [2] *ROBERT*\
 *HARRISON JOHN MONCKHOUSE HUGH IRELAND*\
 *JOHN MAYSON ROWLAND SIMPSON THOMAS*\
 *BRUMELL THOMAS HARRISON JOHN BRISCOE*\
-*GEORGE CLARKE **BERN : BARTON*** <sup>[3]</sup> ***JOHN BARTON*** <sup>[4]</sup>\
+*GEORGE CLARKE **BERN : BARTON*** [3] ***JOHN BARTON*** [4]\
 *H R.*" [\*Transactions v9 1888 pp246-247](_Transactions%20CWAAS%20v9%201888.md#246-248)
 
 1. i.e. CHRISTOPHER RICHMOND ESQ EDWARD HASELL ESQ as on the door inscription described above. The Richmonds were the owners of [High Head Castle](http://en.wikipedia.org/wiki/High_Head_Castle) at this time.

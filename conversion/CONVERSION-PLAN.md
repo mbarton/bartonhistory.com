@@ -8,7 +8,7 @@
 |---|---|
 | Non-embed double-bracket constructs (128 items) | **Done** — PR #5 |
 | Embedded widgets (253 items, review-gated) | Outstanding — needs human review |
-| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`: Partial (7 ordinal suffixes retain, 16 reference markers outstanding). `<a name>`, `<br>`: Outstanding |
+| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`: Done (7 ordinal suffixes retain in allowlist, 16 reference markers converted to plain text). `<a name>`, `<br>`: Outstanding |
 | External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
 | Local image fixes (2 missing targets) | Outstanding |
 | Anchor convention and fragment cleanup | Outstanding |
@@ -28,7 +28,7 @@ The counts below come from a fresh pattern audit of `markdown/*.md`, excluding t
 | Backslash hard-break lines | 16,033 across 173 pages | Keep; this is standard CommonMark and the renderer should support it. |
 | GFM tables | 17 across 7 pages | Keep; enable GFM in the renderer and review visual layout. |
 | Raw `<u>` tags | 1,114 across 96 pages | **Decision: retain in HTML allowlist.** Renderer should style via CSS. |
-| Raw `<sup>` tags | 23 across 6 pages | **Partial:** 7 ordinal suffixes retain `<sup>` in allowlist. 16 reference markers to be converted to plain text. |
+| Raw `<sup>` tags | 23 across 6 pages | **Done:** 7 ordinal suffixes retain `<sup>` in allowlist. 16 reference markers converted to plain text. |
 | Raw `<a name>` anchors | 461 across 42 pages | Preserve existing fragment IDs until an explicit anchor convention is approved; do not couple cleanup to renderer slugs. |
 | Raw `<br>` tags | 5 across 2 pages | Manually rewrite the affected table cells or retain a narrow allowlist. |
 | Map embeds | 149 across 69 pages | Inventory pins, routes, overlays, and other content; choose a treatment per map through human review. |
@@ -97,7 +97,7 @@ The renderer should allow `<u>` as a narrow HTML element and apply appropriate s
 
 The work is concentrated: 519 occurrences are in `markdown/_John Barton the Elder Correspondence.md` and 199 in `markdown/_Maria Done Correspondence.md`, together about 64% of the total.
 
-### Superscript — **Partial decision**
+### Superscript — **Done**
 
 The 23 superscript elements fall into two categories:
 
@@ -108,14 +108,12 @@ These are part of the text itself and genuinely require superscript formatting:
 
 Add `<sup>` to the renderer's HTML allowlist alongside `<u>`, styled via CSS.
 
-**Category A — Footnote/reference markers (16 total): Outstanding.**
-These point to notes sections that don't exist in the documents:
+**Category A — Footnote/reference markers (16 total): Done.**
+These pointed to notes sections that don't exist in the original HTML export (confirmed: no notes sections, no internal `href="#"` links). Removed `<sup>` tags, kept as plain text:
 - `High Head Chapel.md`: 4 (`[1]`–`[4]`)
 - `Ormside Hall.md`: 7 (`1`–`6`)
 - `_Byron letters.md`: 3 (`1`–`3`)
 - `_Fitzgerald 1849.md`: 2 (`1`–`2`)
-
-Plan: remove `<sup>` tags, keep as plain text (e.g., `[1]` stays `[1]`).
 
 ### Named anchors
 
