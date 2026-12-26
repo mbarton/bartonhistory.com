@@ -4,9 +4,7 @@ type: page
 ---
 
 A report written by [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md), and after his death submitted by his daughter [Mary Stephen Dougan](Mary%20Stephen%20Dougan%20%281804-1881%29.md) can be found in \
-<u>**Slave Trade. Three volumes. Volume 2. Papers Relating to Slaves in the colonies; Slaves manumitted; Slaves imported, exported; manumissions, marriages; Slave trade at the Mauritius; Apprenticed Africans; Captured negroes at Tortola, St. Christopher's, and Demerara; etc. (1826-1827)**</u> (online [here](http://books.google.co.uk/books?id=BzdbAAAAQAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)).
-
-[[Embedded Google Books viewer]](http://books.google.co.uk/books?id=BzdbAAAAQAAJ&pg=RA3-PA2&output=embed)
+<u>**Slave Trade. Three volumes. Volume 2. Papers Relating to Slaves in the colonies; Slaves manumitted; Slaves imported, exported; manumissions, marriages; Slave trade at the Mauritius; Apprenticed Africans; Captured negroes at Tortola, St. Christopher's, and Demerara; etc. (1826-1827)**</u> (online [here](http://books.google.co.uk/books?id=BzdbAAAAQAAJ&pg=RA3-PA2)).
 
 It is in fact a fascinating and dramatic read.
 

@@ -11,9 +11,7 @@ death_year: 1700
 - Mother of [Charles Boileau (d.1733)](Charles%20Boileau%20%28d.1733%29.md)
 - Died on 14 January 1700 in Geneva, aged 56.
 
-Francoise and some of her ancestry is described in **<u>Armorial général de la France, Volume 2 (1742)</u> by Louis-Pierre d' Hozier** (online [here](http://books.google.co.uk/books?id=3Rw-AAAAcAAJ) ):
-
-[[Embedded Google Books viewer]](http://books.google.co.uk/books?id=3Rw-AAAAcAAJ&lpg=PA1048&ots=M-mGXjbY9b&dq=Fran%C3%A7oise%20de%20Vignolles&pg=PA1048&output=embed)
+Francoise and some of her ancestry is described in **<u>Armorial général de la France, Volume 2 (1742)</u> by Louis-Pierre d' Hozier** (online [here](http://books.google.co.uk/books?id=3Rw-AAAAcAAJ&pg=PA1048) ):
 
 The passage above translates to:
 

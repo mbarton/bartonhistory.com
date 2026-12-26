@@ -111,18 +111,14 @@ The following sections are the main ones of relevance concerning the Elliott fam
 
 [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/englishheartseng00marsrich?ui=embed#mode/2up)
 
-<u>**The Victory Won; a Brief Memorial of the Last Days of G. Reeve. (1860)** by Catherine Marsh</u> (online [here](http://books.google.co.uk/books?id=mH0DAAAAQAAJ))
-
-[[Embedded Google Books viewer]](http://books.google.co.uk/books?id=mH0DAAAAQAAJ&ots=hxcO-p3dpd&dq=the%20victory%20won%20catherine%20marsh&pg=PR1&output=embed)
+<u>**The Victory Won; a Brief Memorial of the Last Days of G. Reeve. (1860)** by Catherine Marsh</u> (online [here](http://books.google.co.uk/books?id=mH0DAAAAQAAJ&pg=PR1))
 
 <u>**Memorials of Captain Hedley Vicars, Ninety-Seventh Regiment (1856)** by Catherine Marsh</u> (online [here](http://www.archive.org/details/memorialsofcapta00mars))
 
 [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/memorialsofcapta00mars?ui=embed#mode/2up)
 
 <a id="Life of William Marsh"></a>\
-<u>**The Life of the Rev. William Marsh D.D. (1868)** by Catherine Marsh</u> (online [here](http://books.google.co.uk/books?id=K0gBAAAAQAAJ))
-
-[[Embedded Google Books viewer]](http://books.google.co.uk/books?id=K0gBAAAAQAAJ&dq=inauthor%3A%22Catherine%20Marsh%22&pg=PR3&output=embed)
+<u>**The Life of the Rev. William Marsh D.D. (1868)** by Catherine Marsh</u> (online [here](http://books.google.co.uk/books?id=K0gBAAAAQAAJ&pg=PR3))
 
 ## pp258-259
 

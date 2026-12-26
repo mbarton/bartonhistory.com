@@ -76,7 +76,7 @@ I am indebted to Iola Mathews for the following comprehensive list:
 14. <u>**The Christian Ordinances of Baptism and the Lord’s Supper not Typical Rites (1837)** by Maria Hack</u>. Published in London.
 15. <u>**Stories of animals, first series, for children 5-7 years (1822; 2nd edition)** by Maria Hack</u>. 5th edition 1887. Also in 2009 in POD format.
 
-    [[Embedded Google Books viewer]](http://books.google.co.uk/books?id=F6YYAAAAYAAJ&dq=inauthor%3A%22Maria%20Hack%22&pg=PP1&output=embed)
+    [Google Books](http://books.google.co.uk/books?id=F6YYAAAAYAAJ&dq=inauthor%3A%22Maria%20Hack%22&pg=PP1)
 16. <u>**A second series of stories of animals, for children 7-10 years (1831)** by Maria Hack</u>.
 17. <u>**The child’s atlas... with a book of definitions and questions (\<1828)** by Maria Hack</u>. The Journal of Education, 1831 said: ‘In the Child’s Atlas, its companion, geography is clearly and simply explained, and they are in almost every respect what elementary books should be.’
 18. <u>**A geographical panorama...with a book of directions (\<1828)** by Maria Hack</u>. Described by the publisher as ‘Representations of the Scenery and Inhabitants of various Regions...With a Book of Explanation. The whole contained in a neat Mahogany Box.’
