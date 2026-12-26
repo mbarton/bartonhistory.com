@@ -60,7 +60,7 @@ Indexing Project (Batch) Number P00195-1 System Origin England-ODM Source Film N
 
 _
 
-<a name="children of barnard barton d.1715"></a>\
+<a id="children of barnard barton d.1715"></a>\
 Margaret Barton\
 Baptism/Christening 08 Dec 1689, DALSTON,CUMBERLAND\
 Father's Name [Barnard Barton](Barnard%20Barton%20%28d.1715%29.md)\
@@ -72,7 +72,7 @@ Father's Name [Barnard Barton](Barnard%20Barton%20%28d.1715%29.md)\
 Indexing Project (Batch) Number P00196-1 System Origin England-ODM Source Film Number 162087 Reference Number
 
 _\
-<a name="children of John Barton d.1747"></a>
+<a id="children of John Barton d.1747"></a>
 
 Margaret Barton\
 Baptism/Christening 10 Oct 1722, Ivegill\

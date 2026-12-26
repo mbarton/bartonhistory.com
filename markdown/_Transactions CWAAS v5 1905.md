@@ -5,7 +5,7 @@ type: page
 
 <u>**Transactions of the Cumberland & Westmorland Antiquarian & Archaeological Society**</u> is a long-standing local history periodical.<u>Volume 5 (new series), 1905</u> is available online [here](http://www.archive.org/details/transactionsofcunsvol5cumb). Extracts of interest are reproduced below:
 
-<a name="63"></a>
+<a id="63"></a>
 
 # p63
 
@@ -20,7 +20,7 @@ type: page
 *Afterwards, on 24 March, the like order was sent to the sheriff.’*"
 
 See also [\*Nicolson et al 1777 p407](_Nicolson%20et%20al%201777.md#407).\
-<a name="88"></a>
+<a id="88"></a>
 
 # p88
 
@@ -31,14 +31,14 @@ See also [\*Nicolson et al 1777 p407](_Nicolson%20et%20al%201777.md#407).\
 *On the east side of the porch at Barton Church is an **interesting shield of arms**, concerning which some small error has arisen. It is supposed, and probably is, the armorial bearing of the family of [Hartsop](Hartsop%20Hall.md), of Hartsop in Patterdale. Nothing definite appears to be known about this family, and I have never come across the name except in Nicolson and Burn, who state that one of the Lancasters of Sockbridge, married an heiress of that family and quartered their arms. This is no doubt correct, in that the family of Lancaster did quarter these arms, but the name may not have been Hartsop. The small error I wish to correct is that the arms are incorrectly given in all the local books, and always without the tinctures. On carefully examining the shield, three cross crosslets are plainly visible between the tynes of the stag's horns, and in the visitation of Westmorland, 1615, the arms are given as arg. **three stags' heads** cabossed surmounted with cross crosslets fitchee gules.*"
 
 See [Barton arms](Barton%20arms.md).\
-<a name="96"></a>
+<a id="96"></a>
 
 # p96
 
 [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/transactionsofcunsvol5cumb?ui=embed#mode/2up/page/96)
 
 "*Of Highhead, in Dalston parish, valued in 1739 at £13, [Nicolson and Burn](_Nicolson%20et%20al%201777.md) say that a license was granted in 1358 to build a chapel and have a chaplain, but that it had never been made parochial: they christened and buried at the mother church, and holy communion was administered at the chapel by the vicar (of Dalston) every Maundy Thursday. In Bishop Nicolson's time there was sometimes a curate at Highhead, sometimes a reader. On June 7, 1707, it appears by the bishop's register that Wm. Pool, A.M., deacon, was licensed as curate and schoolmaster, but he did not remain there, for on Aug. 7, 1707, the bishop records in his diary, " Mr Kanier, with ye new reader of High- Head, who was sent, with a Letter, to sue for Mr Miller's concurrence"; and on October 1, 1707, Sam. Kelph (literate) was licensed schoolmaster and reader. He was afterwards, in 1726, ordained deacon as curate of Allhallows. **In 1713, Bernard Barton was licensed as reader and schoolmaster, and in 1715 Bernard Barton, of Ivegill, was ordained deacon; no fresh license was issued to him.** In 1721 Wm. Miles was ordained deacon and licensed as schoolmaster and curate. In 1724 the bishop's register contains a nomination by the trustees of High-Head chapel of Isaac Wilson to be schoolmaster and reader : this is followed by the bishop's certificate that he had subscribed the declaration prescribed in the Act of Uniformity. On June 10, 1745, Joseph Hudson; M.A., was licensed as curate ; on Sept. 23, 1745, Joseph Blaine, clerk, was licensed; in 1746 Thomas Stack, literate, was ordained deacon ; and in 1749, John Scott, literate; he was ordained priest in 1752. This and Mungrisdale (mentioned below) are the only cases which I have noticed at that period of such a chapelry giving a title to priest's orders.*"\
-<a name="197"></a>
+<a id="197"></a>
 
 # p197
 

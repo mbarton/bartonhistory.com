@@ -309,12 +309,12 @@ Additionally:
 
 ---
 
-<a name="Penfold"></a>\
+<a id="Penfold"></a>\
 A work held in the Carlisle Record Office under reference <u>**DX/1113/21**</u> is a **biography of [Robert Barton](Robert%20Barton%20%281828-1917%29.md) the coach-builder, Carlisle by Henry Penfold** (author of the Out & About' column in the Carlisle Journal). A transcript of the entire document is now on this website [here](_Penfold.md).
 
 ---
 
-<a name="William Barton will"></a>\
+<a id="William Barton will"></a>\
 Denis holds a copy of the 1846 will of [William Barton (1785-1846)](William%20Barton%20%281785-1846%29.md) in which he makes bequests 'to his two natural daughters Isabella and Elizabeth Boak (or is it just one?)'. Having now acquired a copy of this (see [here](William%20Barton%20%281785-1846%29.md#will)) from Denis via [Malcolm](Living%20connections.md#Malcolm%20Barton), I ([DBHB](Living%20connections.md#David%20Barton)) read the name as Boah, but the whole document seems to be a copy not the original. Could it possibly be Boag, the same name as the family that [took over the Barton & Tweedale coach-building business (see above)](_Perriam%20articles%20and%20research.md#boags-made-buses-in-carlisle-until-the-motor-engine-drove-them-off-into-exile)? Could it be that the coach-building business ultimately passed not out of the family, but to William's illegitimate heirs?
 
 The probate will is in the Cumbria Record Office (ref D/Ha p67? Possibly not listed correctly); also "*deed packet marked 3062 'Mr Wm Brown Thomas Close Farm'* ", and "*deeds relating to [Robert Barton of Oulton Hall](Robert%20Barton%20%281747-1795%29.md), yeoman, 1784*", and "*title deeds and papers of Barton's Farm, Skelton civil parish 1761-1961*". This latter collection could be particularly enlightening.

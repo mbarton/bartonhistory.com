@@ -9,7 +9,7 @@ death_year: 1819
 - Brother of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md).
 - Married Mary Ennis (see [\*Barton 1980s](_Barton%201980s.md))
 
-<a name="Mentions"></a>
+<a id="Mentions"></a>
 
 # Mentions
 

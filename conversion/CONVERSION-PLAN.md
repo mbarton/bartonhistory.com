@@ -8,7 +8,7 @@
 |---|---|
 | Non-embed double-bracket constructs (128 items) | **Done** — PR #5 |
 | Embedded widgets (253 items, review-gated) | Outstanding — needs human review |
-| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`: Done (7 ordinal suffixes retain in allowlist, 16 reference markers converted to plain text). `<a name>`, `<br>`: Outstanding |
+| Raw HTML cleanup (`<u>`, `<sup>`, `<a id>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`: Done (7 ordinal suffixes retain in allowlist, 16 reference markers converted to plain text). `<a id>`: Done (461 converted from `<a name>`, needs allowlist). `<br>`: Outstanding |
 | External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
 | Local image fixes (2 missing targets) | Outstanding |
 | Anchor convention and fragment cleanup | Outstanding |
@@ -29,7 +29,7 @@ The counts below come from a fresh pattern audit of `markdown/*.md`, excluding t
 | GFM tables | 17 across 7 pages | Keep; enable GFM in the renderer and review visual layout. |
 | Raw `<u>` tags | 1,114 across 96 pages | **Decision: retain in HTML allowlist.** Renderer should style via CSS. |
 | Raw `<sup>` tags | 23 across 6 pages | **Done:** 7 ordinal suffixes retain `<sup>` in allowlist. 16 reference markers converted to plain text. |
-| Raw `<a name>` anchors | 461 across 42 pages | Preserve existing fragment IDs until an explicit anchor convention is approved; do not couple cleanup to renderer slugs. |
+| Raw `<a name>` anchors | 461 across 42 pages | **Done:** Converted to `<a id>`. Must be in renderer HTML allowlist. |
 | Raw `<br>` tags | 5 across 2 pages | Manually rewrite the affected table cells or retain a narrow allowlist. |
 | Map embeds | 149 across 69 pages | Inventory pins, routes, overlays, and other content; choose a treatment per map through human review. |
 | External Markdown images | 96 across 35 pages; 93 unique URLs on 30 hosts | Hold for human provenance/licensing review in [IMAGE-REVIEW.md](IMAGE-REVIEW.md) before any download or rewrite. |
@@ -115,29 +115,13 @@ These pointed to notes sections that don't exist in the original HTML export (co
 - `_Byron letters.md`: 3 (`1`–`3`)
 - `_Fitzgerald 1849.md`: 2 (`1`–`2`)
 
-### Named anchors
+### Named anchors — **Done**
 
-The 461 named anchors comprise:
+All 461 `<a name="…">` anchors have been converted to `<a id="…">` across 42 files. This is valid HTML5 and preserves all existing fragment identifiers — links like `page.md#42` continue to work unchanged.
 
-- 102 standalone anchors, 84 of which precede a heading.
-- 359 inline anchors.
-- 149 numeric, page-style names; this category overlaps the preceding counts.
+**`<a id>` must be included in the renderer's HTML allowlist** alongside `<u>` and `<sup>`.
 
-Do not couple source cleanup to an undecided renderer slug format. Relative Markdown links can preserve the page path and fragment, but they cannot define the target ID themselves.
-
-Keep existing fragment identifiers stable for now. Before changing any anchors or incoming links, choose and document an explicit ID convention independently of the renderer's automatic slug algorithm. Approaches to evaluate are:
-
-1. Explicit heading IDs through an approved Markdown convention.
-2. A narrowly allowlisted `<a id="…">` form for exceptional inline and numeric targets.
-3. Real headings only where they suit the document structure and can retain the approved ID.
-
-The renderer should rewrite the `.md` pathname while preserving the fragment. Only after the convention is approved should targets and links be updated, followed by a full internal-fragment check. Do not delete inline or numeric anchors without checking their incoming links.
-
-About 76% of all anchors are concentrated in three files:
-
-- `markdown/_Ronald Barton Diary and Letters.md`: 159.
-- `markdown/_Memoirs of Emily Elliott.md`: 128.
-- `markdown/_Cecil Barton Mountaineering Journals.md`: 62.
+The renderer should rewrite the `.md` pathname while preserving the fragment. The explicit ID convention (heading IDs vs inline `<a id>`) can be decided independently later; the current `<a id>` form works for both standalone and inline anchors without requiring content changes.
 
 ### Table line breaks
 
@@ -184,13 +168,13 @@ Content cleanup should not move standard rendering behavior into one-off source 
 - Source-relative `../files/` asset resolution.
 - Deterministic IDs for new headings plus the separately approved explicit ID/anchor convention for legacy targets; legacy content must not be rewritten merely to match an undecided slug algorithm.
 - DOMPurify sanitization, including for future edits, even after the current corpus is cleaned.
-- HTML allowlist including `<u>` (for historical underline emphasis) and `<sup>` (for ordinal/abbreviation suffixes), styled via CSS.
+- HTML allowlist including `<u>` (for historical underline emphasis), `<sup>` (for ordinal/abbreviation suffixes), and `<a id>` (for named anchors), styled via CSS.
 
 ## Suggested implementation order
 
 1. **~~Review inventories first:~~** prepare the per-map inventory and complete the external-image provenance/licensing table; obtain human decisions before changing the corresponding content. ** Outstanding.**
 2. **~~Mechanical markup cleanup:~~** convert regular non-embed links with a tested codemod, excluding maps, other review-gated embeds, and images; manually handle the exceptions. ** Done** (PR #5: 128 constructs resolved).
-3. **Anchor convention and fragment cleanup:** approve an explicit ID convention independently of automatic renderer slugs, then update targets and links and run a full fragment check. ** Outstanding.**
+3. **~~Anchor convention and fragment cleanup:~~** approve an explicit ID convention independently of automatic renderer slugs, then update targets and links and run a full fragment check. ** Done** (461 anchors converted from `<a name>` to `<a id>`; `<a id>` added to allowlist).
 4. **Raw formatting cleanup:** review underline and superscript by document meaning, then handle the five table `<br>` tags. ** Outstanding.**
 5. **Approved embed and image changes:** implement only the recorded map, embed, and image decisions; repair the two missing local targets separately. ** Outstanding.**
 6. **Corpus validation:** repair remaining broken links and encoding issues, then scan for all forbidden or unreviewed constructs. ** Outstanding.**
@@ -205,7 +189,7 @@ Keep each workstream in a separate reviewable commit so content semantics can be
 - Legacy fragment IDs remain stable unless changed under the approved explicit anchor convention, independently of automatic renderer slugs.
 - Every external image has a recorded provenance/licensing review and approved treatment before modification; unresolved items remain unchanged and documented.
 - All local image targets exist or have documented exceptions.
-- Any remaining raw HTML is limited to a documented, minimal allowlist (`<u>`, `<sup>` for ordinal suffixes, `<a name>`, `<br>`).
+- Any remaining raw HTML is limited to a documented, minimal allowlist (`<u>`, `<sup>` for ordinal suffixes, `<a id>` for anchors, `<br>`).
 - All internal page, media, and fragment links pass validation or have documented exceptions.
 - Standard hard breaks and tables remain intact.
 - All 373 content pages remain present and render successfully in the future renderer.

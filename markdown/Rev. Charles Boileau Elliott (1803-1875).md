@@ -15,11 +15,11 @@ portrait: "../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Ba
 - In 1842, presented [water from the river Jordan](Baptismal%20water%20from%20the%20Jordan.md) to [Queen Victoria](http://en.wikipedia.org/wiki/Victoria_of_the_United_Kingdom) for the baptism of her son [Edward VII](Famous%20connections.md#Edward VII).
 - Died 1 July 1875, aged 72, in Geneva. Buried at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md).
 
-<a name="watercolour"></a>\
+<a id="watercolour"></a>\
 ![Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg](../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Barton%29%20CROPPED.jpg "Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg")![Charles Boileau Elliott (water-damaged) TINY.jpg](../files/Charles%20Boileau%20Elliott%20%28water-damaged%29%20TINY.jpg "Charles Boileau Elliott (water-damaged) TINY.jpg")\
 Charles Boileau Elliott as a boy. This digital restoration (LEFT) was kindly and skilfully performed by Justin Barton ([www.justinbarton.com/](http://www.justinbarton.com/)); unfortunately the original watercolour was heavily water-damaged in a flooding incident in the 1980s (see RIGHT).
 
-<a name="Miniature"></a>\
+<a id="Miniature"></a>\
 ![Charles Boileau Elliott miniature from Charles Baron SMALL.JPG](../files/Charles%20Boileau%20Elliott%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Charles Boileau Elliott miniature from Charles Baron SMALL.JPG")
 
 ![Rev Charles Boileau Elliott FRS 1803-1875.jpg](../files/Rev%20Charles%20Boileau%20Elliott%20FRS%201803-1875.jpg "Rev Charles Boileau Elliott FRS 1803-1875.jpg")
@@ -121,7 +121,7 @@ He went to India in the Bengal Civil Service in 1821, and returned home invalide
 
 *'All is right that seems most wrong*\
 *If it be His sweet will.'*\
-<a name="Expulsion"></a>\
+<a id="Expulsion"></a>\
 *Very briefly - our **Father's conduct to us all had been so much talked about by this time outside the family**, that our Great Uncle [Henry Venn Elliott](Rev.%20Henry%20Venn%20Elliott%20%281792-1865%29.md) thought right to interfere on our behalf. **My father resented this exceedingly, and little good resulted**. It came out that during my stay in England, [Arthur](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md) and I had both been questioned by the uncle, and being no longer children, had not kept silence. The chief brunt of my Father's displeasure fell of course on me, as present, and I was more than willing to bear Arthur's share.*
 
 *How many dark, dark days there were that winter! We never expected sunshine, and were thankful to get through a day without a storm. My **Father** saw but one way out of the difficulty of keeping any longer at home one who had offended as I had done; and this was to **send me to India** with Uncle [Charlie](Charles%20Pearson%20Elliott%20%281833-1876%29.md) in the coming autumn. But - for the sake of appearances, I must be supposed by the family to have elected to go, myself. So, having told me how desirable he thought it that I should accept Charles's invitation, he said that if I went, I should carry with me his blessing - but if not ........ And thus it was left to me to 'choose' - and I was to give in my decision on a certain day.*
@@ -154,7 +154,7 @@ He went to India in the Bengal Civil Service in 1821, and returned home invalide
 
 *Within a month, a marble and granite stone engraved at Thun, marked the spot - which is in the left hand corner near a great walnut tree; and I think after this little record of the bright and blesséd death of their young Uncle of 22 years none of my children would go to Interlaken without visiting this, to us, so sacred spot. If you do so, you will recognize on the slab the device on the onyx ring he always wore, and gave me when dying; viz a cross, encircled with the words 'Ye are complete in Him'. A year or two ago your Aunt [Mary](Mary%20Elliott%20%28b.1844%29.md) on visiting the spot had a German rendering of his favorite text [1 John I.7](http://en.wikisource.org/wiki/Bible_(King_James)/1_John) added to the inscription - so that he 'being dead, yet speaketh' to the people of the country amongst whom he rests. 'Until the day dawn, and the shadows flee away.'*" pp31-34
 
-<a name="Egypt"></a>\
+<a id="Egypt"></a>\
 "*But ere September* [1862] *was out, we were called upon to take up our lives again, very practically, though he would never share them on earth. Uncle [Charlie](Charles%20Pearson%20Elliott%20%281833-1876%29.md) and his [bride](Hannah%20Frances%20Lister%20%28b.1843%29.md) appointed to meet me at Marseilles on October 20, and our passages were taken thence to Bombay. My **Father** thought a thorough change of country and scene necessary for our dearest Mother, who nevertheless never really recovered from the shock of this great sorrow - suffering much from sleeplessness - and each year from this time forward, being increasingly a martyr to rheumatic gout - until she became so helpless as not only to be unable to walk, but even to feed herself. So - he decided to spend this winter on the Nile, with Aunts [Alicia](Alicia%20Elliott%20%281832-1912%29.md) and [Isa](Isabel%20Maria%20Elliott%20%281842-1870%29.md); and they came with us on board the S.S. "Valetta" from Marseilles, as far as Cairo. Aunt [Mary](Mary%20Elliott%20%28b.1844%29.md) was left at school at Geneva again, and must have felt very desolate that winter alone in Europe.*
 
 *During the eight days voyage to Alexandria, we made friends with a Major Field, of the Indian Army, now General C. B. whose name is well known as having been second in command, a few years later, under [Lord Napier](http://en.wikipedia.org/wiki/Robert_Napier,_1st_Baron_Napier_of_Magdala) of Magdala, in the [Abyssinian Campaign](http://en.wikipedia.org/wiki/1868_Expedition_to_Abyssinia) - when 8 or so European captives were rescued from [King Theodore](http://en.wikipedia.org/wiki/Tewodros_II_of_Ethiopia). I parted from the dear Mother and sisters at Cairo - and my **Father** accompanied us as far as Suez - and saw us off on the great P. & O. Steamer "Jeddo", since wrecked.*
@@ -197,7 +197,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *IN THE BLOOD OF THE LAMB.*\
 *THEREFORE ARE THEY BEFORE THE THRONE OF GOD." [REV. VII 14,15](http://en.wikisource.org/wiki/Bible_(King_James)/Revelation#Chapter_7)*
 
-<a name="Children"></a>
+<a id="Children"></a>
 
 # Children
 
@@ -214,7 +214,7 @@ With [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md):
 
 Lived at [Tattingstone Rectory, Suffolk](Tattingstone%20Rectory%2C%20Suffolk.md).
 
-<a name="Books"></a>
+<a id="Books"></a>
 
 # Books
 
@@ -223,7 +223,7 @@ Lived at [Tattingstone Rectory, Suffolk](Tattingstone%20Rectory%2C%20Suffolk.md)
 [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/lettersfromnort01elligoog?ui=embed#page/n10/mode/2up)
 
 <u>**Travels in the Three Great Empires of Austria, Russia and Turkey (1838)** by Charles Boileau Elliott</u> (volume 1 online [here](http://www.archive.org/details/travelsinthreeg02elligoog), volume 2 online [here](http://www.archive.org/details/travelsinthreeg00elligoog))\
-<a name="Travels in Europe"></a>
+<a id="Travels in Europe"></a>
 
 [[Embedded Internet Archive book viewer]](http://www.archive.org/stream/travelsinthreeg02elligoog?ui=embed#page/n15/mode/2up)
 

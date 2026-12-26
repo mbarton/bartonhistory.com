@@ -33,7 +33,7 @@ type: page
 
 This is a huge and detailed summary of the recorded history of the two counties that form modern-day Cumbria. It is in two lengthy volumes: **volume 1** is available online [here](http://www.archive.org/details/historyandantiq00burngoog); **volume 2** is now available as a free ebook from [here](http://books.google.co.uk/books/about/The_history_and_antiquities_of_the_count.html?id=z34gAQAAMAAJ&redir_esc=y). Passages of interest from volume 1 are excerpted below:
 
-<a name="xlix-li"></a>
+<a id="xlix-li"></a>
 
 # xlix-li
 
@@ -114,7 +114,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 *Thomas Roofe, 2 horse.*\
 *What kind of achievements they performed in this peculiar kind of warfare in the Borders, we are informed from Haines's state papers; p. 51, 54.*"
 
-<a name="286"></a>
+<a id="286"></a>
 
 # p286
 
@@ -126,7 +126,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.54517818569649~-2.4849951324463007&lvl=14&sty=s&where1=Ormside+Hall%2C+United+Kingdom) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.54517818569649~-2.4849951324463007&rtp=~pos.54.55277_-2.46225_Ormside+Hall%2C+United+Kingdom&lvl=14&sty=s)
 
-<a name="327-328"></a>
+<a id="327-328"></a>
 
 # pp327-328
 
@@ -135,7 +135,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 "*In the 31 Hen. 6.* [1452] *on a dispute about a way to the water at Rutter-beck, which had been granted by the lords of the manor of Ormeshead to the tenants of the chantry of St. Mary in **Appleby**, between Sir John Lambe, chaplain, otherwise called the chantry priest of the chapel or chantry of our lady in Appleby, and Robert Langhorne, Thomas Sowerby, John Warthecupp, and Robert Smith, for themselves and all the residue of the said Sir John's tenants in the town of Appleby, of the one part, and **John Barton esquire lord of the manor of Ormside**, of the other part; the same was referred to the arbitration of Sir William Stowe, knight, and commander of the mount of St. John, Sir Robert Lowther of Lowther knight, Richard Ristwald of Appleby gentleman, and Rowland Barton of Newcastle upon Туne clerk: Who awarded, that the said Sir John's tenants in Appleby shall have easment and liberty of driving their kine (but no other cattle) with a herd, at noon time, during the summer season only, over the west end of Braidmyre sike, and so over **Braidmyre** to **Rutter-beck**; and the said herd to drive them within the compass of a shot of a burdbolt of the Birk-hill dike; and the said kine to stay in the said Rutter-beck, until the said herd might set two specks on his shoes; and then to drive them back again the same way : and the said tenants to pay for the same, on the feast of St. Dunstan* [May 19] *yearly, for every cow 2d.*\
 *About 2 years after, the said John Barton esquire made a rental for the watergate of the cows of the tenants in Appleby; by which it appears, that the number of tenants was 77, and the number of cows 95.*"
 
-<a name="349"></a>
+<a id="349"></a>
 
 # p349
 
@@ -143,7 +143,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 "*In the 30 Hen. 8.* [1538] *On a dispute between Hugh Machell of Crakanthorp gentleman, and John Richardson of Scattergate, a commission was issued out of chancery, directed to Ambrose Machell, Henry Barton, and Thomas Rose, gentlemen, to make inquiry and settle the dispute about a house in Batelbarghe*"
 
-<a name="405"></a>
+<a id="405"></a>
 
 # p405
 
@@ -153,7 +153,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 *Over the porch, on the outfide, cut in stone, is an escutcheon with 3 harts heads*"
 
-<a name="407"></a>
+<a id="407"></a>
 
 # p407
 
@@ -170,7 +170,7 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 See also [\*Transactions CWAAS v6 1882 p105](_Transactions%20CWAAS%20v6%201882.md) and [\*Transactions CWAAS v5 1905 p88](_Transactions%20CWAAS%20v5%201905.md#88) (regarding the coat of arms) and [\*Transactions CWAAS v5 1905 p63](_Transactions%20CWAAS%20v5%201905.md#63) (regarding Robert de Barton).
 
-<a name="408"></a>
+<a id="408"></a>
 
 # p408
 
@@ -182,7 +182,7 @@ See also [\*Transactions CWAAS v6 1882 p105](_Transactions%20CWAAS%20v6%201882.m
 
 *Hartfop is of the marquis fee, parcel of the barony of Kendal aforesaid. Thus amongst the escheats in the 12 Eliz. it is found, that the manors of Hartsop and Strickland Roger, Ladyford, and certain lands in Skelsmergh were holden of the marquis of Northampton in socage, and by the yearly rent of 26 s 8 d, by Edmund Lancaster. And in the 15 Ja. after the death of the said Edmund, the inquisition finds, that he died seised of the premisses, holden as aforesaid, and that Lancelot Lancaster was a son and heir, being then of full age.*"
 
-<a name="513"></a>
+<a id="513"></a>
 
 # p513
 
@@ -192,7 +192,7 @@ See also [\*Transactions CWAAS v6 1882 p105](_Transactions%20CWAAS%20v6%201882.m
 
 "*In 1406, one of the trustees in a settlement of the manor of Ormesheved made by **John de Barton of Ormesheved and Alice his wife**, was Richard de Colleby, parson of the church of Ormesheved.*"
 
-<a name="515-517"></a>
+<a id="515-517"></a>
 
 # pp515-517
 

@@ -83,7 +83,7 @@ The foreword, written by [Handley Moule](Rev.%20Handley%20Moule%20%281841-1920%2
 
 *“A pathetic interest attaches to the authorship of this book. The missionary son who undertook the biography of the missionary father, his father’s true follower in a wealth of capacities covered with the veil of a strong modesty, and called, unlike his father, to work through his life-day under the burthen of imperfect health, was approaching the end of the work when, at the age of thirty-nine, in his Devonshire parish, a sudden pang betrayed internal mischief, and within a day (October 3rd, 1909) he died. Cecil Barton is dear to my memory, from the time when he was a little boy to the days when he was the capable and earnest missionary in the Punjab and Kashmir, and then, when health compelled him to leave the Eastern field, the model country pastor at Rousdon, near Lyme, He was intellectually alert and strong, a fine and cultivated musician, gentlest of personalities, yet attractive and influential with the type of men found in an English station in India, and equally so with Indian natives and with English villagers. His faith was firm and calm, thought out upon the mental side, deep and tender upon the spiritual. It generated in him not so much inward exhilaration, as a tranquil walk of loving duty. Perhaps no young missionary ever went to his far-off work with less of the romantic motive and more of the dutiful.”*
 
-<a name="Children"></a>
+<a id="Children"></a>
 
 # Children
 

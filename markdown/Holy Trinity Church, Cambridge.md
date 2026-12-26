@@ -13,7 +13,7 @@ type: place
 
 Above: Google Streetview of Holy Trinity Church, Cambridge (embedded by [Streetcities](http://www.streetcities.com/) )
 
-<a name="Stained glass"></a>
+<a id="Stained glass"></a>
 
 # Stained glass window and plaque
 
@@ -34,7 +34,7 @@ To the left of the altar is a stained glass window bearing the image of Rev. Joh
 ![Holy Trinity Church, Cambridge, stained glass window left of altar showing Rev John Barton Detail.JPG](../files/Holy%20Trinity%20Church%2C%20Cambridge%2C%20stained%20glass%20window%20left%20of%20altar%20showing%20Rev%20John%20Barton%20Detail.JPG "Holy Trinity Church, Cambridge, stained glass window left of altar showing Rev John Barton Detail.JPG")\
 ![Holy Trinity Church, Cambridge, plaque next to stained glass window.JPG](../files/Holy%20Trinity%20Church%2C%20Cambridge%2C%20plaque%20next%20to%20stained%20glass%20window.JPG "Holy Trinity Church, Cambridge, plaque next to stained glass window.JPG")
 
-<a name="Brookside"></a><a name="Vicarage"></a>
+<a id="Brookside"></a><a id="Vicarage"></a>
 
 # The Vicarage at 7 Brookside
 

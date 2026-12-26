@@ -15,7 +15,7 @@ portrait: "../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Bar
 - A keen amateur artist; we have one of her [sketchbooks](_Emily%20Dougan%27s%201856%20Sketchbook.md).
 - Died 3 January 1877, aged 70. Buried at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md).
 
-<a name="Miniature"></a>\
+<a id="Miniature"></a>\
 ![Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG](../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG")
 
 ![Emily Dougan 1806-1877.jpg](../files/Emily%20Dougan%201806-1877.jpg "Emily Dougan 1806-1877.jpg")

@@ -45,7 +45,7 @@ type: page
 
 Even discounting some distant [royal ancestry](royal%20ancestry.md), many of the ancestors on this site have connections to some well known names:
 
-<a name="Thomas Pennant"></a>
+<a id="Thomas Pennant"></a>
 
 # [Thomas Pennant (1726-1798)](http://en.wikipedia.org/wiki/Thomas_Pennant)
 
@@ -54,7 +54,7 @@ The famous early travel writer met [Bernard Barton of Carlisle (1728-1773)](Bern
 
 "*May. 28* [1772]*. Saw at Mr [Bernard Burton](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md)'s, a pleasing sight of twelve little industrious girls spinning at once at a horizontal wheel, which set twelve bobbins in motion; yet so contrived that should any accident happen to one, the motion of that might be stopped without any impediment to the others.*"
 
-<a name="Joseph Priestley"></a>
+<a id="Joseph Priestley"></a>
 
 # [Rev. Dr. Joseph Priestley (1733-1804)](http://en.wikipedia.org/wiki/Joseph_Priestley)
 
@@ -65,7 +65,7 @@ Priestley wrote a reply "*in which he tells me that he is now preparing for the 
 
 The next year Priestley published a 40 page pamphlet entitled <u>**A Sermon on the Subject of the Slave Trade (1788)**</u>, which is online [here](http://www.archive.org/details/sermononsubjecto00prie). Its opening paragraph reads: "*I Publish this discourse not only in compliance with the request of a society of christians whom I think myself happy in every opportunity of obliging, but also because I thought that some of the arguments on which I have insisted had not been sufficiently urged by other writers on the same subject, and at the same time to evince my readiness to join with christians of all denominations in what appears to me to be right and just.*"
 
-<a name="William Paley"></a>
+<a id="William Paley"></a>
 
 # [Rev. William Paley (1743-1805)](http://en.wikipedia.org/wiki/William_Paley)
 
@@ -80,7 +80,7 @@ The [Fair Minute Book of the London Committee for the Abolition of the Slave Tra
 
 John's eldest daughter [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.md) was openly influenced by Paley's creationist arguments in her work "Harry Beaufoy; or the Pupil of Nature", and acknowledges him in her introduction. Of course this was nearly 40 years before '[On the Origin of Species](http://en.wikipedia.org/wiki/On_the_Origin_of_Species)' was published.
 
-<a name="William Roscoe"></a>
+<a id="William Roscoe"></a>
 
 # [William Roscoe (1753-1831)](http://en.wikipedia.org/wiki/William_Roscoe)
 
@@ -89,7 +89,7 @@ When he was ~19, Roscoe attempted to woo [Maria Done (1752-1784)](Maria%20Done%2
 
 A new biography of Roscoe, "The Roscoes of Liverpool" has been published online by Kevin Littlewood, who found use for the [letters](_John%20Barton%20the%20Elder%20Correspondence.md) on this site and as a consequence gives rather more credit to the Barton-Roscoe friendship than previous biographers have. It is available for purchase as an e-Book (PDF) from <http://roscoesofliverpool.blogspot.com/> and is highly recommended.
 
-<a name="James Stephen"></a><a name="Sir James Stephen"></a>
+<a id="James Stephen"></a><a id="Sir James Stephen"></a>
 
 # [James Stephen (1758-1832)](http://en.wikipedia.org/wiki/James_Stephen_(politician)) and [Sir James Stephen (1789-1859)](http://en.wikipedia.org/wiki/James_Stephen_(undersecretary))
 
@@ -100,14 +100,14 @@ His son [Sir James Stephen (1789-1859)](http://en.wikipedia.org/wiki/James_Steph
 
 After the death of [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md), Sir James became the guardian of John's daughter [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md) and gave her away in marriage to [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md). Both Stephens are mentioned in a [biography of their grandson/son James Fitzjames Stephen](http://www.archive.org/details/lifeofsirjamesfi00stepuoft).
 
-<a name="Charles Simeon"></a>
+<a id="Charles Simeon"></a>
 
 # [Charles Simeon (1759-1836)](http://en.wikipedia.org/wiki/Charles_Simeon)
 
 [![external image CharlesSimeon.jpg](http://upload.wikimedia.org/wikipedia/commons/8/82/CharlesSimeon.jpg "external image CharlesSimeon.jpg")](http://en.wikipedia.org/wiki/Charles_Simeon)\
 The famous evangelist was a friend of the Elliotts, in particular [Mary Sophia Elliott (1790-1843)](Mary%20Sophia%20Elliott%20%281790-1843%29.md), according to the [\*Memoirs of Emily Elliott](_Memoirs%20of%20Emily%20Elliott.md). He performed the marriage of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md), in 1831 at Holy Trinity Church, Marylebone Road, London (which was then only 3 years old).
 
-<a name="William Wilberforce"></a>
+<a id="William Wilberforce"></a>
 
 # [William Wilberforce (1759-1833)](http://en.wikipedia.org/wiki/William_Wilberforce)
 
@@ -116,7 +116,7 @@ Politician, leading abolitionist, and a key ally of the [Society for Effecting t
 
 See also [\*Slave Trade Minutes 1787-1788](_Slave%20Trade%20Minutes%201787-1788.md).
 
-<a name="Thomas Clarkson"></a>
+<a id="Thomas Clarkson"></a>
 
 # [Thomas Clarkson (1760-1846)](http://en.wikipedia.org/wiki/Thomas_Clarkson)
 
@@ -127,7 +127,7 @@ Leading abolitionist, and one of the founders of the [Society for Effecting the 
 
 See also [\*Slave Trade Minutes 1787-1788](_Slave%20Trade%20Minutes%201787-1788.md).
 
-<a name="Emperor Akbar Shah II"></a>
+<a id="Emperor Akbar Shah II"></a>
 
 # [Emperor Akbar Shah II (1760-1837)](http://en.wikipedia.org/wiki/Akbar_Shah_II)
 
@@ -137,7 +137,7 @@ The second-to-last Mughal Emperor of India, he was essentially a puppet of the [
 
 A lengthier account describing Elliott's work in the court is given in [\*Hudson 1999](_Hudson%201999.md).
 
-<a name="Zachary Macaulay"></a><a name="Macaulays"></a>
+<a id="Zachary Macaulay"></a><a id="Macaulays"></a>
 
 # The Macaulays
 
@@ -147,21 +147,21 @@ According to [Emily Elliot's memoirs](_Memoirs%20of%20Emily%20Elliott.md), the M
 
 His son [Baron Thomas Babington Macaulay (1800-1859](http://en.wikipedia.org/wiki/Thomas_Babington_Macaulay,_1st_Baron_Macaulay); ABOVE RIGHT) was the author of many works. His poem "[Horatius](http://www.englishverse.com/poems/horatius)" featured prominently in the 2013 Tom Cruise sci-fi film [Oblivion](http://en.wikipedia.org/wiki/Oblivion_(2013_film)). His <u>Essay on Lord Clive</u> (online [here](http://books.google.co.uk/books?id=fDjb6HH5xm4C&lpg=PP1&ots=tzI2QAUrEu&dq=Thomas%20Babington%20Macaulay%20lord%20clive&pg=PA23#v=onepage&q&f=false)) is (mis?)quoted in [Emily's memoir p5](_Memoirs%20of%20Emily%20Elliott.md#5), and his <u>Critical, historical and miscellaneous essays, Volume 6 (1860)</u> contains an essay (online [here, p360](http://www.archive.org/details/criticalhistori06macauoft)), originally published in the Edinburgh Review #90 in 1827, defending the late [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md) in his [dispute with Thomas Moody about slavery in the West Indies](_Dougan%201826.md).
 
-<a name="Charles Lamb"></a>
+<a id="Charles Lamb"></a>
 
 # [Charles Lamb (1775-1834)](http://en.wikipedia.org/wiki/Charles_Lamb_(writer))
 
 [![external image CharlesLamb_01.jpg](http://upload.wikimedia.org/wikipedia/commons/0/0e/CharlesLamb_01.jpg "external image CharlesLamb_01.jpg")](http://en.wikipedia.org/wiki/Charles_Lamb_(writer))\
 A well-known writer in his day, and a close friend of [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md).
 
-<a name="Lord Byron"></a>
+<a id="Lord Byron"></a>
 
 # [Lord Byron (1788-1824)](http://en.wikipedia.org/wiki/Lord_byron)
 
 [![external image 800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg/800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg "external image 800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg")](http://en.wikipedia.org/wiki/Lord_byron)\
 The famous "mad, bad and dangerous to know" poet sent a letter in 1812 to [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md), praising his work: "*I think more highly of your poetical talents than it would perhaps gratify you to hear expressed, for I believe from what I observe of your mind that you are above flattery*" while also urging him not to give up the day job: "*do not renounce writing, but never trust entirely to Authorship*" ([\*Byron letters pp178-179](_Byron%20letters.md)).
 
-<a name="Napoleon III"></a>
+<a id="Napoleon III"></a>
 
 # [Louis-Napoléon Bonaparte (1808-1873)](http://en.wikipedia.org/wiki/Napoleon_III_of_France)
 
@@ -170,7 +170,7 @@ Nephew of [Napoléon Bonaparte](http://en.wikipedia.org/wiki/Napoleon_I). In 184
 
 "*It was at this time our parents travelled in Spain and Portugal. One curious little incident my [Father](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) used to tell of this time, in addition to scenes of Bullfights, Tournaments etc. Putting up their carriage at a country inn for the night, the Innkeeper apologized for limited room - and said there was but a wooden partition between the bedroom he could offer them, and that of a single gentleman who was in the other part of the room - 'but he was a very quiet gentleman'. To such good travellers this mattered not - and next morning their quiet friend and they breakfasted together, and had a little conversation on travelling in Spain, politics etc. When this young man, then about 20, left the room the Innkeeper said confidentially to my Father 'Who do you think that is, Segnor? Prince Louis Napoleon! now exiled from his country'. It was little thought at that time that he would ever be Emperor of France.*"
 
-<a name="Edward Fitzgerald"></a>
+<a id="Edward Fitzgerald"></a>
 
 # [Edward Fitzgerald (1809-1883)](http://en.wikipedia.org/wiki/Edward_FitzGerald_(poet))
 
@@ -187,14 +187,14 @@ A close friend of [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%
 *Would not we shatter it to bits--and then*\
 *Re-mould it nearer to the Heart's Desire!*" (v99)
 
-<a name="The Keans"></a>
+<a id="The Keans"></a>
 
 # The Keans: [Charles Kean (1811-1868)](http://en.wikipedia.org/wiki/Charles_Kean) and [Ellen Tree (1805-1880)](http://en.wikipedia.org/wiki/Ellen_Tree)
 
 [![external image Charles_Kean_Hamlet_1838.jpg](http://upload.wikimedia.org/wikipedia/commons/2/27/Charles_Kean_Hamlet_1838.jpg "external image Charles_Kean_Hamlet_1838.jpg")](http://en.wikipedia.org/wiki/Charles_Kean)[![external image Ellen_Kean.jpg](http://upload.wikimedia.org/wikipedia/commons/c/c0/Ellen_Kean.jpg "external image Ellen_Kean.jpg")](http://en.wikipedia.org/wiki/Ellen_Tree)\
 Shakespearean actors and friends of [Mary Sophia Elliott (1790-1843)](Mary%20Sophia%20Elliott%20%281790-1843%29.md) and her relatives, according to the [\*Memoirs of Emily Elliott p2](_Memoirs%20of%20Emily%20Elliott.md#2).
 
-<a name="Karl Marx"></a>
+<a id="Karl Marx"></a>
 
 # [Karl Marx (1818-1883)](http://en.wikipedia.org/wiki/Karl_marx)
 
@@ -204,7 +204,7 @@ Marx discussed the economic works of [John Barton Senior (1789-1852)](John%20Bar
 
 He describes the economic works of [David Ricardo (1772-1823)](http://en.wikipedia.org/wiki/David_Ricardo) as "*hair-raising nonsense*" and continues: "*as he says himself, he received the impetus for it from Barton’s work, which must therefore be examined.*" However he is much kinder towards Barton's work, saying: "*Mr. Barton, in the above publication, has, I think, taken a correct view of some of the effects of an increasing amount of fixed capital on the condition of the labouring classes. His Essay contains much valuable information*" and "*indisputably, Barton has very great merit*", though he does go on to point out "*Barton’s error or deficiency*" as he sees it.
 
-<a name="Edward VII"></a>
+<a id="Edward VII"></a>
 
 # [Edward VII (1841-1910)](http://en.wikipedia.org/wiki/Edward_VII_of_the_United_Kingdom)
 
@@ -216,7 +216,7 @@ Christened 'Albert Edward', he was the son and heir of [Queen Victoria](http://e
 
 In 1892, after [Dr William Henry Broadbent (1835-1907)](Sir%20William%20Henry%20Broadbent%20%281835-1907%29.md) had helped to save the life of his second son [Prince George](http://en.wikipedia.org/wiki/George_V_of_the_United_Kingdom) (though he failed to save the life of his eldest son and heir-presumptive [Prince Albert](http://en.wikipedia.org/wiki/Albert_Victor,_Duke_of_Clarence_and_Avondale)), the Prince of Wales [appointed the doctor](_Broadbent%201976.md#Royal%20appointment) his 'Physician in Ordinary'. Sir William's niece [Esther](Esther%20Broadbent%20%281873-1959%29.md) would four years later [marry](_Cecil%20%26%20Esther%27s%20wedding%20photos%2C%201896.md) [Emily](Emily%20Elliott%20%281839-1924%29.md)'s son [Cecil](Rev.%20Cecil%20Barton%20%281870-1909%29.md) in India, leaving them and their heirs with two different family connections to the man for whom the [Edwardian period](http://en.wikipedia.org/wiki/Edwardian_era) is named.
 
-<a name="Fiennes"></a>
+<a id="Fiennes"></a>
 
 # The Twisleton-Wykeham-Fiennes family
 

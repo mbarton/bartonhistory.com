@@ -18,7 +18,7 @@ Emily described her own life in some detail in a really rather interesting [memo
 
 ![Emily Eugenia Elliott aged 15 and brother Arthur, by R A Heapy 1854.jpg](../files/Emily%20Eugenia%20Elliott%20aged%2015%20and%20brother%20Arthur%2C%20by%20R%20A%20Heapy%201854.jpg "Emily Eugenia Elliott aged 15 and brother Arthur, by R A Heapy 1854.jpg")![Emily Eugenia Elliott 1839-1924.jpg](../files/Emily%20Eugenia%20Elliott%201839-1924.jpg "Emily Eugenia Elliott 1839-1924.jpg")
 
-LEFT: Emily with her brother [Arthur](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md) in ~1854, aged 15 and 13 respectively. Portrait<a name="portrait of Arthur and Emily"></a> by R. A. Heapy inherited by [Lt. Col. Ted Barton (1897-1971)](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md) from [Kathleen Barton (b.1874)](Kathleen%20Barton%20%28b.1874%29.md).\
+LEFT: Emily with her brother [Arthur](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md) in ~1854, aged 15 and 13 respectively. Portrait<a id="portrait of Arthur and Emily"></a> by R. A. Heapy inherited by [Lt. Col. Ted Barton (1897-1971)](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md) from [Kathleen Barton (b.1874)](Kathleen%20Barton%20%28b.1874%29.md).\
 RIGHT: Emily as a young woman.
 
 ![Rev John and Emily Barton July 1864.jpg](../files/Rev%20John%20and%20Emily%20Barton%20July%201864.jpg "Rev John and Emily Barton July 1864.jpg")\
@@ -31,7 +31,7 @@ Back row: [Ethel](Ethel%20Barton%20%281871-1937%29.md), [Jack](Rev.%20Jack%20Bar
 ![Emily Barton nee Elliott.jpg](../files/Emily%20Barton%20nee%20Elliott.jpg "Emily Barton nee Elliott.jpg")![Emily Eugenia Barton nee Elliott aged 80.jpg](../files/Emily%20Eugenia%20Barton%20nee%20Elliott%20aged%2080.jpg "Emily Eugenia Barton nee Elliott aged 80.jpg")\
 Emily in 1919, aged 80.
 
-<a name="Children"></a>
+<a id="Children"></a>
 
 # Children
 

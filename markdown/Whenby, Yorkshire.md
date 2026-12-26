@@ -21,7 +21,7 @@ As shown on the maps above, Stearsy is only a stone's throw from Whenby, (while 
 
 [Sir John](http://johnlisle.org/steadman/tng/getperson.php?personID=I38594&tree=stedman_uk) was supposedly the father of [Robert de Barton, King's clerk (13th-14thC)](Robert%20de%20Barton%2C%20King%27s%20clerk%20%2813th-14thC%29.md), of Carlisle. Sir John's coat of arms ("**port d'ermiine, sur les fes gules, trois annulets d'or**."), is the [same as those of the Whenby Bartons](Coats%20of%20Arms.md#At%20Whenby,%20Yorkshire), described below.
 
-<a name="Bartons"></a>
+<a id="Bartons"></a>
 
 # Bartons of Whenby
 

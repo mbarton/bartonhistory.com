@@ -29,7 +29,7 @@ Christ Church, Shimla, now (image from <http://www.panoramio.com/photo/1135216>)
 ![Shimla, India (possibly Longwood, with Woodhall Cottage near the middle).jpg](../files/Shimla%2C%20India%20%28possibly%20Longwood%2C%20with%20Woodhall%20Cottage%20near%20the%20middle%29.jpg "Shimla, India (possibly Longwood, with Woodhall Cottage near the middle).jpg")\
 Shimla, possibly looking towards [Longwood](http://en.wikipedia.org/wiki/Longwood,_Shimla).
 
-<a name="Woodhall"></a>
+<a id="Woodhall"></a>
 
 # Woodhall Cottage
 

@@ -13,16 +13,16 @@ type: place
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.77886298489646~-2.918297052383423&lvl=15&sty=s&where1=Ivegill%2C+Cumbria) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.77886298489646~-2.918297052383423&rtp=~pos.54.78064499795437_-2.905679941177368_Ivegill%2C+Cumbria&lvl=15&sty=s)
 
-<a name="Sites"></a>
+<a id="Sites"></a>
 
 # Sites of interest
 
 [Ive Bank](Ive%20Bank%2C%20Ivegill.md), a house believed once to have been owned by [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md), sits next to the river at the south end of the village, next to an ancient stone packhorse bridge (see below). Across the road is a farm called [The Grange](The%20Grange%2C%20Ivegill.md), which belonged to the Bewley family. About 1 mile to the west of Ivegill are [High Head Castle](http://en.wikipedia.org/wiki/High_head_castle) and [High Head Chapel](High%20Head%20Chapel.md) which some Bartons helped to build and run.
 
 ![external image 127538_a80249e8.jpg](http://s0.geograph.org.uk/photos/12/75/127538_a80249e8.jpg "external image 127538_a80249e8.jpg")\
-The packhorse bridge in Ivegill. (Image from <http://www.geograph.org.uk/photo/127538>)<a name="bridge"></a>
+The packhorse bridge in Ivegill. (Image from <http://www.geograph.org.uk/photo/127538>)<a id="bridge"></a>
 
-<a name="Bartons"></a>
+<a id="Bartons"></a>
 
 # Bartons of Ivegill
 
@@ -49,7 +49,7 @@ The following Bartons of Ivegill are recorded in various parish registers:
 
 Of course there are other Bartons in these records that may be from Ivegill without it having been stated explicitly. Other children of Bernard Barton & Mary Porter, for example, are in the [\*High Head baptismal register](_High%20Head%20baptismal%20register.md) without it being stated that they are from Ivegill.
 
-<a name="Parish"></a>
+<a id="Parish"></a>
 
 # Parish allegiance
 
