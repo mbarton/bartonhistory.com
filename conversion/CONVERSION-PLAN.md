@@ -1,6 +1,6 @@
 # Markdown conversion cleanup plan
 
-**Status:** In progress. Non-embed double-bracket constructs and raw HTML cleanup are complete. Embedded widgets, image normalization, anchor convention decision, and link repair remain outstanding.
+**Status:** In progress. Non-embed double-bracket constructs and raw HTML cleanup are complete. Link repair is partially done (tracking + initial fixes, red links identified as renderer concern). Embedded widgets, image normalization, anchor convention decision, and encoding fixes remain outstanding.
 
 ## Progress
 
@@ -10,9 +10,9 @@
 | Embedded widgets (253 items, review-gated) | Outstanding — needs human review |
 | Raw HTML cleanup (`<u>`, `<sup>`, `<a id>`, `<br>`) | **All done.** `<u>`: retain in allowlist. `<sup>`: 7 ordinal suffixes retain in allowlist. `<a id>`: 461 converted from `<a name>`, needs allowlist. `<br>`: all 5 removed. |
 | External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
-| Local image fixes (2 missing targets) | Outstanding |
+| Local image fixes (2 missing targets) | **Done.** Both were filename mismatches: Dora Broadbent image (double space in URL), mdbarton.jpg (extension case `.jpg` → `.JPG`). |
 | Anchor convention and fragment cleanup | **Partial.** `<a name>` → `<a id>` conversion done (461 anchors). Convention decision (heading IDs vs inline `<a id>`) and full fragment validation still outstanding. |
-| Broken link repair (396 items) | Outstanding |
+| Broken link repair (396 items) | **Partial.** Tracking tables created (MISSING.md, MATCHES.md). 11 confirmed matches fixed (44 link replacements). 2 capitalization fixes. 1 page rename fix (Living descendants → Living connections, 12 links). ~363 remaining are red links — renderer concern (added to renderer plan, PR #3). |
 | Encoding fixes (mojibake) | Outstanding |
 
 ## Purpose
@@ -178,8 +178,8 @@ Content cleanup should not move standard rendering behavior into one-off source 
 2. **~~Mechanical markup cleanup:~~** convert regular non-embed links with a tested codemod, excluding maps, other review-gated embeds, and images; manually handle the exceptions. ** Done** (PR #5: 128 constructs resolved).
 3. **Anchor convention and fragment cleanup:** ~~approve an explicit ID convention independently of automatic renderer slugs, then update targets and links and run a full fragment check.~~ **Partial.** `<a name>` → `<a id>` conversion done (461 anchors, PR #6). Convention decision (heading IDs vs inline `<a id>`) and full fragment validation still outstanding.
 4. **~~Raw formatting cleanup:~~** review underline and superscript by document meaning, then handle the five table `<br>` tags. ** Done** (`<u>` retained in allowlist, `<sup>` partially retained, `<br>` all removed).
-5. **Approved embed and image changes:** implement only the recorded map, embed, and image decisions; repair the two missing local targets separately. ** Outstanding.**
-6. **Corpus validation:** repair remaining broken links and encoding issues, then scan for all forbidden or unreviewed constructs. ** Outstanding.**
+5. **Approved embed and image changes:** implement only the recorded map, embed, and image decisions; ~~repair the two missing local targets separately.~~ ** Partial.** Two missing local targets fixed (filename mismatches). Map/embed decisions still outstanding.
+6. **Corpus validation:** ~~repair remaining broken links and encoding issues, then scan for all forbidden or unreviewed constructs.~~ ** Partial.** Broken link tracking and initial fixes done (PR #8). Red links identified as renderer concern (PR #3). Encoding fixes and final corpus scan still outstanding.
 
 Keep each workstream in a separate reviewable commit so content semantics can be reviewed independently from mechanical transformations.
 
