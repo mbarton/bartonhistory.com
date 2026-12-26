@@ -232,7 +232,7 @@ Wide-area Google views (z ≤ 11 or very wide span) centered on a region rather 
 
 ## Embeds that exactly match their own page
 
-**Update 2026-12-26: done.** The 32 exact-match embeds on these 24 pages were removed and replaced with `location` front matter coordinates (Bing map center `cp` used as the source). Six pages had conflicting coordinates within their embeds: four are resolved in the PR (Bartons Farm, Ivegill and Parsy Close keep the map center; Parkwood Mills uses the MapChannels center), and two (Ive Bank, Thornhaugh) are pending further review. The tables below are the original inventory.
+**Update 2026-12-26: done.** The 32 exact-match embeds on these 24 pages were removed and replaced with `location` front matter coordinates (Bing map center `cp` used as the source). Six pages had conflicting coordinates within their embeds: five are resolved in the PR (Bartons Farm, Ivegill and Parsy Close keep the map center; Parkwood Mills uses the MapChannels center; Ive Bank uses the pushpin, which matches the house by the Ive), and one (Thornhaugh) is pending further review. The tables below are the original inventory.
 
 **Flag for decision:** place pages whose map embed shows the very place the page is about. 24 place pages, 32 embeds. These are the lowest-information-loss candidates for conversion to a plain link — the page title already names the place, and a link (optionally with the coordinates) preserves everything the embed's URL encodes.
 
