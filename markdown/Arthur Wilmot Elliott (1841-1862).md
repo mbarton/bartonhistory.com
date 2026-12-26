@@ -16,7 +16,7 @@ LEFT: Arthur (aged 13) with his sister [Emily](Emily%20Elliott%20%281839-1924%29
 
 # Mentions in his sister [Emily's Memoir](_Memoirs%20of%20Emily%20Elliott.md):
 
-"*And here* [[Tattingstone Rectory, Suffolk](Tattingstone%20Rectory%2C%20Suffolk.md) ]*, during 3 or 4 quiet years, I and my brother **Arthur**, and sister [Isabel](Isabel%20Maria%20Elliott%20%281842-1870%29.md), were born.*" [p11](_Memoirs%20of%20Emily%20Elliott.md#11)
+"*And here* [Tattingstone Rectory, Suffolk](Tattingstone%20Rectory%2C%20Suffolk.md) *, during 3 or 4 quiet years, I and my brother **Arthur**, and sister [Isabel](Isabel%20Maria%20Elliott%20%281842-1870%29.md), were born.*" [p11](_Memoirs%20of%20Emily%20Elliott.md#11)
 
 "*My dear [Mother](Emily%20Dougan%20%281806-1877%29.md)'s quiet time was nearly over, and my sister [Isabel](Isabel%20Maria%20Elliott%20%281842-1870%29.md) was but a few months old when my Father was off again on his travels, leaving a good Curate in the Rectory. This time there were 6 children to leave. [Alicia](Alicia%20Elliott%20%281832-1912%29.md) and [Charlie](Charles%20Pearson%20Elliott%20%281833-1876%29.md) were disposed of among relations, and we four little ones, [Willie](William%20Henry%20Elliott%20%281837-1844%29.md) and I, **Arthur** and [Isabel](Isabel%20Maria%20Elliott%20%281842-1870%29.md), found a home at [Bromley](http://en.wikipedia.org/wiki/Bromley) in Kent with a married Governess, a Mrs. Hewison, a very sweet person, whom we involuntarily called 'mama' for two or three years, knowing no other; and she did indeed act a mother's part to us.*" [p11](_Memoirs%20of%20Emily%20Elliott.md#11)
 

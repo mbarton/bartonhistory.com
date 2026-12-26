@@ -29,7 +29,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (3).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%283%29.jpg "Emily Dougan 1856 Sketchbook (3).jpg")\
 *"Rheinfels & the Maus from St. Goar July 2 '56."*\
-[[Burg Rheinfels](http://en.wikipedia.org/wiki/Burg_Rheinfels) and [Burg Maus](http://en.wikipedia.org/wiki/Burg_Maus), near [Sankt Goar](http://en.wikipedia.org/wiki/Sankt_Goar).]\
+[Burg Rheinfels](http://en.wikipedia.org/wiki/Burg_Rheinfels) and [Burg Maus](http://en.wikipedia.org/wiki/Burg_Maus), near [Sankt Goar](http://en.wikipedia.org/wiki/Sankt_Goar).\
 ![external image burg_rheinfels.jpg](http://djtravel.homestead.com/files/burg_rheinfels.jpg "external image burg_rheinfels.jpg")\
 (Burg Rheinfels; image from <http://djtravel.homestead.com/castles.html>)
 
@@ -37,7 +37,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (3b).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%283b%29.jpg "Emily Dougan 1856 Sketchbook (3b).jpg")\
 *"The Katze and Goarshausen July 2, '56"*\
-[[Burg Katz](http://en.wikipedia.org/wiki/Burg_Katz) over [Sankt Goarshausen](http://en.wikipedia.org/wiki/St._Goarshausen)]\
+[Burg Katz](http://en.wikipedia.org/wiki/Burg_Katz) over [Sankt Goarshausen](http://en.wikipedia.org/wiki/St._Goarshausen)\
 ![external image 19662805.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/19662805.jpg "external image 19662805.jpg")\
 (Image from <http://www.panoramio.com/photo/19662805>)
 
@@ -45,7 +45,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (4).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%284%29.jpg "Emily Dougan 1856 Sketchbook (4).jpg")\
 *"Top of the Lurlei"*\
-[[Lorelei](http://en.wikipedia.org/wiki/Lorelei) rock, near [Sankt Goarshausen](http://en.wikipedia.org/wiki/St._Goarshausen)]\
+[Lorelei](http://en.wikipedia.org/wiki/Lorelei) rock, near [Sankt Goarshausen](http://en.wikipedia.org/wiki/St._Goarshausen)\
 ![external image 24821074.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/24821074.jpg "external image 24821074.jpg")\
 (Image from <http://www.panoramio.com/photo/24821074>)
 
@@ -79,7 +79,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (9).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%289%29.jpg "Emily Dougan 1856 Sketchbook (9).jpg")\
 *"Rouenthal. August 30th, '56"*\
-[[Rauenthal](http://de.wikipedia.org/wiki/Rauenthal_(Rheingau)), in the [Rhinegau](http://en.wikipedia.org/wiki/Rheingau).]\
+[Rauenthal](http://de.wikipedia.org/wiki/Rauenthal_(Rheingau)), in the [Rhinegau](http://en.wikipedia.org/wiki/Rheingau).\
 ![external image 2143368.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/2143368.jpg "external image 2143368.jpg")\
 (Image from <http://www.panoramio.com/photo/2143368>)
 
@@ -87,7 +87,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (10).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2810%29.jpg "Emily Dougan 1856 Sketchbook (10).jpg")\
 *"Goldene Kette, Schwalbach, Sept. 18 '56"*\
-[[Bad Schwalbach](http://en.wikipedia.org/wiki/Bad_Schwalbach), known as Langenschwalbach until 1927. This hotel doesn't seem to exist any more, but another artist painted it while it did:]\
+[Bad Schwalbach](http://en.wikipedia.org/wiki/Bad_Schwalbach), known as Langenschwalbach until 1927. This hotel doesn't seem to exist any more, but another artist painted it while it did:\
 ![external image 7575084-67-1.JPG.tif&tmp=Large&quality=70&width=500](http://images1.bonhams.com/erez4/erez?src=Images/live/2008-01/31/7575084-67-1.JPG.tif&tmp=Large&quality=70&width=500 "external image 7575084-67-1.JPG.tif&tmp=Large&quality=70&width=500")\
 'Hotel of the Golden Chain, Langen - Schwalbach' by William Callow, RWS (British, 1812-1908)\
 (Image from <http://www.bonhams.com/cgi-bin/public.sh/pubweb/publicSite.r?sContinent=EUR&screen=lotdetailsNoFlash&iSaleItemNo=3779591&iSaleNo=16281&iSaleSectionNo=1>)
@@ -96,7 +96,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (11).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2811%29.jpg "Emily Dougan 1856 Sketchbook (11).jpg")\
 *"Freiburg Munster. Sep. 20th '56."*\
-[[Freiburg Minster](http://en.wikipedia.org/wiki/Freiburg_Minster).]\
+[Freiburg Minster](http://en.wikipedia.org/wiki/Freiburg_Minster).\
 ![external image Freiburg_von_Schlossberg_aus_w.jpg](http://www.freiburg-madison.de/images/Freiburg/Freiburg_von_Schlossberg_aus_w.jpg "external image Freiburg_von_Schlossberg_aus_w.jpg")\
 (Image from <http://www.freiburg-madison.de/about_freiburg.htm>)
 
@@ -104,7 +104,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (12).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2812%29.jpg "Emily Dougan 1856 Sketchbook (12).jpg")\
 *"Righi Sep. 23"*\
-[[Rigi](http://en.wikipedia.org/wiki/Rigi) mountain next to [Lake Lucerne](http://en.wikipedia.org/wiki/Lake_Lucerne)]\
+[Rigi](http://en.wikipedia.org/wiki/Rigi) mountain next to [Lake Lucerne](http://en.wikipedia.org/wiki/Lake_Lucerne)\
 ![external image 34789432.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/34789432.jpg "external image 34789432.jpg")\
 (Image from <http://www.panoramio.com/photo/34789432>)
 
@@ -112,7 +112,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (13).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2813%29.jpg "Emily Dougan 1856 Sketchbook (13).jpg")\
 *"L. of Lusirne, Sep. 23"*\
-[[Lake Lucerne](http://en.wikipedia.org/wiki/Lake_Lucerne)]\
+[Lake Lucerne](http://en.wikipedia.org/wiki/Lake_Lucerne)\
 ![external image 2189520.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/2189520.jpg "external image 2189520.jpg")\
 (Image from <http://www.panoramio.com/photo/2189520>)
 
@@ -128,13 +128,13 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (14&15).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2814%2615%29.jpg "Emily Dougan 1856 Sketchbook (14&15).jpg")Entrance of Via Mala, Sep 27.![external image via_mala5.jpg](http://jeanmichel.guyon.free.fr/monsite/recits/via_mala5.jpg "external image via_mala5.jpg")
 
-[[Via Mala](http://de.wikipedia.org/wiki/Via_Mala) gorge. Photo from <http://jeanmichel.guyon.free.fr/monsite/recits/via_mala5.jpg>]
+[Via Mala](http://de.wikipedia.org/wiki/Via_Mala) gorge. Photo from <http://jeanmichel.guyon.free.fr/monsite/recits/via_mala5.jpg>
 
 ---
 
 ![Emily Dougan 1856 Sketchbook (17&18).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2817%2618%29.jpg "Emily Dougan 1856 Sketchbook (17&18).jpg")\
 *"Lucarne and Mont Pilat Sep 23"*\
-[[Lucerne](http://en.wikipedia.org/wiki/Lucerne) and [Pilatus](http://en.wikipedia.org/wiki/Pilatus_(mountain)) mountain]\
+[Lucerne](http://en.wikipedia.org/wiki/Lucerne) and [Pilatus](http://en.wikipedia.org/wiki/Pilatus_(mountain)) mountain\
 ![external image 38691133.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/38691133.jpg "external image 38691133.jpg")\
 (Image from <http://www.panoramio.com/photo/38691133>)
 
@@ -161,7 +161,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (23&24).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2823%2624%29.jpg "Emily Dougan 1856 Sketchbook (23&24).jpg")\
 *"Chiavenna Sep 29"*\
-[[Chiavenna](http://en.wikipedia.org/wiki/Chiavenna) in Italy, close to the Swiss border.]\
+[Chiavenna](http://en.wikipedia.org/wiki/Chiavenna) in Italy, close to the Swiss border.\
 ![external image 3974514.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/3974514.jpg "external image 3974514.jpg")\
 (Chiesa de Lorito, Chiavenna; image from <http://www.panoramio.com/photo/3974514>)
 
@@ -169,7 +169,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (25).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2825%29.jpg "Emily Dougan 1856 Sketchbook (25).jpg")\
 *"Varenna & the Lake of Como Oct 3"*\
-[[Varenna](http://en.wikipedia.org/wiki/Varenna) on [Lake Como](http://en.wikipedia.org/wiki/Lake_Como); it seems like this view might be *from* Varenna, looking north.]\
+[Varenna](http://en.wikipedia.org/wiki/Varenna) on [Lake Como](http://en.wikipedia.org/wiki/Lake_Como); it seems like this view might be *from* Varenna, looking north.\
 ![external image 12271845.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/12271845.jpg "external image 12271845.jpg")\
 (Image from <http://www.panoramio.com/photo/12271845>)
 
@@ -198,7 +198,7 @@ View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie
 
 ![Emily Dougan 1856 Sketchbook (28).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2828%29.jpg "Emily Dougan 1856 Sketchbook (28).jpg")\
 *"Prison at Rappallo Oct 17"*\
-[[Castello sul Mare](http://it.wikipedia.org/wiki/Castello_di_Rapallo) in [Rapallo](http://en.wikipedia.org/wiki/Rapallo) on the Italian coast.]
+[Castello sul Mare](http://it.wikipedia.org/wiki/Castello_di_Rapallo) in [Rapallo](http://en.wikipedia.org/wiki/Rapallo) on the Italian coast.
 
 ![external image 293935-800x533-500x333.jpg](http://rete.comuni-italiani.it/foto/2009/wp-content/uploads/2010/01/293935-800x533-500x333.jpg "external image 293935-800x533-500x333.jpg")\
 Image from <http://rete.comuni-italiani.it/foto/2009/293935>.
@@ -207,7 +207,7 @@ Image from <http://rete.comuni-italiani.it/foto/2009/293935>.
 
 ![Emily Dougan 1856 Sketchbook (31&32).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2831%2632%29.jpg "Emily Dougan 1856 Sketchbook (31&32).jpg")\
 *"Spezzia from the beach. Oct 23"*\
-[[La Spezia](http://en.wikipedia.org/wiki/La_Spezia) on the Italian coast]
+[La Spezia](http://en.wikipedia.org/wiki/La_Spezia) on the Italian coast
 
 ---
 

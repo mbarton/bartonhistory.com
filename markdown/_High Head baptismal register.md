@@ -20,7 +20,7 @@ A transcript follows:
 *Anno 1724*\
 *March 24th Baptized Hugh Son of Thomas James of Beck-Foot.*\
 *Anno 1725*\
-***August 1st Baptized [Jane](Jane%20Barton%20%28b.1725%29.md) Daughter of [John Barton of Ive-Gill](John%20Barton%20of%20Ivegill%20%28d.1747%29.md).*** [[online parish records](_Miscellaneous%20records.md) give the year as 1726, presumably a mistake?]\
+***August 1st Baptized [Jane](Jane%20Barton%20%28b.1725%29.md) Daughter of [John Barton of Ive-Gill](John%20Barton%20of%20Ivegill%20%28d.1747%29.md).*** [online parish records](_Miscellaneous%20records.md) give the year as 1726, presumably a mistake?\
 *Anno 1726*\
 *October. Baptized Mary Daughter of John Harrison of Brath-whaite.*\
 *October 25th. Baptized Thomas Son of Thomas James of Beck-Foot.*\
