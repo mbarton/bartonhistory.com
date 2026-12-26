@@ -8,7 +8,7 @@
 |---|---|
 | Non-embed double-bracket constructs (128 items) | **Done** — PR #5 |
 | Embedded widgets (253 items, review-gated) | Outstanding — needs human review |
-| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | Outstanding |
+| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`, `<a name>`, `<br>`: Outstanding |
 | External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
 | Local image fixes (2 missing targets) | Outstanding |
 | Anchor convention and fragment cleanup | Outstanding |
@@ -27,7 +27,7 @@ The counts below come from a fresh pattern audit of `markdown/*.md`, excluding t
 |---|---:|---|
 | Backslash hard-break lines | 16,033 across 173 pages | Keep; this is standard CommonMark and the renderer should support it. |
 | GFM tables | 17 across 7 pages | Keep; enable GFM in the renderer and review visual layout. |
-| Raw `<u>` tags | 1,114 across 96 pages | Replace with semantic Markdown where possible; retain a narrow allowlist only where underline is meaningful. |
+| Raw `<u>` tags | 1,114 across 96 pages | **Decision: retain in HTML allowlist.** Renderer should style via CSS. |
 | Raw `<sup>` tags | 23 across 6 pages | Convert reference markers to ordinary notes/links or retain a narrow allowlist. |
 | Raw `<a name>` anchors | 461 across 42 pages | Preserve existing fragment IDs until an explicit anchor convention is approved; do not couple cleanup to renderer slugs. |
 | Raw `<br>` tags | 5 across 2 pages | Manually rewrite the affected table cells or retain a narrow allowlist. |
@@ -87,13 +87,13 @@ Corpus scan confirms zero non-embed `[[…]]` constructs remain. The 253 `[[Embe
 
 ## 2. Clean up raw HTML by meaning
 
-### Underline
+### Underline — **Decision: retain `<u>` in HTML allowlist**
 
-The 1,114 underline elements often occur inside historical transcriptions, quotations, and legal documents. Do not blindly replace every `<u>…</u>` with emphasis: nested emphasis and documents where underline itself carries meaning need review.
+**Reviewer decision:** Keep all 1,114 `<u>` tags as-is. Add `<u>` to the renderer's HTML allowlist rather than converting to Markdown emphasis.
 
-- Use Markdown emphasis where it preserves the intended semantics.
-- Use an appropriate semantic HTML element only if a small allowlist is justified.
-- Retain `<u>` only where visual underline is genuinely significant.
+Rationale: the underlines occur inside historical transcriptions, quotations, and legal documents where visual underline may carry meaning beyond simple emphasis. Approximately 168 are nested inside existing italic text, making automated conversion to `*` error-prone. Retaining `<u>` preserves the original formatting faithfully.
+
+The renderer should allow `<u>` as a narrow HTML element and apply appropriate styling (e.g., `text-decoration: underline`) via CSS.
 
 The work is concentrated: 519 occurrences are in `markdown/_John Barton the Elder Correspondence.md` and 199 in `markdown/_Maria Done Correspondence.md`, together about 64% of the total.
 
@@ -170,6 +170,7 @@ Content cleanup should not move standard rendering behavior into one-off source 
 - Source-relative `../files/` asset resolution.
 - Deterministic IDs for new headings plus the separately approved explicit ID/anchor convention for legacy targets; legacy content must not be rewritten merely to match an undecided slug algorithm.
 - DOMPurify sanitization, including for future edits, even after the current corpus is cleaned.
+- HTML allowlist including `<u>` (for historical underline emphasis), styled via CSS.
 
 ## Suggested implementation order
 
@@ -190,7 +191,7 @@ Keep each workstream in a separate reviewable commit so content semantics can be
 - Legacy fragment IDs remain stable unless changed under the approved explicit anchor convention, independently of automatic renderer slugs.
 - Every external image has a recorded provenance/licensing review and approved treatment before modification; unresolved items remain unchanged and documented.
 - All local image targets exist or have documented exceptions.
-- Any remaining raw HTML is limited to a documented, minimal allowlist.
+- Any remaining raw HTML is limited to a documented, minimal allowlist (`<u>`, `<sup>`, `<a name>`, `<br>`).
 - All internal page, media, and fragment links pass validation or have documented exceptions.
 - Standard hard breaks and tables remain intact.
 - All 373 content pages remain present and render successfully in the future renderer.
