@@ -33,4 +33,4 @@ type: place
 
 ---
 
-See also <https://archive.org/details/churchinmadrasbe03penn/page/228/mode/2up>:
+See also <https://archive.org/details/churchinmadrasbe03penn/page/228/mode/2up>.
