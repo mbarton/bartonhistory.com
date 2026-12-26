@@ -2,8 +2,8 @@
 title: "Parkwood Mills, Huddersfield"
 type: place
 location:
-  lat: 53.647046
-  lon: -1.835174
+  lat: 53.647937
+  lon: -1.843466
 ---
 
 [View Larger Map](http://www.bing.com/maps/?cp=53.647046262323286~-1.8351738443915933&sty=s&lvl=14&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=53.647046262323286~-1.8351738443915933&sty=s&lvl=14&rtp=~pos.53.647046262323286_-1.8351738443915933_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=sy71q7gvdbvr&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
