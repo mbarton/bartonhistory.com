@@ -302,7 +302,7 @@ The house at [1 Rowan Walk, Hampstead Garden Suburb](https://maps.google.com/map
 
 *We were up and dressed by 12.30 by which time Bunny had returned from her shopping and made the lunch. In spite of the fact that it was* *snowing hard, with some three inches already on the ground, we sallied forth to our pictures, and actually walked all the way to the Lido. "[Strike up the Band](http://en.wikipedia.org/wiki/Strike_Up_the_Band_(film))" - not a particularly good picture but more to Nick's taste than last week's. In fact he could hardly be torn away at the end, having developed a great hero-worship for "Jimmy", alias [Micky Rooney](http://en.wikipedia.org/wiki/Mickey_Rooney)* [sic] *- and not a bad hero for a small boy either - and said he would like to see the whole picture over again.*
 
-[[Embedded YouTube video]](https://www.youtube.com/embed/uSqHJfic0eQ)
+[YouTube](https://www.youtube.com/watch?v=uSqHJfic0eQ)
 
 *We ran our two evening meals into one and had an enormous high tea in the dining-room which we used* **{p1.14}<a id="1.14"></a>** *because that fire has more effect in keeping the plumbing warm than the drawing-room.*
 
@@ -918,7 +918,7 @@ Image from [Museum of London](http://col.museumoflondon.org.uk/media/CCity/full/
 
 *Nick had a date with Audrey in the afternoon to see "[The Thief of Baghdad](http://en.wikipedia.org/wiki/The_Thief_of_Bagdad_(1940_film))".*
 
-[[Embedded YouTube video]](http://www.youtube.com/embed/JrpukRr3c9s)
+[YouTube](https://www.youtube.com/watch?v=JrpukRr3c9s)
 
 *As the cloud of the morning had given place to sunshine, I felt an urge to go on gardening, so Bunny decided to join the picture-goers, and I worked steadily from 2.0 until 7.0. I transplanted the rather stick-in-the-mud onions that went in last autumn and, to keep them company, planted a row of adolescent spinach, one of cabbages, and one of God-knows-what that was sown last autumn and looked like some member of the turnip family. This clearance enabled me to prepare a good stretch at the bottom, digging in some spreading green weed that had covered that end with a fitted carpet from edge to edge.*
 
@@ -1024,7 +1024,7 @@ Image from [Museum of London](http://col.museumoflondon.org.uk/media/CCity/full/
 
 *After an early lunch and a brief shopping raid into Golders Green, we repaired to the Ionic where we saw "[Cross Country Romance](http://www.imdb.com/title/tt0032369/)" an inconsiderable piece of programme padding, and our main objective "[Night Train to Munich](http://www.imdb.com/title/tt0032842/)", a nicely adjusted blend of comedy and thrills in the Hitchcock manner, "[The Lady Vanishes](http://en.wikipedia.org/wiki/The_Lady_Vanishes_(1938_film))" turning up again, in fact.*
 
-[[Embedded YouTube video]](http://www.youtube.com/embed/OwCvinPNHzI)
+[YouTube](https://www.youtube.com/watch?v=OwCvinPNHzI)
 
 *On the way home Bunny dashed off to the Market Place where it was rumoured that an egg might be on sale. But this, it appeared, was Careless Talk, and her only reward was a small cube of cheese, sufficient for baiting one medium-size mouse-trap.*
 
@@ -1040,9 +1040,9 @@ Image from [Museum of London](http://col.museumoflondon.org.uk/media/CCity/full/
 
 *Nick was put to bed in the shelter while we debated whether we would or would not yank him out again to go with us to Kingsley Lodge and sleep there while we saw the film. Our minds were made up by another phone-call from Elizabeth* [Lotery] *to say that the film was starting at 7.30 which it then was. As Nick was still awake it didn't seem so monstrous to disturb him, so he was swathed in a rug and I carried him round and Bunny settled him in Antoinette's bed. The first film, a minor Hitchcock called "[Young and Innocent](http://en.wikipedia.org/wiki/Young_and_Innocent)" was quite good fun, though as usual the sound was so bad that much of the dialogue was unintelligible. We were persuaded to stay on for a comedy film, which I assumed would be a short, but turned out to be an interminable and completely unfunny [Crazy Gang](http://en.wikipedia.org/wiki/The_Crazy_Gang)* **{p1.126}<a id="1.126"></a>** *puerility* ["[Gasbags](http://en.wikipedia.org/wiki/Gasbags)"]*. And in spite of Elizabeth's suggestion that one reel might have been omitted - which no-one, probably, would have noticed - Geoffrey insisted on grinding away relentlessly to the bitter end. There was a cup of tea and some rather obviously left-over cakes in the dining-room afterwards, much needed by an audience almost exhausted by their efforts to convince the exhibitor - and themselves - that the films had been simply lovely.*
 
-[[Embedded YouTube video]](http://www.youtube.com/embed/_xV0uXAvRu4)
+[YouTube](https://www.youtube.com/watch?v=_xV0uXAvRu4)
 
-[[Embedded YouTube video]](http://www.youtube.com/embed/0rMjmOB-bcI)
+[YouTube](https://www.youtube.com/watch?v=0rMjmOB-bcI)
 
 *Nick as usual woke without a murmur, and re-inserted in his rug cocoon, was thrilled to be taken out into the night and to see the stars and some inexplicable searchlights which, as there had been no warning, were apparently just having a bit of fun.*
 
