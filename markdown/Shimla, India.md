@@ -1,15 +1,14 @@
 ---
 title: "Shimla, India"
 type: place
+location:
+  lat: 31.104189
+  lon: 77.174642
 ---
 
 [Shimla](http://en.wikipedia.org/wiki/Shimla) is the beautiful capital city of [Himachal Pradesh](http://en.wikipedia.org/wiki/Himachal_Pradesh) (province) in India, situated on the top of a ridge in the Himalayas. In 1864 the British Raj declared it their 'summer capital'. [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) lived here at least some of the time, though he would have called it 'Simla'. He and his children, including [Esther Broadbent (1873-1959)](Esther%20Broadbent%20%281873-1959%29.md), lived at Woodhall Cottage in [Longwood](http://en.wikipedia.org/wiki/Longwood,_Shimla) (see [below](Shimla%2C%20India.md#Woodhall)).
 
 Shimla (Simla) is also mentioned several times in the [memoir of Esther's mother-in-law Emily Elliott](_Memoirs%20of%20Emily%20Elliott.md), who travelled there with her husband [John](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md).
-
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=k&ll=31.104189,77.174642&spn=0.005512,0.017145&z=16&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=k&ll=31.104189,77.174642&spn=0.005512,0.017145&z=16&source=embed)
 
 ![Shimla, India with Christ Church prominently visible.jpg](../files/Shimla%2C%20India%20with%20Christ%20Church%20prominently%20visible.jpg "Shimla, India with Christ Church prominently visible.jpg")\
 Shimla with Christ Church prominently visible. Picture taken ~1887.\

@@ -1,11 +1,10 @@
 ---
 title: "High Head Chapel"
 type: place
+location:
+  lat: 54.783807
+  lon: -2.927744
 ---
-
-[[Embedded Google map]](https://maps.google.co.uk/maps?q=54.783807,-2.927744&num=1&t=h&sll=54.780699,-2.906449&sspn=0.051496,0.128059&gl=uk&ie=UTF8&ll=54.783786,-2.927728&spn=0.00735,0.034289&z=15&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?q=54.783807,-2.927744&num=1&t=h&sll=54.780699,-2.906449&sspn=0.051496,0.128059&gl=uk&ie=UTF8&ll=54.783786,-2.927728&spn=0.00735,0.034289&z=15&source=embed)
 
 High Head chapel, now a private house, was a chapel in the grounds of the now-ruined [High Head Castle](http://en.wikipedia.org/wiki/High_Head_Castle). The chapel is about a mile west of [Ivegill](Ivegill.md), and members of the Barton family evidently contributed to its restoration.
 

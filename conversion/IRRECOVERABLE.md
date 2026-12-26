@@ -7,11 +7,19 @@ Interactive embeds whose original content no longer exists, or may no longer exi
 | Dipity "Barton family history" timeline | `Timeline.md` | **Gone** — Dipity shut down in 2018 | The interactive timeline itself (events, dates, pins). Its data was not encoded in the URL and is unrecoverable | Only the URLs, preserved below. Both the embed construct and the plain link were removed from `Timeline.md` |
 | MapChannels embedded street maps (21 embeds) | 14 pages | **Gone** — MapChannels is a deprecated service | The interactive street-map view | Each URL still encodes latitude, longitude and zoom, so a static map can be reconstructed from another provider |
 | Google My Maps custom maps (16 distinct maps, 33 embeds) | 13 pages | **Possibly gone** — the legacy `/maps/ms?msid=…` embed format no longer works; the custom maps may still exist on Google My Maps | The pins, outlines and labels, which live only on Google's servers and are not encoded in the URLs | The map IDs (`msid`), still present in `markdown/*.md` and inventoried in [EMBED-REVIEW.md](EMBED-REVIEW.md). Recovery is possible by trying `https://www.google.com/maps/d/viewer?mid=<id>` for each map |
+| Thornhaugh, Croydon ("the Aunts' home") | `Thornhaugh, Croydon.md` | **Location lost** — the original map embed's coordinates do not correspond to the house: both candidate pins showed as fields in the 1880s–1900s on NLS side-by-side maps (then houses after WWII), while the family documents place the house in use from October 1890 to Christmas 1902 | The house itself is unidentified in the source ("I haven't identified this yet"); only the prose mentions survive. The removed `location` front matter and the two candidate coordinate pairs are preserved below for reference |
 
 ## Dipity URLs (removed from `Timeline.md`)
 
 - Embed: `http://www.dipity.com/dbhbarton/Barton-family-history/embed_map?bgcolor=%237a99c1`
 - Timeline: `http://www.dipity.com/dbhbarton/Barton-family-history`
+
+## Thornhaugh, Croydon candidate coordinates (removed from front matter)
+
+- Map centre `cp` (originally in front matter): `51.369121, -0.073269`
+- Search `where1`/`q` (pushpin was `undefined`): `51.381300, -0.054300`
+
+Both showed as fields in the 1880s–1900s on NLS side-by-side maps, then houses after WWII — neither matches the house in the period covered by the family documents (October 1890 – Christmas 1902).
 
 ## Notes
 

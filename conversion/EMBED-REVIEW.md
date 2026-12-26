@@ -4,17 +4,17 @@
 
 ## Status
 
-All **253 `[[Embedded …]](…)` constructs across 101 pages** were present in `markdown/` in their original Wikispaces form at the time of writing. **Update 2026-12-26:** the 8 Google Books viewers have been removed as embeds. Where a "(online [here](…))" link to the same book existed, it was made page-specific using the embed's `pg=` target and the embed line was removed (7 cases; `John Barton Senior`'s here-link already matched). `Maria Hack (1777-1844).md` had no here-link, so its embed remains as a `[Google Books](…)` link. **Update 2026-12-26 (Internet Archive):** the 87 Internet Archive book viewer embeds have also been removed. 17 prose links to the same books were made page-specific (`https://archive.org/details/<id>/page/<n>/mode/2up`) and their embed lines removed; 4 more embeds matched book-level prose links and were removed; the remaining 66 became `[Internet Archive](…)` links (books with several embedded pages keep their prose link book-level). Two prose links that were not "[here]" links were treated the same way: the bare "See also" link in `Church Missionary House, Madras.md` and the book-title link in `_Ronald Barton Diary and Letters.md`. **Update 2026-12-26 (YouTube):** the 7 YouTube video embeds have also been removed, each kept as a `[YouTube](…)` link to the canonical `https://www.youtube.com/watch?v=<id>` URL in the same position (prose flow unchanged; no here-links existed for these). **Update 2026-12-26 (Flash object):** the Flash object in `Charlotte Elliott (1789-1871).md` (a YouTube video reference with start/end times) has also been removed, kept as a `[YouTube](…)` link with the start time preserved (`t=220s`; the end time cannot be expressed in a plain link). **Update 2026-12-26 (Dipity):** both Dipity items on `Timeline.md` (the embed construct and the plain link) have been removed — Dipity shut down in 2018 and the timeline is unrecoverable; recorded in [IRRECOVERABLE.md](IRRECOVERABLE.md). **149 constructs remain** (all maps). Original counts matched the plan exactly:
+All **253 `[[Embedded …]](…)` constructs across 101 pages** were present in `markdown/` in their original Wikispaces form at the time of writing. **Update 2026-12-26:** the 8 Google Books viewers have been removed as embeds. Where a "(online [here](…))" link to the same book existed, it was made page-specific using the embed's `pg=` target and the embed line was removed (7 cases; `John Barton Senior`'s here-link already matched). `Maria Hack (1777-1844).md` had no here-link, so its embed remains as a `[Google Books](…)` link. **Update 2026-12-26 (Internet Archive):** the 87 Internet Archive book viewer embeds have also been removed. 17 prose links to the same books were made page-specific (`https://archive.org/details/<id>/page/<n>/mode/2up`) and their embed lines removed; 4 more embeds matched book-level prose links and were removed; the remaining 66 became `[Internet Archive](…)` links (books with several embedded pages keep their prose link book-level). Two prose links that were not "[here]" links were treated the same way: the bare "See also" link in `Church Missionary House, Madras.md` and the book-title link in `_Ronald Barton Diary and Letters.md`. **Update 2026-12-26 (YouTube):** the 7 YouTube video embeds have also been removed, each kept as a `[YouTube](…)` link to the canonical `https://www.youtube.com/watch?v=<id>` URL in the same position (prose flow unchanged; no here-links existed for these). **Update 2026-12-26 (Flash object):** the Flash object in `Charlotte Elliott (1789-1871).md` (a YouTube video reference with start/end times) has also been removed, kept as a `[YouTube](…)` link with the start time preserved (`t=220s`; the end time cannot be expressed in a plain link). **Update 2026-12-26 (Dipity):** both Dipity items on `Timeline.md` (the embed construct and the plain link) have been removed — Dipity shut down in 2018 and the timeline is unrecoverable; recorded in [IRRECOVERABLE.md](IRRECOVERABLE.md). **Update 2026-12-26 (place maps):** on the 24 place pages whose map embed showed the page's own location, the embeds were removed and replaced with structured `location` coordinates (`lat`/`lon`) in each page's front matter (23 of the 24 pages). Thornhaugh, Croydon had no reliable coordinates — both candidate pins showed as fields in the period on NLS maps — so its front matter was removed and it is recorded in [IRRECOVERABLE.md](IRRECOVERABLE.md). Non-exact embeds on partial-match pages were kept (Holy Trinity Church's Vicarage map, Ormside Hall's other four maps, Whenby's master pins map). **117 constructs remain** (all maps). Original counts matched the plan exactly:
 
 | Type | Embeds | Pages |
 |---|---:|---:|
-| Maps (Bing / Google / MapChannels) | 149 | 69 |
+| Maps (Bing / Google / MapChannels) | 117 remaining (31 exact-match embeds moved to front matter, 1 recorded as lost) | 69 |
 | Internet Archive book viewers | 0 remaining (87 embeds removed) | 33 |
 | Google Books viewers | 0 remaining (8 embeds removed; here-links made page-specific) | 7 |
 | YouTube videos | 0 remaining (7 embeds removed) | 3 |
 | Flash object | 0 remaining (1 embed removed) | 1 |
 | Dipity timeline | 0 remaining (both items removed) | 1 |
-| **Total** | **149 remaining** (253 originally, all maps) | **101** |
+| **Total** | **117 remaining** (253 originally, all maps) | **101** |
 
 ## Cross-check against CONVERSION-REVIEW.md
 
@@ -25,7 +25,7 @@ Every URL listed in the review's embed sections (253 URLs) matches a `[[Embedded
 
 Already plain links / resolved in the review, no embed action needed: the Twitter widgets in `index.md` (`[Tweets by @BartonHistory]`, `[Follow @BartonHistory]`), the removed Twitter scripts, the Wikispaces auto-generated page lists (now static lists), and the removed tag cloud.
 
-## Maps (149 embeds on 69 pages)
+## Maps (149 embeds on 69 pages — original inventory; 32 exact-match embeds since moved to front matter coordinates)
 
 ### A. Single location — 111 embeds
 
@@ -231,6 +231,8 @@ Wide-area Google views (z ≤ 11 or very wide span) centered on a region rather 
 | Robert Barton (1893-1916).md | 25 | 50.694, 3.187 | 0.13, 0.55 | 11 | Roubaix, France region — page text says he was buried at Roubaix |
 
 ## Embeds that exactly match their own page
+
+**Update 2026-12-26: done.** The 32 exact-match embeds on these 24 pages were removed and replaced with `location` front matter coordinates (Bing map center `cp` used as the source). Six pages had conflicting coordinates within their embeds: five are resolved in the PR (Bartons Farm, Ivegill and Parsy Close keep the map center; Parkwood Mills uses the MapChannels center; Ive Bank uses the pushpin, which matches the house by the Ive), and Thornhaugh is recorded as lost in [IRRECOVERABLE.md](IRRECOVERABLE.md) — both candidate pins showed as fields in the period on NLS maps. The tables below are the original inventory. The orphaned Bing/Google widget helper links (`View Larger Map`, `Get Directions`, `View Bird's Eye`) left behind by the removed embeds were also removed; helper links belonging to kept embeds were retained.
 
 **Flag for decision:** place pages whose map embed shows the very place the page is about. 24 place pages, 32 embeds. These are the lowest-information-loss candidates for conversion to a plain link — the page title already names the place, and a link (optionally with the coordinates) preserves everything the embed's URL encodes.
 

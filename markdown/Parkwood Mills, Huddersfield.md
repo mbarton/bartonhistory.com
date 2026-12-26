@@ -1,13 +1,10 @@
 ---
 title: "Parkwood Mills, Huddersfield"
 type: place
+location:
+  lat: 53.647937
+  lon: -1.843466
 ---
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=53.647046262323286~-1.8351738443915933&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=df05b67c-11a1-87e3-d33e-375218d6794c&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=53.647046262323286~-1.8351738443915933&sty=s&lvl=14&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=53.647046262323286~-1.8351738443915933&sty=s&lvl=14&rtp=~pos.53.647046262323286_-1.8351738443915933_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=sy71q7gvdbvr&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-1.843466&y=53.647937&z=16&t=0&c=1&s=0&b=287&p=-14&m=0&j=1&k=1&v=1)
 
 Parkwood Mills today (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 

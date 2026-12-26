@@ -1,6 +1,9 @@
 ---
 title: "Whenby, Yorkshire"
 type: place
+location:
+  lat: 54.138208
+  lon: -0.974824
 ---
 
 The village of Whenby sits on the plains between York and the North York moors. It is about 89 miles SE of [Ivegill](Ivegill.md).
@@ -8,10 +11,6 @@ The village of Whenby sits on the plains between York and the North York moors. 
 [[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c09e55b3f4668d8a2&ie=UTF8&t=m&ll=54.055357,-0.995636&spn=0.322451,1.09726&z=10&output=embed)
 
 View [BartonHistory master map](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c09e55b3f4668d8a2&ie=UTF8&t=m&ll=54.055357,-0.995636&spn=0.322451,1.09726&z=10&source=embed) in a larger map
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=12&cp=54.13820752672715~-0.9748241305351213&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=e040454f-f4ef-94c0-e421-b99b5de58d9b&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.13820752672715~-0.9748241305351213&lvl=12&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.13820752672715~-0.9748241305351213&rtp=~pos.54.13820752672715_-0.9748241305351213_Your+location&lvl=12&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.13820752672715~-0.9748241305351213&lvl=18&sty=b&form=LMLTEW)
 
 # Sir John Barton, of Fryton and Steresby, Knight
 

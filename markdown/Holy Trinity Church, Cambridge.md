@@ -1,15 +1,12 @@
 ---
 title: "Holy Trinity Church, Cambridge"
 type: place
+location:
+  lat: 52.205889
+  lon: 0.120264
 ---
 
 [Rev. John Barton of Cambridge (1836-1908)](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) was vicar of [Holy Trinity Church, Cambridge](http://en.wikipedia.org/wiki/Holy_Trinity_Church,_Cambridge) from 1877-1894 and is still visible in a stained glass window there (see below).
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=52.205888888888886~0.12026388888889983&sty=h&draggable=true&v=2&eo=1&where1=52.2058888888889%2C+0.120263888888889&pp=52.2058888888889~0.120263888888889&emid=3f1e19c6-15d1-9143-50c9-846299c49c11&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=52.205888888888886~0.12026388888889983&lvl=17&sty=h&where1=52.2058888888889%2C+0.120263888888889) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=52.205888888888886~0.12026388888889983&rtp=~pos.52.2058888888889_0.120263888888889_52.2058888888889%2C+0.120263888888889&lvl=17&sty=h) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=52.205888888888886~0.12026388888889983&lvl=1&sty=b&where1=52.2058888888889%2C+0.120263888888889)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=0.120334&y=52.206106&z=18&t=0&c=1&s=0&b=192&p=-13&m=0&j=1&k=1&v=1)
 
 Above: Google Streetview of Holy Trinity Church, Cambridge (embedded by [Streetcities](http://www.streetcities.com/) )
 
