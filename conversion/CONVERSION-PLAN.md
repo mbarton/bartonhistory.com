@@ -8,7 +8,7 @@
 |---|---|
 | Non-embed double-bracket constructs (128 items) | **Done** — PR #5 |
 | Embedded widgets (253 items, review-gated) | Outstanding — needs human review |
-| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`, `<a name>`, `<br>`: Outstanding |
+| Raw HTML cleanup (`<u>`, `<sup>`, `<a name>`, `<br>`) | `<u>`: Decision made (retain in allowlist). `<sup>`: Partial (7 ordinal suffixes retain, 16 reference markers outstanding). `<a name>`, `<br>`: Outstanding |
 | External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
 | Local image fixes (2 missing targets) | Outstanding |
 | Anchor convention and fragment cleanup | Outstanding |
@@ -28,7 +28,7 @@ The counts below come from a fresh pattern audit of `markdown/*.md`, excluding t
 | Backslash hard-break lines | 16,033 across 173 pages | Keep; this is standard CommonMark and the renderer should support it. |
 | GFM tables | 17 across 7 pages | Keep; enable GFM in the renderer and review visual layout. |
 | Raw `<u>` tags | 1,114 across 96 pages | **Decision: retain in HTML allowlist.** Renderer should style via CSS. |
-| Raw `<sup>` tags | 23 across 6 pages | Convert reference markers to ordinary notes/links or retain a narrow allowlist. |
+| Raw `<sup>` tags | 23 across 6 pages | **Partial:** 7 ordinal suffixes retain `<sup>` in allowlist. 16 reference markers to be converted to plain text. |
 | Raw `<a name>` anchors | 461 across 42 pages | Preserve existing fragment IDs until an explicit anchor convention is approved; do not couple cleanup to renderer slugs. |
 | Raw `<br>` tags | 5 across 2 pages | Manually rewrite the affected table cells or retain a narrow allowlist. |
 | Map embeds | 149 across 69 pages | Inventory pins, routes, overlays, and other content; choose a treatment per map through human review. |
@@ -97,9 +97,25 @@ The renderer should allow `<u>` as a narrow HTML element and apply appropriate s
 
 The work is concentrated: 519 occurrences are in `markdown/_John Barton the Elder Correspondence.md` and 199 in `markdown/_Maria Done Correspondence.md`, together about 64% of the total.
 
-### Superscript
+### Superscript — **Partial decision**
 
-The 23 superscript elements are primarily reference markers. Prefer ordinary note numbers and Markdown links to a notes section, or plain `[1]`-style references where links are unnecessary. Keep `<sup>` only if the remaining cases genuinely require it.
+The 23 superscript elements fall into two categories:
+
+**Category B — Ordinal/abbreviation suffixes (7 total): Decision: retain `<sup>` in HTML allowlist.**
+These are part of the text itself and genuinely require superscript formatting:
+- `Sr Barnard Barton (d.1633).md`: `S<sup>r</sup>` = "Sir" (old abbreviation)
+- `_Transactions CWAAS v7 1884.md`: `16<sup>th</sup>`, `B<sup>pd</sup>`, `m<sup>rd</sup>` (Latin/old text ordinal suffixes)
+
+Add `<sup>` to the renderer's HTML allowlist alongside `<u>`, styled via CSS.
+
+**Category A — Footnote/reference markers (16 total): Outstanding.**
+These point to notes sections that don't exist in the documents:
+- `High Head Chapel.md`: 4 (`[1]`–`[4]`)
+- `Ormside Hall.md`: 7 (`1`–`6`)
+- `_Byron letters.md`: 3 (`1`–`3`)
+- `_Fitzgerald 1849.md`: 2 (`1`–`2`)
+
+Plan: remove `<sup>` tags, keep as plain text (e.g., `[1]` stays `[1]`).
 
 ### Named anchors
 
@@ -170,7 +186,7 @@ Content cleanup should not move standard rendering behavior into one-off source 
 - Source-relative `../files/` asset resolution.
 - Deterministic IDs for new headings plus the separately approved explicit ID/anchor convention for legacy targets; legacy content must not be rewritten merely to match an undecided slug algorithm.
 - DOMPurify sanitization, including for future edits, even after the current corpus is cleaned.
-- HTML allowlist including `<u>` (for historical underline emphasis), styled via CSS.
+- HTML allowlist including `<u>` (for historical underline emphasis) and `<sup>` (for ordinal/abbreviation suffixes), styled via CSS.
 
 ## Suggested implementation order
 
@@ -191,7 +207,7 @@ Keep each workstream in a separate reviewable commit so content semantics can be
 - Legacy fragment IDs remain stable unless changed under the approved explicit anchor convention, independently of automatic renderer slugs.
 - Every external image has a recorded provenance/licensing review and approved treatment before modification; unresolved items remain unchanged and documented.
 - All local image targets exist or have documented exceptions.
-- Any remaining raw HTML is limited to a documented, minimal allowlist (`<u>`, `<sup>`, `<a name>`, `<br>`).
+- Any remaining raw HTML is limited to a documented, minimal allowlist (`<u>`, `<sup>` for ordinal suffixes, `<a name>`, `<br>`).
 - All internal page, media, and fragment links pass validation or have documented exceptions.
 - Standard hard breaks and tables remain intact.
 - All 373 content pages remain present and render successfully in the future renderer.
