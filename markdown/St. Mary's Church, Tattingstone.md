@@ -10,7 +10,7 @@ location:
 
 A number of the family are [buried or have memorials here](http://www.gravestonephotos.com/public/cemetery.php?cemetery=84), including [Charles Elliott (1776-1856)](Charles%20Elliott%20%281776-1856%29.md) & [Alicia Boileau (1779-1851)](Alicia%20Boileau%20%281779-1851%29.md), [William Henry Elliott (1811-1870)](William%20Henry%20Elliott%20%281811-1870%29.md), [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) & [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md), [Arthur Wilmot Elliott (1841-1862)](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md), & [Charles Arthur Boileau Elliott (1893-1917)](Charles%20Arthur%20Boileau%20Elliott%20%281893-1917%29.md).
 
-[![St Mary's church Tattingstone Suffolk](http://farm3.staticflickr.com/2549/4154798779_bdab95bdbe_z.jpg)](http://www.flickr.com/photos/brokentaco/4154798779/ "St Mary's church Tattingstone Suffolk by Brokentaco, on Flickr")
+[![St Mary's church Tattingstone Suffolk](../files/4154798779_bdab95bdbe_z.jpg)](http://www.flickr.com/photos/brokentaco/4154798779/ "St Mary's church Tattingstone Suffolk by Brokentaco, on Flickr")
 
 # Monuments
 
@@ -58,7 +58,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *SACRED TO THE MEMORY OF [ARTHUR WILMOT ELLIOTT](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md), YOUNGEST SON OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) M.A. F.R.S. RECTOR OF THIS PARISH, WHO [FEEL ASLEEP IN JESUS AT INTERLAKEN IN SWITZERLAND](_Memoirs%20of%20Emily%20Elliott.md#death-of-emilys-brother-arthur-in-switzerland-1862), ON THE 15TH AUGUST 1862, AGED 22 YEARS.*\
 *"WHEN THE FRUIT IS BROUGHT FORTH, IMMEDIATELY HE PUTTETH IN THE SICKLE, BECAUSE THE HARVEST IS COME." [ST. MARK IV, 29](http://en.wikisource.org/wiki/Bible_(King_James)/Mark#Chapter_4).*
 
-[![Charles Arthur Boileau Elliott](http://farm4.staticflickr.com/3169/2848433406_c7f86f7d54_z.jpg)](http://www.flickr.com/photos/norfolkodyssey/2848433406/ "Charles Arthur Boileau Elliott by Simon_K, on Flickr")\
+[![Charles Arthur Boileau Elliott](../files/2848433406_c7f86f7d54_z.jpg)](http://www.flickr.com/photos/norfolkodyssey/2848433406/ "Charles Arthur Boileau Elliott by Simon_K, on Flickr")\
 Image by Simon_K (<http://www.flickr.com/photos/norfolkodyssey/2848433406/>)
 
 *He died the Noblest death a man may die,*\

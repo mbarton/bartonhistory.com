@@ -714,7 +714,7 @@ For those unfamiliar with this branch of the Barton family whose names appear, I
 
 [Billy reported to HMS Enterprise at Portsmouth on Thursday August 31st. His duties included being responsible for the Royal Marines detachment, for CBs (Confidential Boxes) which took up much of his time when he was in port and he was also appointed Sports Officer a position he held for three years.]
 
-[![external image HMS_Enterprise_WWII_IWM_FL_005389.jpg](http://upload.wikimedia.org/wikipedia/commons/7/76/HMS_Enterprise_WWII_IWM_FL_005389.jpg "external image HMS_Enterprise_WWII_IWM_FL_005389.jpg")](http://en.wikipedia.org/wiki/HMS_Enterprise_(D52))
+[![external image HMS_Enterprise_WWII_IWM_FL_005389.jpg](../files/HMS_Enterprise_WWII_IWM_FL_005389.jpg "external image HMS_Enterprise_WWII_IWM_FL_005389.jpg")](http://en.wikipedia.org/wiki/HMS_Enterprise_(D52))
 
 *Found the ship lying in the basin near Unicorn Gate, went on board and met Guns who introduced me to the Pilot, PMO & 1st Engineer. Had a drink and talked a bit, found my cabin (‘Capt. of Marines’). The ship is only recovering from a D2 & the Dockyard are hastily patching things up, the whole ship is filthy of course. Had to turn in dirty because there was neither water or steam on! The ship hasn’t a hope of sailing till about the middle of September.*
 
@@ -1968,7 +1968,7 @@ Celebrations continued with a dance at the Savoy, a further visit to the theatre
 
 *Been to sea for the first time in HMS Nigeria. We tore ourselves off the gin bottles early on Monday forever and proceeded to do runs over the D.G. Range off Charleston itself – backwards & forwards under the Cooper River bridge! Then we went & anchored off Fort Sumter for the night. Yesterday we went out of the harbour and fiddled around testing all the smaller guns – Oerliken & four four & doing a bit of speed. It was very shallow water so doing revs for 27 knots we made 22 through the water with the quarter Deck under water and a stern wave as high as a house.*
 
-[![external image HMS_Nigeria.jpg](http://upload.wikimedia.org/wikipedia/commons/e/ee/HMS_Nigeria.jpg "external image HMS_Nigeria.jpg")](http://en.wikipedia.org/wiki/HMS_Nigeria)
+[![external image HMS_Nigeria.jpg](../files/HMS_Nigeria.jpg "external image HMS_Nigeria.jpg")](http://en.wikipedia.org/wiki/HMS_Nigeria)
 
 ## July 5th, 1943 (Monday)
 
