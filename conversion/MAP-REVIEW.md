@@ -10,21 +10,27 @@ Convert each map embed into an inline directive with coordinates, e.g.:
 :::location lat=54.123456 lon=-2.123456
 ```
 
+For custom maps with pins, the directive points at a merged GeoJSON file (one FeatureCollection per map, in `files/geo-json/`, named by the original `msid`; KML sources in [custom-maps/](custom-maps/)):
+
+```
+:::geojson src="../files/geo-json/<msid>.geojson"
+```
+
 This is a custom Markdown directive — the renderer must support it (or an allowlisted HTML equivalent such as `<location lat="…" lon="…">`); until then the directive is inert text. Conversion is renderer-gated per the conversion plan. When an embed is converted, its orphaned widget helper links (`View Larger Map`, `Get Directions`, `View Bird's Eye`) should be removed too, as was done for the place pages.
 
-**Progress: 0 of 117 converted.** Line numbers below are as of this file's creation.
+**Progress: 33 of 117 converted** (all 33 pins embeds, each replaced 1:1 with a `:::geojson` directive — see below). Line numbers below are as of this file's creation.
 
 ## Categories and conflicts
 
 - **Single location (79 embeds):** candidates for lat/long directives. Rows flagged with coordinate conflicts need review before conversion (the embed's own parameters disagree, or the same point is embedded twice on one page).
-- **Custom maps with pins (33 embeds, 16 distinct maps):** the pins, outlines and labels were **recovered as KML** into [custom-maps/](custom-maps/) (see its index for map names, new map IDs and embed locations). The remaining decision is representation: per-pin directives, a static map, or a link to the new `mid` embed — a single lat/long directive would still lose the pins.
+- **Custom maps with pins (33 embeds, 16 distinct maps):** **CONVERTED.** The pins, outlines and labels were recovered as KML into [custom-maps/](custom-maps/) and merged to one GeoJSON FeatureCollection per map in `files/geo-json/<msid>.geojson` (379 placemarks total). Each embed was replaced 1:1 with a `:::geojson` directive and its orphaned `View … in a larger map` helper link removed. Note: `_Cecil Barton Mountaineering Journals.md` had 16 embeds of the same map at different viewports — these became 16 identical directives; collapsing them to a single directive is a pending decision.
 - **Regional overviews (5 embeds):** **CONFLICT** — lat/long captures only the centre; the regional extent (span/zoom) would be lost. Needs a decision: extend the directive with span/zoom, or keep as a link.
 
 ## Inventory
 
 | Page | Line | Provider | Type | Lat | Lon | Status | Conflicts / notes |
 |---|---:|---|---|---:|---:|---|---|
-| Barton (hamlet & parish).md | 8 | Google | pins | 54.568081 | -2.622986 | pending | custom map …c19c65ecdc7b; viewport 54.568081,-2.622986, z=10; pins not in URL |
+| Barton (hamlet & parish).md | 8 | Google | pins | 54.568081 | -2.622986 | converted | custom map …c19c65ecdc7b; viewport 54.568081,-2.622986, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004c26bdc19c65ecdc7b.geojson" |
 | Barton (hamlet & parish).md | 12 | Bing | single | [54.624373](https://www.google.com/maps?q=54.624373,-2.802294) | [-2.802294](https://www.google.com/maps?q=54.624373,-2.802294) | pending | cp vs pp differ ([pp=54.071000, -2.784000](https://www.google.com/maps?q=54.071000,-2.784000)) |
 | Bernard Barton of Carlisle (1728-1773).md | 158 | Bing | single | 54.893450 | -2.937414 | pending |  |
 | Bernard Barton the Quaker poet (1784-1849).md | 39 | Google | single | 52.091683 | 1.314760 | pending |  |
@@ -51,9 +57,9 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Ormside Hall.md | 70 | Bing | single | 54.519607 | -2.464381 | pending |  |
 | Ormside Hall.md | 83 | Bing | single | 54.516593 | -2.933075 | pending |  |
 | Ormside Hall.md | 87 | Bing | single | 54.612438 | -2.821495 | pending |  |
-| Ormside Hall.md | 93 | Google | pins | 54.574450 | -2.603760 | pending | custom map …c19c65ecdc7b; viewport 54.57445,-2.60376, z=10; pins not in URL |
-| Parishes of Cumberland and Westmorland.md | 9 | Google | pins | 54.784850 | -2.925110 | pending | custom map …b256e9504fa3; viewport 54.78485,-2.92511, z=11; pins not in URL |
-| Places.md | 34 | Google | pins | 31.052934 | 6.328125 | pending | custom map …5b3f4668d8a2; viewport 31.052934,6.328125, z=2; pins not in URL |
+| Ormside Hall.md | 93 | Google | pins | 54.574450 | -2.603760 | converted | custom map …c19c65ecdc7b; viewport 54.57445,-2.60376, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004c26bdc19c65ecdc7b.geojson" |
+| Parishes of Cumberland and Westmorland.md | 9 | Google | pins | 54.784850 | -2.925110 | converted | custom map …b256e9504fa3; viewport 54.78485,-2.92511, z=11; pins not in URL; replaced with :::geojson src="../files/geo-json/113677220254684947542.0004922d2b256e9504fa3.geojson" |
+| Places.md | 34 | Google | pins | 31.052934 | 6.328125 | converted | custom map …5b3f4668d8a2; viewport 31.052934,6.328125, z=2; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson" |
 | Rev. Cecil Barton (1870-1909).md | 57 | Bing | single | 50.714864 | -2.999416 | pending |  |
 | Rev. Edward King Elliott (1828-1920).md | 14 | Google | single | 50.828764 | -0.374050 | pending |  |
 | Rev. Gerard Barton (1834-1889).md | 20 | Bing | single | 52.524407 | 1.169573 | pending |  |
@@ -66,47 +72,47 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Robert de Barton, King's clerk (13th-14thC).md | 37 | Bing | single | 54.166658 | -0.913112 | pending |  |
 | Robert de Barton, King's clerk (13th-14thC).md | 41 | Bing | single | 54.129813 | -1.047764 | pending |  |
 | Smithills Hall.md | 12 | Bing | single | 53.603405 | -2.456560 | pending |  |
-| The Barton name.md | 14 | Google | pins | 53.383328 | -4.262695 | pending | custom map …7a55ced5c4d9; viewport 53.383328,-4.262695, z=5; pins not in URL |
+| The Barton name.md | 14 | Google | pins | 53.383328 | -4.262695 | converted | custom map …7a55ced5c4d9; viewport 53.383328,-4.262695, z=5; pins not in URL; replaced with :::geojson src="../files/geo-json/113677220254684947542.000496e337a55ced5c4d9.geojson" |
 | The portrait of John Barton the Elder.md | 27 | Bing | single | 54.893755 | -2.934708 | pending |  |
 | Thomas Barton (1833-1893).md | 13 | Bing | single | 54.891465 | -2.911349 | pending |  |
 | Thomas Dougan (d.1797).md | 13 | Google | single | 6.787353 | -58.182564 | pending |  |
-| Whenby, Yorkshire.md | 11 | Google | pins | 54.055357 | -0.995636 | pending | custom map …5b3f4668d8a2; viewport 54.055357,-0.995636, z=10; pins not in URL |
+| Whenby, Yorkshire.md | 11 | Google | pins | 54.055357 | -0.995636 | converted | custom map …5b3f4668d8a2; viewport 54.055357,-0.995636, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson" |
 | William Barton (1785-1846).md | 22 | Bing | single | 54.892460 | -2.933472 | pending |  |
 | William Barton (1785-1846).md | 26 | MapChannels | single | 54.892189 | -2.930802 | pending |  |
 | William Barton (1785-1846).md | 36 | Bing | single | 54.892129 | -2.932584 | pending |  |
 | William Barton (1785-1846).md | 40 | MapChannels | single | 54.892340 | -2.932730 | pending |  |
 | William Barton of Beacon Hill.md | 50 | Bing | single | 54.787392 | -2.899415 | pending |  |
-| _Broadbent 1976.md | 88 | Google | pins | 53.655576 | -1.837120 | pending | custom map …e6a518ca6652; viewport 53.655576,-1.83712, z=14; pins not in URL |
+| _Broadbent 1976.md | 88 | Google | pins | 53.655576 | -1.837120 | converted | custom map …e6a518ca6652; viewport 53.655576,-1.83712, z=14; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049a86ae6a518ca6652.geojson" |
 | _Broadbent 1976.md | 135 | MapChannels | single | 53.654126 | -1.849121 | pending |  |
 | _Broadbent 1976.md | 151 | MapChannels | single | 53.647937 | -1.843466 | pending |  |
 | _Broadbent 1976.md | 225 | MapChannels | single | 53.652202 | -1.845833 | pending |  |
 | _Broadbent 1976.md | 472 | MapChannels | single | 51.512421 | -0.149717 | pending |  |
-| _Broadbent 1976.md | 785 | Google | pins | 25.799891 | 76.464844 | pending | custom map …d107869ec674; viewport 25.799891,76.464844, z=4; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 63 | Google | pins | 34.045832 | 75.205536 | pending | custom map …2d60acfffec8; viewport 34.045832,75.205536, z=10; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 115 | Google | pins | 34.045832 | 74.965553 | pending | custom map …2d60acfffec8; viewport 34.045832,74.965553, z=12; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 140 | Google | pins | 34.073706 | 75.086746 | pending | custom map …2d60acfffec8; viewport 34.073706,75.086746, z=12; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 158 | Google | pins | 34.141646 | 75.148201 | pending | custom map …2d60acfffec8; viewport 34.141646,75.148201, z=12; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 177 | Google | pins | 34.132268 | 75.222359 | pending | custom map …2d60acfffec8; viewport 34.132268,75.222359, z=12; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 199 | Google | pins | 34.100292 | 75.300293 | pending | custom map …2d60acfffec8; viewport 34.100292,75.300293, z=13; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 237 | Google | pins | 34.123316 | 75.353165 | pending | custom map …2d60acfffec8; viewport 34.123316,75.353165, z=13; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 249 | Google | pins | 34.076408 | 75.361748 | pending | custom map …2d60acfffec8; viewport 34.076408,75.361748, z=13; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 274 | Google | pins | 34.091478 | 75.415821 | pending | custom map …2d60acfffec8; viewport 34.091478,75.415821, z=13; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 309 | Google | pins | 34.119337 | 75.463371 | pending | custom map …2d60acfffec8; viewport 34.119337,75.463371, z=14; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 325 | Google | pins | 34.099012 | 75.431099 | pending | custom map …2d60acfffec8; viewport 34.099012,75.431099, z=13; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 337 | Google | pins | 34.087924 | 75.465603 | pending | custom map …2d60acfffec8; viewport 34.087924,75.465603, z=13; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 347 | Google | pins | 34.070436 | 75.396338 | pending | custom map …2d60acfffec8; viewport 34.070436,75.396338, z=14; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 368 | Google | pins | 34.018803 | 75.332909 | pending | custom map …2d60acfffec8; viewport 34.018803,75.332909, z=12; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 382 | Google | pins | 33.938803 | 75.298920 | pending | custom map …2d60acfffec8; viewport 33.938803,75.29892, z=11; pins not in URL |
-| _Cecil Barton Mountaineering Journals.md | 399 | Google | pins | 33.913734 | 74.973450 | pending | custom map …2d60acfffec8; viewport 33.913734,74.97345, z=10; pins not in URL |
+| _Broadbent 1976.md | 785 | Google | pins | 25.799891 | 76.464844 | converted | custom map …d107869ec674; viewport 25.799891,76.464844, z=4; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049abe9d107869ec674.geojson" |
+| _Cecil Barton Mountaineering Journals.md | 63 | Google | pins | 34.045832 | 75.205536 | converted | custom map …2d60acfffec8; viewport 34.045832,75.205536, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 115 | Google | pins | 34.045832 | 74.965553 | converted | custom map …2d60acfffec8; viewport 34.045832,74.965553, z=12; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 140 | Google | pins | 34.073706 | 75.086746 | converted | custom map …2d60acfffec8; viewport 34.073706,75.086746, z=12; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 158 | Google | pins | 34.141646 | 75.148201 | converted | custom map …2d60acfffec8; viewport 34.141646,75.148201, z=12; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 177 | Google | pins | 34.132268 | 75.222359 | converted | custom map …2d60acfffec8; viewport 34.132268,75.222359, z=12; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 199 | Google | pins | 34.100292 | 75.300293 | converted | custom map …2d60acfffec8; viewport 34.100292,75.300293, z=13; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 237 | Google | pins | 34.123316 | 75.353165 | converted | custom map …2d60acfffec8; viewport 34.123316,75.353165, z=13; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 249 | Google | pins | 34.076408 | 75.361748 | converted | custom map …2d60acfffec8; viewport 34.076408,75.361748, z=13; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 274 | Google | pins | 34.091478 | 75.415821 | converted | custom map …2d60acfffec8; viewport 34.091478,75.415821, z=13; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 309 | Google | pins | 34.119337 | 75.463371 | converted | custom map …2d60acfffec8; viewport 34.119337,75.463371, z=14; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 325 | Google | pins | 34.099012 | 75.431099 | converted | custom map …2d60acfffec8; viewport 34.099012,75.431099, z=13; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 337 | Google | pins | 34.087924 | 75.465603 | converted | custom map …2d60acfffec8; viewport 34.087924,75.465603, z=13; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 347 | Google | pins | 34.070436 | 75.396338 | converted | custom map …2d60acfffec8; viewport 34.070436,75.396338, z=14; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 368 | Google | pins | 34.018803 | 75.332909 | converted | custom map …2d60acfffec8; viewport 34.018803,75.332909, z=12; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 382 | Google | pins | 33.938803 | 75.298920 | converted | custom map …2d60acfffec8; viewport 33.938803,75.29892, z=11; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
+| _Cecil Barton Mountaineering Journals.md | 399 | Google | pins | 33.913734 | 74.973450 | converted | custom map …2d60acfffec8; viewport 33.913734,74.97345, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
 | _Dalston parish records.md | 11 | Google | single | 54.841431 | -2.984161 | pending |  |
 | _Dougan 1826.md | 13 | Bing | single | 18.428393 | -64.610455 | pending |  |
-| _Emily Dougan's 1856 Sketchbook.md | 14 | Google | pins | 48.166085 | 8.525391 | pending | custom map …56d2c61a1a16; viewport 48.166085,8.525391, z=5; pins not in URL |
-| _Memoirs of Emily Elliott.md | 590 | Google | pins | 10.876465 | 78.112793 | pending | custom map …8301f8ac4499; viewport 10.876465,78.112793, z=6; pins not in URL |
-| _Memoirs of Emily Elliott.md | 905 | Google | pins | 44.527843 | 8.876953 | pending | custom map …9c7e4db860bb; viewport 44.527843,8.876953, z=5; pins not in URL |
+| _Emily Dougan's 1856 Sketchbook.md | 14 | Google | pins | 48.166085 | 8.525391 | converted | custom map …56d2c61a1a16; viewport 48.166085,8.525391, z=5; pins not in URL; replaced with :::geojson src="../files/geo-json/113677220254684947542.0004947a956d2c61a1a16.geojson" |
+| _Memoirs of Emily Elliott.md | 590 | Google | pins | 10.876465 | 78.112793 | converted | custom map …8301f8ac4499; viewport 10.876465,78.112793, z=6; pins not in URL; replaced with :::geojson src="../files/geo-json/113677220254684947542.000496cec8301f8ac4499.geojson" |
+| _Memoirs of Emily Elliott.md | 905 | Google | pins | 44.527843 | 8.876953 | converted | custom map …9c7e4db860bb; viewport 44.527843,8.876953, z=5; pins not in URL; replaced with :::geojson src="../files/geo-json/113677220254684947542.00049747f9c7e4db860bb.geojson" |
 | _Memoirs of John Barton.md | 75 | Google | single | 50.896537 | -0.861740 | pending |  |
-| _Memoirs of John Barton.md | 125 | Google | pins | 54.648413 | -2.911377 | pending | custom map …1b74d44c5ae2; viewport 54.648413,-2.911377, z=8; pins not in URL |
-| _Memoirs of John Barton.md | 157 | Google | pins | 53.054422 | -3.982544 | pending | custom map …ab31428b328b; viewport 53.054422,-3.982544, z=8; pins not in URL |
-| _Memoirs of John Barton.md | 189 | Google | pins | 56.752723 | -4.020996 | pending | custom map …227437abcab9; viewport 56.752723,-4.020996, z=7; pins not in URL |
+| _Memoirs of John Barton.md | 125 | Google | pins | 54.648413 | -2.911377 | converted | custom map …1b74d44c5ae2; viewport 54.648413,-2.911377, z=8; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049798e1b74d44c5ae2.geojson" |
+| _Memoirs of John Barton.md | 157 | Google | pins | 53.054422 | -3.982544 | converted | custom map …ab31428b328b; viewport 53.054422,-3.982544, z=8; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.000497798ab31428b328b.geojson" |
+| _Memoirs of John Barton.md | 189 | Google | pins | 56.752723 | -4.020996 | converted | custom map …227437abcab9; viewport 56.752723,-4.020996, z=7; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.000497782227437abcab9.geojson" |
 | _Memoirs of John Barton.md | 251 | Bing | single | 51.520636 | -0.129848 | pending |  |
 | _Miscellaneous records.md | 57 | Bing | single | [54.631966](https://www.google.com/maps?q=54.631966,-2.817609) | [-2.817609](https://www.google.com/maps?q=54.631966,-2.817609) | pending | cp vs pp differ ([pp=54.630923, -2.839324](https://www.google.com/maps?q=54.630923,-2.839324)) |
 | _Miscellaneous records.md | 356 | Bing | single | 54.594536 | -2.626135 | pending |  |
@@ -132,12 +138,12 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | _Perriam articles and research.md | 134 | Bing | single | 54.892129 | -2.932584 | pending |  |
 | _Perriam articles and research.md | 138 | MapChannels | single | 54.892340 | -2.932730 | pending |  |
 | _Perriam articles and research.md | 238 | Bing | single | 54.888436 | -2.935478 | pending | duplicate of L30 |
-| _Ronald Barton Diary and Letters.md | 19 | Google | pins | 51.592429 | -0.280151 | pending | custom map …771672acf026; viewport 51.592429,-0.280151, z=10; pins not in URL |
+| _Ronald Barton Diary and Letters.md | 19 | Google | pins | 51.592429 | -0.280151 | converted | custom map …771672acf026; viewport 51.592429,-0.280151, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049a4c7771672acf026.geojson" |
 | _Ronald Barton Diary and Letters.md | 23 | MapChannels | single | 51.580816 | -0.176840 | pending |  |
-| _Ronald Barton Diary and Letters.md | 516 | Google | pins | 51.511180 | -0.117915 | pending | custom map …8c93840d8dcb; viewport 51.51118,-0.117915, z=?; pins not in URL |
+| _Ronald Barton Diary and Letters.md | 516 | Google | pins | 51.511180 | -0.117915 | converted | custom map …8c93840d8dcb; viewport 51.51118,-0.117915, z=?; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b62bf8c93840d8dcb.geojson" |
 | _Ronald Barton Diary and Letters.md | 1001 | Google | single | 51.562779 | -0.180175 | pending |  |
 | _Transactions CWAAS v13 1895.md | 17 | Google | single | 54.793956 | -3.130417 | pending |  |
 | _Transactions CWAAS v6 1882.md | 16 | Bing | single | 54.356625 | -2.756090 | pending |  |
 | _Transactions CWAAS v9 1888.md | 20 | Google | single | 54.767424 | -3.000641 | pending |  |
 | _Wheatley 1903.md | 13 | Bing | single | 54.958024 | -2.719727 | pending |  |
-| index.md | 18 | Google | pins | 54.638876 | -2.697144 | pending | custom map …50677cb5b8b0; viewport 54.638876,-2.697144, z=9; pins not in URL |
+| index.md | 18 | Google | pins | 54.638876 | -2.697144 | converted | custom map …50677cb5b8b0; viewport 54.638876,-2.697144, z=9; pins not in URL; replaced with :::geojson src="../files/geo-json/113677220254684947542.0004916cc50677cb5b8b0.geojson" |

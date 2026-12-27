@@ -90,9 +90,7 @@ However Andrew Lancaster shrewdly points out that [Hartsop Hall](Hartsop%20Hall.
 
 All the above locations are marked on the map below (zoom out to see the more distant Yorkshire & Essex ones), along with the extent of the Barton parish (green outline):
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c26bdc19c65ecdc7b&ie=UTF8&t=h&ll=54.57445,-2.60376&spn=0.31761,1.09726&z=10&output=embed)
-
-View [Ormside Barton Connections](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c26bdc19c65ecdc7b&ie=UTF8&t=h&ll=54.57445,-2.60376&spn=0.31761,1.09726&z=10&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004c26bdc19c65ecdc7b.geojson"
 
 #
 

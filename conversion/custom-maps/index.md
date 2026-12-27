@@ -1,6 +1,8 @@
 # Custom maps (Google My Maps) — recovered KML
 
-Each file is named after the original `msid` from the embed URL (`maps.google.(co.uk|com)/maps/ms?msa=0&msid=<msid>`), so you can grep the markdown for the msid to find the embeds that use it. The KML was exported via `https://maps.google.com/maps/ms?msa=0&msid=<msid>&output=kml`, which redirects to the current map ID (`mid`) shown below.
+Each file is named after the original `msid` from the embed URL (`maps.google.(co.uk|com)/maps/ms?msa=0&msid=<msid>`). The KML was exported via `https://maps.google.com/maps/ms?msa=0&msid=<msid>&output=kml`, which redirects to the current map ID (`mid`) shown below.
+
+Each map has also been converted to a merged GeoJSON FeatureCollection (all layers combined; names/descriptions preserved as feature properties) at `files/geo-json/<msid>.geojson` — 379 placemarks in total. The markdown embeds were replaced 1:1 with `:::geojson src="../files/geo-json/<msid>.geojson"` directives (renderer-gated) and the orphaned `View … in a larger map` helper links were removed, so the msid no longer appears in `markdown/`; the GeoJSON filenames and the [MAP-REVIEW.md](../MAP-REVIEW.md) rows provide the cross-reference back to each original embed location.
 
 | File | Map name | New map ID (`mid`) | Embedded on | Placemarks |
 |---|---|---|---|---:|

@@ -11,9 +11,7 @@ N.B. Most of the sketches are dated, but the pages are not necessarily filled in
 
 The locations depicted in the sketchbook are shown in the interactive map below:
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?hl=en&ie=UTF8&t=p&msa=0&msid=113677220254684947542.0004947a956d2c61a1a16&ll=48.166085,8.525391&spn=8.795208,35.112305&z=5&output=embed)
-
-View [Emily Dougan's 1856 sketchbook](https://maps.google.co.uk/maps/ms?hl=en&ie=UTF8&t=p&msa=0&msid=113677220254684947542.0004947a956d2c61a1a16&ll=48.166085,8.525391&spn=8.795208,35.112305&z=5&source=embed) in a larger map
+:::geojson src="../files/geo-json/113677220254684947542.0004947a956d2c61a1a16.geojson"
 
 ---
 

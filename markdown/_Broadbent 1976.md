@@ -85,9 +85,7 @@ PDF version [here](http://bartonhistory.wikispaces.com/page/pdf/*Broadbent+1976)
 *{p2}*\
 *The principal acknowledgement must be to Molly, the widow of my first cousin [Ted Barton](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md), who made this chronicle possible by passing Sarah's family record on to me. I must thank Esther and Theo Broadbent for much valuable help, and I also thank others for their help and interest in this project. I have also had great assistance, especially about JB I and the early period, from Mr. H. L. Broadbent (no relation) of Gledholt, Huddersfield.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&source=embed&msa=0&msid=204227934348798681488.00049a86ae6a518ca6652&ll=53.655576,-1.83712&spn=0.015107,0.068579&z=14&output=embed)
-
-View [Broadbent locations](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&source=embed&msa=0&msid=204227934348798681488.00049a86ae6a518ca6652&ll=53.655576,-1.83712&spn=0.015107,0.068579&z=14) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.00049a86ae6a518ca6652.geojson"
 
 *{p3}*
 
@@ -782,9 +780,7 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 
 *The account does not make clear when William and Butterworth presented John with a gold watch from them and their wives, inscribed Inside the case: "John. E. Broadbent, R.E. – W.H.B.: E.B. – B.B.: J.M.B. - 1868". It was an excellent choice of watch they made: it is still going perfectly after more than a century.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.00049abe9d107869ec674&ll=25.799891,76.464844&spn=23.367971,70.224609&z=4&output=embed)
-
-View [John Edward Broadbent in India, 1868-1869](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.00049abe9d107869ec674&ll=25.799891,76.464844&spn=23.367971,70.224609&z=4&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.00049abe9d107869ec674.geojson"
 
 *Sixty-five years after him, at the same age and nearly time of the year, I followed John on my first voyage to India. It is an exciting and happy experience which one does not forget; the only difference between our voyages was that he was on a troopship, where "we seem to have to do everything in a crowd ... there is privacy for nothing". But he saw the splendid snowline of the Sierra Nevada gleaming above the azure sea, and had a happy time on shore at Aden with friends from Woolwich. I have no doubt that as the ship approached Bombay he felt like me a little apprehension at leaving its security and having to make his way in strange new world of India, but a keen anticipation too.*
 
