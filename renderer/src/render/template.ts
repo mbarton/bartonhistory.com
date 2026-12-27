@@ -57,8 +57,8 @@ export function renderTemplate(data: TemplateInput): string {
 }
 
 export function renderPage(source: string, options: RenderPageOptions = {}): string {
-  const parsed = parseFrontMatter(source);
-  const body = renderMarkdown(parsed.content);
+  const parsed = parseFrontMatter(source, options.sourceName ?? options.context?.sourceName);
+  const body = renderMarkdown(parsed.content, options.context);
   return renderTemplate({
     ...parsed.data,
     body,

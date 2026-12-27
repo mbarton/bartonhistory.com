@@ -49,6 +49,8 @@ describe('Markdown rendering', () => {
     expect(html).toContain('License: L');
     expect(html).toContain('Credit: Linked');
     expect(html).toContain('<img src="plain.jpg" alt="plain">');
+    expect(html).not.toContain('<a href="https://example.com"><figure');
+    expect(html.match(/href="https:\/\/example.com"/g)).toHaveLength(1);
     expect(html).not.toContain('BARTONHISTORY_IMAGE_');
   });
 
@@ -59,7 +61,7 @@ describe('Markdown rendering', () => {
     expect(html).toContain('data-lat="54.893450"');
     expect(html).toContain('data-lon="-2.937414"');
     expect(html).toContain('data-directive="geojson"');
-    expect(html).toContain('data-src="../files/geo-json/map.geojson"');
+    expect(html).toContain('data-src="files/geo-json/map.geojson"');
     expect(html).toContain('data-pin="Pin &amp; name"');
     expect(html.match(/Map coming soon/g)).toHaveLength(2);
     expect(html).not.toContain(':::location');
