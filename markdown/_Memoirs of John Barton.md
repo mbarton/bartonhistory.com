@@ -72,9 +72,7 @@ Portrait of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%2
 
 *In 1826 my father removed from [Chichester](http://en.wikipedia.org/wiki/Chichester) to* [Stoughton](https://maps.google.co.uk/maps?q=Stoughton,+Chichester,+West+Sussex,+United+Kingdom&ie=UTF8&hl=en&geocode=FVGeCAMdYtry_w&split=0&sll=52.612775,-1.054731&sspn=0.027105,0.06403&hq=&hnear=Stoughton,+Chichester,+West+Sussex,+United+Kingdom&z=13)*, a little village lying nestled in the chalk hill about three miles from [???] Huntington, six from Chichester and six from [East Leigh](East%20Leigh%20House%2C%20Havant.md). There he continued his mathematical and political economy studies undisturbed, going over to Chichester every week to attend the meetings of the Philosophical Institute and interesting himself in the Lancastrian Schools and Savings Bank.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?hl=en&q=stoughton+sussex&ie=UTF8&hq=&hnear=Stoughton,+Chichester,+Sussex,+United+Kingdom&gl=uk&sqi=2&ll=50.896537,-0.86174&spn=0.128625,0.54863&z=11&iwloc=A&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?hl=en&q=stoughton+sussex&ie=UTF8&hq=&hnear=Stoughton,+Chichester,+Sussex,+United+Kingdom&gl=uk&sqi=2&ll=50.896537,-0.86174&spn=0.128625,0.54863&z=11&iwloc=A&source=embed)
+:::location lat=50.896537 lon=-0.861740
 
 *In 1828 he met in London at the house I believe of Mr. Halsey Jameson of [Stamford Hill](http://en.wikipedia.org/wiki/Stamford_Hill), Miss [Fanny Rickman](Fanny%20Rickman%20%281807-1842%29.md), daughter of Mr. Joseph Rickman of [Craven Street](https://maps.google.co.uk/maps?hl=en&q=Craven+Street,+london&ie=UTF8&hq=&hnear=Craven+St,+London+WC2N,+United+Kingdom&gl=uk&z=16) who had died in 1808 and his widow had married Mr. Edward Hughes of [Smeeth Hill House](https://maps.google.co.uk/maps?q=Smeeth+Hill+House&ie=UTF8&hq=&hnear=Smeeth+Hill+House,+Smeeth,+Ashford+TN25+6ST,+United+Kingdom&gl=uk&ll=51.1143,0.966454&spn=0.118971,0.308647&z=12) near Ashford, Kent. My mother had but one sister of her own, one who still lives through God’s goodness to be the object of love to a large and devoted circle of grand-nephews and nieces who all vie in showing love and honour to dear “[Aunt Rick](Josephina%20Rickman%20%281808-1892%29.md)”.*
 
@@ -122,7 +120,7 @@ Portrait of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%2
 
 # Holiday in the Lake District, 1855
 
-[[Embedded Google map]](https://maps.google.com/maps/ms?t=p&ie=UTF8&hl=en&msa=0&msid=204227934348798681488.00049798e1b74d44c5ae2&ll=54.648413,-2.911377&spn=0.943929,4.389038&z=8&output=embed)
+:::geojson src="../files/geo-json/204227934348798681488.00049798e1b74d44c5ae2.geojson" lat=54.648413 lon=-2.911377 z=8
 
 *In the autumn of this same year* [1855] *I paid my first visit to the [English Lakes](http://en.wikipedia.org/wiki/Lake_District) in company with [Aunt Rick](Josephina%20Rickman%20%281808-1892%29.md), my sister [Bessie](Elizabeth%20Barton%20%28b.1832%29.md) and Cousin [Lucy Barton](Lucy%20Barton%20%281808-1903%29.md) as she then was. The Finch’s of Staines joined us there and had lodgings near to us on the Chapel Hill. We spent a fortnight at [Ambleside](http://en.wikipedia.org/wiki/Ambleside) and another week at [Portinscale](http://en.wikipedia.org/wiki/Portinscale) near Keswick. I climbed [Coniston Old Man](http://en.wikipedia.org/wiki/Old_Man_of_Coniston), [Skiddaw](http://en.wikipedia.org/wiki/Skiddaw) and other peaks. It was my first introduction to scenery which has never ceased to possess for me the charm of perfect landscape beauty, often as I have revisited it since. By a singular coincidence in the summer of that year (1855) we inhabited the very lodgings which we had then – 33 years before, though the owner’s name had changed from Harrison to Cousins.*
 
@@ -154,9 +152,7 @@ Mr [Francis Wright](Francis%20Wright%20%281806-1873%29.md) of [Osmaston Manor](O
 
 # Holiday in Wales, 1856
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.000497798ab31428b328b&ll=53.054422,-3.982544&spn=0.980577,4.389038&z=8&output=embed)
-
-View [John Barton's tour of Wales, 1856](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.000497798ab31428b328b&ll=53.054422,-3.982544&spn=0.980577,4.389038&z=8&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.000497798ab31428b328b.geojson" lat=53.054422 lon=-3.982544 z=8
 
 *The next event of family interest which I can recall as belonging to this year* [1856] *was the marriage of my eldest brother [Joseph](Rev.%20Joseph%20Barton%20%281829-1905%29.md) to Miss [Eleanor Taylor](Eleanor%20Taylor%20%28d.1862%29.md), whose parents were at that time living at Liverpool. This took place at the end of June and I went to the wedding and afterwards took my two elder sisters for a little tour in North Wales passing through [Beddgelert](http://en.wikipedia.org/wiki/Beddgelert) and [Llanberis](http://en.wikipedia.org/wiki/Llanberis) and finally parting from them at [Conway](http://en.wikipedia.org/wiki/Conwy), whence I walked over to [Llandudno](http://en.wikipedia.org/wiki/Llandudno) to spend the Sunday. And here one of those remarkable providential leadings, I might almost say interpositions, took place by which my onward life was brought into circumstances destined to exercise the most important influence on my whole future life.*
 
@@ -186,9 +182,7 @@ View [John Barton's tour of Wales, 1856](https://maps.google.co.uk/maps/ms?ie=UT
 
 # Holiday in Scotland and meeting Catherine Wigram, 1857
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&msa=0&msid=204227934348798681488.000497782227437abcab9&ll=56.752723,-4.020996&spn=1.788871,8.778076&t=p&z=7&output=embed)
-
-View [John Barton's tour of Scotland, 1857](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&msa=0&msid=204227934348798681488.000497782227437abcab9&ll=56.752723,-4.020996&spn=1.788871,8.778076&t=p&z=7&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.000497782227437abcab9.geojson" lat=56.752723 lon=-4.020996 z=7
 
 *I now return to the summer of 1857. That long vacation [Frank Wright](Francis%20Beresford%20Wright%20%28d.1911%29.md) and I had agreed to spend together at [Braemar](http://en.wikipedia.org/wiki/Braemar) in Aberdeenshire, inviting Beddine and Roger E. Clark, both of Trinity, to join us. On my way northwards at the end of June I was to spend a few days with him at Osmaston Hall* [He means [Osmaston Manor](Osmaston%20Manor%2C%20Derbyshire.md), which is different from [Osmaston Hall](http://en.wikipedia.org/wiki/Osmaston_Hall)]*. When I arrived there I found them all in deep anxiety on account of the very serious illness of the eldest daughter, [Agnes](Agnes%20Wright%20%28d.1857%29.md), a most beloved daughter and sister, and one whom it was indeed a privilege to have known and loved, her whole countenance betokening as it did the peace that reigned within and he unselfish thoughtfulness for the comfort of everyone making her the greatest help to her dear shy retiring mother and her somewhat over suppressed father.*
 
@@ -248,9 +242,7 @@ Taymouth Castle.
 
 # Death of John's first wife and daughter, 1860
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=51.520635785911104~-0.129848169311515&sty=r&draggable=true&v=2&eo=0&where1=Keppel+Street%2C+London+WC1E+6&pp=51.520549~-0.129934&emid=fc455efc-43aa-964f-3c92-4cac54b7da4f&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=51.520635785911104~-0.129848169311515&lvl=17&sty=r&where1=Keppel+Street%2C+London+WC1E+6) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=51.520635785911104~-0.129848169311515&rtp=~pos.51.520549_-0.129934_Keppel+Street%2C+London+WC1E+6&lvl=17&sty=r) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=51.520635785911104~-0.129848169311515&lvl=1&sty=b&where1=Keppel+Street%2C+London+WC1E+6)
+:::location lat=51.520636 lon=-0.129848
 
 *By the beginning of August* [1859] *we were in London once more and set to work at once to look for apartments in the neighbourhood of Bedford Square. We found some in Keppel Street and settled in there about August 15th. The weather was however very trying and dear [Cathie](Catherine%20Wigram%20%281831-1860%29.md), who had kept fairly well during the summer, soon began to flag. I took her down for a few days to Selsdon where the Wigrams were spending a few weeks in Mrs. Wigram’s old home but a few weeks more in London and the cold raw days of October soon brought on her cough and on calling in her family physician, Dr. Burrows, he gave it as his decided opinion that there was mischief in one of her lungs and that she most leave London at once.*
 

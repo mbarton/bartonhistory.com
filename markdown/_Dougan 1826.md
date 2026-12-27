@@ -10,9 +10,7 @@ It is in fact a fascinating and dramatic read.
 
 Inspired by the work of people like [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md), the [Slave Trade Act of 1807](http://en.wikipedia.org/wiki/Slave_Trade_Act_1807) had supposedly abolished the trading of slaves (though not owning them). In places like the West Indies however slaves were still being used, abused and traded under the guise of 'apprenticeships'. John Dougan and Thomas Moody, living in [Tortola](http://en.wikipedia.org/wiki/Tortola), both volunteered to be 'commissioners' for the government to investigate claims that these 'apprentices' were in fact treated just like slaves.
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=12&cp=18.428393211096363~-64.61045549755858&sty=r&draggable=true&v=2&emid=bb3d60ca-bc79-943a-d61b-54b034f7d915&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=18.428393211096363~-64.61045549755858&lvl=12&sty=r) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=18.428393211096363~-64.61045549755858&rtp=~pos.18.428393211096363_-64.61045549755858_Your+location&lvl=12&sty=r)
+:::location lat=18.428393 lon=-64.610455
 
 It came down to a matter of 'he said, she said'. John Dougan was inclined to believe the testimony of the 'apprentices', while his opponent Thomas Moody (who was in fact a relative having married John's neice) was determined to believe the testimony of the landowners. Moody evidently had powerful allies, including the president of Tortola. John, for his part, had idealistic friends back in England agitating on his behalf.
 

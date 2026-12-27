@@ -67,9 +67,7 @@ St James Church, Ormside (from <http://www.geograph.org.uk/photo/237258>)
 
 There is indeed a **Breaks Hall** , though it is in fact closer to *two and a half miles* south of the church in Ormside. Possibly it had to be moved because of the railway?
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.51960683964824~-2.4643809795379723&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=aee9eb8e-de0a-1040-73b9-28550d536a42&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.51960683964824~-2.4643809795379723&sty=s&lvl=14&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.51960683964824~-2.4643809795379723&sty=s&lvl=14&rtp=~pos.54.51960683964824_-2.4643809795379723_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t2ky6xgsv548&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.519607 lon=-2.464381
 
 [\*Transactions CWAAS v5 1905 p197](_Transactions%20CWAAS%20v5%201905.md#197) contains an extract from the accounts of Anne, Countess of Pembroke (whose chief residence was in Appleby just north of Ormside) which mentions some Bartons of the Breeks:\
 "[dated October 1673] *Given then to **Thomas Barton** youngest sonne of Mr **Robert Barton** of **the Breeks** Two Shillings and six pence.*"
@@ -80,19 +78,13 @@ There is indeed a **Breaks Hall** , though it is in fact closer to *two and a ha
 
 However Andrew Lancaster shrewdly points out that [Hartsop Hall](Hartsop%20Hall.md) is close to **Patterdale** (see map below left) and might be considered part of it, and could be the lands mentioned [above](Ormside%20Hall.md#Farflung) that were given by Robert Barton to Henry Barton of Chempsforth. 'Pullo', mentioned in the same passage, may be **Pooley Bridge** (see map below right), which is surrounded by a [Barton hamlet](Barton%20%28hamlet%20%26%20parish%29.md), a Barton Hall, a Barton House, a Barton Park and even a Barton Fell, all sitting in the large [Barton parish](Barton%20%28hamlet%20%26%20parish%29.md). Might this be the family that lent their name to that entire area? Andrew himself thinks it unlikely, as parish names are usually much older than family names.
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=13&cp=54.51659329226183~-2.9330752014160244&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=4e74aac2-4141-ebf3-c50c-f09551ce2a51&w=400&h=400)
+:::location lat=54.516593 lon=-2.933075
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.51659329226183~-2.9330752014160244&lvl=13&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.51659329226183~-2.9330752014160244&rtp=~pos.54.51659329226183_-2.9330752014160244_Your+location&lvl=13&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.51659329226183~-2.9330752014160244&lvl=18&sty=b&form=LMLTEW)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=13&cp=54.6124375876189~-2.821495306396493&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=b9d80538-6ea8-236c-5b18-555f322b071a&w=400&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.6124375876189~-2.821495306396493&lvl=13&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.6124375876189~-2.821495306396493&rtp=~pos.54.6124375876189_-2.821495306396493_Your+location&lvl=13&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.6124375876189~-2.821495306396493&lvl=18&sty=b&form=LMLTEW)
+:::location lat=54.612438 lon=-2.821495
 
 All the above locations are marked on the map below (zoom out to see the more distant Yorkshire & Essex ones), along with the extent of the Barton parish (green outline):
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c26bdc19c65ecdc7b&ie=UTF8&t=h&ll=54.57445,-2.60376&spn=0.31761,1.09726&z=10&output=embed)
-
-View [Ormside Barton Connections](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c26bdc19c65ecdc7b&ie=UTF8&t=h&ll=54.57445,-2.60376&spn=0.31761,1.09726&z=10&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004c26bdc19c65ecdc7b.geojson" lat=54.57445 lon=-2.60376 z=10
 
 #
 

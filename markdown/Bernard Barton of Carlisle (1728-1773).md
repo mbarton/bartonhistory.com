@@ -155,9 +155,7 @@ Note that the actual year of this will and of Bernard's death may in fact have b
 
 Bernard is buried in the churchyard of [St Cuthbert's Church](http://www.stcuthbertscarlisle.org.uk/) in Carlisle:
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=54.893449999999994~-2.937413888888898&sty=h&draggable=true&v=2&eo=1&where1=54.89345%2C+-2.93741388888889&pp=54.89345~-2.93741388888889&emid=9d2e93af-5b71-64a8-fc7d-180c2b5a757b&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.893449999999994~-2.937413888888898&lvl=17&sty=h&where1=54.89345%2C+-2.93741388888889) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.893449999999994~-2.937413888888898&rtp=~pos.54.89345_-2.93741388888889_54.89345%2C+-2.93741388888889&lvl=17&sty=h) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.893449999999994~-2.937413888888898&lvl=1&sty=b&where1=54.89345%2C+-2.93741388888889)
+:::location lat=54.893450 lon=-2.937414
 
 The original headstone inscription is reproduced in an [1846 letter](_Bernard%20Barton%20the%20Quaker%20Poet%20Correspondence.md#bernard-barton-to-rev-george-crabbe-august-1846-p139) by his grandson [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md) to Rev. George Crabbe (see also [\*Barton 1850](_Barton%201850.md), pp141-143):
 

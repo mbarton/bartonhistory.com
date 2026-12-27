@@ -47,9 +47,7 @@ With [Isabella Mondeville](Isabella%20Mondeville.md):
 
 There is a Beacon Hill Farm just NW of [Ivegill](Ivegill.md):
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.78739162299206~-2.8994151217040987&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=0fa4bd2e-4257-1505-6c67-a59a96ac7f87&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.78739162299206~-2.8994151217040987&lvl=14&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.78739162299206~-2.8994151217040987&rtp=~pos.54.78739162299206_-2.8994151217040987_Your+location&lvl=14&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.78739162299206~-2.8994151217040987&lvl=18&sty=b&form=LMLTEW)
+:::location lat=54.787392 lon=-2.899415
 
 I ([DBHB](Living%20connections.md#David Barton)) contacted the [current resident](http://www.192.com/places/ca/ca4-0/ca4-0pw/) of Beacon Hill Farm, who is a tenant farmer renting from Smith Gore land agents of Carlisle. They informed me that they managed this property on behalf of the Church Commissioners for England, who purchased this and another neighbouring private property in the 1950s.
 

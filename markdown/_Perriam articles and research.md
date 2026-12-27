@@ -27,11 +27,9 @@ Denis Perriam, a Carlisle historian and friend of [Andrew](_ABH%20research%20not
 
 *Although the millrace has gone and this is no longer an island, the name has been revived as the address of a business park built on the site of an earlier factory.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=54.88843643752348~-2.935477972030638&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=c330a7c1-bbb5-9649-e500-c3d9c6900294&w=800&h=400)
+:::location lat=54.888436 lon=-2.935478
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.888436437523481~-2.9354779720306379&sty=r&lvl=17&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.888436437523481~-2.9354779720306379&sty=r&lvl=17&rtp=~pos.54.888436437523481_-2.9354779720306379_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4f7yxgrnv57&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.936617&y=54.890148&z=17&t=0&c=1&s=0&b=167&p=0&m=0&j=1&k=1&v=1)
+:::location lat=54.890148 lon=-2.936617
 
 *The millrace had been formed in medieval times to supply water to the western section of the ditch which surrounded the city walls of Carlisle.*
 
@@ -117,11 +115,9 @@ Denis Perriam, a Carlisle historian and friend of [Andrew](_ABH%20research%20not
 
 *Between Warwick Road and Mary Street, separating the Lonsdale Cinema and GPO, is Barton's Lane. Although this is named on each edition of the Ordnance Survey map, the lane has never carried a nameplate and perhaps it should.* [N.B. On the map below it is labelled 'Barton's Place']
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=54.8924596689596~-2.9334716796874982&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=941796d8-06b0-3b5d-6ecb-f4c872fc2083&w=800&h=400)
+:::location lat=54.892460 lon=-2.933472
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.8924596689596~-2.9334716796874982&lvl=17&sty=r&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.8924596689596~-2.9334716796874982&rtp=~pos.54.8924596689596_-2.9334716796874982_Your+location&lvl=17&sty=r&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.8924596689596~-2.9334716796874982&lvl=18&sty=b&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.930802&y=54.892189&z=18&t=0&c=1&s=0&b=289&p=9&m=0&j=1&k=1&v=1)
+:::location lat=54.892189 lon=-2.930802
 
 *It takes its name from [William Barton](William%20Barton%20%281785-1846%29.md), who was born in 1785 and established, in 1820, a horse harness and coach manufactory in Carlisle. From 1826 he was in competition with Thomas Tweeddale but they went into partnership in 1831. Trading as Tweeddale and Barton, they had premises in Albert Square, just off Blackfriars Street, where Tesco's store is today.*
 
@@ -131,11 +127,9 @@ Denis Perriam, a Carlisle historian and friend of [Andrew](_ABH%20research%20not
 
 *In 1840 the firm moved to a yard behind The Crescent, previously occupied by William Gate. The address was 'No. 1 The Crescent', but as they expanded their premises extended to Cecil Street. Barton's Lane was laid over their land.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=18&cp=54.89212918403913~-2.9325838547134397&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=9f56378d-3655-5c63-da98-31addb252ecc&w=800&h=400)
+:::location lat=54.892129 lon=-2.932584
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.892129184039128~-2.9325838547134397&sty=r&lvl=18&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.892129184039128~-2.9325838547134397&sty=r&lvl=18&rtp=~pos.54.892129184039128_-2.9325838547134397_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4ftkdgrp1pk&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.93273&y=54.89234&z=16&t=0&c=1&s=0&b=116&p=-12&m=0&j=1&k=1&v=1)
+:::location lat=54.892340 lon=-2.932730
 
 *One of their interests was in supplying horses for mail coaches. In 1843 they contracted to change horses on the Edinburgh to London mail coach, between Carlisle and Penrith; this meant changing horses in Carlisle and at High Hesket. However, John Teather already had the contract and a battle ensued which was fully reported in the press.*
 
@@ -235,9 +229,7 @@ This article describes the artist George Haugh, the likely painter of the [portr
 
 *No partnership agreement has survived for the formation of the “Stampery Company”, which was situated at Long Island, a piece of land in Wapping, on the banks of the River Caldew opposite Denton Holme.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=54.88843643752348~-2.935477972030638&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=c330a7c1-bbb5-9649-e500-c3d9c6900294&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.888436437523481~-2.9354779720306379&sty=r&lvl=17&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.888436437523481~-2.9354779720306379&sty=r&lvl=17&rtp=~pos.54.888436437523481_-2.9354779720306379_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4f7yxgrnv57&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.888436 lon=-2.935478
 
 *All that we have is a city council lease to [Bernard Barton](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) at a rent of £10 per annum for 30 years for use as a printfield.*
 

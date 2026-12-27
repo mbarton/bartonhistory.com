@@ -60,9 +60,7 @@ To modern eyes Cecil's stereotypically 'Victorian' attitudes towards other races
 Cecil was 30 when he wrote this journal. He had three children at this point. One of the twins, Joan, would die of typhoid a few months after this. Two more children would later be born.\
 ![Kolahoi 1900 mountaineering journal by Cecil Barton (1) MAP.jpg](../files/Kolahoi%201900%20mountaineering%20journal%20by%20Cecil%20Barton%20%281%29%20MAP.jpg "Kolahoi 1900 mountaineering journal by Cecil Barton (1) MAP.jpg")
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=k&ll=34.045832,75.205536&spn=0.455157,1.09726&z=10&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=k&ll=34.045832,75.205536&spn=0.455157,1.09726&z=10&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.045832 lon=75.205536 z=10
 
 ![Kolahoi 1900 mountaineering journal by Cecil Barton (2)A.jpg](../files/Kolahoi%201900%20mountaineering%20journal%20by%20Cecil%20Barton%20%282%29A.jpg "Kolahoi 1900 mountaineering journal by Cecil Barton (2)A.jpg")\
 ![Kolahoi 1900 mountaineering journal by Cecil Barton (2)B.jpg](../files/Kolahoi%201900%20mountaineering%20journal%20by%20Cecil%20Barton%20%282%29B.jpg "Kolahoi 1900 mountaineering journal by Cecil Barton (2)B.jpg")
@@ -112,9 +110,7 @@ Stalagmite of Shiva in the [Amarnath cave temple](http://en.wikipedia.org/wiki/A
 
 *About an hour later* **{p1.12}<a id="1.12"></a>** *we entered the village – surrounded by rice fields which were irrigated from the main river that flowed down the valley. We had to alter the position of the camp as we found it was below the village, but we soon found another spot higher up under the shade of some fruit trees where we could be very comfortable. During the afternoon we rested and I began reading Dickens ‘[Barnaby Rudge](http://en.wikipedia.org/wiki/Barnaby_Rudge)’ which I had brought with me, but the flies were troublesome so I strolled off and gathered some yellow jessamine that were growing near. Both white and yellow jessamine grow in any quantity in the valleys of Kashmir, and this and the wild roses white & pink make the air very fragrant. We found that the coolies from Avantipur would not go with us, so we had to get fresh men from this village: this was not difficult however, and we made no further change afterwards, these men, with one or two exceptions keeping with us throughout the tour.* **{p1.13}<a id="1.13"></a>**
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.045832,74.965553&spn=0.11379,0.274315&z=12&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.045832,74.965553&spn=0.11379,0.274315&z=12&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.045832 lon=74.965553 z=12
 
 # *June 12th* (Tuesday)
 
@@ -137,9 +133,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *From this point we could still keep the pass in view and at the same time reconnoitre the head of the valley. So we decided to descend there. We made another fire & had some tea and in about an hour’s time we saw the coolies reach the top of the pass. We then decided to push on, and look out for a camping ground – we were still high up on the S. bank of the nagbaran river and soon found ourselves among birch woods, the only wood beside juniper that is found at this height. The ground here was carpeted with primulas, mauve & pink, and yellow anemones – further on too we came across several rhododendron bushes, with a few pink blossoms on them. It was from this point that I took the photo (page 9) already shown – a break in the birch forest showed the whole snowy range that filled the head of the valley with the pass that we had to cross the following day. The sun which had begun to settled down in the west caught the white peaks & made them shine very white, & the whole* **{p1.17}<a id="1.17"></a>** *scene was extremely beautiful. But we could not camp here, and finally had to descend to the river bank to find a suitable spot (see page 4* [moved to left]*) – here after sunset we lit an immense bonfire of birch-wood round which we sat whilst we had dinner for it was bitterly cold. The height was not less than 10,000 ft. – Neve had a mattress madeof juniper boughs which he said was comfortable. As we sat by the fire after dinner we noticed a black cloud ‘the size of a man’s hand’ approaching in the West. We watched it grow larger & larger & then noticed lightning flashes heat through its blackness & came to the conclusion that it was a bad omen for the morrow. Sure enough in the early hours of the morning down came the rain and we made up our minds that our stay in the Nágbaran would be prolonged.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.073706,75.086746&spn=0.113752,0.274315&z=12&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.073706,75.086746&spn=0.113752,0.274315&z=12&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.073706 lon=75.086746 z=12 pin="Valley"
 
 # *June 13th* (Wednesday)
 
@@ -155,9 +149,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *By this time the afternoon was well advanced, and the weather again began to look very unsettled. We pushed on as rapidly as we could, but very* **{p1.21}<a id="1.21"></a>** *soon came in for a tremendous thunder-storm – the hail stones were as large as cherries and there was absolutely no shelter so we simply turned up our coat collars & stood with our backs to the storm, whilst the hail rattled on our solar topis like peas on a drum. The lightning flashes seemed so near that E.N. hurled his ice axe some 20 yds away from him preferring not to make himself into a lightning conductor! I had previously exchanged mine for my alpenstock. All things have an end, and as the storm lulled we pushed on down the valley – then the hail turned to rain, we took shelter for a while under a rock & tried to light a fire to make some tea but wet juniper won’t burn well & we only got smoked out for our pains, so we gave it up. We were within a mile or so now of our camping* **{p1.22}<a id="1.22"></a>** *ground, a spot known by the coolies as Seguás. Soon we reached it – it looked cheerless and uninviting enough – the ground sodden with rain and nothing but withered birch wood, also sodden, available for fire wood. However we got the tents pitched and then got our a tin of self-heating soup, the lamp of which we lit, and presently we found that things were not so bad after all! We had dinner in the tent and turned in very soon after – cold & damp!*<a id="1.21"></a>
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.141646,75.148201&spn=0.113661,0.274315&z=12&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.141646,75.148201&spn=0.113661,0.274315&z=12&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.141646 lon=75.148201 z=12 pin="Lake Tarsar & the storm"
 
 # *June 14th* (Thursday)
 
@@ -174,9 +166,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *On our way we were reminded of our* **{p1.25} <a id="1.25"></a>***nationality by meeting a ‘sahib’ who was out by himself shooting red bear . He was rather a typical sporting Englishman – with his face burnt a brick red, a stubbly beard on his chin, a pipe in his mouth, grass shoes on his feet and the rest of him clad in ‘puttoo’. He had shot two bear and wounded another the day before which he had chased for four hours before it got away! Men will undergo many things for the sake of ‘shikár’ . We exchanged notes on the weather which he described as ‘vile’ and then parted. The views looking down the valley through vistas of firs & pines were very lovely. We arrived at Aru soon after 2 o’clock & when the coolies turned up pitched our camp on a high grassy plateau with the roar of mountain torrents sounding on each side of us. So ended another day.* **{p1.26}<a id="1.26"></a>**
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.132268,75.222359&spn=0.113673,0.274315&z=12&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.132268,75.222359&spn=0.113673,0.274315&z=12&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.132268 lon=75.222359 z=12
 
 # *June 15th* (Friday)
 
@@ -196,9 +186,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 *Anemones*\
 *Our camp*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.100292,75.300293&spn=0.056858,0.137157&z=13&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.100292,75.300293&spn=0.056858,0.137157&z=13&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.100292 lon=75.300293 z=13
 
 # *June 16th* (Saturday)
 
@@ -234,9 +222,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 ![Kolahoi 1900 mountaineering journal by Cecil Barton (40).jpg](../files/Kolahoi%201900%20mountaineering%20journal%20by%20Cecil%20Barton%20%2840%29.jpg "Kolahoi 1900 mountaineering journal by Cecil Barton (40).jpg")\
 *“Fritillary”* **{p1.40}<a id="1.40"></a>**
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.123316,75.353165&spn=0.056843,0.137157&z=13&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.123316,75.353165&spn=0.056843,0.137157&z=13&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.123316 lon=75.353165 z=13
 
 # *June 18th* (Monday)
 
@@ -246,9 +232,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *The ground was again carpeted with the dwarf iris & podophylla & ‘fritillary’, all of which we had met with before. On reaching the Lidar valley we turned round to the left, keeping up the stream & shortly reached the quaint little village of Paslin. Half-a-mile further we found a camping place in a thick wood of firs & pines on the bank of the river. The coolies arrived soon after and we sent a man down the valley – six miles to Pahlgam to get & take letters and also bring us some bread. He returned soon after dinner but brought us no letters. We had our usual camp fire at night & were very snug.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.076408,75.361748&spn=0.056874,0.137157&z=13&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.076408,75.361748&spn=0.056874,0.137157&z=13&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.076408 lon=75.361748 z=13 pin="Camp beyond Paslun"
 
 # *June 19th* (Tuesday)
 
@@ -271,9 +255,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *We had some difficulty in finding the path here as instead of following the stream it takes an abrupt turn to the left and climbs a cliff of some 100 ft. or more. This leads on to the marg – it can scarcely be called a marg properly as it is nowhere level but the whole of the valley on the north* **{p1.44}<a id="1.44"></a>** *side is one continual stretch of pasture land sloping down to the stream & intersected at intervals by mountain torrents – the top of the cliff we had climbed formed a sort of natural gateway to the marg and a few yards further gave us a most exquisite view of the whole valley to its further limit. The following picture was taken from this point; we decided to have breakfast here and called a halt. At the most we had not more than five or six miles further to go and we decided to camp if possible at the foot of the great mass of snow that blocked the head of the valley. Scattered over the marg were a number of native ponies – they were practically wild as no one was looking after them, and they were left to graze wherever they pleased. As it happened their presence here was a fortunate chance for me, as will shortly be seen. The last part before we reached our camping ground was more difficult walking than we had foreseen, the track traversing some steep cliffs with loose shady sides, where* **{p1.46}<a id="1.46"></a>** *a slip would have landed you in the stream some hundred feet below – it was really better to cross the stream by a snow bridge and then recross it again in the same manner higher up, and this was the route the coolies took. The spot we selected for the camp was without shade but plenty of wood & water was available, and the position was favourable for further advance. We found quantities of wild rhubarb growing round about which though rather tasteless, formed a not unpleasant variety of pudding when cooked. The wind was bitterly cold at night as it blew straight down from the snows but an excellent bonfire & rugs helped to keep us warm, and when we turned in we slept in half our clothes as we had already done at Arumin & in the Nâgbaran.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.091478,75.415821&spn=0.056864,0.137157&z=13&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.091478,75.415821&spn=0.056864,0.137157&z=13&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.091478 lon=75.415821 z=13 pin="Tannin"
 
 # *June 20th* (Wednesday)
 
@@ -306,9 +288,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *He kindly helped me back to camp which we reached at 5 o’clock, and there our coolies gathered round with much solicitude and helped me get off my shoes & stockings. The ankle was a good deal black & swollen & Neve said it was undoubtedly a sprain. So he tied it up with a bandage and we had tea & made ourselves comfortable after the exertions of a pretty heavy day.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.119337,75.463371&spn=0.028423,0.068579&z=14&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.119337,75.463371&spn=0.028423,0.068579&z=14&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.119337 lon=75.463371 z=14 pin="View of ridge to right of Sachkats"
 
 # *June 22nd* (Friday)
 
@@ -322,9 +302,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 ![Kolahoi 1900 mountaineering journal by Cecil Barton (59).jpg](../files/Kolahoi%201900%20mountaineering%20journal%20by%20Cecil%20Barton%20%2859%29.jpg "Kolahoi 1900 mountaineering journal by Cecil Barton (59).jpg")\
 *Wild Peony -* *Single - pure white*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.099012,75.431099&spn=0.056859,0.137157&z=13&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.099012,75.431099&spn=0.056859,0.137157&z=13&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.099012 lon=75.431099 z=13
 
 # *June 23rd* (Saturday)
 
@@ -334,9 +312,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *This was a very quiet Sunday. E.N. walked as far as Shisha Nag & back & found the lake buried in snow. In the evening we had service together.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.087924,75.465603&spn=0.056867,0.137157&z=13&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.087924,75.465603&spn=0.056867,0.137157&z=13&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.087924 lon=75.465603 z=13
 
 # *June 25th* (Monday)
 
@@ -344,9 +320,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *These herdsmen came into Kashmir like an invading army, and in similar fashion they leave brazen desolation behind them wherever they go! Their buffaloes are very coarse eaters and clear away all the luxuriant undergrowth in the forests in a very short time, then when they have eaten the place bare they move on to higher pasture ground. The language the ‘gujras’ talk is not Kashmiri but a kind of mongrel Panjabi called ‘pahári’ – it is an interesting proof of how very local the Kashmiri dialect is, that immediately you get beyond the valley up to its high hills you find it is not understood at all. It was obviously quite impossible to camp where their people had been but we soon found a place about thirty yards or so higher up on the bank of the stream which would do equally well. We again sent a coolie to Pahlgam and this time he returned with a good bundle of papers and several letters, so we were once more well set up with literature.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.070436,75.396338&spn=0.028439,0.068579&z=14&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.070436,75.396338&spn=0.028439,0.068579&z=14&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.070436 lon=75.396338 z=14 pin="Camp beyond Paslun"
 
 # *June 26th* (Tuesday) [Mistitled June 24th by CEB]
 
@@ -365,9 +339,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 *amounted to sixty – and the place has been fuller this year than ever before: but the enjoyment of the visitors has recently (August) been much interfered with by the outbreak of cholera which reached Islamabad and spread up from there to the Pahlgam village. Undoubtedly the situation of Pahlgam is very charming for it is the starting point for both the lovely valleys that we had been visiting. There is a fine river – and plenty of fishing and now most of the necessities of civilization are to be found there including a Post Office, a baker, and some native shops where stores can be purchased. The altitude is about 7000 ft. On the other hand it is neither so pretty or so bracing as Tánnin or Âru. Two excellent roads lead to it, one from Islamabad on the E. Bank of the river, the other to Bijbehara on the W. Bank. The latter has been made recently and is the shortest route from Srinagar. A little below Pahlgam we crossed the river and obtained a good view of the S. peak* **{p1.67}<a id="1.67"></a>** *of Kolahoi. We began to feel it much warmer now as we were steadily descending and soon we had left the pines behind & got down amongst the wild roses and white & yellow jessamine. Further on still and we saw walnut trees, and it was in the shade of some splendid specimens of these that we pitched our camp for the night.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.018803,75.332909&spn=0.113826,0.274315&z=12&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=34.018803,75.332909&spn=0.113826,0.274315&z=12&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=34.018803 lon=75.332909 z=12
 
 # *June 28th* (Thursday) [Mistitled June 26th by CEB]
 
@@ -379,9 +351,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 ![Kolahoi 1900 mountaineering journal by Cecil Barton (69).jpg](../files/Kolahoi%201900%20mountaineering%20journal%20by%20Cecil%20Barton%20%2869%29.jpg "Kolahoi 1900 mountaineering journal by Cecil Barton (69).jpg")\
 *Podophylia.* *A magnificent Cedar.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=33.938803,75.29892&spn=0.227866,0.54863&z=11&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=33.938803,75.29892&spn=0.227866,0.54863&z=11&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=33.938803 lon=75.29892 z=11
 
 # *June 29th* (Friday) [Mistitled June 27th by CEB]
 
@@ -396,9 +366,7 @@ View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://m
 
 ![Kolahoi 1900 mountaineering journal by Cecil Barton (74).jpg](../files/Kolahoi%201900%20mountaineering%20journal%20by%20Cecil%20Barton%20%2874%29.jpg "Kolahoi 1900 mountaineering journal by Cecil Barton (74).jpg")
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=33.913734,74.97345&spn=0.455865,1.09726&z=10&output=embed)
-
-View [Cecil Barton's mountaineering expeditions 1: Kolahoi, June 1900](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b76e42d60acfffec8&ie=UTF8&t=h&ll=33.913734,74.97345&spn=0.455865,1.09726&z=10&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" lat=33.913734 lon=74.97345 z=10
 
 **{p1.74}<a id="1.74"></a>** *The following sketches are by Dr. E. Neve.*
 

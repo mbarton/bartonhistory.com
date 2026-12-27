@@ -171,6 +171,8 @@ Generated when converting 373 HTML pages to Markdown. Each section lists things 
 
 ## Embeds: maps (Google / Bing / MapChannels)
 
+**Update 2026-12-26:** the MapChannels embeds in this section were single-location pins (one point + zoom per URL). The surviving ones were converted to `:::location` lat/lon directives **without zoom** — decision, no zoom/link follow-up. The URL lists below are the original embed records.
+
 - [47 Portland Place, London](47%20Portland%20Place%2C%20London.md) (2)
   - <http://www.bing.com/maps/embed/?lvl=17&cp=51.52157894307469~-0.14595201322768503&sty=h&draggable=true&v=2&eo=0&where1=51.5215388888889%2C+-0.145930555555556&pp=51.5215388888889~-0.145930555555556&emid=626598b6-3a27-2024-8f92-15039f38d9d2&w=800&h=300>
   - <http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-0.145682&y=51.521548&z=17&t=0&c=1&s=0&b=259&p=-9&m=0&j=1&k=1&v=1>

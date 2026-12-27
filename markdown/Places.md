@@ -31,6 +31,4 @@ type: page
 26. [Thornhaugh, Croydon](Thornhaugh%2C%20Croydon.md)
 27. [Whenby, Yorkshire](Whenby%2C%20Yorkshire.md)
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c09e55b3f4668d8a2&ie=UTF8&t=m&ll=31.052934,6.328125&spn=138.381149,280.898438&z=2&output=embed)
-
-View [BartonHistory master map](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004c09e55b3f4668d8a2&ie=UTF8&t=m&ll=31.052934,6.328125&spn=138.381149,280.898438&z=2&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson" lat=31.052934 lon=6.328125 z=2

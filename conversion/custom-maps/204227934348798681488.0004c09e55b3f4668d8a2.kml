@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>BartonHistory master map</name>
+    <description>http://bartonhistory.wikispaces.com</description>
+    <Style id="icon-101-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/101-pink-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-101-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/101-pink-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-101">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-101-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-101-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-123-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/123-red-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-123-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/123-red-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-123">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-123-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-123-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-157-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/157-yellow-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-157-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/157-yellow-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-157">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-157-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-157-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-22-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-22-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-22">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-22-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-22-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Ive Bank, Ivegill</name>
+        <description>http://bartonhistory.wikispaces.com/Ive+Bank%2C+Ivegill</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.908421,54.77865,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>High Head Chapel</name>
+        <description>http://bartonhistory.wikispaces.com/High+Head+Chapel</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.927784,54.783767,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Barton's Farm, Thomas Close]]></name>
+        <description>http://bartonhistory.wikispaces.com/Bartons+Farm%2C+Thomas+Close</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.882189,54.754728,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Barton & Hodgson]]></name>
+        <description>http://bartonhistory.wikispaces.com/%2APerriam+articles+and+research</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.936107,54.887932,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>No. 1 The Crescent</name>
+        <description>http://bartonhistory.wikispaces.com/William+Barton+%281785-1846%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.932368,54.892387,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Barton's Place]]></name>
+        <description>http://bartonhistory.wikispaces.com/%2APerriam+articles+and+research#City%20firm%20that%20missed%20out%20on%20the%20railway%20carriage%20boom</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.931402,54.892423,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Oulton Hall</name>
+        <description>http://bartonhistory.wikispaces.com/Robert+Barton+%281747-1795%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -3.166149,54.844832,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[St. Cuthbert's Churchyard]]></name>
+        <description>http://bartonhistory.wikispaces.com/Bernard+Barton+of+Carlisle+%281728-1773%29#Gravestone</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.937579,54.893523,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Middlemoor House</name>
+        <description>http://bartonhistory.wikispaces.com/Elizabeth+Barton+%281822-1909%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -3.177881,54.849814,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barrockstown</name>
+        <description>http://bartonhistory.wikispaces.com/Robert+Barton+%281829-1917%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.939036,54.971721,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Mount</name>
+        <description>http://bartonhistory.wikispaces.com/Robert+Barton+%281829-1917%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.923898,55.058524,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fryton</name>
+        <description>http://bartonhistory.wikispaces.com/Robert+de+Barton%2C+King%27s+clerk+%2813th-14thC%29</description>
+        <styleUrl>#icon-101</styleUrl>
+        <Point>
+          <coordinates>
+            -0.953751,54.164645,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton-le-Street</name>
+        <description>Close to Fryton, see http://bartonhistory.wikispaces.com/Robert+de+Barton%2C+King%27s+clerk+%2813th-14thC%29</description>
+        <styleUrl>#icon-101</styleUrl>
+        <Point>
+          <coordinates>
+            -0.897574,54.158539,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Stearsby</name>
+        <description>http://bartonhistory.wikispaces.com/Robert+de+Barton%2C+King%27s+clerk+%2813th-14thC%29</description>
+        <styleUrl>#icon-101</styleUrl>
+        <Point>
+          <coordinates>
+            -1.064172,54.137199,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Whenby</name>
+        <description>http://bartonhistory.wikispaces.com/Robert+de+Barton%2C+King%27s+clerk+%2813th-14thC%29</description>
+        <styleUrl>#icon-123</styleUrl>
+        <Point>
+          <coordinates>
+            -1.032543,54.115345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Parish</name>
+        <description>http://bartonhistory.wikispaces.com/Barton+%28hamlet+%26+parish%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.79543,54.629835,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ormside Hall</name>
+        <description>http://bartonhistory.wikispaces.com/Ormside+Hall</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.462466,54.55265,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hartsop Hall</name>
+        <description>http://bartonhistory.wikispaces.com/Hartsop+Hall</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.930496,54.500047,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Smithills Hall</name>
+        <description>http://bartonhistory.wikispaces.com/Smithills+Hall</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.455865,53.602498,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Huguenot Cemetery, Dublin</name>
+        <description>http://bartonhistory.wikispaces.com/Huguenot+Cemetery%2C+Dublin</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -6.254836,53.338695,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dundalk</name>
+        <description>http://bartonhistory.wikispaces.com/Joseph+Barton+%28b.1760%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -6.39782,54.002624,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>47 Portland Place</name>
+        <description>http://bartonhistory.wikispaces.com/47+Portland+Place%2C+London</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.145982,51.521628,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Parkwood Mills</name>
+        <description>http://bartonhistory.wikispaces.com/Parkwood+Mills%2C+Huddersfield</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -1.84419,53.648148,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Longwood Edge</name>
+        <description>http://bartonhistory.wikispaces.com/%2ABroadbent+1976#The Farm</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -1.849152,53.654293,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Quarry Hurst</name>
+        <description>http://bartonhistory.wikispaces.com/%2ABroadbent+1976</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -1.848718,53.654995,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wesleyan Chapel</name>
+        <description>http://bartonhistory.wikispaces.com/%2ABroadbent+1976#The Chapels</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -1.84584,53.652384,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>84 Brook Street</name>
+        <description>http://bartonhistory.wikispaces.com/%2ABroadbent+1976#x1. William Henry</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.149821,51.512497,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Birkbeck College (foundation stone)</name>
+        <description>http://bartonhistory.wikispaces.com/John+Barton+Senior+%281789-1852%29#Birkbeck College</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.130153,51.521857,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Holy Trinity Church, Cambridge</name>
+        <description>http://bartonhistory.wikispaces.com/Holy+Trinity+Church%2C+Cambridge</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            0.120493,52.20595,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Vicarage at 7 Brookside</name>
+        <description>http://bartonhistory.wikispaces.com/Holy+Trinity+Church%2C+Cambridge#The Vicarage at 7 Brookside</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            0.122961,52.195952,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Moorcroft, Weybridge</name>
+        <description>http://bartonhistory.wikispaces.com/Moorcroft%2C+Weybridge+in+Surrey</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.459237,51.36457,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Barton's Cottage, Woodbridge]]></name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/Bernard+Barton+the+Quaker+poet+%281784-1849%29#Barton's Cottage, Woodbridge, Suffolk]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            1.314784,52.09167,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Quaker burial ground</name>
+        <description>http://bartonhistory.wikispaces.com/Bernard+Barton+the+Quaker+poet+%281784-1849%29#Grave</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            1.314811,52.092914,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tattingstone Rectory</name>
+        <description>http://bartonhistory.wikispaces.com/Tattingstone+Rectory%2C+Suffolk</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            1.112001,51.989984,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Osmaston Manor</name>
+        <description>http://bartonhistory.wikispaces.com/Osmaston+Manor%2C+Derbyshire</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -1.701411,52.982686,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Broadwater & Worthing Cemetery]]></name>
+        <description>http://bartonhistory.wikispaces.com/Broadwater+and+Worthing+Cemetery%2C+Sussex</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.377237,50.827673,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>East Leigh House, Havant</name>
+        <description>http://bartonhistory.wikispaces.com/East+Leigh+House%2C+Havant</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.961678,50.865796,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Low Parsy Close</name>
+        <description>http://bartonhistory.wikispaces.com/Parsy+Close%2C+near+Thomas+Close</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -2.900391,54.750511,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chateau Castelnau</name>
+        <description>http://bartonhistory.wikispaces.com/Chateau+Castelnau</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            4.239167,43.996867,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Holy Trinity Anglican Church, Nice</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/Rev.+Charles+Boileau+Elliott+%281803-1875%29#Memorials & Graffiti]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            7.262633,43.69751,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Great Temple of Abu Simbel (C.B.Elliott graffiti)</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/Rev.+Charles+Boileau+Elliott+%281803-1875%29#Memorials & Graffiti]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            31.62558,22.336873,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Woodalls, Shimla</name>
+        <description><![CDATA[Approx location<br>http://bartonhistory.wikispaces.com/Shimla%2C+India#Woodhall Cottage]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            77.179577,31.111823,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Christ Church, Shimla</name>
+        <description>http://bartonhistory.wikispaces.com/Shimla%2C+India</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            77.175857,31.104378,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wylde Green, Woking</name>
+        <description>http://bartonhistory.wikispaces.com/Ronald+Barton+%281901-1986%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.586376,51.31029,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1 Rowan Walk, Hampstead Garden Suburb</name>
+        <description>http://bartonhistory.wikispaces.com/%2ARonald+Barton+Diary+and+Letters</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.177047,51.580888,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>18 Milk Street, London</name>
+        <description><![CDATA[Approx location<br>http://bartonhistory.wikispaces.com/%2AJohn+Barton+the+Elder+Correspondence#John Barton to William Roscoe, September 1782 (R.C.230)]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.093738,51.514862,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Church Missionary House, London</name>
+        <description><![CDATA[Approx location<br>http://bartonhistory.wikispaces.com/%2ARonald+Barton+Diary+and+Letters#February 9th (Sunday)]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -0.106516,51.513376,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Koblenz</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AMemoirs+of+Emily+Elliott#19<br>http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            7.596703,50.359699,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burg Rheinfels</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>2 July 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.705836,50.153561,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burg Katz</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>2 July 1865 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.723989,50.151608,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lorelei</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.729225,50.139229,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Schoenburg Castle & Oberwesel]]></name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>11 July 1865 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.7321,50.101204,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hohenbaden, Baden-Baden</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>21 July 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.244102,48.776485,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rauenthal</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>30 August 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.111,50.060226,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goldene Kette, Schwalbach</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>18 September 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.068514,50.141319,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Freiburg Munster</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>20 September 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.852263,47.995522,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pilatus mountain</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>23 September 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.257599,46.979023,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rigi mountain</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>23 September 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.485308,47.056381,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lake Lucerne</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>23 September 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.600922,46.929634,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[William Tell's Chapel, Sisikon]]></name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>23 September 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.611522,46.932762,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Via Mala</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>27 September 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.448414,46.661865,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Splugen</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>27 September 1865 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.322586,46.549652,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chiavenna, Italy</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>29 September 1865 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.4064,46.326328,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Varenna & Lake Como]]></name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>3 October 1865 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.283104,46.010914,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>From Grand Hotel Villa Serbelloni</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>3 October 1865 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.261024,45.988831,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cadenabbia</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>6 October 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.236755,45.990402,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Castle in Rapallo</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>17 October 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.234138,44.347752,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Spezia</name>
+        <description><![CDATA[http://bartonhistory.wikispaces.com/%2AEmily+Dougan%27s+1856+Sketchbook<br>23 October 1856 (Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.843063,44.084133,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fundenhall, Norfolk</name>
+        <description>http://bartonhistory.wikispaces.com/Rev.+Gerard+Barton+%281834-1889%29</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            1.171959,52.527345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA['Profit': Thomas Dougan's plantation]]></name>
+        <description><![CDATA[Approx location<br>http://bartonhistory.wikispaces.com/Thomas+Dougan+%28d.1797%29]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -58.23595,6.766727,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tortola</name>
+        <description><![CDATA[Island home of John Dougan<br>http://bartonhistory.wikispaces.com/John+Dougan+%281765-1826%29]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -64.623985,18.437599,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Srinagar</name>
+        <description>http://bartonhistory.wikispaces.com/Srinagar%2C+India</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            74.812303,34.071005,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Takht-e-Suleiman (Shankaracharya Hill)</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#Volume 1: Kolahoi, 1900</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            74.841782,34.078754,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kolahoi</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 17th (Sunday)</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.326897,34.16679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sachkats</name>
+        <description><![CDATA[Approx location<br> <br>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 20th (Wednesday)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.47831,34.116352,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Khrew</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 11th (Monday)</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            74.981857,34.019371,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sitoor</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 11th (Monday)</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.073875,34.027695,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lake Tarsar</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 13th (Wednesday)</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.147346,34.141575,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lidarwat valley</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 14th (Thursday)</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.242958,34.151661,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aru</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 14th (Thursday)</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.261414,34.08913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tannin</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 19th (Tuesday)</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.417877,34.079037,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shrine of Zaina-ud-din Wali</name>
+        <description>http://bartonhistory.wikispaces.com/%2ACecil+Barton+Mountaineering+Journals#June 28th (Thursday) [Mistitled June 26th by CEB]</description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            75.280891,33.865852,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Church Mission House, Madras</name>
+        <description><![CDATA[Approx location<br> <br>http://bartonhistory.wikispaces.com/Church+Missionary+House%2C+Madras]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            80.258217,13.073333,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

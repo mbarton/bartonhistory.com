@@ -122,9 +122,11 @@ This is a huge and detailed summary of the recorded history of the two counties 
 
 "*There is yet extant a grant under the signature of this Henry lord Clifford, which was found amongst the evidences belonging to the lords of the manor of Ormeshead, dated Nov. 4. in the 20 Hen. 7.* [**1504**] *whereby the said Henry lord Clifford, Westmorland, and Vescy, in consideration of the releasing by **Robert Barton lord of the manor of Ormeshead*** [Ormside](_Nicolson%20et%20al%201777.md#513) *all right and title to an Intack called **Luckmanflat**, grants and releases to the said Robert Barton and his heirs, all that ground, feeding, pasture, and common, from the said Intack dike nuke over the street england [England: an old word, signifying ‘over against’] Stanbarr leas dike, joining to a pasture at the head of Stanbarr gill, and from thence england the same to Ravenstandale way, and over it till england the outside of **Bradmyre**, as the sike descendeth from towards the **Rutter** unto a great stone lying without the dike, where the lands of the aforesaid lord and the lands of the said Robert and the Rutter bounders meet. In witness whereof, the said lord patteth both his seal and sign manual (thus):*"
 
+<!-- Pending review: cp vs pp coordinate conflict — pending coordinate review — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.54517818569649~-2.4849951324463007&sty=s&draggable=true&v=2&eo=1&where1=Ormside+Hall%2C+United+Kingdom&pp=54.55277~-2.46225&emid=a4735f7e-6772-c3a0-76fa-dae44aa1a783&w=800&h=400)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.54517818569649~-2.4849951324463007&lvl=14&sty=s&where1=Ormside+Hall%2C+United+Kingdom) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.54517818569649~-2.4849951324463007&rtp=~pos.54.55277_-2.46225_Ormside+Hall%2C+United+Kingdom&lvl=14&sty=s)
+-->
 
 <a id="327-328"></a>
 

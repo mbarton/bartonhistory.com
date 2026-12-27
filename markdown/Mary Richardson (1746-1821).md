@@ -17,9 +17,7 @@ death_year: 1821
 [\*Wheatley 1903](_Wheatley%201903.md) (p19) mentions "*the story of **Margaret Ewing**, a young girl 17 years of age, who arrived with the Highlanders, and there took up her permanent abode. Three years after her arrival she married **John Richardson**, of Easby, a township of Brampton, where, after the death of his father, he inherited a small estate. She died in 1813 at the age of 85, and left her estate to her grandson, Richard Richardson.*\
 *Mr. Penfold, from whose Guide to Brampton these particulars are taken, throws no light on the circumstances under which this remarkable old lady came in her girlhood to be associated with the Highland army. She was of superior education, held herself aloof from her neighbours, and was not one to “wear her heart upon her sleeve.” The only personal record of her connection with the period, which she left at her death, was a small pocket Bible in 2 vols., published by Richard Watkins, Edinburgh, 1743, and as it bears on the title page the name of the owner at the same date it must have come into her possession immediately on publication. The Bible is now in the possession of her great grandchildren, **[Mr.](Robert%20Barton%20%281828-1917%29.md) and [Miss Barton](Elizabeth%20Barton%20%281822-1909%29.md), Carlisle**."*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.950926651105846~-2.734747648239144&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=e10b940b-c666-ce17-e35e-2353063e75aa&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.950926651105846~-2.734747648239144&lvl=14&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.950926651105846~-2.734747648239144&rtp=~pos.54.950926651105846_-2.734747648239144_Your+location&lvl=14&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.950926651105846~-2.734747648239144&lvl=18&sty=b&form=LMLTEW)
+:::location lat=54.950927 lon=-2.734748
 
 [\*Transactions CWAALS n12 1887](_Transactions%20CWAALS%20n12%201887.md) tells the story in more detail:
 

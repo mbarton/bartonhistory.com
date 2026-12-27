@@ -26,9 +26,7 @@ The Broadbents with friends in [Shimla, India](Shimla%2C%20India.md). **John** a
 
 Details about John's life, with extracts from a number of his letters, are given in [\*Broadbent 1976](_Broadbent%201976.md). He grew up in a house in Longwood Edge near Huddersfield. (It is striking and probably not coincidental that the neighbourhood of his later house [Woodhall Cottage in Shimla, India](Shimla%2C%20India.md), is even now known as [Longwood](http://en.wikipedia.org/wiki/Longwood,_Shimla)).
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=53.65243055555559~-1.8458055555555575&sty=s&draggable=true&v=2&eo=1&where1=53.6524305555556%2C+-1.84580555555556&pp=53.6524305555556~-1.84580555555556&emid=403a5cc9-42ac-4ce3-5eb7-f46e568b38e5&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=53.65243055555559~-1.8458055555555575&lvl=15&sty=s&where1=53.6524305555556%2C+-1.84580555555556) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=53.65243055555559~-1.8458055555555575&rtp=~pos.53.6524305555556_-1.84580555555556_53.6524305555556%2C+-1.84580555555556&lvl=15&sty=s) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=53.65243055555559~-1.8458055555555575&lvl=1&sty=b&where1=53.6524305555556%2C+-1.84580555555556)
+:::location lat=53.652431 lon=-1.845806
 
 On 10 February 1864 he joined the [Royal Military Academy at Woolwich](http://en.wikipedia.org/wiki/Royal_Military_Academy,_Woolwich). A conscientious and fervent Christian, he was apparently not popular with an otherwise very truculent year of boys. He came first in his final exams in June 1866, winning their 'Pollock Gold Medal' and three other prizes. Thereafter, in September, he became a fully fledged 'Engineer Officer' in the [Royal Engineers](http://en.wikipedia.org/wiki/Royal_Engineers) at Chatham. In spring 1867 he volunteered for duty in India, and was quickly promoted to Lieutenant on 8 October 1868. On 14 November 1868 he departed Portsmouth for India.
 

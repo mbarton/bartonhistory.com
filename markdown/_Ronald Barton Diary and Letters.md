@@ -16,11 +16,9 @@ A pdf version of this page (minus maps and illustrations) can be downloaded [her
 
 The chief locations mentioned are shown in the interactive map below:
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.00049a4c7771672acf026&ll=51.592429,-0.280151&spn=0.253386,1.09726&z=10&output=embed)
+:::geojson src="../files/geo-json/204227934348798681488.00049a4c7771672acf026.geojson" lat=51.592429 lon=-0.280151 z=10
 
-View [Ronald Barton's war diary 1941](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.00049a4c7771672acf026&ll=51.592429,-0.280151&spn=0.253386,1.09726&z=10&source=embed) in a larger map
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-0.17684&y=51.580816&z=15&t=0&c=1&s=0&b=287&p=-7&m=0&j=1&k=1&v=1)
+:::location lat=51.580816 lon=-0.176840
 
 The house at [1 Rowan Walk, Hampstead Garden Suburb](https://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=1+Rowan+Walk,+Barnet,+United+Kingdom&aq=0&sll=51.58075,-0.177369&sspn=0.006787,0.01929&ie=UTF8&hq=&hnear=1+Rowan+Walk,+Barnet,+Greater+London+N2+0,+United+Kingdom&ll=51.58087,-0.176876&spn=0.006787,0.01929&z=16), still standing in 2011.
 
@@ -513,7 +511,7 @@ The danger was apparently something too imminent for ~~Pielow, since Goodyear ca
 
 *We left them at the entrance to some Park Lane pile, and set off on our tour of inspection. From Marble Arch, poster-plastered, down Oxford Street and New Bond Street there was "nothing to report". Old Bond Street was rather more ruinous, and the supposed site of Gieves is now only of antiquarian interest. In Piccadilly, judgement has very properly descended upon the upstart 50/- Tailors, of which there is nothing left but the pit from whence their foundations were digged.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?msa=0&msid=204227934348798681488.0004b62bf8c93840d8dcb&ie=UTF8&t=h&vpsrc=1&ll=51.51118,-0.117915&spn=0.006877,0.08243&output=embed)
+:::geojson src="../files/geo-json/204227934348798681488.0004b62bf8c93840d8dcb.geojson" lat=51.51118 lon=-0.117915 spn="0.006877,0.08243"
 
 *In the Brasserie of the Corner House, however, all was life and animated bustle, and though early we had to queue for our lunch. Seated in one of the Peruvian pagodas which the architect presumably regarded as the acme of modernity, we were interested by a youthful sailor obviously alone and palely loitering over his trifle. So interested, in fact, that we dispatched a note to him, via the waiter, which brought him over to our table, pink but most polite, to accept an invitation to visit us at home that evening.*
 
@@ -998,9 +996,7 @@ Image from [Museum of London](http://col.museumoflondon.org.uk/media/CCity/full/
 
 *Before last night's excitements started, there had been a phone-call from Miss Scott at Rickmansworth to say that Stevens had left at Kingsway the bag destined for Rickmansworth - containing, incidentally, all our cheques - so would I go in in the morning and collect it. I was able to get a lift from* **{p1.121}<a id="1.121"></a>** *Lisle, and before leaving for London we cast around for signs of last night's damage in Winnington Road but found none. Proceeding on our way, we discovered that the "famous inn" mentioned in the paper as having been damaged was not, as for some reason I had imagined, the Spaniards Inn but Jack Straw's Castle.*
 
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=h&vpsrc=0&ll=51.562779,-0.180175&spn=0.001334,0.004286&z=18&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=h&vpsrc=0&ll=51.562779,-0.180175&spn=0.001334,0.004286&z=18&source=embed)
+:::location lat=51.562779 lon=-0.180175
 
 *Collating here various bits of information picked up later, the raid can be described generally as the heaviest this year. The Germans claimed 20,000 incendiaries dropped, mostly on the docks, where the damage was certainly worst. Our local bunch fell in Bishop's Avenue, at the bottom, where some half-dozen houses had their top floors burnt out. One resident, apparently, hearing the incendiaries fall on his house, and disapproving of the whole business, walked out and left his house to burn. Casualties here were not heavy, though there were, as usual, some miraculous escapes. They were heavier at Jack Straw's where one bomb, possibly two, fell smack on the little lane just behind. We walked down this only last Sunday, mildly coveting the pleasant houses there, now reduced to a most unenviable desert of rubble.* **{p1.122}<a id="1.122"></a>**
 

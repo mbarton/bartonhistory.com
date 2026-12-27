@@ -24,9 +24,7 @@ The portrait is not obviously signed. [Malcolm](Living%20connections.md#Malcolm 
 
 Now better known for his [animal portraits](http://www.bbc.co.uk/arts/yourpaintings/artists/george-haugh) , Haugh began his life and career in Carlisle. According to this [article](http://www.newsandstar.co.uk/carlisle-s-animal-painter-still-commands-loyalty-1.835022) by Mr. Perriam, (also reproduced [here](http://www.timesandstar.co.uk/carlisle-s-animal-painter-still-commands-loyalty-1.835022) ), Haugh's father had a barber shop and a family home on English Street. According to [Andrew Humphries](_Humphries%201984.md), John Barton lived on the same street before moving to London in 1783. George Haugh began his training with the Royal Academy of Arts on 15 October 1772, when he was 16. A letter in the John Barton portrait is dated 1774. In April 1775, local paper The Cumberland Pacquet (to which John Barton contributed) praised one of Haugh's commissions, a dog portrait for a Carlisle owner.
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=16&cp=54.89375513107407~-2.934707879120597&sty=r&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=ed954961-1668-700a-ee31-dd978380294f&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.893755131074073~-2.9347078791205972&sty=r&lvl=16&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.893755131074073~-2.9347078791205972&sty=r&lvl=16&rtp=~pos.54.893755131074073_-2.9347078791205972_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4g1wxgrnwx6&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.893755 lon=-2.934708
 
 There do appear to be stylistic similarities between the John Barton portrait and one of Haugh's other human portraits: "*The Countess of Effingham with Gun and Shooting Dogs*", particularly in the slender willowy form of the arms:\
 ![external image painting1.jpg](http://www.wikigallery.org/paintings/211501-212000/211521/painting1.jpg "external image painting1.jpg")\

@@ -14,11 +14,9 @@ death_year: 1795
 
 According to [\*Maupin 1980](_Maupin%201980.md), and an obituary for Robert's grandson [Robert Barton (1828-1917)](Robert%20Barton%20%281828-1917%29.md) (see [\*Perriam articles and research](_Perriam%20articles%20and%20research.md#notes)), Robert lived at Oulton Hall near Wigton:
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.84511656722249~-3.1666128635406543&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=1dfbff35-3186-ff65-1614-e96bc4196455&w=800&h=400)
+:::location lat=54.845117 lon=-3.166613
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.84511656722249~-3.1666128635406543&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.84511656722249~-3.1666128635406543&sty=s&lvl=15&rtp=~pos.54.84511656722249_-3.1666128635406543_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t46s0qgr2h3m&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-3.165369&y=54.845106&z=15&t=0&c=1&s=0&b=246&p=1&m=1&j=1&k=1&v=1)
+:::location lat=54.845106 lon=-3.165369
 
 # Other property
 

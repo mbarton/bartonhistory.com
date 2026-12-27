@@ -10,9 +10,7 @@ death_year: 1797
 - Father of [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md) who [devoted his later years to abolishing slavery](_Dougan%201826.md) .
 - Died 1797, [possibly buried](http://www.rootsweb.ancestry.com/~nyggbs/Cemeteries.htm) at [St George's Cathedral, Georgetown, Guyana](http://www.stgeorges.org.gy/).
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?ie=UTF8&t=m&vpsrc=0&source=embed&ll=6.787353,-58.182564&spn=0.136367,0.274315&z=12&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?ie=UTF8&t=m&vpsrc=0&source=embed&ll=6.787353,-58.182564&spn=0.136367,0.274315&z=12)
+:::location lat=6.787353 lon=-58.182564
 
 From [\*Pinckard 1806](_Pinckard%201806.md) pp202-209:
 

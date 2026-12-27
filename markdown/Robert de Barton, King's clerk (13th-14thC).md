@@ -34,13 +34,9 @@ This Robert is said by John to have been born, before 1250, in County York (wher
 - Stephen Barton
 - Emma Barton
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=13&cp=54.16665757018705~-0.9131118655204729&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=6a8e3b55-2beb-ac10-6a06-01f4752e12d9&w=800&h=400)
+:::location lat=54.166658 lon=-0.913112
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.16665757018705~-0.9131118655204729&lvl=13&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.16665757018705~-0.9131118655204729&rtp=~pos.54.16665757018705_-0.9131118655204729_Your+location&lvl=13&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.16665757018705~-0.9131118655204729&lvl=18&sty=b&form=LMLTEW)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=13&cp=54.12981303150283~-1.047763824462884&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=dfe0ed09-3f13-1410-3f58-02dedd7b4f98&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.12981303150283~-1.047763824462884&lvl=13&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.12981303150283~-1.047763824462884&rtp=~pos.54.12981303150283_-1.047763824462884_Your+location&lvl=13&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.12981303150283~-1.047763824462884&lvl=18&sty=b&form=LMLTEW)
+:::location lat=54.129813 lon=-1.047764
 
 John gives the coat of arms of Robert's father [Sir John](http://johnlisle.org/steadman/tng/getperson.php?personID=I38594&tree=stedman_uk) as "**port d'ermiine, sur les fes gules, trois annulets d'or**." [reference: "*Roll of Arms, Temp., Henry III (1216-1272)*"]. This is identical to the [coat of arms](Coats%20of%20Arms.md#At%20Whenby,%20Yorkshire) of the [Whenby Bartons](Whenby%2C%20Yorkshire.md), which also appears as one quarter of the Barton arms in [Burneside Hall, Kendal](Coats%20of%20Arms.md#At%20Burneside%20Hall,%20Lancashire) (another quarter possibly containing the [arms of the Ormside Bartons](Coats%20of%20Arms.md#At%20Ormside,%20Cumbria)). Whenby is only a stone's throw from Stearsby (see second map above). Fryton is very close to Barton-le-Street (see first map above).
 

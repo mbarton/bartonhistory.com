@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name><![CDATA[Emily Dougan's 1856 sketchbook]]></name>
+    <description><![CDATA[http://bartonhistory.wikispaces.com/*Emily+Dougan's+1856+Sketchbook]]></description>
+    <Style id="icon-157-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/157-yellow-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-157-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/157-yellow-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-157">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-157-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-157-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-22-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-22-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-22">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-22-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-22-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Koblenz</name>
+        <description>where Emily Elliott went to school</description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            7.596703,50.359699,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burg Rheinfels</name>
+        <description><![CDATA[2 July 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.705836,50.153559,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burg Katz</name>
+        <description><![CDATA[2 July 1865<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.723989,50.151606,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lorelei</name>
+        <description><![CDATA[(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.729225,50.13923,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Schoenburg Castle & Oberwesel]]></name>
+        <description><![CDATA[11 July 1865<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.7321,50.101203,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hohenbaden, Baden-Baden</name>
+        <description><![CDATA[21 July 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.244102,48.776485,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rauenthal</name>
+        <description><![CDATA[30 August 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.111,50.060225,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goldene Kette, Schwalbach</name>
+        <description><![CDATA[18 September 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.068514,50.141321,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Freiburg Munster</name>
+        <description><![CDATA[20 September 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            7.852263,47.995522,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pilatus mountain</name>
+        <description><![CDATA[23 September 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.257599,46.979023,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rigi mountain</name>
+        <description><![CDATA[23 September 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.485308,47.056382,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lake Lucerne</name>
+        <description><![CDATA[23 September 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.600922,46.929634,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[William Tell's Chapel, Sisikon]]></name>
+        <description><![CDATA[23 September 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            8.611522,46.932763,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Via Mala</name>
+        <description><![CDATA[27 September 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.448414,46.661867,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Splugen</name>
+        <description><![CDATA[27 September 1865<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.322586,46.549653,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chiavenna, Italy</name>
+        <description><![CDATA[29 September 1865<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.4064,46.326328,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Varenna & Lake Como]]></name>
+        <description><![CDATA[3 October 1865<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.283104,46.010912,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>From Grand Hotel Villa Serbelloni</name>
+        <description><![CDATA[3 October 1865<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.261024,45.988829,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cadenabbia</name>
+        <description><![CDATA[6 October 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.236755,45.990402,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Castle in Rapallo</name>
+        <description><![CDATA[17 October 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.234138,44.347752,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Spezia</name>
+        <description><![CDATA[23 October 1856<br>(Emily Dougan's sketchbook)]]></description>
+        <styleUrl>#icon-157</styleUrl>
+        <Point>
+          <coordinates>
+            9.843063,44.084133,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

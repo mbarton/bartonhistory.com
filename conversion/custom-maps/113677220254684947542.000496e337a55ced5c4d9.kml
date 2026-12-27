@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Places called Barton in the UK</name>
+    <description><![CDATA[See http://bartonhistory.wikispaces.com/The+Barton+name<br><br>Also places called 'Burton' (in yellow).]]></description>
+    <Style id="icon-124-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/124-red.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-124-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/124-red.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-124">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-124-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-124-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-124-nodesc-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/124-red.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-124-nodesc-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/124-red.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-124-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-124-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-124-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-158-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/158-yellow.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-158-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/158-yellow.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-158">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-158-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-158-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Untitled layer</name>
+      <Placemark>
+        <name>Barton, Cumbria</name>
+        <description>http://bartonhistory.wikispaces.com/Barton+(hamlet+%26+parish)</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -2.794733,54.629015,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, Cambridgeshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_Cambridgeshire</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            0.057013,52.182379,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, Cheshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_Cheshire</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -2.826276,53.082297,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton-under-Needwood, Staffordshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton-under-Needwood</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.725712,52.762892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, near Torquay, Devon</name>
+        <styleUrl>#icon-124-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -3.539035,50.493296,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, Gloucestershire</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_Gloucestershire</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.856947,51.927305,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, near Newport, Isle of Wight</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_Isle_of_Wight</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.285057,50.701133,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, Lancashire</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_Preston</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -2.737784,53.832751,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, North Yorkshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_North_Yorkshire</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.645246,54.474402,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton-le-Street, North Yorkshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton-le-Street</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -0.897617,54.158615,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton-le-Willows, North Yorkshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton-le-Willows</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -0.910921,54.060521,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Hill, North Yorkshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton_Hill,_North_Yorkshire</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -0.917337,54.069853,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, near Oxford</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_Oxfordshire</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.197767,51.766326,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, Warwickshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton,_Warwickshire</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.843772,52.158585,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton, West Lancashire</name>
+        <styleUrl>#icon-124-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -2.978754,53.575665,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Hartshorn, Buckinghamshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton_Hartshorn</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.073656,51.973778,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Hill, near Bristol</name>
+        <description>http://en.wikipedia.org/wiki/Barton_Hill,_Bristol</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -2.564578,51.45398,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton in Fabis, Nottinghamshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton_in_Fabis</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.224546,52.889435,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton in The Beans, Leicestershire</name>
+        <description>http://en.wikipedia.org/wiki/Barton_in_the_Beans</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.415691,52.653687,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton on Sea, Hampshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton_on_Sea</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.668892,50.740746,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton St David, Somerset</name>
+        <description>http://en.wikipedia.org/wiki/Barton_St_David</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -2.654057,51.091691,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Blount, Derbyshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton_Blount</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -1.691165,52.91237,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton-le-Clay, Bedfordshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton-le-Clay</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -0.428123,51.966957,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton-upon-Humber, Lincolnshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton-upon-Humber</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -0.443401,53.685322,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton-upon-Irwell, near Manchester</name>
+        <description>http://en.wikipedia.org/wiki/Barton-upon-Irwell</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -2.360258,53.476324,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barton Seagrave, Northamptonshire</name>
+        <description>http://en.wikipedia.org/wiki/Barton_Seagrave</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -0.698276,52.384977,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Middle Barton, Oxfordshire</name>
+        <styleUrl>#icon-124-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.368527,51.928945,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Westcot Barton, Oxfordshire</name>
+        <styleUrl>#icon-124-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.376381,51.929263,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Steeple Barton, Oxfordshire</name>
+        <styleUrl>#icon-124-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.343508,51.923361,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton upon Trent, Staffordshire</name>
+        <description>http://en.wikipedia.org/wiki/Burton_upon_Trent</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -1.643314,52.810337,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, Gowy, Cheshire</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Gowy</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -2.736626,53.170624,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, Cheshire</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Ledsham_and_Willaston</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -3.025918,53.260592,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton-in-Kendal, Cumbria</name>
+        <description>http://en.wikipedia.org/wiki/Burton-in-Kendal</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -2.722549,54.181576,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, near Dorchester, Dorset</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Dorset</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -2.442827,50.718662,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, Lincolnshire</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Lincolnshire</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -0.561247,53.260541,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton-upon-Stather, Lincolnshire</name>
+        <description>http://en.wikipedia.org/wiki/Burton-upon-Stather</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -0.684328,53.650489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, Northumberland</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Northumberland</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -1.715755,55.589551,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>West Burton, Sussex</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Sussex</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -0.578284,50.917591,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, Wiltshire</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Wiltshire</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -2.266703,51.51371,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, Wrexham, Wales</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Wrexham</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -2.961845,53.111287,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton Green, Wrexham, Wales</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Wrexham</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -2.976007,53.119478,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Burton, Pembrokeshire, Wales</name>
+        <description>http://en.wikipedia.org/wiki/Burton,_Pembrokeshire</description>
+        <styleUrl>#icon-158</styleUrl>
+        <Point>
+          <coordinates>
+            -4.919171,51.710597,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Great Barton</name>
+        <description>http://en.wikipedia.org/wiki/Great_Barton</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            0.771446,52.267947,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Earls Barton, Northamptonshire</name>
+        <description>http://en.wikipedia.org/wiki/Earls_Barton</description>
+        <styleUrl>#icon-124</styleUrl>
+        <Point>
+          <coordinates>
+            -0.752993,52.266634,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

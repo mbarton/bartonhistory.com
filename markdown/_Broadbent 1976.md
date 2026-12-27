@@ -85,9 +85,7 @@ PDF version [here](http://bartonhistory.wikispaces.com/page/pdf/*Broadbent+1976)
 *{p2}*\
 *The principal acknowledgement must be to Molly, the widow of my first cousin [Ted Barton](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md), who made this chronicle possible by passing Sarah's family record on to me. I must thank Esther and Theo Broadbent for much valuable help, and I also thank others for their help and interest in this project. I have also had great assistance, especially about JB I and the early period, from Mr. H. L. Broadbent (no relation) of Gledholt, Huddersfield.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&source=embed&msa=0&msid=204227934348798681488.00049a86ae6a518ca6652&ll=53.655576,-1.83712&spn=0.015107,0.068579&z=14&output=embed)
-
-View [Broadbent locations](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&source=embed&msa=0&msid=204227934348798681488.00049a86ae6a518ca6652&ll=53.655576,-1.83712&spn=0.015107,0.068579&z=14) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.00049a86ae6a518ca6652.geojson" lat=53.655576 lon=-1.83712 z=14 pin="~Gatesgarth in Lindley"
 
 *{p3}*
 
@@ -132,7 +130,7 @@ View [Broadbent locations](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&s
 
 *It must be remembered that Longwood Edge, unlike the other Broadbent houses, was a farm as well as a dwelling. Hay was cut annually from the fields (no other crop is mentioned, and the land was probably too poor for any grain crop), and one gets the impression that this was almost always ruined by rain, which in some years fell with such intensity on the sloping fields that it was feared that it would be entirely washed away. There was also a vegetable garden below the coach-house and barns.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-1.849121&y=53.654126&z=15&t=0&c=1&s=0&b=21&p=-3&m=0&j=1&k=1&v=1)
+:::location lat=53.654126 lon=-1.849121
 
 Longwood Edge (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 
@@ -148,7 +146,7 @@ Longwood Edge (Google StreetView imagery presented though [http://www.streetciti
 
 *The origin of the [Parkwood Mills](Parkwood%20Mills%2C%20Huddersfield.md), as the Broadbent mills have always been known, is that some time in the 1830's the family acquired "Butcher's Mill" in payment of a bad debt. This was a small square mill, driven by a waterwheel, the pit for which still exists. It is now known as No. 1 Mill, but when my cousin "young" Theo first joined the company it was still referred to as Butcher's Mill by some of the older inhabitants.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-1.843466&y=53.647937&z=16&t=0&c=1&s=0&b=287&p=-14&m=0&j=1&k=1&v=1)
+:::location lat=53.647937 lon=-1.843466
 
 Parkwood Mills (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 
@@ -222,7 +220,7 @@ Parkwood Mills (Google StreetView imagery presented though [http://www.streetcit
 
 *Much later, about 1905, the existing chapel was built next to Oakscar on the lower side of the road, towards the village. Sarah cut the first sod with a spade which is still preserved in the family. This is a long, high, and somewhat gaunt building; it is the one well known to me in my youth, though my immediate family was Church of England, and we attended services at the chapel only on rare and special occasions.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-1.845833&y=53.652202&z=15&t=0&c=1&s=0&b=359&p=-6&m=0&j=1&k=1&v=1)
+:::location lat=53.652202 lon=-1.845833
 
 The existing Wesleyan Chapel (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 
@@ -469,7 +467,7 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 
 *"Perhaps the most interesting event of the year has been our removal to Brook Street. It is really a beautiful house, a great deal too good from one point of view, i.e., accustoming the children to appearances and comforts which they will scarcely be able to command later, and which therefore they may miss.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-0.149717&y=51.512421&z=15&t=0&c=1&s=0&b=322&p=-4&m=0&j=1&k=1&v=1)
+:::location lat=51.512421 lon=-0.149717
 
 84 Brook Street, London; the house of Sir William Henry Broadbent (assuming no renumbering has since taken place).
 
@@ -782,9 +780,7 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 
 *The account does not make clear when William and Butterworth presented John with a gold watch from them and their wives, inscribed Inside the case: "John. E. Broadbent, R.E. – W.H.B.: E.B. – B.B.: J.M.B. - 1868". It was an excellent choice of watch they made: it is still going perfectly after more than a century.*
 
-[[Embedded Google map]](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.00049abe9d107869ec674&ll=25.799891,76.464844&spn=23.367971,70.224609&z=4&output=embed)
-
-View [John Edward Broadbent in India, 1868-1869](https://maps.google.co.uk/maps/ms?ie=UTF8&hl=en&t=p&msa=0&msid=204227934348798681488.00049abe9d107869ec674&ll=25.799891,76.464844&spn=23.367971,70.224609&z=4&source=embed) in a larger map
+:::geojson src="../files/geo-json/204227934348798681488.00049abe9d107869ec674.geojson" lat=25.799891 lon=76.464844 z=4
 
 *Sixty-five years after him, at the same age and nearly time of the year, I followed John on my first voyage to India. It is an exciting and happy experience which one does not forget; the only difference between our voyages was that he was on a troopship, where "we seem to have to do everything in a crowd ... there is privacy for nothing". But he saw the splendid snowline of the Sierra Nevada gleaming above the azure sea, and had a happy time on shore at Aden with friends from Woolwich. I have no doubt that as the ship approached Bombay he felt like me a little apprehension at leaving its security and having to make his way in strange new world of India, but a keen anticipation too.*
 

@@ -8,9 +8,7 @@ birth_year: 1802
 - Married [Catherine Smith](Catherine%20Smith.md).
 - Lived at [2 Connaught Place West, Hyde Park](https://maps.google.co.uk/maps?q=2+Connaught+Place+West,+Hyde+Park&ie=UTF8&hl=en&hq=&hnear=2+Connaught+Pl,+Paddington,+Greater+London+W2+2,+United+Kingdom&z=16).
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?q=2+Connaught+Place+West,+Hyde+Park&ie=UTF8&hl=en&hq=&hnear=2+Connaught+Pl,+Paddington,+Greater+London+W2+2,+United+Kingdom&ll=51.513603,-0.161276&spn=0.015864,0.068579&z=14&iwloc=A&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?q=2+Connaught+Place+West,+Hyde+Park&ie=UTF8&hl=en&hq=&hnear=2+Connaught+Pl,+Paddington,+Greater+London+W2+2,+United+Kingdom&ll=51.513603,-0.161276&spn=0.015864,0.068579&z=14&iwloc=A&source=embed)
+:::location lat=51.513603 lon=-0.161276
 
 Information about Edward and his family is derived from <http://www.familysearch.org> and <http://www.highfieldhistory.co.uk/#/rev-frederic-edward-wigram/4537869766> as well as from the [\*Memoirs of John Barton](_Memoirs%20of%20John%20Barton.md).
 

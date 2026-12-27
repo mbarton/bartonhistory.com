@@ -46,6 +46,7 @@ The only actual raw HTML element types found in the content pages are `<u>`, `<s
 There are 253 `[[Embedded …]](…)` constructs across 101 pages:
 
 - 149 map links across 69 pages: 67 Bing, 61 Google, and 21 MapChannels.
+  - Update 2026-12-26: the MapChannels embeds were single-location pins; the surviving ones were converted to `:::location` lat/lon directives **without zoom** (decision — no zoom/link follow-up). See [MAP-REVIEW.md](MAP-REVIEW.md).
 - 87 Internet Archive book-viewer links across 33 pages.
 - 8 Google Books links across 7 pages.
 - 7 YouTube links across 3 pages.

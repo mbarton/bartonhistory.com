@@ -17,9 +17,7 @@ portrait: "../files/Gerard%20Barton%20b%201834%20m%20Eliza%20Harard.jpg"
 
 *"In the following winter (I think it was) my brother **Gerard** who had been learning farming at [Starston](http://en.wikipedia.org/wiki/Starston) in Norfolk with a connexion of ours on my grandfather Mr Hughes’ side, a Mr. Etheredge, was married to a Miss Hasard, daughter of a solicitor in the neighbouring town of [Harleston](http://en.wikipedia.org/wiki/Harleston,_Norfolk). They came to live after their marriage in the little village of [Singleton](http://en.wikipedia.org/wiki/Singleton,_West_Sussex), 6 miles to the north of Chichester and it was there that their eldest child [Gertrude](Gertrude%20Barton%20%28b.1858%29.md) was born. Two years later they removed to [Fundenhall Grange](http://www.bing.com/maps/?v=2&cp=52.524668396854274~1.1677271872759665&lvl=15&dir=0&sty=s&eo=0&where1=Fundenhall%2C%20Norfolk&q=Fundenhall)near Wymondham where my brother and I had a farm between us, my half-share of which he subsequently bought of me when we came into the Woodruffe Smith property and where he lived, much respected by all around whether rich or poor, until 1877 when he was ordained and went to live in Norwich; and thither he was brought to be laid to rest in that peaceful old churchyard on October 14th 1889 to await the resurrection." [\*Memoirs of John Barton](_Memoirs%20of%20John%20Barton.md)*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=52.524407290627295~1.1695725470781326&sty=s&draggable=true&v=2&dir=0&eo=1&q=Fundenhall&pp=52.524407290627295~1.1683280020953024&emid=702745f7-e193-5cc2-aad1-d40c1947c5bd&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=52.524407290627295~1.1695725470781326&lvl=15&sty=s&where1=52.524407290627295%2C1.1683280020953024) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=52.524407290627295~1.1695725470781326&rtp=~pos.52.524407290627295_1.1683280020953024_Your+location&lvl=15&sty=s)
+:::location lat=52.524407 lon=1.169573
 
 # Children
 
