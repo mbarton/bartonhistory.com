@@ -20,8 +20,9 @@
 4. Sanitize rendered content with DOMPurify.
 5. Style semantic HTML with a locally served, pinned copy of `matcha.css` plus a small site-specific stylesheet.
 6. Preserve existing page URLs and pass local media through as static assets without transformation.
-7. Produce the same deployable artifact for Node and Cloudflare Workers, keeping platform-specific code at the edges.
-8. Make the full-corpus build observable through tests and diagnostics before changing production deployment.
+7. **Render image metadata attributes** (`{credit="…" license="…" source="…"}`) below each image, displaying credit, license, and source link.
+8. Produce the same deployable artifact for Node and Cloudflare Workers, keeping platform-specific code at the edges.
+9. Make the full-corpus build observable through tests and diagnostics before changing production deployment.
 
 ## 3. Non-goals for the first version
 
@@ -30,6 +31,7 @@
 - No image resizing, optimization, remote image fetching, or media migration to R2.
 - No search, comments, authentication, editing, or dynamic collections.
 - No production deployment, DNS change, or GitHub Pages cutover as part of implementation.
+- **No interactive map rendering (Leaflet, tile layers, GeoJSON overlays).** Map directives (`:::location`, `:::geojson`) render as static "map coming soon" placeholders; actual map implementation is follow-up work.
 
 ## 4. Recommended architecture
 
@@ -74,6 +76,8 @@ renderer/
       frontmatter.ts
       markdown.ts
       links.ts
+      directives.ts         # Custom block directives (:::location, :::geojson)
+      image-metadata.ts     # Image {credit, license, source} attribute parsing
       sanitize.ts
       template.ts
       site-build.ts
@@ -100,7 +104,7 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
 | Runtime | Node.js 22 LTS, TypeScript, ESM; pin versions through `package-lock.json` |
 | HTTP | Hono and `@hono/node-server` |
 | Front matter | `gray-matter`, with explicit runtime validation and TypeScript types |
-| Markdown | `marked` with GFM enabled; small renderer extensions for heading IDs and links |
+| Markdown | `marked` with GFM enabled; small renderer extensions for heading IDs, links, custom block directives (`:::location`, `:::geojson`), and image metadata attributes (`{credit, license, source}`) |
 | Heading slugs | `github-slugger`, supplemented by legacy-anchor aliases where needed |
 | Sanitization | DOMPurify with `jsdom`, isolated to the Node build |
 | Tests | Vitest, including Hono `app.request()` tests and temporary-directory build fixtures |
@@ -122,6 +126,8 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
    - Render GFM with raw HTML enabled so existing underline, superscript, and anchor content is not discarded prematurely.
    - Preserve backslash hard breaks and tables.
    - Add deterministic heading IDs without removing explicit legacy anchors.
+   - Parse custom block directives (`:::location`, `:::geojson`) and replace them with placeholder elements (see section 9).
+   - Parse image metadata attributes (`{credit="…" license="…" source="…"}`) and wrap images in `<figure>` elements with `<figcaption>` (see section 8).
 
 3. **Transform URLs in the parsed document**
    - Rewrite internal page links ending in `.md` to the corresponding root-level `.html` URL.
@@ -141,6 +147,7 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
 5. **Sanitize**
    - Sanitize the rendered body fragment with DOMPurify before placing it in the trusted page template.
    - Allow normal Markdown output plus the required legacy formatting: links, images, lists, tables, `<u>`, `<sup>`, `<sub>`, and named anchors.
+   - Allow `<figure>`, `<figcaption>`, and `<div class="map-placeholder">` elements with their associated classes and `data-directive` attributes for image metadata and map placeholders.
    - Remove scripts, event handlers, unsafe URL schemes, `object`, `embed`, `iframe`, forms, and unsafe inline styles.
    - Escape all front-matter values used by the template; do not treat front matter as trusted HTML.
    - Add `noopener`/`noreferrer` when external links open in a new tab.
@@ -151,7 +158,7 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
    - Use `title` for the document title and visible page heading, avoiding a duplicate heading on the home page.
    - Expose `type` as a page class/data attribute. Initially show a compact life-dates line for person pages when years exist.
    - Do **not** automatically inject `portrait` in the first pass: many person bodies already display the same image, so doing so would duplicate it. Keep it available in the parsed page model for a later index/card feature.
-   - Keep embeds as their existing plain links; restoring maps, videos, and book viewers is separate content work.
+   - Map directives (`:::location`, `:::geojson`) have already been replaced with placeholder elements during parsing; no further action needed at template time.
 
 7. **Write the site**
    - Write each page as `renderer/dist/<original-basename>.html`, preserving current filenames and the legacy `.html` URL scheme; `/` serves `index.html`.
@@ -160,16 +167,68 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
    - Leave external image URLs unchanged and include them in the diagnostic report.
    - Print a concise summary: pages written, assets copied, warnings by category, and failures. Optionally write the full report to `dist/render-report.json` for inspection, but do not deploy that report publicly.
 
-## 8. Styling and static assets
+## 8. Image metadata attributes (hard requirement)
+
+Images in the Markdown corpus carry inline metadata attributes in markdown-it-attr style:
+
+```markdown
+![alt text](../files/image.jpg "title"){credit="Author Name" license="CC BY-SA 2.0" source="https://example.com/photo"}
+```
+
+The renderer **must** parse these attributes and render them below the image as a caption/credit block:
+
+- **`credit`**: the person or organization credited for the image. Rendered as text.
+- **`license`**: the license identifier (e.g., `CC BY-SA 2.0`, `TODO`). Rendered as text. `TODO` values are rendered as-is (they indicate unresolved licensing).
+- **`source`**: a URL to the original source. Rendered as a clickable link with `noopener`/`noreferrer`.
+
+Rendered output structure:
+
+```html
+<figure class="image-with-metadata">
+  <img src="/files/image.jpg" alt="alt text" title="title" />
+  <figcaption class="image-metadata">
+    <span class="credit">Credit: Author Name</span>
+    <span class="license">License: CC BY-SA 2.0</span>
+    <a href="https://example.com/photo" class="source" rel="noopener noreferrer">Source</a>
+  </figcaption>
+</figure>
+```
+
+Only render the `<figcaption>` when at least one of `credit`, `license`, or `source` is present. Attributes may appear in any order and any subset may be present. The `{...}` attribute block immediately follows the image reference with no whitespace.
+
+## 9. Map directive placeholders
+
+The Markdown corpus contains custom block directives for maps that were converted from legacy embeds:
+
+```
+:::location lat=54.893450 lon=-2.937414
+:::geojson src="../files/geo-json/<msid>.geojson" lat=54.568081 lon=-2.622986 z=10 [pin="Pin name"]
+```
+
+For the first version, these directives **must** be parsed and replaced with a static placeholder:
+
+```html
+<div class="map-placeholder" data-directive="location">
+  <span class="map-placeholder-text">Map coming soon</span>
+</div>
+```
+
+- `:::location` directives render a placeholder with `data-directive="location"`.
+- `:::geojson` directives render a placeholder with `data-directive="geojson"`.
+- The placeholder should be visually distinct (e.g., dashed border, muted background) but not intrusive.
+- Actual map rendering (Leaflet.js with Esri World Imagery, GeoJSON layer loading) is follow-up work and is explicitly out of scope for the first version.
+- The directive attributes (`lat`, `lon`, `z`, `src`, `pin`) are parsed and stored in data attributes for future use but not displayed.
+
+## 10. Styling and static assets
 
 - Vendor a pinned `matcha.css` and its license instead of relying on a third-party CDN at runtime.
-- Add only the overrides needed for the site shell, readable long-form articles, responsive images, wide tables, navigation, person metadata, and red links (`.red-link` class for internal links to non-existent pages).
+- Add only the overrides needed for the site shell, readable long-form articles, responsive images, wide tables, navigation, person metadata, red links (`.red-link` class for internal links to non-existent pages), image metadata captions (`.image-metadata`), and map placeholders (`.map-placeholder`).
 - Use semantic HTML so Matcha provides most of the default typography and controls.
 - Ensure images scale down on small screens without changing their source files.
 - Serve correct MIME types for HTML, CSS, images, PDFs, and extensionless assets; use conservative caching until filenames can be fingerprinted.
 - Audit the copied media against current Workers Assets file-size/count limits during implementation. The 16.8 MiB largest file is expected to fit current per-file limits, but this must be verified rather than assumed. Any required R2 migration is follow-up work.
 
-## 9. Hono service behavior
+## 11. Hono service behavior
 
 - Support `GET` and `HEAD`; return 405 for unsupported methods.
 - Map `/` to `/index.html` and resolve other URLs to generated pages or static assets.
@@ -178,7 +237,7 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
 - Add baseline headers such as `X-Content-Type-Options: nosniff` and a restrictive CSP compatible with the sanitized content and locally hosted CSS.
 - Keep the shared app independent of Node APIs so the same request tests run against both asset adapters.
 
-## 10. Verification strategy
+## 12. Verification strategy
 
 ### Unit and fixture tests
 
@@ -187,7 +246,9 @@ Keep filesystem access, `jsdom`, and build-only dependencies out of `app.ts` and
 - `.md` to `.html` rewriting with spaces, punctuation, Unicode, query strings, and fragments.
 - Red link rendering: internal `.md` links to non-existent pages receive the `red-link` CSS class; existing pages do not.
 - Local media path rewriting and external URL preservation.
-- DOMPurify attacks and regressions: scripts, event attributes, `javascript:`, unsafe embeds, and allowed legacy anchors/formatting.
+- Image metadata attributes: parsing of `{credit, license, source}` in all orders and subsets; `<figure>`/`<figcaption>` rendering; `TODO` license values; `noopener`/`noreferrer` on source links.
+- Map directive placeholders: `:::location` and `:::geojson` directives render as `.map-placeholder` divs with correct `data-directive` attributes; directive attributes are stored but not displayed.
+- DOMPurify attacks and regressions: scripts, event attributes, `javascript:`, unsafe embeds, allowed legacy anchors/formatting, and allowed figure/figcaption/map-placeholder elements.
 - Home/page/person rendering and duplicate-heading/portrait behavior.
 - Hono `GET`, `HEAD`, 404, 405, MIME types, traversal attempts, and security headers.
 
@@ -211,11 +272,13 @@ npm run dev          # loopback Node preview
 npm run preview:worker  # local Wrangler preview; no public tunnel
 ```
 
-## 11. Implementation phases
+## 13. Implementation phases
 
 1. **Scaffold and prove the pipeline**
    - Create the package, TypeScript configuration, test runner, fixtures, and shared types.
    - Implement front matter, Markdown, sanitization, and the base template.
+   - Implement image metadata attribute parsing and `<figure>`/`<figcaption>` rendering.
+   - Implement custom block directive parsing and map placeholder rendering.
    - Exit criterion: representative fixtures render safely and all tests/typechecks pass.
 
 2. **Add corpus-compatible links and assets**
@@ -242,14 +305,16 @@ npm run preview:worker  # local Wrangler preview; no public tunnel
    - Document build/preview/deployment commands and required Cloudflare configuration without committing credentials.
    - Leave the existing GitHub Pages workflow and production DNS unchanged pending a separate cutover decision.
 
-## 12. Decisions requested in review
+## 14. Decisions requested in review
 
 1. **Rendering model:** approve build-time rendering for both Node and Workers, rather than rendering Markdown on every request.
 2. **URLs:** preserve existing root-level `.html` filenames for the first release; clean URLs can be added later with redirects.
 3. **Internal report:** exclude `markdown/CONVERSION-REVIEW.md` from the public site by default.
 4. **Known content issues:** allow the initial build to warn about existing broken links/missing media instead of blocking on them; render internal links to non-existent pages with a `red-link` CSS class.
-5. **Release:** implement and locally verify Cloudflare support first, but do not deploy or replace GitHub Pages until a separate cutover review.
+5. **Image metadata:** confirm that `license="TODO"` values are rendered as-is (indicating unresolved licensing) rather than hidden or replaced.
+6. **Map placeholders:** confirm that `:::location` and `:::geojson` directives render as static "Map coming soon" placeholders in the first version, with actual map rendering deferred to follow-up work.
+7. **Release:** implement and locally verify Cloudflare support first, but do not deploy or replace GitHub Pages until a separate cutover review.
 
-## 13. Definition of done
+## 15. Definition of done
 
-The implementation is ready for release review when the real corpus builds deterministically, all tests and typechecks pass, legacy page/media URLs work in both Node and Workers previews, sanitization tests pass, remaining content warnings are documented, and no production deployment or legacy content deletion has occurred.
+The implementation is ready for release review when the real corpus builds deterministically, all tests and typechecks pass, legacy page/media URLs work in both Node and Workers previews, sanitization tests pass, image metadata attributes render correctly below images, map directives render as placeholders, remaining content warnings are documented, and no production deployment or legacy content deletion has occurred.
