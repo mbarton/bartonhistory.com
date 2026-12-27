@@ -39,6 +39,10 @@ describe('full corpus build', () => {
         expect(existsSync(join(outputDir, page.output))).toBe(true);
       }
       expect(report.diagnostics.filter((diagnostic) => diagnostic.category === 'missing-media')).toHaveLength(0);
+      expect(report.staticAssets).toBe(4);
+      expect(readFileSync(join(outputDir, 'static/matcha.css'), 'utf8')).toContain('matcha.css — 3.0.1');
+      expect(existsSync(join(outputDir, 'static/matcha.LICENSE'))).toBe(true);
+      expect(readFileSync(join(outputDir, 'static/site.css'), 'utf8')).toContain('@media (max-width: 40rem)');
       const home = readFileSync(join(outputDir, 'index.html'), 'utf8');
       expect(home).toContain('href="Living%20connections.html"');
       expect(home).toContain('class="map-placeholder"');

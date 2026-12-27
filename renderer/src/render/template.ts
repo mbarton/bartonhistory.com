@@ -40,17 +40,22 @@ export function renderTemplate(data: TemplateInput): string {
   <link rel="stylesheet" href="static/site.css">
 </head>
 <body class="${escapeHtml(pageClass)}" data-page-type="${escapeHtml(data.type)}">
-  <header>
-    <nav aria-label="Main navigation"><a href="index.html">Barton History</a></nav>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Barton History</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="Living%20connections.html">Living connections</a>
+      <a href="Places.html">Places</a>
+    </nav>
   </header>
   <main>
-    <article>
+    <article class="page-content">
       ${heading}
       ${dates}
       ${data.body}
     </article>
   </main>
-  <footer><p>Barton History</p></footer>
+  <footer class="site-footer"><p>Barton History</p></footer>
 </body>
 </html>
 `;

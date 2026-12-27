@@ -70,11 +70,14 @@ describe('Markdown rendering', () => {
 
   it('uses the semantic shell, life dates, and a distinct home heading', () => {
     const person = renderPage(fixture);
-    expect(person).toContain('<header>');
-    expect(person).toContain('<nav aria-label="Main navigation">');
+    expect(person).toContain('<header class="site-header">');
+    expect(person).toContain('<nav class="site-nav" aria-label="Main navigation">');
     expect(person).toContain('<main>');
-    expect(person).toContain('<article>');
-    expect(person).toContain('<footer>');
+    expect(person).toContain('<article class="page-content">');
+    expect(person).toContain('<footer class="site-footer">');
+    expect(person).toContain('class="site-title"');
+    expect(person).toContain('href="Living%20connections.html"');
+    expect(person.indexOf('static/matcha.css')).toBeLessThan(person.indexOf('static/site.css'));
     expect(person).toContain('<h1>Representative page</h1>');
     expect(person).toContain('<p class="life-dates">1861–1932</p>');
     expect(person).toContain('href="static/matcha.css"');
