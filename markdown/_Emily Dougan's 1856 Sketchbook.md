@@ -28,7 +28,7 @@ The locations depicted in the sketchbook are shown in the interactive map below:
 ![Emily Dougan 1856 Sketchbook (3).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%283%29.jpg "Emily Dougan 1856 Sketchbook (3).jpg")\
 *"Rheinfels & the Maus from St. Goar July 2 '56."*\
 [Burg Rheinfels](http://en.wikipedia.org/wiki/Burg_Rheinfels) and [Burg Maus](http://en.wikipedia.org/wiki/Burg_Maus), near [Sankt Goar](http://en.wikipedia.org/wiki/Sankt_Goar).\
-![external image burg_rheinfels.jpg](http://djtravel.homestead.com/files/burg_rheinfels.jpg "external image burg_rheinfels.jpg")\
+![external image burg_rheinfels.jpg](../files/burg_rheinfels.jpg "external image burg_rheinfels.jpg")\
 (Burg Rheinfels; image from <http://djtravel.homestead.com/castles.html>)
 
 ---
@@ -95,7 +95,7 @@ The locations depicted in the sketchbook are shown in the interactive map below:
 ![Emily Dougan 1856 Sketchbook (11).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2811%29.jpg "Emily Dougan 1856 Sketchbook (11).jpg")\
 *"Freiburg Munster. Sep. 20th '56."*\
 [Freiburg Minster](http://en.wikipedia.org/wiki/Freiburg_Minster).\
-![external image Freiburg_von_Schlossberg_aus_w.jpg](http://www.freiburg-madison.de/images/Freiburg/Freiburg_von_Schlossberg_aus_w.jpg "external image Freiburg_von_Schlossberg_aus_w.jpg")\
+![external image Freiburg_von_Schlossberg_aus_w.jpg](../files/Freiburg_von_Schlossberg_aus_w.jpg "external image Freiburg_von_Schlossberg_aus_w.jpg")\
 (Image from <http://www.freiburg-madison.de/about_freiburg.htm>)
 
 ---
@@ -124,9 +124,9 @@ The locations depicted in the sketchbook are shown in the interactive map below:
 
 ---
 
-![Emily Dougan 1856 Sketchbook (14&15).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2814%2615%29.jpg "Emily Dougan 1856 Sketchbook (14&15).jpg")Entrance of Via Mala, Sep 27.![external image via_mala5.jpg](http://jeanmichel.guyon.free.fr/monsite/recits/via_mala5.jpg "external image via_mala5.jpg")
+![Emily Dougan 1856 Sketchbook (14&15).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2814%2615%29.jpg "Emily Dougan 1856 Sketchbook (14&15).jpg")Entrance of Via Mala, Sep 27.![external image via_mala5.jpg](../files/via_mala5.jpg "external image via_mala5.jpg")
 
-[Via Mala](http://de.wikipedia.org/wiki/Via_Mala) gorge. Photo from <http://jeanmichel.guyon.free.fr/monsite/recits/via_mala5.jpg>
+[Via Mala](http://de.wikipedia.org/wiki/Via_Mala) gorge. Photo from [via_mala5.jpg](../files/via_mala5.jpg)
 
 ---
 
@@ -141,7 +141,7 @@ The locations depicted in the sketchbook are shown in the interactive map below:
 ![Emily Dougan 1856 Sketchbook (19).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%2819%29.jpg "Emily Dougan 1856 Sketchbook (19).jpg")\
 *"From Brunnen, L. of Lucerne Sep 24"*\
 [View from [Brunnen](http://en.wikipedia.org/wiki/Brunnen)]\
-![external image 285718108_ff8d72e972_z.jpg?zz=1](http://farm1.static.flickr.com/101/285718108_ff8d72e972_z.jpg?zz=1 "external image 285718108_ff8d72e972_z.jpg?zz=1")\
+![external image 285718108_ff8d72e972_z.jpg?zz=1](../files/285718108_ff8d72e972_z.jpg "external image 285718108_ff8d72e972_z.jpg?zz=1")\
 (Image from <http://www.flickr.com/photos/37098837@N00/285718108/>)
 
 ---
@@ -198,7 +198,7 @@ The locations depicted in the sketchbook are shown in the interactive map below:
 *"Prison at Rappallo Oct 17"*\
 [Castello sul Mare](http://it.wikipedia.org/wiki/Castello_di_Rapallo) in [Rapallo](http://en.wikipedia.org/wiki/Rapallo) on the Italian coast.
 
-![external image 293935-800x533-500x333.jpg](http://rete.comuni-italiani.it/foto/2009/wp-content/uploads/2010/01/293935-800x533-500x333.jpg "external image 293935-800x533-500x333.jpg")\
+![external image 293935-800x533-500x333.jpg](../files/293935-800x533-500x333.jpg "external image 293935-800x533-500x333.jpg")\
 Image from <http://rete.comuni-italiani.it/foto/2009/293935>.
 
 ---

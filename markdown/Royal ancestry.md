@@ -31,7 +31,7 @@ type: page
 
 # Matilda of Flanders (~1031-1083)
 
-[![external image William1.jpg](http://upload.wikimedia.org/wikipedia/commons/f/f4/William1.jpg "external image William1.jpg")](http://en.wikipedia.org/wiki/William_the_Conqueror)[![external image Matilda-flanders_sm.png](http://upload.wikimedia.org/wikipedia/commons/d/d1/Matilda-flanders_sm.png "external image Matilda-flanders_sm.png")](http://en.wikipedia.org/wiki/Matilda_of_Flanders)\
+[![external image William1.jpg](../files/William1.jpg "external image William1.jpg")](http://en.wikipedia.org/wiki/William_the_Conqueror)[![external image Matilda-flanders_sm.png](../files/Matilda-flanders_sm.png "external image Matilda-flanders_sm.png")](http://en.wikipedia.org/wiki/Matilda_of_Flanders)\
 The famous Norman conqueror and his wife are (according to the documents at least) my great x27 (or - by another route - great x28) grandparents, as follows:
 
 [gx0] [Ronald Barton (1901-1986)](Ronald%20Barton%20%281901-1986%29.md), [DBHB](Living%20connections.md#David%20Barton)'s grandfather, son of\
@@ -93,7 +93,7 @@ The famous Norman conqueror and his wife are (according to the documents at leas
 
 # French Kings
 
-[![external image Louis_VI_of_France.gif](http://upload.wikimedia.org/wikipedia/commons/b/b5/Louis_VI_of_France.gif "external image Louis_VI_of_France.gif")](http://en.wikipedia.org/wiki/Louis_VI_of_France)[![external image 340px-Philip_I_of_France_%C2%B7_HHWXI28.svg.png](http://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Philip_I_of_France_%C2%B7_HHWXI28.svg/340px-Philip_I_of_France_%C2%B7_HHWXI28.svg.png "external image 340px-Philip_I_of_France_%C2%B7_HHWXI28.svg.png")](http://en.wikipedia.org/wiki/Philip_I_of_France)[![external image Henri_I.jpg](http://upload.wikimedia.org/wikipedia/commons/e/eb/Henri_I.jpg "external image Henri_I.jpg")](http://en.wikipedia.org/wiki/Henry_I_of_France)\
+[![external image Louis_VI_of_France.gif](../files/Louis_VI_of_France.gif "external image Louis_VI_of_France.gif")](http://en.wikipedia.org/wiki/Louis_VI_of_France)[![external image 340px-Philip_I_of_France_%C2%B7_HHWXI28.svg.png](http://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Philip_I_of_France_%C2%B7_HHWXI28.svg/340px-Philip_I_of_France_%C2%B7_HHWXI28.svg.png "external image 340px-Philip_I_of_France_%C2%B7_HHWXI28.svg.png")](http://en.wikipedia.org/wiki/Philip_I_of_France)[![external image Henri_I.jpg](../files/Henri_I.jpg "external image Henri_I.jpg")](http://en.wikipedia.org/wiki/Henry_I_of_France)\
 Margaret, Countess of Blois, [DBHB](Living%20connections.md#David%20Barton)'s great x23 grandmother could also claim descent from a whole line of French kings, which means that [DBHB](Living%20connections.md#David%20Barton) can too:
 
 **[gx23] [Margaret, Countess of Blois (1170-1230)](http://en.wikipedia.org/wiki/Margaret,_Countess_of_Blois)**, daughter of\
@@ -112,7 +112,7 @@ Margaret, Countess of Blois, [DBHB](Living%20connections.md#David%20Barton)'s gr
 
 # Eleanor of Aquitaine and her ancestors
 
-[![external image SaintRadegondeMural.jpg](http://upload.wikimedia.org/wikipedia/commons/2/22/SaintRadegondeMural.jpg "external image SaintRadegondeMural.jpg")](http://en.wikipedia.org/wiki/Eleanor_of_Aquitaine)[![external image 800px-Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg/800px-Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg "external image 800px-Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg")](http://en.wikipedia.org/wiki/William_X,_Duke_of_Aquitaine)\
+[![external image SaintRadegondeMural.jpg](../files/SaintRadegondeMural.jpg "external image SaintRadegondeMural.jpg")](http://en.wikipedia.org/wiki/Eleanor_of_Aquitaine)[![external image 800px-Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg/800px-Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg "external image 800px-Bernardus_van_Clairvaux_bekeert_Willem_van_Aquitani%C3%AB.jpg")](http://en.wikipedia.org/wiki/William_X,_Duke_of_Aquitaine)\
 Margaret, Countess of Blois, was also the granddaughter of the redoubtable Eleanor of Aquitaine, who was the wife of first [King Louis VII “the Young” of France (1120-1180)](http://en.wikipedia.org/wiki/Louis_VII_of_France) and then [King Henry II of England (1133-1189)](http://en.wikipedia.org/wiki/Henry_II_of_England):
 
 **[gx23] [Margaret, Countess of Blois (1170-1230)](http://en.wikipedia.org/wiki/Margaret,_Countess_of_Blois)**, daughter of\
@@ -130,7 +130,7 @@ Margaret, Countess of Blois, was also the granddaughter of the redoubtable Elean
 
 # Alfred the Great (849-899)
 
-[![external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Statue_of_King_Alfred_in_Wantage_Market_Square.jpg/400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg "external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg")](http://en.wikipedia.org/wiki/Alfred_the_Great)\
+[![external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg](../files/400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg "external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg")](http://en.wikipedia.org/wiki/Alfred_the_Great)\
 Matilda of Flanders, [DBHB](Living%20connections.md#David%20Barton)'s great x27 (or x28) grandmother was a descendant of Alfred 'whoops I burnt the cakes' the Great:
 
 **[gx27] [Matilda of Flanders (~1031-1083)](http://en.wikipedia.org/wiki/Matilda_of_Flanders)**, daughter of\
@@ -164,7 +164,7 @@ For his part, Alfred the Great claimed descent from Cerdic of Wessex, making Cer
 
 # Great Odin's beard!
 
-[![external image 409px-Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg/409px-Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg "external image 409px-Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg")](http://en.wikipedia.org/wiki/Odin)\
+[![external image 409px-Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg](../files/409px-Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg "external image 409px-Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg")](http://en.wikipedia.org/wiki/Odin)\
 Yes, the Norse god: [DBHB](Living%20connections.md#David%20Barton)'s great x56 grandfather, at least according to the [Anglo-Saxon Chronicles](http://en.wikipedia.org/wiki/Legendary_ancestors_of_Cerdic_of_Wessex):
 
 **[gx47] [Cerdic of Wessex (d.534)](http://en.wikipedia.org/wiki/Cerdic_of_Wessex)**, son of\
@@ -180,7 +180,7 @@ Yes, the Norse god: [DBHB](Living%20connections.md#David%20Barton)'s great x56 g
 
 # Emperor Charlemagne
 
-[![external image Karl_der_gro%C3%9Fe.jpg](http://upload.wikimedia.org/wikipedia/commons/f/f0/Karl_der_gro%C3%9Fe.jpg "external image Karl_der_gro%C3%9Fe.jpg")](http://en.wikipedia.org/wiki/Charlemagne)\
+[![external image Karl_der_gro%C3%9Fe.jpg](../files/Karl_der_gro%C3%9Fe.jpg "external image Karl_der_gro%C3%9Fe.jpg")](http://en.wikipedia.org/wiki/Charlemagne)\
 Matilda of Flanders was also (it was claimed) a descendant of Emperor Charlemagne:
 
 **[gx27] [Matilda of Flanders (~1031-1083)](http://en.wikipedia.org/wiki/Matilda_of_Flanders)**, daughter of\
@@ -309,7 +309,7 @@ And for the icing on the cake, Paul Tucker alerted [DBHB](Living%20connections.m
 
 # By Jove!
 
-[![external image 396px-Olympians.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Olympians.jpg/396px-Olympians.jpg "external image 396px-Olympians.jpg")](http://en.wikipedia.org/wiki/Twelve_Olympians)\
+[![external image 396px-Olympians.jpg](../files/396px-Olympians.jpg "external image 396px-Olympians.jpg")](http://en.wikipedia.org/wiki/Twelve_Olympians)\
 Since we're already knee-deep in spurious mythology, let's go the final nine yards! Dardanus, founder of Troy and [DBHB](Living%20connections.md#David%20Barton)'s great x117 grandfather according to the genealogy above, is one of the many sons of randy Zeus (a.k.a. Jupiter a.k.a. Jove). Dardanus' mother was Electra, one of the seven sisters called [the Pleiades](http://en.wikipedia.org/wiki/Pleiades_(Greek_mythology)), and like Zeus a descendant of Titans, and ultimately of Chaos.
 
 **[gx117] [Dardanus](http://en.wikipedia.org/wiki/Dardanus)**, son of\

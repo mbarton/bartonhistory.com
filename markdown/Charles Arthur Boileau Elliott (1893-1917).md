@@ -52,4 +52,4 @@ In [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.m
 *"Death cannot long divide*\
 *For is it not as if the rose had climbed*\
 *My garden wall & blossomed on the other side"* [From ['An April Rhyme' by Alice Carey](http://news.google.com/newspapers?id=fuUmAAAAIBAJ&sjid=wwIGAAAAIBAJ&pg=4559,772268)]\
-[![Charles Arthur Boileau Elliott](http://farm4.staticflickr.com/3169/2848433406_c7f86f7d54_z.jpg)](http://www.flickr.com/photos/norfolkodyssey/2848433406/ "Charles Arthur Boileau Elliott by Simon_K, on Flickr")
+[![Charles Arthur Boileau Elliott](../files/2848433406_c7f86f7d54_z.jpg)](http://www.flickr.com/photos/norfolkodyssey/2848433406/ "Charles Arthur Boileau Elliott by Simon_K, on Flickr")

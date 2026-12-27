@@ -14,7 +14,7 @@ location:
 
 [Ive Bank](Ive%20Bank%2C%20Ivegill.md), a house believed once to have been owned by [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md), sits next to the river at the south end of the village, next to an ancient stone packhorse bridge (see below). Across the road is a farm called [The Grange](The%20Grange%2C%20Ivegill.md), which belonged to the Bewley family. About 1 mile to the west of Ivegill are [High Head Castle](http://en.wikipedia.org/wiki/High_head_castle) and [High Head Chapel](High%20Head%20Chapel.md) which some Bartons helped to build and run.
 
-![external image 127538_a80249e8.jpg](http://s0.geograph.org.uk/photos/12/75/127538_a80249e8.jpg "external image 127538_a80249e8.jpg")\
+![external image 127538_a80249e8.jpg](../files/127538_a80249e8.jpg "external image 127538_a80249e8.jpg")\
 The packhorse bridge in Ivegill. (Image from <http://www.geograph.org.uk/photo/127538>)<a id="bridge"></a>
 
 <a id="Bartons"></a>
