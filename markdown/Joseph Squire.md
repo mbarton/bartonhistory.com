@@ -1,7 +1,6 @@
 ---
 title: "Joseph Squire"
 type: person
-portrait: "../files/Joseph%20Squire%201776%20oil%20painting%20by%20Northcote.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x5 grandfather.
