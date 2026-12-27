@@ -17,9 +17,13 @@ const ALLOWED_ATTR = [
 export function sanitizeHtml(html: string): string {
   const { window } = new JSDOM('');
   const purify = createDOMPurify(window);
-  return purify.sanitize(html, {
-    ALLOWED_TAGS,
-    ALLOWED_ATTR,
-    ALLOW_DATA_ATTR: true,
-  }) as string;
+  try {
+    return purify.sanitize(html, {
+      ALLOWED_TAGS,
+      ALLOWED_ATTR,
+      ALLOW_DATA_ATTR: true,
+    }) as string;
+  } finally {
+    window.close();
+  }
 }

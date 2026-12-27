@@ -10,7 +10,7 @@ export interface PreservedImageMetadata {
   raw: Map<string, string>;
 }
 
-function findClosingDelimiter(
+export function findClosingDelimiter(
   source: string,
   start: number,
   open: string,
@@ -189,8 +189,14 @@ export function applyImageMetadata(document: Document, preserved: PreservedImage
 
     const figure = document.createElement('figure');
     figure.className = 'image-with-metadata';
-    image.parentNode.insertBefore(figure, image);
-    figure.appendChild(image);
+    const parent = image.parentNode;
+    if (parent.nodeName === 'A' && parent.parentNode) {
+      parent.parentNode.insertBefore(figure, parent);
+      figure.appendChild(parent);
+    } else {
+      parent.insertBefore(figure, image);
+      figure.appendChild(image);
+    }
 
     const caption = document.createElement('figcaption');
     caption.className = 'image-metadata';
