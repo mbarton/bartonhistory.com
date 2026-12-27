@@ -11,9 +11,7 @@ portrait: "../files/Edward%20King%20Elliott%20probably%20SMALL.JPG"
 - Rector of St. Mary's in Broadwater, Sussex, from 1853-1905.
 - Died 31 October 1920, aged 92. Buried at Broadwater and Worthing Cemetery.
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?f=q&source=s_q&hl=en&geocode=&q=broadwater,+sussex&aq=&sll=53.800651,-4.064941&sspn=13.835858,39.506836&ie=UTF8&hq=&hnear=Broadwater,+West+Sussex,+United+Kingdom&t=m&ll=50.828764,-0.37405&spn=0.021686,0.068579&z=14&iwloc=A&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?f=q&source=embed&hl=en&geocode=&q=broadwater,+sussex&aq=&sll=53.800651,-4.064941&sspn=13.835858,39.506836&ie=UTF8&hq=&hnear=Broadwater,+West+Sussex,+United+Kingdom&t=m&ll=50.828764,-0.37405&spn=0.021686,0.068579&z=14&iwloc=A)
+:::location lat=50.828764 lon=-0.374050
 
 # Biography
 

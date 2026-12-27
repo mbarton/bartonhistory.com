@@ -19,11 +19,9 @@ From ["City firm that missed out on the railway carriage boom" by Denis Perriam]
 
 "*Between Warwick Road and Mary Street, separating the Lonsdale Cinema and GPO, is Barton's Lane. Although this is named on each edition of the Ordnance Survey map, the lane has never carried a nameplate and perhaps it should.* [N.B. On the map below it is labelled 'Barton's Place']
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=54.8924596689596~-2.9334716796874982&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=941796d8-06b0-3b5d-6ecb-f4c872fc2083&w=800&h=400)
+:::location lat=54.892460 lon=-2.933472
 
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.8924596689596~-2.9334716796874982&lvl=17&sty=r&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.8924596689596~-2.9334716796874982&rtp=~pos.54.8924596689596_-2.9334716796874982_Your+location&lvl=17&sty=r&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.8924596689596~-2.9334716796874982&lvl=18&sty=b&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.930802&y=54.892189&z=18&t=0&c=1&s=0&b=289&p=9&m=0&j=1&k=1&v=1)
+:::location lat=54.892189 lon=-2.930802
 
 *It takes its name from **William Barton**, who was born in 1785 and established, in 1820, a horse harness and coach manufactory in Carlisle. From 1826 he was in competition with Thomas Tweeddale but they went into partnership in 1831. Trading as Tweeddale and Barton, they had premises in Albert Square, just off Blackfriars Street, where Tesco's store is today.*
 
@@ -33,11 +31,9 @@ From ["City firm that missed out on the railway carriage boom" by Denis Perriam]
 
 *In 1840 the firm moved to a yard behind The Crescent, previously occupied by William Gate. The address was 'No. 1 The Crescent', but as they expanded their premises extended to Cecil Street. Barton's Lane was laid over their land.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=18&cp=54.89212918403913~-2.9325838547134397&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=9f56378d-3655-5c63-da98-31addb252ecc&w=800&h=400)
+:::location lat=54.892129 lon=-2.932584
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.892129184039128~-2.9325838547134397&sty=r&lvl=18&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.892129184039128~-2.9325838547134397&sty=r&lvl=18&rtp=~pos.54.892129184039128_-2.9325838547134397_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4ftkdgrp1pk&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.93273&y=54.89234&z=16&t=0&c=1&s=0&b=116&p=-12&m=0&j=1&k=1&v=1)
+:::location lat=54.892340 lon=-2.932730
 
 *One of their interests was in supplying horses for mail coaches. In 1843 they contracted to change horses on the Edinburgh to London mail coach, between Carlisle and Penrith; this meant changing horses in Carlisle and at High Hesket. However, John Teather already had the contract and a battle ensued which was fully reported in the press.*
 

@@ -353,9 +353,7 @@ Indexing Project (Batch) Number C05598-2 System Origin England-ODM Source Film N
 
 (<http://www.cumberlandarchives.co.uk/content/section/4/27/>)
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.59453568915194~-2.626134753227234&sty=s&draggable=true&v=2&eo=1&where1=Morland%2C+Cumbria&pp=54.59622636437416~-2.627508044242859&emid=1adb5b2d-c49b-0701-de51-c32c4a7437ad&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.59453568915194~-2.626134753227234&lvl=14&sty=s&where1=Morland%2C+Cumbria) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.59453568915194~-2.626134753227234&rtp=~pos.54.59622636437416_-2.627508044242859_Morland%2C+Cumbria&lvl=14&sty=s)
+:::location lat=54.594536 lon=-2.626135
 
 burials\
 1539 May 8 Ric. BARTON\
@@ -431,9 +429,7 @@ Robert Barton of Morton Head (see below)
 
 Morton Head is probably [this place](http://www.carlisle.gov.uk/leisure_and_culture/parks_and_open_spaces/parks_and_open_spaces/chances_park/chances_park_history.aspx) in Carlisle:
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.88429676563237~-2.9634520411491394&sty=s&draggable=true&v=2&eo=1&where1=CA2+6JP%2C+Carlisle%2C+Cumbria&pp=54.885851964354515~-2.963666617870331&emid=43eda43e-63bf-b5fd-2d09-ef5ae551253d&w=800&h=300)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.88429676563237~-2.9634520411491394&lvl=15&sty=s&where1=CA2+6JP%2C+Carlisle%2C+Cumbria) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.88429676563237~-2.9634520411491394&rtp=~pos.54.885851964354515_-2.963666617870331_CA2+6JP%2C+Carlisle%2C+Cumbria&lvl=15&sty=s) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.88429676563237~-2.9634520411491394&lvl=1&sty=b&where1=CA2+6JP%2C+Carlisle%2C+Cumbria)
+:::location lat=54.884297 lon=-2.963452
 
 # From Cumbrian Genealogy webpage by Roland Grigg (<http://www.btinternet.com/~grigg/>)
 

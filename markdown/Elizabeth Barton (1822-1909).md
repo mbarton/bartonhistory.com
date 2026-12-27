@@ -9,9 +9,7 @@ death_year: 1909
 - Lived at No. 1, The Crescent, Carlisle, and also had a house called Middle Moor House near Wigton.
 - Died without husband or children, bequeathing her house to her brother [Robert Barton (1828-1917)](Robert%20Barton%20%281828-1917%29.md), who may have lived there with her (see [\*Wheatley 1903](_Wheatley%201903.md)).
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=18&cp=54.89235748607737~-2.9321359258079527&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=95fcb90f-d3fe-8664-1b9f-5c7fd74a3d4e&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.89235748607737~-2.9321359258079527&lvl=18&sty=r&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.89235748607737~-2.9321359258079527&rtp=~pos.54.89235748607737_-2.9321359258079527_Your+location&lvl=18&sty=r&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.89235748607737~-2.9321359258079527&lvl=18&sty=b&form=LMLTEW)
+:::location lat=54.892357 lon=-2.932136
 
 Denis Perriam [records](_Perriam%20articles%20and%20research.md#%22Boags%20made%20buses%20in%20Carlisle%20until%20the%20motor%20engine%20drove%20them%20off%20into%20exile%22%20;%20Past%20and%20Present%20in%20Cumbria,%20by%20Denis%20Perriam;%20Cumberland%20News,%201%20July%202005,%20p8) that: "*When [Mary Barton](Mary%20Irving%20%281804-1890%29.md) died in 1890 she bequeathed to her daughter **Elizabeth** “her house in the Crescent and warehouse adjoining” and to her son [Thomas](Thomas%20Barton%20%281833-1893%29.md) the premises behind “where-in the business of Barton and Sons is now carried on,” reported the Journal. But Thomas Barton, the coach builder, did not outlive his mother long because his will was published in the Journal in April 1893. His brother [Robert Barton (1828-1917)](Robert%20Barton%20%281828-1917%29.md) had no interest in the firm so it was offered as a going concern by the executors with a lease on the works.*"
 
@@ -29,11 +27,9 @@ The following transcript was found in the [\*ABH research notes](_ABH%20research
 
 *I give and devise my estate situate near Wigton in the County of Cumberland known as **Middle Moor House** unto my Trustees Upon trust for my said nephew Bertie Bowman Barton during his life without impeachment of waste and from and after his decease Upon trust for the first son of the said Bertie Bowman Barton who shall obtain the age of twenty one years absolutely. And it is my desire that the oldest son of the said Bertie Bowman Barton shall be named Robert but if there shall be no sons of my said nephew Bertie Bowman Barton who shall attain the age of twenty one years then Upon trust for the first daughter of the said Bertie Bowman Barton who shall attain the age of twenty one years absolutely. And if there shall be no child of the said Bertie Bowman Barton who shall attain the age of twenty one years then my Trustees shall stand possessed of the said estate Upon trust for my said nephew Henry Barton during his life without impeachment of waste and from and after his death then Upon trust for the first son of the said Henry Barton who shall attain the age of twenty one years absolutely, but if there shall be no son of the said Henry Barton who shall attain the age of twenty one years then Upon trust for the first daughter of the said Henry Barton who shall attain the age of twenty one years absolutely.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.84993476265163~-3.1788437366485645&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=a1790098-ffde-12d5-595b-ef96f6793472&w=800&h=400)
+:::location lat=54.849935 lon=-3.178844
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.849934762651628~-3.1788437366485645&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.849934762651628~-3.1788437366485645&sty=s&lvl=15&rtp=~pos.54.849934762651628_-3.1788437366485645_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t47gq5gr1km1&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-3.177146&y=54.850108&z=15&t=0&c=1&s=0&b=240&p=0&m=0&j=1&k=1&v=1)
+:::location lat=54.850108 lon=-3.177146
 
 *I give and bequeath the following legacies free of duty:*
 

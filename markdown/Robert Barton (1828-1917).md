@@ -11,9 +11,7 @@ death_year: 1917
 - Local historian Henry Penfold conducted a lengthy interview with Robert in ~1900, and his notes from that interview are reproduced [here](_Penfold.md).
 - Died in 1917, aged 88.
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=18&cp=54.89235748607737~-2.9321359258079527&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=95fcb90f-d3fe-8664-1b9f-5c7fd74a3d4e&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.89235748607737~-2.9321359258079527&lvl=18&sty=r&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.89235748607737~-2.9321359258079527&rtp=~pos.54.89235748607737_-2.9321359258079527_Your+location&lvl=18&sty=r&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.89235748607737~-2.9321359258079527&lvl=18&sty=b&form=LMLTEW)
+:::location lat=54.892357 lon=-2.932136
 
 Denis Perriam [records](_Perriam%20articles%20and%20research.md#%22Boags%20made%20buses%20in%20Carlisle%20until%20the%20motor%20engine%20drove%20them%20off%20into%20exile%22%20;%20Past%20and%20Present%20in%20Cumbria,%20by%20Denis%20Perriam;%20Cumberland%20News,%201%20July%202005,%20p8) that: "*When [Mary Barton](Mary%20Irving%20%281804-1890%29.md) died in 1890 she bequeathed to her daughter [Elizabeth](Elizabeth%20Barton%20%281822-1909%29.md) “her house in the Crescent and warehouse adjoining” and to her son [Thomas](Thomas%20Barton%20%281833-1893%29.md) the premises behind “where-in the business of Barton and Sons is now carried on,” reported the Journal. But Thomas Barton, the coach builder, did not outlive his mother long because his will was published in the Journal in April 1893. His brother **Robert** had no interest in the firm so it was offered as a going concern by the executors with a lease on the works.*"
 
@@ -36,13 +34,9 @@ The following transcript was found in the [\*ABH research notes](_ABH%20research
 
 *I devise my estates, hereditaments and premises situate at **Barrackstown** and **The Mount** near the City of Carlisle to my said nephew [Bertie Bowman Barton](Bertie%20Bowman%20Barton%20%28d.1917%29.md) absolutely.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.97174399734663~-2.9394117589052815&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=f3e45b11-6650-2d1c-2202-b90c7e1e920d&w=400&h=400)
+:::location lat=54.971744 lon=-2.939412
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.971743997346628~-2.9394117589052815&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.971743997346628~-2.9394117589052815&sty=s&lvl=15&rtp=~pos.54.971743997346628_-2.9394117589052815_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4vrvdgrnj9q&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=55.0582095811342~-2.9234043355044026&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=9785d9b0-bc1e-388c-1c48-fac1e3db635f&w=400&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=55.0582095811342~-2.9234043355044026&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=55.0582095811342~-2.9234043355044026&sty=s&lvl=15&rtp=~pos.55.0582095811342_-2.9234043355044026_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t58qy8grprb6&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=55.058210 lon=-2.923404
 
 *I bequeath to my nephew [Bertie Boman Barton](Bertie%20Bowman%20Barton%20%28d.1917%29.md), on condition that he allows Jane and Isabella Ferguson or the survivor of them (if they or she shall so desire) to remain in the house N. 1 The Crescent Carlisle for six months after my decease free of rent and rates, the sum of Four thousand pounds.*
 

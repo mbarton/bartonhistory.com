@@ -9,23 +9,15 @@ A photocopy of these notes, labelled DX/113/21, was kindly provided by [Denis Pe
 
 *[Robert Barton](Robert%20Barton%20%281828-1917%29.md) was born at Wigston on the 10 Dec 1828 in the reign of [George the Fourth](http://en.wikipedia.org/wiki/George_IV_of_the_United_Kingdom) & consequently lived under the reign of 5 Sovereigns – Springing from an old Cumberland family the Bartons of [Ivegill](Ivegill.md) [a member of which was [Bernard Barton the poet](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md)] his [Mother](Mary%20Irving%20%281804-1890%29.md) an Irving of **Middlemoor** & a cousin of that old [Bewcastle](http://en.wikipedia.org/wiki/Bewcastle) family the Dodgsons of **Roanstree**, Thomas being the most prominent.* [An excellent history of this family, written by Robert Dodgson in 1843, is online [here](http://www.rootsweb.ancestry.com/~rutledge/DodgsonManuscript.htm), and mentions Mary Irving (a daughter of Thomas Irving and Elizabeth Dodgson) and her marriage to Robert's father [William Barton](William%20Barton%20%281785-1846%29.md)].
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.84997856687362~-3.1786007881164524&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=2892de65-4b35-a157-3755-6fd1b98ee4eb&w=400&h=400)
+:::location lat=54.849979 lon=-3.178601
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.849978566873617~-3.1786007881164524&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.849978566873617~-3.1786007881164524&sty=s&lvl=15&rtp=~pos.54.849978566873617_-3.1786007881164524_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t47gx2gr1m4f&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=55.09631621102902~-2.7559591693115193&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=f0c7deaa-ea0a-09e3-d196-82503f164f8b&w=400&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=55.09631621102902~-2.7559591693115193&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=55.09631621102902~-2.7559591693115193&sty=s&lvl=15&rtp=~pos.55.09631621102902_-2.7559591693115193_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t5gfdpgs392r&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=55.096316 lon=-2.755959
 
 *Robert's [father](William%20Barton%20%281785-1846%29.md) was born at **Oulton Hall** in 1784 being a grandson on his maternal side of George Richardson of **Easby** near Brampton* *& his spouse Margaret Ewing who came over & left at Brampton Prince Charlie's army in 1745* [see [\*Wheatley 1903](_Wheatley%201903.md)] *& she has been depict in that old song so familiar during the [Crimea](http://en.wikipedia.org/wiki/Crimean_War)* *& today as a marching tune when our soldiers are going away - in "[The girl I left behind me](http://en.wikipedia.org/wiki/The_Girl_I_Left_Behind)" .*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.845031776706804~-3.1664339299257893&sty=s&draggable=true&v=2&dir=0&form=LMLTEW&mkt=en-gb&emid=a3ab5c92-96fc-a7a0-22aa-59a2d1bbd18d&w=400&h=400)
+:::location lat=54.845032 lon=-3.166434
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.845031776706804~-3.1664339299257893&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.845031776706804~-3.1664339299257893&sty=s&lvl=15&rtp=~pos.54.845031776706804_-3.1664339299257893_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t46rn8gr2hhq&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.958023879559306~-2.7197272777557457&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=e10b940b-c666-ce17-e35e-2353063e75aa&w=400&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.958023879559306~-2.7197272777557457&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.958023879559306~-2.7197272777557457&sty=s&lvl=15&rtp=~pos.54.958023879559306_-2.7197272777557457_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4sq36gs60md&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.958024 lon=-2.719727
 
 *On the death of his [grandfather](Robert%20Barton%20%281747-1795%29.md) - his [grandmother](Mary%20Richardson%20%281746-1821%29.md) & [father](William%20Barton%20%281785-1846%29.md) left Oulton Hall & resided at Wigton.*
 
@@ -37,21 +29,15 @@ A photocopy of these notes, labelled DX/113/21, was kindly provided by [Denis Pe
 
 The location of the **Three Crowns Inn**, determined from [this old map](http://www.abebooks.co.uk/Plan-valuable-freehold-estates-situate-Carlisle/971462346/bd), is shown below. Note that the [Dodgson family history](http://www.rootsweb.ancestry.com/~rutledge/DodgsonManuscript.htm) claims that his mother's parents (Thomas Irving & Elizabeth Dodgson) also kept (before or after this?) the Queens Head Inn at Wigton.
 
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=h&ll=54.892545,-2.93394&spn=0.000617,0.00107&z=19&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=h&ll=54.892545,-2.93394&spn=0.000617,0.00107&z=19&source=embed)
+:::location lat=54.892545 lon=-2.933940
 
 [[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.93394&y=54.892545&z=15&t=0&c=1&s=0&b=69&p=-15&m=0&j=1&k=1&v=1)
 
 *As a boy he remembers the old thached*[?] *Red Lion Repl*[?] *by Mary Bonstead & the pig market when held in Lowther Street near the Warwick road [**& could remember his father having a herd of Cows in the incuuly*[?!] *of **Fusehill Street** which after being cut and stroked - every tenth stroke was marked & claimed for tithe they being afterwards sold by the Dean & Chapter to John Armstrong of **Blackwell Wood**]*
 
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=54.890499,-2.922192&spn=0.002468,0.004281&z=17&output=embed)
+:::location lat=54.890499 lon=-2.922192
 
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=54.890499,-2.922192&spn=0.002468,0.004281&z=17&source=embed)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.866490613361954~-2.9319214820861728&sty=s&draggable=true&v=2&dir=0&eo=0&ss=yp.blackwell~pg.1~rad.0%2C933039415497824&form=LMLTEW&mkt=en-gb&emid=b07e2e0e-62d5-c3cb-911a-232703dc191a&w=400&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.866490613361954~-2.9319214820861728&lvl=15&sty=s&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.866490613361954~-2.9319214820861728&rtp=~pos.54.866490613361954_-2.9319214820861728_Your+location&lvl=15&sty=s&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?mm_embed=be&cp=54.866490613361954~-2.9319214820861728&lvl=18&sty=b&form=LMLTEW)
+:::location lat=54.866491 lon=-2.931921
 
 *Delicate in boyhood he stayed with his grandmother at Middlemoor & often accompanying the late Mr William Maxwell when ploughing on his father-in-law's farm over 80 years ago; the friendship extending to Mr. Maxwell's death. On Christmas day in the thirties & early forties the family left the crescent to spend the day at Middlemoor in an old-fashioned coach drawn by four apdurking*[?!] *horses & driven by avon*[?] *marlin*[?] *- or the two deydens*[?] *- 3 celebrated mail coach drivers.*
 
@@ -61,9 +47,7 @@ The location of the **Three Crowns Inn**, determined from [this old map](http://
 
 *After leaving school he went to Wilson & Gilks* *the great engineers of [Stockton & Darlington Railway](http://en.wikipedia.org/wiki/Stockton_%26_Darlington_Railway) & who subsequently went to Middlesbrough - & he helped to survey the roads in the Alston district - he had every prospect of becoming a famous engineer, his father negotiating for him a partnership in the firm of [Cowan Sheldon & Co](http://www.tulliehouse.co.uk/cowans-sheldon-and-co-cranemakers) of Carlisle, but unfortunately his father dying at this time 1846. The deed which just required signing was never completed, & thus Robert was thrown into his father's business that of coach building & supplying the mails & coaches with horses he & leather housing the Mails route & subsequently along with John Croall (Leather)* *falling out of the business [& John & Pattinson* *Dalton* *of **[Cummersdale](http://www.stevebulman.f9.co.uk/cumbria/1901/cummsd_f.html)*** *- 11 of that family he followed to their last resting place**].*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.86899041580495~-2.962103366851798&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=4ba25a5f-24b7-ff3f-566a-07a68b17e469&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.868990415804952~-2.9621033668517982&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.868990415804952~-2.9621033668517982&sty=s&lvl=15&rtp=~pos.54.868990415804952_-2.9621033668517982_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4bbfpgrkv80&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.868990 lon=-2.962103
 
 *Croall became a remarkable man, starting life as a village blacksmith & dying with a shug*[?] *fortune of seventy thousand.*
 
@@ -79,9 +63,7 @@ This incident is described, somewhat differently, in <u>**Memoirs of the Right H
 
 *Robert farmed **[Thomas Close](Bartons%20Farm%2C%20Thomas%20Close.md)** for six years (which he left on purchasing **Barrockstown** in 1852) & having only had two tenants in the long period of 65 years on Thomas Close & where some of the old chains*[?] *of Rork's*[?] *invention may still be seen.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.7547538161436~-2.882211158691408&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=dce2a962-4396-cbd8-fac8-442e91af07f2&w=400&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.7547538161436~-2.8822111586914079&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.7547538161436~-2.8822111586914079&sty=s&lvl=15&rtp=~pos.54.7547538161436_-2.8822111586914079_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t3s6crgrsv0r&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.754754 lon=-2.882211
 
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.971980795376666~-2.9396748046264665&sty=s&draggable=true&v=2&dir=0&eo=0&where1=Thomas+Close%2C+Thomas+Close+CA11+9&form=LMLTEW&pp=54.756611~-2.887361&mkt=en-gb&emid=4f59176d-0dbe-4cec-4b6b-2e0311ca5376&w=400&h=400)
 

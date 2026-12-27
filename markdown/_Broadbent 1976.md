@@ -130,7 +130,7 @@ PDF version [here](http://bartonhistory.wikispaces.com/page/pdf/*Broadbent+1976)
 
 *It must be remembered that Longwood Edge, unlike the other Broadbent houses, was a farm as well as a dwelling. Hay was cut annually from the fields (no other crop is mentioned, and the land was probably too poor for any grain crop), and one gets the impression that this was almost always ruined by rain, which in some years fell with such intensity on the sloping fields that it was feared that it would be entirely washed away. There was also a vegetable garden below the coach-house and barns.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-1.849121&y=53.654126&z=15&t=0&c=1&s=0&b=21&p=-3&m=0&j=1&k=1&v=1)
+:::location lat=53.654126 lon=-1.849121
 
 Longwood Edge (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 
@@ -146,7 +146,7 @@ Longwood Edge (Google StreetView imagery presented though [http://www.streetciti
 
 *The origin of the [Parkwood Mills](Parkwood%20Mills%2C%20Huddersfield.md), as the Broadbent mills have always been known, is that some time in the 1830's the family acquired "Butcher's Mill" in payment of a bad debt. This was a small square mill, driven by a waterwheel, the pit for which still exists. It is now known as No. 1 Mill, but when my cousin "young" Theo first joined the company it was still referred to as Butcher's Mill by some of the older inhabitants.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-1.843466&y=53.647937&z=16&t=0&c=1&s=0&b=287&p=-14&m=0&j=1&k=1&v=1)
+:::location lat=53.647937 lon=-1.843466
 
 Parkwood Mills (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 
@@ -220,7 +220,7 @@ Parkwood Mills (Google StreetView imagery presented though [http://www.streetcit
 
 *Much later, about 1905, the existing chapel was built next to Oakscar on the lower side of the road, towards the village. Sarah cut the first sod with a spade which is still preserved in the family. This is a long, high, and somewhat gaunt building; it is the one well known to me in my youth, though my immediate family was Church of England, and we attended services at the chapel only on rare and special occasions.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-1.845833&y=53.652202&z=15&t=0&c=1&s=0&b=359&p=-6&m=0&j=1&k=1&v=1)
+:::location lat=53.652202 lon=-1.845833
 
 The existing Wesleyan Chapel (Google StreetView imagery presented though [http://www.streetcities.com](http://www.streetcities.com/))
 
@@ -467,7 +467,7 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 
 *"Perhaps the most interesting event of the year has been our removal to Brook Street. It is really a beautiful house, a great deal too good from one point of view, i.e., accustoming the children to appearances and comforts which they will scarcely be able to command later, and which therefore they may miss.*
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-0.149717&y=51.512421&z=15&t=0&c=1&s=0&b=322&p=-4&m=0&j=1&k=1&v=1)
+:::location lat=51.512421 lon=-0.149717
 
 84 Brook Street, London; the house of Sir William Henry Broadbent (assuming no renumbering has since taken place).
 

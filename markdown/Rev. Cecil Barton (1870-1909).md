@@ -54,9 +54,7 @@ While Cecil was living in Kashmir, from 1893 to 1904, he participated in some mo
 
 # Vicar of [Rousdon, Devon](http://en.wikipedia.org/wiki/Rousdon)
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=50.7148643831883~-2.9994163513183647&sty=s&draggable=true&v=2&dir=0&eo=0&where1=Rousdon%2C+Devon&form=LMLTEW&pp=50.717491149902344~-3.0000600814819336&mkt=en-gb&emid=2768cac0-879b-8880-cc79-aa9ed7aa5329&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=50.7148643831883~-2.9994163513183647&sty=s&lvl=15&where1=Rousdon,%20Devon&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=50.7148643831883~-2.9994163513183647&sty=s&lvl=15&rtp=~pos.50.7148643831883_-2.9994163513183647_Rousdon,%20Devon&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=sfk6wpgrh19c&sty=b&lvl=18&where1=Rousdon,%20Devon&mm_embed=be&form=LMLTEW)
+:::location lat=50.714864 lon=-2.999416
 
 Cecil was vicar here from 1904 to his premature death in 1909.
 

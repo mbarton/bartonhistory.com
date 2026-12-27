@@ -36,11 +36,9 @@ The following is Public Record Office reference RG 6/695:\
 
 # Barton's Cottage, Woodbridge, Suffolk
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?hl=en&ie=UTF8&t=h&ll=52.091683,1.31476&spn=0.001318,0.004286&z=18&output=embed)
+:::location lat=52.091683 lon=1.314760
 
-[View Larger Map](https://maps.google.co.uk/maps?hl=en&ie=UTF8&t=h&ll=52.091683,1.31476&spn=0.001318,0.004286&z=18&source=embed)
-
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=1.314781&y=52.091779&z=16&t=0&c=1&s=0&b=175&p=-4&m=0&j=1&k=1&v=1)
+:::location lat=52.091779 lon=1.314781
 
 ![Bernard Barton's house Barton Cottage in Woodbridge.jpg](../files/Bernard%20Barton%27s%20house%20Barton%20Cottage%20in%20Woodbridge.jpg "Bernard Barton's house Barton Cottage in Woodbridge.jpg")\
 (see [here](http://woodbridgesuffolk.info/Woodbridge/circularwalk.htm) and [here](http://woodbridgesuffolk.info/Woodbridge/blueplaques.html))

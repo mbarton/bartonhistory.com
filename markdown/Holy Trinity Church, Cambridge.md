@@ -35,7 +35,7 @@ To the left of the altar is a stained glass window bearing the image of Rev. Joh
 
 # The Vicarage at 7 Brookside
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=0.122798&y=52.195964&z=18&t=0&c=1&s=0&b=83&p=-12&m=0&j=1&k=1&v=1)
+:::location lat=52.195964 lon=0.122798
 
 Above: Google Streetview of the vicarage at 7 Brookside, Cambridge (embedded by [Streetcities](http://www.streetcities.com/) )
 

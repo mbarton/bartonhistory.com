@@ -18,7 +18,7 @@ The chief locations mentioned are shown in the interactive map below:
 
 :::geojson src="../files/geo-json/204227934348798681488.00049a4c7771672acf026.geojson" lat=51.592429 lon=-0.280151 z=10
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-0.17684&y=51.580816&z=15&t=0&c=1&s=0&b=287&p=-7&m=0&j=1&k=1&v=1)
+:::location lat=51.580816 lon=-0.176840
 
 The house at [1 Rowan Walk, Hampstead Garden Suburb](https://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=1+Rowan+Walk,+Barnet,+United+Kingdom&aq=0&sll=51.58075,-0.177369&sspn=0.006787,0.01929&ie=UTF8&hq=&hnear=1+Rowan+Walk,+Barnet,+Greater+London+N2+0,+United+Kingdom&ll=51.58087,-0.176876&spn=0.006787,0.01929&z=16), still standing in 2011.
 
@@ -996,9 +996,7 @@ Image from [Museum of London](http://col.museumoflondon.org.uk/media/CCity/full/
 
 *Before last night's excitements started, there had been a phone-call from Miss Scott at Rickmansworth to say that Stevens had left at Kingsway the bag destined for Rickmansworth - containing, incidentally, all our cheques - so would I go in in the morning and collect it. I was able to get a lift from* **{p1.121}<a id="1.121"></a>** *Lisle, and before leaving for London we cast around for signs of last night's damage in Winnington Road but found none. Proceeding on our way, we discovered that the "famous inn" mentioned in the paper as having been damaged was not, as for some reason I had imagined, the Spaniards Inn but Jack Straw's Castle.*
 
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=h&vpsrc=0&ll=51.562779,-0.180175&spn=0.001334,0.004286&z=18&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=h&vpsrc=0&ll=51.562779,-0.180175&spn=0.001334,0.004286&z=18&source=embed)
+:::location lat=51.562779 lon=-0.180175
 
 *Collating here various bits of information picked up later, the raid can be described generally as the heaviest this year. The Germans claimed 20,000 incendiaries dropped, mostly on the docks, where the damage was certainly worst. Our local bunch fell in Bishop's Avenue, at the bottom, where some half-dozen houses had their top floors burnt out. One resident, apparently, hearing the incendiaries fall on his house, and disapproving of the whole business, walked out and left his house to burn. Casualties here were not heavy, though there were, as usual, some miraculous escapes. They were heavier at Jack Straw's where one bomb, possibly two, fell smack on the little lane just behind. We walked down this only last Sunday, mildly coveting the pleasant houses there, now reduced to a most unenviable desert of rubble.* **{p1.122}<a id="1.122"></a>**
 

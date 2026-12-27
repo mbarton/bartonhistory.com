@@ -11,13 +11,9 @@ death_year: 1890
 
 [\*Penfold](_Penfold.md)'s interview of her son [Robert Barton (1828-1917)](Robert%20Barton%20%281828-1917%29.md) says: "*his **Mother** an Irving of **Middlemoor** & a cousin of that old [Bewcastle](http://en.wikipedia.org/wiki/Bewcastle) family the Dodgsons of **Roanstree**, Thomas being the most prominent."*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.84997856687362~-3.1786007881164524&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=2892de65-4b35-a157-3755-6fd1b98ee4eb&w=400&h=400)
+:::location lat=54.849979 lon=-3.178601
 
-[View Larger Map](http://www.bing.com/maps/?cp=54.849978566873617~-3.1786007881164524&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.849978566873617~-3.1786007881164524&sty=s&lvl=15&rtp=~pos.54.849978566873617_-3.1786007881164524_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t47gx2gr1m4f&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
-
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=55.09631621102902~-2.7559591693115193&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=f0c7deaa-ea0a-09e3-d196-82503f164f8b&w=400&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=55.09631621102902~-2.7559591693115193&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=55.09631621102902~-2.7559591693115193&sty=s&lvl=15&rtp=~pos.55.09631621102902_-2.7559591693115193_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t5gfdpgs392r&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=55.096316 lon=-2.755959
 
 An excellent history of the Dodgson family, written by Robert Dodgson in 1843, is online [here](http://www.rootsweb.ancestry.com/~rutledge/DodgsonManuscript.htm), and mentions Mary and some of her Dodgson ancestry.
 
@@ -27,9 +23,7 @@ An excellent history of the Dodgson family, written by Robert Dodgson in 1843, i
 
 The location of the **Three Crowns Inn**, determined from [this old map](http://www.abebooks.co.uk/Plan-valuable-freehold-estates-situate-Carlisle/971462346/bd), is shown below. Note that the [Dodgson family history](http://www.rootsweb.ancestry.com/~rutledge/DodgsonManuscript.htm) claims that Mary's parents also kept (before or after this?) the Queens Head Inn at Wigton.
 
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=h&ll=54.892545,-2.93394&spn=0.000617,0.00107&z=19&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=h&ll=54.892545,-2.93394&spn=0.000617,0.00107&z=19&source=embed)
+:::location lat=54.892545 lon=-2.933940
 
 [[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.93394&y=54.892545&z=15&t=0&c=1&s=0&b=69&p=-15&m=0&j=1&k=1&v=1)
 

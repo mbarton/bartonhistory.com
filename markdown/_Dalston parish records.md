@@ -8,9 +8,7 @@ type: page
 
 [Ivegill](Ivegill.md) has often (but not always, and not all of it) belonged to the [parish of Dalston](Parishes%20of%20Cumberland%20and%20Westmorland.md), about 5 miles NNW of Ivegill:
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?f=q&source=s_q&hl=en&geocode=&q=dalston,+cumbria&sll=54.759105,-2.883911&sspn=0.096476,0.308647&gl=uk&ie=UTF8&hq=&hnear=Dalston,+Carlisle,+Cumbria,+United+Kingdom&t=h&ll=54.841431,-2.984161&spn=0.117433,0.54863&z=11&iwloc=A&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?f=q&source=embed&hl=en&geocode=&q=dalston,+cumbria&sll=54.759105,-2.883911&sspn=0.096476,0.308647&gl=uk&ie=UTF8&hq=&hnear=Dalston,+Carlisle,+Cumbria,+United+Kingdom&t=h&ll=54.841431,-2.984161&spn=0.117433,0.54863&z=11&iwloc=A)
+:::location lat=54.841431 lon=-2.984161
 
 The following Dalston parish records relate to Bartons (or similar names):
 

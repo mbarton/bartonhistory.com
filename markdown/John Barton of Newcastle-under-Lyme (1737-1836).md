@@ -12,9 +12,7 @@ death_year: 1836
 - Died 1836, aged 99 years and 3 months.
 - We currently know of no links to the Cumbrian Bartons.
 
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=53.010032,-2.223015&spn=0.082421,0.136986&z=12&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=53.010032,-2.223015&spn=0.082421,0.136986&z=12&source=embed)
+:::location lat=53.010032 lon=-2.223015
 
 [[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=55.065,-3.596649&spn=0.313775,0.547943&z=10&output=embed)
 
@@ -30,8 +28,6 @@ Information on this John Barton and his descendants was provided by his descenda
 
 [View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=54.179316,-6.333618&spn=0.320681,0.547943&z=10&source=embed)
 
-[[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=53.236249,-1.424446&spn=0.010249,0.017123&z=15&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=53.236249,-1.424446&spn=0.010249,0.017123&z=15&source=embed)
+:::location lat=53.236249 lon=-1.424446
 
 *Ann's father was Rev. James Malkin, her brother was Robert Malkin, a wholesale linen merchant in Dublin. There is no record of the baptism of their children at Chesterfield. According to a letter written by a descendant, Catherine Moeran, John was a cloth merchant who settled in Newcastle, Staffordshire, where he married Ann. He died at age 99 yrs 3 mo. They had four known children and probably more.*"

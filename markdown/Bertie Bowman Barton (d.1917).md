@@ -12,9 +12,7 @@ death_year: 1917
 
 He is mentioned a good deal in the will of his Uncle [Robert Barton (1828-1917)](Robert%20Barton%20%281828-1917%29.md), who was going to bequeath his properties at Barrockstown and The Mount to Bertie, but sadly he (and his brother) died in service only months later, and probably never claimed any of his inheritance. Presumably his wife Gertrude inherited the lot. His death is mentioned in the [Carlisle Journal, 4 March 1919, p2](_Carlisle%20Journal.md#4-march-1919-p2) , where it says that his estate was valued at £19,698.
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.89146522830386~-2.9113488197326642&sty=s&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=cefbf19c-61d6-4bc5-6fa2-ebd29e7a153b&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.891465228303858~-2.9113488197326642&sty=s&lvl=15&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.891465228303858~-2.9113488197326642&sty=s&lvl=15&rtp=~pos.54.891465228303858_-2.9113488197326642_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4fqksgrqnfy&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.891465 lon=-2.911349
 
 # Memorial
 

@@ -17,9 +17,7 @@ Possibly the son of [Barnard Barton (d.1715)](Barnard%20Barton%20%28d.1715%29.md
 
 Sebergham is a village less than 4 miles WSW of [Ivegill](Ivegill.md), the other side of High Head Castle and its [chapel](High%20Head%20Chapel.md):
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?q=Sebergham&ie=UTF8&hl=en&hq=&hnear=Sebergham,+Carlisle,+Cumbria,+United+Kingdom&t=h&ll=54.767424,-3.000641&spn=0.058824,0.274315&z=12&iwloc=A&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?q=Sebergham&ie=UTF8&hl=en&hq=&hnear=Sebergham,+Carlisle,+Cumbria,+United+Kingdom&t=h&ll=54.767424,-3.000641&spn=0.058824,0.274315&z=12&iwloc=A&source=embed)
+:::location lat=54.767424 lon=-3.000641
 
 <a id="88"></a>
 

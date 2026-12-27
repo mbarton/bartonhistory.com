@@ -14,6 +14,4 @@ type: page
 
 Westward is a village about 8 miles west of Ivegill, near Wigton:
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?q=westward+cumbria&ie=UTF8&hq=&hnear=Westward,+Wigton,+Cumbria,+United+Kingdom&gl=uk&ei=K4asTNL0J93NjAevnY3FBw&ved=0CBcQ8gEwAA&t=h&ll=54.793956,-3.130417&spn=0.117571,0.54863&z=11&iwloc=A&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?q=westward+cumbria&ie=UTF8&hq=&hnear=Westward,+Wigton,+Cumbria,+United+Kingdom&gl=uk&ei=K4asTNL0J93NjAevnY3FBw&ved=0CBcQ8gEwAA&t=h&ll=54.793956,-3.130417&spn=0.117571,0.54863&z=11&iwloc=A&source=embed)
+:::location lat=54.793956 lon=-3.130417

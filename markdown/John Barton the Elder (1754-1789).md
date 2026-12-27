@@ -71,9 +71,7 @@ The following document is Public Record Office reference RG 6/965. This notice s
 
 *N.B. A Copy of the Marriage-Certificate, at full Length, is recorded in <u>Horslydown</u> Monthly-Meeting.*"
 
-[[Embedded Google map]](https://maps.google.co.uk/maps?hl=en&ie=UTF8&t=m&ll=51.503186,-0.0945&spn=0.002004,0.008572&z=17&output=embed)
-
-[View Larger Map](https://maps.google.co.uk/maps?hl=en&ie=UTF8&t=m&ll=51.503186,-0.0945&spn=0.002004,0.008572&z=17&source=embed)
+:::location lat=51.503186 lon=-0.094500
 
 # Children
 
