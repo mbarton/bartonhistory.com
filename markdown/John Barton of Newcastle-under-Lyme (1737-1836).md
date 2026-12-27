@@ -14,9 +14,11 @@ death_year: 1836
 
 :::location lat=53.010032 lon=-2.223015
 
+<!-- Pending review: regional overview — pending representation decision (span/zoom vs link) — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=55.065,-3.596649&spn=0.313775,0.547943&z=10&output=embed)
 
 [View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=55.065,-3.596649&spn=0.313775,0.547943&z=10&source=embed)
+-->
 
 Information on this John Barton and his descendants was provided by his descendant Stevan (contact [here](http://www.wikispaces.com/user/view/StevanA1)):
 
@@ -24,9 +26,11 @@ Information on this John Barton and his descendants was provided by his descenda
 
 *John and Ann were married at [St Mary and All Saints Church, Chesterfield](http://www.chesterfieldparishchurch.org.uk/)* [the church with the famous twisted spire] *by Rev. G. Bossley. The witnesses were Sarah Cooke and Sarah Malkin.*
 
+<!-- Pending review: regional overview — pending representation decision (span/zoom vs link) — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=54.179316,-6.333618&spn=0.320681,0.547943&z=10&output=embed)
 
 [View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=54.179316,-6.333618&spn=0.320681,0.547943&z=10&source=embed)
+-->
 
 :::location lat=53.236249 lon=-1.424446
 

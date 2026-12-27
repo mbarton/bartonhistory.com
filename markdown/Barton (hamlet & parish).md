@@ -7,9 +7,11 @@ The tiny Cumbrian hamlet of [Barton](http://en.wikipedia.org/wiki/Barton,_Cumbri
 
 :::geojson src="../files/geo-json/204227934348798681488.0004c26bdc19c65ecdc7b.geojson" lat=54.568081 lon=-2.622986 z=10
 
+<!-- Pending review: cp vs pp coordinate conflict — pending coordinate review — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.624372782626786~-2.8022941946983337&sty=s&draggable=true&v=2&eo=0&where1=United+Kingdom&pp=54.07100021839142~-2.783999517560005&emid=3d101819-14b3-3b03-efe8-077124aeef91&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.624372782626786~-2.8022941946983337&lvl=14&sty=s&where1=United+Kingdom) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.624372782626786~-2.8022941946983337&rtp=~pos.54.07100021839142_-2.783999517560005_United+Kingdom&lvl=14&sty=s)
+-->
 
 ![external image 279418_ead410b3.jpg](http://s0.geograph.org.uk/photos/27/94/279418_ead410b3.jpg "external image 279418_ead410b3.jpg")\
 St Michael's Church, Barton (from <http://www.geograph.org.uk/photo/279418>). There is a [coat of arms on the church which may be connected with the Barton family](Coats%20of%20Arms.md).

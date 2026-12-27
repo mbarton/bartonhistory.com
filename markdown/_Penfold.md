@@ -63,9 +63,11 @@ This incident is described, somewhat differently, in <u>**Memoirs of the Right H
 
 :::location lat=54.754754 lon=-2.882211
 
+<!-- Pending review: cp vs pp coordinate conflict — pending coordinate review — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.971980795376666~-2.9396748046264665&sty=s&draggable=true&v=2&dir=0&eo=0&where1=Thomas+Close%2C+Thomas+Close+CA11+9&form=LMLTEW&pp=54.756611~-2.887361&mkt=en-gb&emid=4f59176d-0dbe-4cec-4b6b-2e0311ca5376&w=400&h=400)
 
 [View Larger Map](http://www.bing.com/maps/?cp=54.971980795376666~-2.9396748046264665&sty=s&lvl=15&where1=Thomas%20Close,%20Thomas%20Close%20CA11%209&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.971980795376666~-2.9396748046264665&sty=s&lvl=15&rtp=~pos.54.971980795376666_-2.9396748046264665_Thomas%20Close,%20Thomas%20Close%20CA11%209&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4vsxcgrnhqy&sty=b&lvl=18&where1=Thomas%20Close,%20Thomas%20Close%20CA11%209&mm_embed=be&form=LMLTEW)
+-->
 
 *By good management he has made Barrockstown one of the best farms in the county: reaping large crops & feeding fat cattle has been his final object*[?].
 

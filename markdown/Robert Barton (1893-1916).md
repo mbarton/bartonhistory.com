@@ -22,6 +22,8 @@ There is also this, at [www.flightglobal.com/pdfarchive/view/1916/1916 - 0156](h
 
 "*Second lieutenant ROBERT BARTON, Royal Flying Corps, was killed during a reconnaissance over the German lines on January 12th. A message was dropped from a German aeroplane over the British line on January 30th stating that the officer was killed in an air duel with two Fokker machines, and had been buried with military honours at [Roubaix, France](http://roubaix.free.fr/NEWWEB/CIMETIERE/AN/SOLDAT/index.html). He was the onlv son of Mr. Barton, of Red Court, Carnforth, and spoke German fluently.*"
 
+<!-- Pending review: regional overview — pending representation decision (span/zoom vs link) — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=50.694283,3.186722&spn=0.130488,0.54863&z=11&output=embed)
 
 [View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=50.694283,3.186722&spn=0.130488,0.54863&z=11&source=embed)
+-->

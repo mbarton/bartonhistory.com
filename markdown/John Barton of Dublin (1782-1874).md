@@ -10,13 +10,17 @@ death_year: 1874
 - Died 9 February 1874 at Stone House, Donnybrook, County Dublin, aged ~92.
 - We currently know of no links to the Cumbrian Bartons. He does not appear to be descended from [Joseph Barton (b.1760)](Joseph%20Barton%20%28b.1760%29.md) as I once speculated. He might however have been acquainted with some of the [Dublin Boileaus](Huguenot%20Cemetery%2C%20Dublin.md).
 
+<!-- Pending review: regional overview — pending representation decision (span/zoom vs link) — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=55.065,-3.596649&spn=0.313775,0.547943&z=10&output=embed)
 
 [View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=55.065,-3.596649&spn=0.313775,0.547943&z=10&source=embed)
+-->
 
+<!-- Pending review: regional overview — pending representation decision (span/zoom vs link) — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Google map]](https://maps.google.co.uk/?ie=UTF8&t=m&ll=53.348912,-6.27594&spn=0.654169,1.095886&z=9&output=embed)
 
 [View Larger Map](https://maps.google.co.uk/?ie=UTF8&t=m&ll=53.348912,-6.27594&spn=0.654169,1.095886&z=9&source=embed)
+-->
 
 Information on this John Barton and his descendants was provided by his descendant Stevan (contact [here](http://www.wikispaces.com/user/view/StevanA1)):
 

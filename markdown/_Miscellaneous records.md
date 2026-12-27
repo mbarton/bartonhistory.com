@@ -54,9 +54,11 @@ Indexing Project (Batch) Number P00195-1 System Origin England-ODM Source Film N
 
 \*Dacre is just west of [Barton hamlet](Barton%20%28hamlet%20%26%20parish%29.md):
 
+<!-- Pending review: cp vs pp coordinate conflict — pending coordinate review — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.63196606529824~-2.8176089376211166&sty=s&draggable=true&v=2&eo=1&where1=Dacre%2C+Cumbria&pp=54.63092274963856~-2.839324101805687&emid=f5f4a26c-e90a-90b9-ef56-dbe9c993d958&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.63196606529824~-2.8176089376211166&lvl=14&sty=s&where1=Dacre%2C+Cumbria) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.63196606529824~-2.8176089376211166&rtp=~pos.54.63092274963856_-2.839324101805687_Dacre%2C+Cumbria&lvl=14&sty=s)
+-->
 
 _
 
@@ -510,17 +512,21 @@ BARTON Grace d to John Barton bapt 9Feb1605 (Newton Reigny PR)\
 BARTON John bur 25Mar1606 (Newton Reigny PR)\
 BARTON Geo s to Francis Barton of Catrlaine bapt 18Oct1657 (Newton Reigny PR)
 
+<!-- Pending review: cp vs pp coordinate conflict — pending coordinate review — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=14&cp=54.67691408478287~-2.8086054840087797&sty=s&draggable=true&v=2&cid=2A988D526A36CC69!112&eo=0&where1=54.846281%2C+-3.175875&pp=54.846281~-3.175875&emid=fba96089-3627-5c74-4a20-9b47c9ef9a9e&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.67691408478287~-2.8086054840087797&lvl=14&sty=s&where1=54.846281%2C+-3.175875) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.67691408478287~-2.8086054840087797&rtp=~pos.54.846281_-3.175875_54.846281%2C+-3.175875&lvl=14&sty=s)
+-->
 
 BARTON Margaret d Robert Barton Oulton-hall & Mary his w born 11thNovpre bapt1777Dec27 (Wigton PR)\
 BARTON William s Robert Barton Oulton-hall & Mary his w bornAug29th pre bapt1785Oct16 (Wigton PR)\
 BARTON Mary d Robert Barton Oulton-Hall & Mary his w (late Richardson) bornMay19th pre bapt1791June26 (Wigton PR)
 
+<!-- Pending review: cp vs pp coordinate conflict — pending coordinate review — embed and helper links commented out; see conversion/MAP-REVIEW.md and GitHub issue #17
 [[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=15&cp=54.8440817984148~-3.166776947021475&sty=s&draggable=true&v=2&cid=2A988D526A36CC69!112&eo=0&where1=54.846281%2C+-3.175875&pp=54.846281~-3.175875&emid=af1e0b38-7cc1-c17d-f2a4-326945f15c49&w=800&h=300)
 
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.8440817984148~-3.166776947021475&lvl=15&sty=s&where1=54.846281%2C+-3.175875) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.8440817984148~-3.166776947021475&rtp=~pos.54.846281_-3.175875_54.846281%2C+-3.175875&lvl=15&sty=s)
+-->
 
 BARTON Jane d Joseph Barton currier of the parish of Workington & Mary his w (late Dodgson) bornJuly2nd pre: bapt1797Sept17 (Wigton PR)
 
