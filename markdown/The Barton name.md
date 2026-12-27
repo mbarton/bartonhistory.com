@@ -11,7 +11,7 @@ type: page
 
 At any rate, 'Barton' is considered a 'locational surname', given to people who came from places called Barton (or perhaps Burton). There are many of those in England, as the interactive map below shows. However it is not at all uncommon for places to be named after families, and some of the places called Barton are probably named after people, rather than the other way around.
 
-:::geojson src="../files/geo-json/113677220254684947542.000496e337a55ced5c4d9.geojson"
+:::geojson src="../files/geo-json/113677220254684947542.000496e337a55ced5c4d9.geojson" lat=53.383328 lon=-4.262695 z=5
 
 # Statistics and distribution
 

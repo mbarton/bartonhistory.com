@@ -122,7 +122,7 @@ Portrait of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%2
 
 # Holiday in the Lake District, 1855
 
-:::geojson src="../files/geo-json/204227934348798681488.00049798e1b74d44c5ae2.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.00049798e1b74d44c5ae2.geojson" lat=54.648413 lon=-2.911377 z=8
 
 *In the autumn of this same year* [1855] *I paid my first visit to the [English Lakes](http://en.wikipedia.org/wiki/Lake_District) in company with [Aunt Rick](Josephina%20Rickman%20%281808-1892%29.md), my sister [Bessie](Elizabeth%20Barton%20%28b.1832%29.md) and Cousin [Lucy Barton](Lucy%20Barton%20%281808-1903%29.md) as she then was. The Finch’s of Staines joined us there and had lodgings near to us on the Chapel Hill. We spent a fortnight at [Ambleside](http://en.wikipedia.org/wiki/Ambleside) and another week at [Portinscale](http://en.wikipedia.org/wiki/Portinscale) near Keswick. I climbed [Coniston Old Man](http://en.wikipedia.org/wiki/Old_Man_of_Coniston), [Skiddaw](http://en.wikipedia.org/wiki/Skiddaw) and other peaks. It was my first introduction to scenery which has never ceased to possess for me the charm of perfect landscape beauty, often as I have revisited it since. By a singular coincidence in the summer of that year (1855) we inhabited the very lodgings which we had then – 33 years before, though the owner’s name had changed from Harrison to Cousins.*
 
@@ -154,7 +154,7 @@ Mr [Francis Wright](Francis%20Wright%20%281806-1873%29.md) of [Osmaston Manor](O
 
 # Holiday in Wales, 1856
 
-:::geojson src="../files/geo-json/204227934348798681488.000497798ab31428b328b.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.000497798ab31428b328b.geojson" lat=53.054422 lon=-3.982544 z=8
 
 *The next event of family interest which I can recall as belonging to this year* [1856] *was the marriage of my eldest brother [Joseph](Rev.%20Joseph%20Barton%20%281829-1905%29.md) to Miss [Eleanor Taylor](Eleanor%20Taylor%20%28d.1862%29.md), whose parents were at that time living at Liverpool. This took place at the end of June and I went to the wedding and afterwards took my two elder sisters for a little tour in North Wales passing through [Beddgelert](http://en.wikipedia.org/wiki/Beddgelert) and [Llanberis](http://en.wikipedia.org/wiki/Llanberis) and finally parting from them at [Conway](http://en.wikipedia.org/wiki/Conwy), whence I walked over to [Llandudno](http://en.wikipedia.org/wiki/Llandudno) to spend the Sunday. And here one of those remarkable providential leadings, I might almost say interpositions, took place by which my onward life was brought into circumstances destined to exercise the most important influence on my whole future life.*
 
@@ -184,7 +184,7 @@ Mr [Francis Wright](Francis%20Wright%20%281806-1873%29.md) of [Osmaston Manor](O
 
 # Holiday in Scotland and meeting Catherine Wigram, 1857
 
-:::geojson src="../files/geo-json/204227934348798681488.000497782227437abcab9.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.000497782227437abcab9.geojson" lat=56.752723 lon=-4.020996 z=7
 
 *I now return to the summer of 1857. That long vacation [Frank Wright](Francis%20Beresford%20Wright%20%28d.1911%29.md) and I had agreed to spend together at [Braemar](http://en.wikipedia.org/wiki/Braemar) in Aberdeenshire, inviting Beddine and Roger E. Clark, both of Trinity, to join us. On my way northwards at the end of June I was to spend a few days with him at Osmaston Hall* [He means [Osmaston Manor](Osmaston%20Manor%2C%20Derbyshire.md), which is different from [Osmaston Hall](http://en.wikipedia.org/wiki/Osmaston_Hall)]*. When I arrived there I found them all in deep anxiety on account of the very serious illness of the eldest daughter, [Agnes](Agnes%20Wright%20%28d.1857%29.md), a most beloved daughter and sister, and one whom it was indeed a privilege to have known and loved, her whole countenance betokening as it did the peace that reigned within and he unselfish thoughtfulness for the comfort of everyone making her the greatest help to her dear shy retiring mother and her somewhat over suppressed father.*
 

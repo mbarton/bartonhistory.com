@@ -31,4 +31,4 @@ type: page
 26. [Thornhaugh, Croydon](Thornhaugh%2C%20Croydon.md)
 27. [Whenby, Yorkshire](Whenby%2C%20Yorkshire.md)
 
-:::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson" lat=31.052934 lon=6.328125 z=2

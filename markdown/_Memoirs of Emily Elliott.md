@@ -587,7 +587,7 @@ Emily with her Madras Sunday School class, ~1864.
 
 # Tour of South India, 1874-1875
 
-:::geojson src="../files/geo-json/113677220254684947542.000496cec8301f8ac4499.geojson"
+:::geojson src="../files/geo-json/113677220254684947542.000496cec8301f8ac4499.geojson" lat=10.876465 lon=78.112793 z=6
 
 *In October of this year [1874] (continued at Tattingstone Rectory, **August 1902**) I accompanied Father on a deeply interesting tour in South India, leaving you two dear little girls in Gibson's and dear Mrs. Fenn's care in Madras. Twenty-four hours rail journey brought us to [Cochin](http://en.wikipedia.org/wiki/Kochi) - and thence to [Trichur](http://en.wikipedia.org/wiki/Thrissur), on the [Malabar Coast](http://en.wikipedia.org/wiki/Malabar_Coast) - West - amongst the [Travancore](http://en.wikipedia.org/wiki/Travancore) people, who speak the [Malayalam](http://en.wikipedia.org/wiki/Malayalam) tongue. It was at Trichur that the devil-priest 'Walayalam', whose nail-studded sandals, and spear, and silver needle we possess, with which he made painful pilgrimages in search of deliverance from Sin, and obtained instruction and found peace through the help of a C.M.S. Missionary, Mr. Bower.*
 
@@ -900,7 +900,7 @@ Captioned '[Trinity Vicarage](Holy%20Trinity%20Church%2C%20Cambridge.md#Brooksid
 
 # Travels in Southern Europe, 1899-1900
 
-:::geojson src="../files/geo-json/113677220254684947542.00049747f9c7e4db860bb.geojson"
+:::geojson src="../files/geo-json/113677220254684947542.00049747f9c7e4db860bb.geojson" lat=44.527843 lon=8.876953 z=5
 
 *In October* [1899] *we let Castelnau for 18 months to the Cadells; and settled [Ethel](Ethel%20Barton%20%281871-1937%29.md) and [Guy](Guy%20Barton%20%281875-1947%29.md) in comfortable rooms in Spencer Road, Wimbledon, and [Father](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md), [Jessie](Jessie%20Barton%20%281874-1955%29.md) and I started on our travels abroad on November 9th, the dear [Cecils](Rev.%20Cecil%20Barton%20%281870-1909%29.md) having preceded us, and sailed for India (where [Kashmir](http://en.wikipedia.org/wiki/Kashmir) was their destination) on the 4th [inst.](http://en.wikipedia.org/wiki/List_of_Latin_abbreviations#Less_common_abbreviations_and_usages).*
 

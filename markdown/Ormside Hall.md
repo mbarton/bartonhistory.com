@@ -90,7 +90,7 @@ However Andrew Lancaster shrewdly points out that [Hartsop Hall](Hartsop%20Hall.
 
 All the above locations are marked on the map below (zoom out to see the more distant Yorkshire & Essex ones), along with the extent of the Barton parish (green outline):
 
-:::geojson src="../files/geo-json/204227934348798681488.0004c26bdc19c65ecdc7b.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.0004c26bdc19c65ecdc7b.geojson" lat=54.57445 lon=-2.60376 z=10
 
 #
 

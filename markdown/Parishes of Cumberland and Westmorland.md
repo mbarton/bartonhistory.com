@@ -6,7 +6,7 @@ type: place
 The interactive map below shows the parishes around Ivegill. *Click on a coloured area to get the name of the parish. You can also drag the map with your mouse, and zoom in by double-clicking or by using the + button near the top left corner.*\
 Boundaries are approximate, and based on a map in [Index to the wills proved in the Consistory court of Carlisle, 1661-1750 (1998)](_Cumbria%20wills.md).
 
-:::geojson src="../files/geo-json/113677220254684947542.0004922d2b256e9504fa3.geojson"
+:::geojson src="../files/geo-json/113677220254684947542.0004922d2b256e9504fa3.geojson" lat=54.78485 lon=-2.92511 z=11 pin="Ivebank, Ivegill"
 
 # Shifting boundaries?
 

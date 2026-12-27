@@ -16,7 +16,7 @@ A pdf version of this page (minus maps and illustrations) can be downloaded [her
 
 The chief locations mentioned are shown in the interactive map below:
 
-:::geojson src="../files/geo-json/204227934348798681488.00049a4c7771672acf026.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.00049a4c7771672acf026.geojson" lat=51.592429 lon=-0.280151 z=10
 
 [[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-0.17684&y=51.580816&z=15&t=0&c=1&s=0&b=287&p=-7&m=0&j=1&k=1&v=1)
 
@@ -511,7 +511,7 @@ The danger was apparently something too imminent for ~~Pielow, since Goodyear ca
 
 *We left them at the entrance to some Park Lane pile, and set off on our tour of inspection. From Marble Arch, poster-plastered, down Oxford Street and New Bond Street there was "nothing to report". Old Bond Street was rather more ruinous, and the supposed site of Gieves is now only of antiquarian interest. In Piccadilly, judgement has very properly descended upon the upstart 50/- Tailors, of which there is nothing left but the pit from whence their foundations were digged.*
 
-:::geojson src="../files/geo-json/204227934348798681488.0004b62bf8c93840d8dcb.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.0004b62bf8c93840d8dcb.geojson" lat=51.51118 lon=-0.117915 spn="0.006877,0.08243"
 
 *In the Brasserie of the Corner House, however, all was life and animated bustle, and though early we had to queue for our lunch. Seated in one of the Peruvian pagodas which the architect presumably regarded as the acme of modernity, we were interested by a youthful sailor obviously alone and palely loitering over his trifle. So interested, in fact, that we dispatched a note to him, via the waiter, which brought him over to our table, pink but most polite, to accept an invitation to visit us at home that evening.*
 

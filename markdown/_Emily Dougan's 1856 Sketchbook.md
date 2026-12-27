@@ -11,7 +11,7 @@ N.B. Most of the sketches are dated, but the pages are not necessarily filled in
 
 The locations depicted in the sketchbook are shown in the interactive map below:
 
-:::geojson src="../files/geo-json/113677220254684947542.0004947a956d2c61a1a16.geojson"
+:::geojson src="../files/geo-json/113677220254684947542.0004947a956d2c61a1a16.geojson" lat=48.166085 lon=8.525391 z=5
 
 ---
 

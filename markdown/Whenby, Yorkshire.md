@@ -8,7 +8,7 @@ location:
 
 The village of Whenby sits on the plains between York and the North York moors. It is about 89 miles SE of [Ivegill](Ivegill.md).
 
-:::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson"
+:::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson" lat=54.055357 lon=-0.995636 z=10
 
 # Sir John Barton, of Fryton and Steresby, Knight
 
