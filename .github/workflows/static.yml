@@ -31,6 +31,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: renderer/package-lock.json
+      - name: Install renderer dependencies
+        run: npm --prefix renderer ci
+      - name: Build renderer
+        run: npm --prefix renderer run build
+      - name: Remove renderer install artifacts
+        run: |
+          rm -rf renderer/node_modules
+          rm -f renderer/render-report.json
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

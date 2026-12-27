@@ -2,6 +2,12 @@ name: Renderer checks
 
 on:
   pull_request:
+    paths:
+      - 'renderer/**'
+      - 'markdown/**'
+      - 'files/**'
+      - '.github/workflows/renderer.yml'
+      - '.github/workflows/static.yml'
   workflow_dispatch:
 
 permissions:
@@ -9,7 +15,7 @@ permissions:
 
 jobs:
   renderer:
-    name: Typecheck and test
+    name: Typecheck, test, and build
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -29,3 +35,5 @@ jobs:
         run: npm run typecheck
       - name: Run tests
         run: npm test
+      - name: Build site
+        run: npm run build
