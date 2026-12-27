@@ -24,7 +24,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 
 ## Categories and conflicts
 
-- **Single location (79 embeds):** **70 CONVERTED** to `:::location lat=… lon=…` directives (41 Bing, 15 Google, 14 MapChannels), with orphaned widget helper links removed (56 Bing/Google helper lines; the MapChannels embeds had none). Note the 14 MapChannels embeds were on a deprecated service that cannot render — the renderer may prefer plain links for these. **9 rows remain pending**: 6 cp-vs-pp coordinate conflicts and 3 duplicate-point rows need a decision before conversion.
+- **Single location (79 embeds):** **70 CONVERTED** to `:::location lat=… lon=…` directives (41 Bing, 15 Google, 14 MapChannels), with orphaned widget helper links removed (56 Bing/Google helper lines; the MapChannels embeds had none). Decision (2026-12-26): the 14 MapChannels embeds were single-location pins, so they stay as `:::location` lat/lon directives **without zoom** — no zoom-adding or link-conversion follow-up (MapChannels is a deprecated service and cannot render). **9 rows remain pending**: 6 cp-vs-pp coordinate conflicts and 3 duplicate-point rows need a decision before conversion.
 - **Custom maps with pins (33 embeds, 16 distinct maps):** **CONVERTED.** The pins, outlines and labels were recovered as KML into [custom-maps/](custom-maps/) and merged to one GeoJSON FeatureCollection per map in `files/geo-json/<msid>.geojson` (379 placemarks total). Each embed was replaced 1:1 with a `:::geojson` directive and its orphaned `View … in a larger map` helper link removed. Most original viewports were panned away from any pin, so only centre/zoom is recorded there. Two maps are routes rather than pins (LineStrings: the South India tour and Ronald's blitz route). Note: `_Cecil Barton Mountaineering Journals.md` had 16 embeds of the same map at different viewports — each directive now records its own centre/zoom (and pin where applicable), so collapsing them to a single directive would discard those centres; that is a pending decision.
 - **Regional overviews (5 embeds):** **CONFLICT** — lat/long captures only the centre; the regional extent (span/zoom) would be lost. Needs a decision: extend the directive with span/zoom, or keep as a link.
 
@@ -36,14 +36,14 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Barton (hamlet & parish).md | 12 | Bing | single | [54.624373](https://www.google.com/maps?q=54.624373,-2.802294) | [-2.802294](https://www.google.com/maps?q=54.624373,-2.802294) | pending | cp vs pp differ ([pp=54.071000, -2.784000](https://www.google.com/maps?q=54.071000,-2.784000)) |
 | Bernard Barton of Carlisle (1728-1773).md | 158 | Bing | single | 54.893450 | -2.937414 | converted | replaced with :::location lat=54.893450 lon=-2.937414 |
 | Bernard Barton the Quaker poet (1784-1849).md | 39 | Google | single | 52.091683 | 1.314760 | converted | replaced with :::location lat=52.091683 lon=1.314760 |
-| Bernard Barton the Quaker poet (1784-1849).md | 43 | MapChannels | single | 52.091779 | 1.314781 | converted | replaced with :::location lat=52.091779 lon=1.314781 |
+| Bernard Barton the Quaker poet (1784-1849).md | 43 | MapChannels | single | 52.091779 | 1.314781 | converted | replaced with :::location lat=52.091779 lon=1.314781; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | Bertie Bowman Barton (d.1917).md | 15 | Bing | single | 54.891465 | -2.911349 | converted | replaced with :::location lat=54.891465 lon=-2.911349 |
 | Col. John Edward Broadbent (1845-1931).md | 29 | Bing | single | 53.652431 | -1.845806 | converted | replaced with :::location lat=53.652431 lon=-1.845806 |
 | Edward Wigram (b.1802).md | 11 | Google | single | 51.513603 | -0.161276 | converted | replaced with :::location lat=51.513603 lon=-0.161276 |
 | Elizabeth Barton (1822-1909).md | 12 | Bing | single | 54.892357 | -2.932136 | converted | replaced with :::location lat=54.892357 lon=-2.932136 |
 | Elizabeth Barton (1822-1909).md | 32 | Bing | single | 54.849935 | -3.178844 | converted | replaced with :::location lat=54.849935 lon=-3.178844 |
-| Elizabeth Barton (1822-1909).md | 36 | MapChannels | single | 54.850108 | -3.177146 | converted | replaced with :::location lat=54.850108 lon=-3.177146 |
-| Holy Trinity Church, Cambridge.md | 38 | MapChannels | single | 52.195964 | 0.122798 | converted | replaced with :::location lat=52.195964 lon=0.122798 |
+| Elizabeth Barton (1822-1909).md | 36 | MapChannels | single | 54.850108 | -3.177146 | converted | replaced with :::location lat=54.850108 lon=-3.177146; decision: single pin → lat/lon directive without zoom (no follow-up) |
+| Holy Trinity Church, Cambridge.md | 38 | MapChannels | single | 52.195964 | 0.122798 | converted | replaced with :::location lat=52.195964 lon=0.122798; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | John Barton of Dublin (1782-1874).md | 13 | Google | regional | 55.065000 | -3.596649 | pending | regional view, span=0.313775,0.547943, z=10; extent not captured by lat/long |
 | John Barton of Dublin (1782-1874).md | 17 | Google | regional | 53.348912 | -6.275940 | pending | regional view, span=0.654169,1.095886, z=9; extent not captured by lat/long |
 | John Barton of Newcastle-under-Lyme (1737-1836).md | 15 | Google | single | 53.010032 | -2.223015 | converted | replaced with :::location lat=53.010032 lon=-2.223015 |
@@ -54,7 +54,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Mary Irving (1804-1890).md | 14 | Bing | single | 54.849979 | -3.178601 | converted | replaced with :::location lat=54.849979 lon=-3.178601 |
 | Mary Irving (1804-1890).md | 18 | Bing | single | 55.096316 | -2.755959 | converted | replaced with :::location lat=55.096316 lon=-2.755959 |
 | Mary Irving (1804-1890).md | 30 | Google | single | 54.892545 | -2.933940 | converted | replaced with :::location lat=54.892545 lon=-2.933940 |
-| Mary Irving (1804-1890).md | 34 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L30 |
+| Mary Irving (1804-1890).md | 34 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L30; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | Mary Richardson (1746-1821).md | 20 | Bing | single | 54.950927 | -2.734748 | converted | replaced with :::location lat=54.950927 lon=-2.734748 |
 | Ormside Hall.md | 70 | Bing | single | 54.519607 | -2.464381 | converted | replaced with :::location lat=54.519607 lon=-2.464381 |
 | Ormside Hall.md | 83 | Bing | single | 54.516593 | -2.933075 | converted | replaced with :::location lat=54.516593 lon=-2.933075 |
@@ -66,7 +66,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Rev. Edward King Elliott (1828-1920).md | 14 | Google | single | 50.828764 | -0.374050 | converted | replaced with :::location lat=50.828764 lon=-0.374050 |
 | Rev. Gerard Barton (1834-1889).md | 20 | Bing | single | 52.524407 | 1.169573 | converted | replaced with :::location lat=52.524407 lon=1.169573 |
 | Robert Barton (1747-1795).md | 17 | Bing | single | 54.845117 | -3.166613 | converted | replaced with :::location lat=54.845117 lon=-3.166613 |
-| Robert Barton (1747-1795).md | 21 | MapChannels | single | 54.845106 | -3.165369 | converted | replaced with :::location lat=54.845106 lon=-3.165369 |
+| Robert Barton (1747-1795).md | 21 | MapChannels | single | 54.845106 | -3.165369 | converted | replaced with :::location lat=54.845106 lon=-3.165369; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | Robert Barton (1828-1917).md | 14 | Bing | single | 54.892357 | -2.932136 | converted | replaced with :::location lat=54.892357 lon=-2.932136 |
 | Robert Barton (1828-1917).md | 39 | Bing | single | 54.971744 | -2.939412 | converted | replaced with :::location lat=54.971744 lon=-2.939412 |
 | Robert Barton (1828-1917).md | 43 | Bing | single | 55.058210 | -2.923404 | converted | replaced with :::location lat=55.058210 lon=-2.923404 |
@@ -80,15 +80,15 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Thomas Dougan (d.1797).md | 13 | Google | single | 6.787353 | -58.182564 | converted | replaced with :::location lat=6.787353 lon=-58.182564 |
 | Whenby, Yorkshire.md | 11 | Google | pins | 54.055357 | -0.995636 | converted | custom map …5b3f4668d8a2; viewport 54.055357,-0.995636, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004c09e55b3f4668d8a2.geojson" |
 | William Barton (1785-1846).md | 22 | Bing | single | 54.892460 | -2.933472 | converted | replaced with :::location lat=54.892460 lon=-2.933472 |
-| William Barton (1785-1846).md | 26 | MapChannels | single | 54.892189 | -2.930802 | converted | replaced with :::location lat=54.892189 lon=-2.930802 |
+| William Barton (1785-1846).md | 26 | MapChannels | single | 54.892189 | -2.930802 | converted | replaced with :::location lat=54.892189 lon=-2.930802; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | William Barton (1785-1846).md | 36 | Bing | single | 54.892129 | -2.932584 | converted | replaced with :::location lat=54.892129 lon=-2.932584 |
-| William Barton (1785-1846).md | 40 | MapChannels | single | 54.892340 | -2.932730 | converted | replaced with :::location lat=54.892340 lon=-2.932730 |
+| William Barton (1785-1846).md | 40 | MapChannels | single | 54.892340 | -2.932730 | converted | replaced with :::location lat=54.892340 lon=-2.932730; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | William Barton of Beacon Hill.md | 50 | Bing | single | 54.787392 | -2.899415 | converted | replaced with :::location lat=54.787392 lon=-2.899415 |
 | _Broadbent 1976.md | 88 | Google | pins | 53.655576 | -1.837120 | converted | custom map …e6a518ca6652; viewport 53.655576,-1.83712, z=14; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049a86ae6a518ca6652.geojson"; centre within 2km of pin "~Gatesgarth in Lindley" (recorded in directive) |
-| _Broadbent 1976.md | 135 | MapChannels | single | 53.654126 | -1.849121 | converted | replaced with :::location lat=53.654126 lon=-1.849121 |
-| _Broadbent 1976.md | 151 | MapChannels | single | 53.647937 | -1.843466 | converted | replaced with :::location lat=53.647937 lon=-1.843466 |
-| _Broadbent 1976.md | 225 | MapChannels | single | 53.652202 | -1.845833 | converted | replaced with :::location lat=53.652202 lon=-1.845833 |
-| _Broadbent 1976.md | 472 | MapChannels | single | 51.512421 | -0.149717 | converted | replaced with :::location lat=51.512421 lon=-0.149717 |
+| _Broadbent 1976.md | 135 | MapChannels | single | 53.654126 | -1.849121 | converted | replaced with :::location lat=53.654126 lon=-1.849121; decision: single pin → lat/lon directive without zoom (no follow-up) |
+| _Broadbent 1976.md | 151 | MapChannels | single | 53.647937 | -1.843466 | converted | replaced with :::location lat=53.647937 lon=-1.843466; decision: single pin → lat/lon directive without zoom (no follow-up) |
+| _Broadbent 1976.md | 225 | MapChannels | single | 53.652202 | -1.845833 | converted | replaced with :::location lat=53.652202 lon=-1.845833; decision: single pin → lat/lon directive without zoom (no follow-up) |
+| _Broadbent 1976.md | 472 | MapChannels | single | 51.512421 | -0.149717 | converted | replaced with :::location lat=51.512421 lon=-0.149717; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Broadbent 1976.md | 785 | Google | pins | 25.799891 | 76.464844 | converted | custom map …d107869ec674; viewport 25.799891,76.464844, z=4; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049abe9d107869ec674.geojson" |
 | _Cecil Barton Mountaineering Journals.md | 63 | Google | pins | 34.045832 | 75.205536 | converted | custom map …2d60acfffec8; viewport 34.045832,75.205536, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
 | _Cecil Barton Mountaineering Journals.md | 115 | Google | pins | 34.045832 | 74.965553 | converted | custom map …2d60acfffec8; viewport 34.045832,74.965553, z=12; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b76e42d60acfffec8.geojson" (1 of 16 same-map embeds on this page, replaced 1:1; collapse to a single directive is a pending decision) |
@@ -127,21 +127,21 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | _Penfold.md | 22 | Bing | single | 54.845032 | -3.166434 | converted | replaced with :::location lat=54.845032 lon=-3.166434 |
 | _Penfold.md | 26 | Bing | single | 54.958024 | -2.719727 | converted | replaced with :::location lat=54.958024 lon=-2.719727 |
 | _Penfold.md | 40 | Google | single | 54.892545 | -2.933940 | converted | replaced with :::location lat=54.892545 lon=-2.933940 |
-| _Penfold.md | 44 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L40 |
+| _Penfold.md | 44 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L40; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Penfold.md | 48 | Google | single | 54.890499 | -2.922192 | converted | replaced with :::location lat=54.890499 lon=-2.922192 |
 | _Penfold.md | 52 | Bing | single | 54.866491 | -2.931921 | converted | replaced with :::location lat=54.866491 lon=-2.931921 |
 | _Penfold.md | 64 | Bing | single | 54.868990 | -2.962103 | converted | replaced with :::location lat=54.868990 lon=-2.962103 |
 | _Penfold.md | 82 | Bing | single | 54.754754 | -2.882211 | converted | replaced with :::location lat=54.754754 lon=-2.882211 |
 | _Penfold.md | 86 | Bing | single | [54.971981](https://www.google.com/maps?q=54.971981,-2.939675) | [-2.939675](https://www.google.com/maps?q=54.971981,-2.939675) | pending | cp vs pp differ ([pp=54.756611, -2.887361](https://www.google.com/maps?q=54.756611,-2.887361)) |
 | _Perriam articles and research.md | 30 | Bing | single | 54.888436 | -2.935478 | converted | replaced with :::location lat=54.888436 lon=-2.935478 |
-| _Perriam articles and research.md | 34 | MapChannels | single | 54.890148 | -2.936617 | converted | replaced with :::location lat=54.890148 lon=-2.936617 |
+| _Perriam articles and research.md | 34 | MapChannels | single | 54.890148 | -2.936617 | converted | replaced with :::location lat=54.890148 lon=-2.936617; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Perriam articles and research.md | 120 | Bing | single | 54.892460 | -2.933472 | converted | replaced with :::location lat=54.892460 lon=-2.933472 |
-| _Perriam articles and research.md | 124 | MapChannels | single | 54.892189 | -2.930802 | converted | replaced with :::location lat=54.892189 lon=-2.930802 |
+| _Perriam articles and research.md | 124 | MapChannels | single | 54.892189 | -2.930802 | converted | replaced with :::location lat=54.892189 lon=-2.930802; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Perriam articles and research.md | 134 | Bing | single | 54.892129 | -2.932584 | converted | replaced with :::location lat=54.892129 lon=-2.932584 |
-| _Perriam articles and research.md | 138 | MapChannels | single | 54.892340 | -2.932730 | converted | replaced with :::location lat=54.892340 lon=-2.932730 |
+| _Perriam articles and research.md | 138 | MapChannels | single | 54.892340 | -2.932730 | converted | replaced with :::location lat=54.892340 lon=-2.932730; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Perriam articles and research.md | 238 | Bing | single | 54.888436 | -2.935478 | pending | duplicate of L30 |
 | _Ronald Barton Diary and Letters.md | 19 | Google | pins | 51.592429 | -0.280151 | converted | custom map …771672acf026; viewport 51.592429,-0.280151, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049a4c7771672acf026.geojson" |
-| _Ronald Barton Diary and Letters.md | 23 | MapChannels | single | 51.580816 | -0.176840 | converted | replaced with :::location lat=51.580816 lon=-0.176840 |
+| _Ronald Barton Diary and Letters.md | 23 | MapChannels | single | 51.580816 | -0.176840 | converted | replaced with :::location lat=51.580816 lon=-0.176840; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Ronald Barton Diary and Letters.md | 516 | Google | pins | 51.511180 | -0.117915 | converted | custom map …8c93840d8dcb; viewport 51.51118,-0.117915, z=?; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b62bf8c93840d8dcb.geojson" |
 | _Ronald Barton Diary and Letters.md | 1001 | Google | single | 51.562779 | -0.180175 | converted | replaced with :::location lat=51.562779 lon=-0.180175 |
 | _Transactions CWAAS v13 1895.md | 17 | Google | single | 54.793956 | -3.130417 | converted | replaced with :::location lat=54.793956 lon=-3.130417 |

@@ -4,7 +4,7 @@
 
 ## Status
 
-All **253 `[[Embedded …]](…)` constructs across 101 pages** were present in `markdown/` in their original Wikispaces form at the time of writing. **Update 2026-12-26:** the 8 Google Books viewers have been removed as embeds. Where a "(online [here](…))" link to the same book existed, it was made page-specific using the embed's `pg=` target and the embed line was removed (7 cases; `John Barton Senior`'s here-link already matched). `Maria Hack (1777-1844).md` had no here-link, so its embed remains as a `[Google Books](…)` link. **Update 2026-12-26 (Internet Archive):** the 87 Internet Archive book viewer embeds have also been removed. 17 prose links to the same books were made page-specific (`https://archive.org/details/<id>/page/<n>/mode/2up`) and their embed lines removed; 4 more embeds matched book-level prose links and were removed; the remaining 66 became `[Internet Archive](…)` links (books with several embedded pages keep their prose link book-level). Two prose links that were not "[here]" links were treated the same way: the bare "See also" link in `Church Missionary House, Madras.md` and the book-title link in `_Ronald Barton Diary and Letters.md`. **Update 2026-12-26 (YouTube):** the 7 YouTube video embeds have also been removed, each kept as a `[YouTube](…)` link to the canonical `https://www.youtube.com/watch?v=<id>` URL in the same position (prose flow unchanged; no here-links existed for these). **Update 2026-12-26 (Flash object):** the Flash object in `Charlotte Elliott (1789-1871).md` (a YouTube video reference with start/end times) has also been removed, kept as a `[YouTube](…)` link with the start time preserved (`t=220s`; the end time cannot be expressed in a plain link). **Update 2026-12-26 (Dipity):** both Dipity items on `Timeline.md` (the embed construct and the plain link) have been removed — Dipity shut down in 2018 and the timeline is unrecoverable; recorded in [IRRECOVERABLE.md](IRRECOVERABLE.md). **Update 2026-12-26 (place maps):** on the 24 place pages whose map embed showed the page's own location, the embeds were removed and replaced with structured `location` coordinates (`lat`/`lon`) in each page's front matter (23 of the 24 pages). Thornhaugh, Croydon had no reliable coordinates — both candidate pins showed as fields in the period on NLS maps — so its front matter was removed and it is recorded in [IRRECOVERABLE.md](IRRECOVERABLE.md). Non-exact embeds on partial-match pages were kept (Holy Trinity Church's Vicarage map, Ormside Hall's other four maps, Whenby's master pins map). **14 constructs remain** (all maps). **Update 2026-12-26 (single-location maps):** 70 single-location embeds (41 Bing, 15 Google, 14 MapChannels) were replaced with `:::location lat=… lon=…` directives and their orphaned widget helper links removed (56 helper lines; the MapChannels embeds had none). The MapChannels embeds were on a deprecated service that cannot render, so their directives may render as links instead. **Update 2026-12-26 (custom maps):** the 33 custom-map pins embeds (16 distinct Google My Maps) were recovered as KML into [custom-maps/](custom-maps/), merged to one GeoJSON FeatureCollection per map in `files/geo-json/<msid>.geojson` (379 placemarks total), and each embed was replaced 1:1 with a `:::geojson src="../files/geo-json/<msid>.geojson"` directive; the orphaned "View … in a larger map" helper links were removed with the embeds. `_Cecil Barton Mountaineering Journals.md` had 16 embeds of the same map at different viewports, replaced 1:1 — each directive now records its own centre/zoom (and pin where the centre was within 2 km of one), so collapsing to a single directive would discard those centres; that is a pending decision. All 33 directives record the original centre (`lat`/`lon`) and zoom (`z`). Original counts matched the plan exactly:
+All **253 `[[Embedded …]](…)` constructs across 101 pages** were present in `markdown/` in their original Wikispaces form at the time of writing. **Update 2026-12-26:** the 8 Google Books viewers have been removed as embeds. Where a "(online [here](…))" link to the same book existed, it was made page-specific using the embed's `pg=` target and the embed line was removed (7 cases; `John Barton Senior`'s here-link already matched). `Maria Hack (1777-1844).md` had no here-link, so its embed remains as a `[Google Books](…)` link. **Update 2026-12-26 (Internet Archive):** the 87 Internet Archive book viewer embeds have also been removed. 17 prose links to the same books were made page-specific (`https://archive.org/details/<id>/page/<n>/mode/2up`) and their embed lines removed; 4 more embeds matched book-level prose links and were removed; the remaining 66 became `[Internet Archive](…)` links (books with several embedded pages keep their prose link book-level). Two prose links that were not "[here]" links were treated the same way: the bare "See also" link in `Church Missionary House, Madras.md` and the book-title link in `_Ronald Barton Diary and Letters.md`. **Update 2026-12-26 (YouTube):** the 7 YouTube video embeds have also been removed, each kept as a `[YouTube](…)` link to the canonical `https://www.youtube.com/watch?v=<id>` URL in the same position (prose flow unchanged; no here-links existed for these). **Update 2026-12-26 (Flash object):** the Flash object in `Charlotte Elliott (1789-1871).md` (a YouTube video reference with start/end times) has also been removed, kept as a `[YouTube](…)` link with the start time preserved (`t=220s`; the end time cannot be expressed in a plain link). **Update 2026-12-26 (Dipity):** both Dipity items on `Timeline.md` (the embed construct and the plain link) have been removed — Dipity shut down in 2018 and the timeline is unrecoverable; recorded in [IRRECOVERABLE.md](IRRECOVERABLE.md). **Update 2026-12-26 (place maps):** on the 24 place pages whose map embed showed the page's own location, the embeds were removed and replaced with structured `location` coordinates (`lat`/`lon`) in each page's front matter (23 of the 24 pages). Thornhaugh, Croydon had no reliable coordinates — both candidate pins showed as fields in the period on NLS maps — so its front matter was removed and it is recorded in [IRRECOVERABLE.md](IRRECOVERABLE.md). Non-exact embeds on partial-match pages were kept (Holy Trinity Church's Vicarage map, Ormside Hall's other four maps, Whenby's master pins map). **14 constructs remain** (all maps). **Update 2026-12-26 (single-location maps):** 70 single-location embeds (41 Bing, 15 Google, 14 MapChannels) were replaced with `:::location lat=… lon=…` directives and their orphaned widget helper links removed (56 helper lines; the MapChannels embeds had none). Decision (2026-12-26): the MapChannels embeds were single-location pins and stay as `:::location` lat/lon directives **without zoom** — no zoom-adding or link-conversion follow-up (the service is deprecated and cannot render). **Update 2026-12-26 (custom maps):** the 33 custom-map pins embeds (16 distinct Google My Maps) were recovered as KML into [custom-maps/](custom-maps/), merged to one GeoJSON FeatureCollection per map in `files/geo-json/<msid>.geojson` (379 placemarks total), and each embed was replaced 1:1 with a `:::geojson src="../files/geo-json/<msid>.geojson"` directive; the orphaned "View … in a larger map" helper links were removed with the embeds. `_Cecil Barton Mountaineering Journals.md` had 16 embeds of the same map at different viewports, replaced 1:1 — each directive now records its own centre/zoom (and pin where the centre was within 2 km of one), so collapsing to a single directive would discard those centres; that is a pending decision. All 33 directives record the original centre (`lat`/`lon`) and zoom (`z`). Original counts matched the plan exactly:
 
 | Type | Embeds | Pages |
 |---|---:|---:|
@@ -36,37 +36,37 @@ The URL encodes exactly one point or one place (a pushpin, a place query, or a t
 | Provider | Count | URL shape |
 |---|---:|---|
 | Bing maps embed | 67 | `bing.com/maps/embed/?…cp=lat~lon` — single pushpin |
-| MapChannels street map | 21 | `data.mapchannels.com/streetmap/v101/…` — single point. **MapChannels is a deprecated service; these embeds cannot render.** |
+| MapChannels street map | 21 | `data.mapchannels.com/streetmap/v101/…` — single point. **MapChannels is a deprecated service; these embeds cannot render.** **Decision:** single pins kept as `:::location` lat/lon directives without zoom; no follow-up. |
 | Google place query | 9 | `maps.google…/maps?…q=<place or coords>…&output=embed` |
 | Google centered point | 14 | `ll=…&spn=…&z=…` tight zoom on one place (z ≥ 12) |
 
 | Page | Line | Provider | Location encoded in URL |
 |---|---|---|---|
 | 47 Portland Place, London.md | 10 | Bing | pin at 51.52157894307469, -0.14595201322768503 — 51.5215388888889, -0.145930555555556 |
-| 47 Portland Place, London.md | 14 | MapChannels | point 51.521548, -0.145682 (z=17) |
+| 47 Portland Place, London.md | 14 | MapChannels | point 51.521548, -0.145682 (z=17) — decision: lat/lon pin without zoom |
 | Barton (hamlet & parish).md | 12 | Bing | pin at 54.624372782626786, -2.8022941946983337 — United Kingdom |
 | Bartons Farm, Thomas Close.md | 8 | Bing | pin at 54.75519436892505, -2.883836030960083 — Ivegill, Cumbria |
 | Bernard Barton of Carlisle (1728-1773).md | 158 | Bing | pin at 54.893449999999994, -2.937413888888898 — 54.89345, -2.93741388888889 |
 | Bernard Barton the Quaker poet (1784-1849).md | 39 | Google (centered) | center 52.091683,1.31476; span 0.001318,0.004286; z=18 |
-| Bernard Barton the Quaker poet (1784-1849).md | 43 | MapChannels | point 52.091779, 1.314781 (z=16) |
+| Bernard Barton the Quaker poet (1784-1849).md | 43 | MapChannels | point 52.091779, 1.314781 (z=16) — decision: lat/lon pin without zoom |
 | Bertie Bowman Barton (d.1917).md | 15 | Bing | pin at 54.89146522830386, -2.9113488197326642 |
 | Broadwater and Worthing Cemetery, Sussex.md | 6 | Bing | pin at 50.82794291787994, -0.3773227925356526 |
 | Chateau Castelnau.md | 9 | Google (centered) | center 43.997006,4.239124; span 0.003087,0.008572; z=17 |
-| Chateau Castelnau.md | 13 | MapChannels | point 43.996405, 4.239571 (z=16) |
+| Chateau Castelnau.md | 13 | MapChannels | point 43.996405, 4.239571 (z=16) — decision: lat/lon pin without zoom |
 | Church Missionary House, Madras.md | 9 | Google (place query) | q=egmore, chennai; center 13.073124,80.257187, z=14 |
 | Col. John Edward Broadbent (1845-1931).md | 29 | Bing | pin at 53.65243055555559, -1.8458055555555575 — 53.6524305555556, -1.84580555555556 |
 | East Leigh House, Havant.md | 8 | Bing | pin at 50.865935034532434, -0.9616922929847931 |
 | Edward Wigram (b.1802).md | 11 | Google (place query) | q=2 Connaught Place West, Hyde Park; center 51.513603,-0.161276, z=14 |
 | Elizabeth Barton (1822-1909).md | 12 | Bing | pin at 54.89235748607737, -2.9321359258079527 |
 | Elizabeth Barton (1822-1909).md | 32 | Bing | pin at 54.84993476265163, -3.1788437366485645 |
-| Elizabeth Barton (1822-1909).md | 36 | MapChannels | point 54.850108, -3.177146 (z=15) |
+| Elizabeth Barton (1822-1909).md | 36 | MapChannels | point 54.850108, -3.177146 (z=15) — decision: lat/lon pin without zoom |
 | Hartsop Hall.md | 14 | Bing | pin at 54.49808658858833, -2.93124192064073 — 54.5000055555556, -2.93046944444444 |
 | High Head Chapel.md | 6 | Google (place query) | q=54.783807,-2.927744; center 54.783786,-2.927728, z=15 |
 | Holy Trinity Church, Cambridge.md | 8 | Bing | pin at 52.205888888888886, 0.12026388888889983 — 52.2058888888889, 0.120263888888889 |
-| Holy Trinity Church, Cambridge.md | 12 | MapChannels | point 52.206106, 0.120334 (z=18) |
-| Holy Trinity Church, Cambridge.md | 41 | MapChannels | point 52.195964, 0.122798 (z=18) |
+| Holy Trinity Church, Cambridge.md | 12 | MapChannels | point 52.206106, 0.120334 (z=18) — decision: lat/lon pin without zoom |
+| Holy Trinity Church, Cambridge.md | 41 | MapChannels | point 52.195964, 0.122798 (z=18) — decision: lat/lon pin without zoom |
 | Huguenot Cemetery, Dublin.md | 8 | Google (centered) | center 53.338681,-6.254885; span 0.00048,0.002146; z=19 |
-| Huguenot Cemetery, Dublin.md | 12 | MapChannels | point 53.33855, -6.255164 (z=16) |
+| Huguenot Cemetery, Dublin.md | 12 | MapChannels | point 53.33855, -6.255164 (z=16) — decision: lat/lon pin without zoom |
 | Ive Bank, Ivegill.md | 6 | Bing | pin at 54.78040427279739, -2.9182007831420833 — 54.778647, -2.908459 |
 | Ive Bank, Ivegill.md | 10 | Bing | pin at 54.78040427279739, -2.9182007831420833 — 54.778647, -2.908459 |
 | Ivegill.md | 8 | Google (place query) | q=54.778663,-2.908394; center 54.778663,-2.908459, z=14 |
@@ -77,7 +77,7 @@ The URL encodes exactly one point or one place (a pushpin, a place query, or a t
 | Mary Irving (1804-1890).md | 14 | Bing | pin at 54.84997856687362, -3.1786007881164524 |
 | Mary Irving (1804-1890).md | 18 | Bing | pin at 55.09631621102902, -2.7559591693115193 |
 | Mary Irving (1804-1890).md | 30 | Google (centered) | center 54.892545,-2.93394; span 0.000617,0.00107; z=19 |
-| Mary Irving (1804-1890).md | 34 | MapChannels | point 54.892545, -2.93394 (z=15) |
+| Mary Irving (1804-1890).md | 34 | MapChannels | point 54.892545, -2.93394 (z=15) — decision: lat/lon pin without zoom |
 | Mary Richardson (1746-1821).md | 20 | Bing | pin at 54.950926651105846, -2.734747648239144 |
 | Moorcroft, Weybridge in Surrey.md | 8 | Bing | pin at 51.36454158108362, -0.45929660272574324 — 51.3645527777778, -0.459233333333333 |
 | Ormside Hall.md | 13 | Bing | pin at 54.54995745978187, -2.463194137573254 — Ormside Hall, United Kingdom |
@@ -86,13 +86,13 @@ The URL encodes exactly one point or one place (a pushpin, a place query, or a t
 | Ormside Hall.md | 88 | Bing | pin at 54.6124375876189, -2.821495306396493 |
 | Osmaston Manor, Derbyshire.md | 6 | Bing | pin at 52.98298096833469, -1.7013084143392199 |
 | Parkwood Mills, Huddersfield.md | 6 | Bing | pin at 53.647046262323286, -1.8351738443915933 |
-| Parkwood Mills, Huddersfield.md | 10 | MapChannels | point 53.647937, -1.843466 (z=16) |
+| Parkwood Mills, Huddersfield.md | 10 | MapChannels | point 53.647937, -1.843466 (z=16) — decision: lat/lon pin without zoom |
 | Parsy Close, near Thomas Close.md | 23 | Bing | pin at 54.751917517517704, -2.9002078342088766 — Ivegill, Cumbria |
 | Rev. Cecil Barton (1870-1909).md | 57 | Bing | pin at 50.7148643831883, -2.9994163513183647 — Rousdon, Devon |
 | Rev. Edward King Elliott (1828-1920).md | 14 | Google (place query) | q=broadwater, sussex; center 50.828764,-0.37405, z=14 |
 | Rev. Gerard Barton (1834-1889).md | 20 | Bing | pin at 52.524407290627295, 1.1695725470781326 |
 | Robert Barton (1747-1795).md | 17 | Bing | pin at 54.84511656722249, -3.1666128635406543 |
-| Robert Barton (1747-1795).md | 21 | MapChannels | point 54.845106, -3.165369 (z=15) |
+| Robert Barton (1747-1795).md | 21 | MapChannels | point 54.845106, -3.165369 (z=15) — decision: lat/lon pin without zoom |
 | Robert Barton (1828-1917).md | 14 | Bing | pin at 54.89235748607737, -2.9321359258079527 |
 | Robert Barton (1828-1917).md | 39 | Bing | pin at 54.97174399734663, -2.9394117589052815 |
 | Robert Barton (1828-1917).md | 43 | Bing | pin at 55.0582095811342, -2.9234043355044026 |
@@ -111,14 +111,14 @@ The URL encodes exactly one point or one place (a pushpin, a place query, or a t
 | Thornhaugh, Croydon.md | 6 | Bing | pin at 51.36912111621171, -0.073268582152477 — 51.3813, -0.0543 |
 | Whenby, Yorkshire.md | 12 | Bing | pin at 54.13820752672715, -0.9748241305351213 |
 | William Barton (1785-1846).md | 22 | Bing | pin at 54.8924596689596, -2.9334716796874982 |
-| William Barton (1785-1846).md | 26 | MapChannels | point 54.892189, -2.930802 (z=18) |
+| William Barton (1785-1846).md | 26 | MapChannels | point 54.892189, -2.930802 (z=18) — decision: lat/lon pin without zoom |
 | William Barton (1785-1846).md | 36 | Bing | pin at 54.89212918403913, -2.9325838547134397 |
-| William Barton (1785-1846).md | 40 | MapChannels | point 54.89234, -2.93273 (z=16) |
+| William Barton (1785-1846).md | 40 | MapChannels | point 54.89234, -2.93273 (z=16) — decision: lat/lon pin without zoom |
 | William Barton of Beacon Hill.md | 50 | Bing | pin at 54.78739162299206, -2.8994151217040987 |
-| _Broadbent 1976.md | 135 | MapChannels | point 53.654126, -1.849121 (z=15) |
-| _Broadbent 1976.md | 151 | MapChannels | point 53.647937, -1.843466 (z=16) |
-| _Broadbent 1976.md | 225 | MapChannels | point 53.652202, -1.845833 (z=15) |
-| _Broadbent 1976.md | 472 | MapChannels | point 51.512421, -0.149717 (z=15) |
+| _Broadbent 1976.md | 135 | MapChannels | point 53.654126, -1.849121 (z=15) — decision: lat/lon pin without zoom |
+| _Broadbent 1976.md | 151 | MapChannels | point 53.647937, -1.843466 (z=16) — decision: lat/lon pin without zoom |
+| _Broadbent 1976.md | 225 | MapChannels | point 53.652202, -1.845833 (z=15) — decision: lat/lon pin without zoom |
+| _Broadbent 1976.md | 472 | MapChannels | point 51.512421, -0.149717 (z=15) — decision: lat/lon pin without zoom |
 | _Dalston parish records.md | 11 | Google (place query) | q=dalston, cumbria; center 54.841431,-2.984161, z=11 |
 | _Dougan 1826.md | 15 | Bing | pin at 18.428393211096363, -64.61045549755858 |
 | _Memoirs of John Barton.md | 75 | Google (place query) | q=stoughton sussex; center 50.896537,-0.86174, z=11 |
@@ -134,20 +134,20 @@ The URL encodes exactly one point or one place (a pushpin, a place query, or a t
 | _Penfold.md | 22 | Bing | pin at 54.845031776706804, -3.1664339299257893 |
 | _Penfold.md | 26 | Bing | pin at 54.958023879559306, -2.7197272777557457 |
 | _Penfold.md | 40 | Google (centered) | center 54.892545,-2.93394; span 0.000617,0.00107; z=19 |
-| _Penfold.md | 44 | MapChannels | point 54.892545, -2.93394 (z=15) |
+| _Penfold.md | 44 | MapChannels | point 54.892545, -2.93394 (z=15) — decision: lat/lon pin without zoom |
 | _Penfold.md | 48 | Google (centered) | center 54.890499,-2.922192; span 0.002468,0.004281; z=17 |
 | _Penfold.md | 52 | Bing | pin at 54.866490613361954, -2.9319214820861728 |
 | _Penfold.md | 64 | Bing | pin at 54.86899041580495, -2.962103366851798 |
 | _Penfold.md | 84 | Bing | pin at 54.7547538161436, -2.882211158691408 |
 | _Penfold.md | 88 | Bing | pin at 54.971980795376666, -2.9396748046264665 — Thomas Close, Thomas Close CA11 9 |
 | _Perriam articles and research.md | 30 | Bing | pin at 54.88843643752348, -2.935477972030638 |
-| _Perriam articles and research.md | 34 | MapChannels | point 54.890148, -2.936617 (z=17) |
+| _Perriam articles and research.md | 34 | MapChannels | point 54.890148, -2.936617 (z=17) — decision: lat/lon pin without zoom |
 | _Perriam articles and research.md | 120 | Bing | pin at 54.8924596689596, -2.9334716796874982 |
-| _Perriam articles and research.md | 124 | MapChannels | point 54.892189, -2.930802 (z=18) |
+| _Perriam articles and research.md | 124 | MapChannels | point 54.892189, -2.930802 (z=18) — decision: lat/lon pin without zoom |
 | _Perriam articles and research.md | 134 | Bing | pin at 54.89212918403913, -2.9325838547134397 |
-| _Perriam articles and research.md | 138 | MapChannels | point 54.89234, -2.93273 (z=16) |
+| _Perriam articles and research.md | 138 | MapChannels | point 54.89234, -2.93273 (z=16) — decision: lat/lon pin without zoom |
 | _Perriam articles and research.md | 238 | Bing | pin at 54.88843643752348, -2.935477972030638 |
-| _Ronald Barton Diary and Letters.md | 23 | MapChannels | point 51.580816, -0.17684 (z=15) |
+| _Ronald Barton Diary and Letters.md | 23 | MapChannels | point 51.580816, -0.17684 (z=15) — decision: lat/lon pin without zoom |
 | _Ronald Barton Diary and Letters.md | 1003 | Google (centered) | center 51.562779,-0.180175; span 0.001334,0.004286; z=18 |
 | _Transactions CWAAS v13 1895.md | 17 | Google (place query) | q=westward cumbria; center 54.793956,-3.130417, z=11 |
 | _Transactions CWAAS v6 1882.md | 18 | Bing | pin at 54.356625059291, -2.7560900000000004 — Burneside Hall, United Kingdom |
@@ -294,7 +294,7 @@ Per-page breakdown:
 
 ## Observations for the decision step
 
-1. **Dead services:** MapChannels (21 embeds) and the legacy Google `/maps/ms` pins embeds (33) cannot render today; the Dipity timeline is unrecoverable (see [IRRECOVERABLE.md](IRRECOVERABLE.md)). For these, the decision is essentially "plain link vs. static reconstruction" — the interactive original is gone.
+1. **Dead services:** MapChannels (21 embeds; single pins kept as lat/lon directives without zoom — decision 2026-12-26) and the legacy Google `/maps/ms` pins embeds (33) cannot render today; the Dipity timeline is unrecoverable (see [IRRECOVERABLE.md](IRRECOVERABLE.md)). For these, the decision is essentially "plain link vs. static reconstruction" — the interactive original is gone.
 2. **Pins content is only in the msid:** for the 16 custom Google maps, the pins/outlines/labels exist only on Google's servers. If any of those maps still exist, a link to the current Google My Maps viewer (`google.com/maps/d/viewer?mid=…`) might work; otherwise a static reconstruction would need the pin data recreated by hand.
 3. **Exact-match flags above** (32 single-location embeds + 2 pins maps on place pages) are the safest candidates for plain-link conversion.
 4. **Duplicate pairs:** 9 pages carry both a Bing and a MapChannels embed of the same point; one per page would suffice for a link.
