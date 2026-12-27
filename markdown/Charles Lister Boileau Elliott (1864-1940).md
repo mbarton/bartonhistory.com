@@ -10,7 +10,7 @@ death_year: 1940
 - Died Q1 1940
 
 ![Charles Arthur Boileau Elliott and sister and father.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%20and%20sister%20and%20father.jpg "Charles Arthur Boileau Elliott and sister and father.jpg") {credit="Charles Baron" license="TODO"}\
-Charles Lister Boileau Elliott (right) with his children [Charles Arthur Boileau Elliott](Charles%20Arthur%20Boileau%20Elliott%20%281893-1917%29.md) (left) and [Katherine Frances Boileau Elliott (b.1896)](Katherine%20Frances%20Boileau%20Elliott%20%28b.1896%29.md) (middle). Photo courtesy of [Charles Baron](Living%20connections.md#charles-baron).
+Charles Lister Boileau Elliott (right) with his children [Charles Arthur Boileau Elliott](Charles%20Arthur%20Boileau%20Elliott%20%281893-1917%29.md) (left) and [Katherine Frances Boileau Elliott (b.1896)](Katherine%20Frances%20Boileau%20Elliott%20%28b.1896%29.md) (middle).
 
 # Children
 

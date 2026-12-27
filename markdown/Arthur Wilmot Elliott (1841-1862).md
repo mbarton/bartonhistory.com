@@ -95,7 +95,6 @@ My parents visited G'Steig in 2011 and looked for his grave but could not find i
 
 There is a memorial at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
 ![St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Arthur%20Wilmot%20Elliott.jpg "St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Arthur%20Wilmot%20Elliott&grave=13638&personid=20615).
 
 *SACRED TO THE MEMORY OF **ARTHUR WILMOT ELLIOTT**, YOUNGEST SON OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) M.A. F.R.S. RECTOR OF THIS PARISH, WHO [FEEL ASLEEP IN JESUS AT INTERLAKEN IN SWITZERLAND](_Memoirs%20of%20Emily%20Elliott.md#death-of-emilys-brother-arthur-in-switzerland-1862), ON THE 15TH AUGUST 1862, AGED 22 YEARS.*\
 *"WHEN THE FRUIT IS BROUGHT FORTH, IMMEDIATELY HE PUTTETH IN THE SICKLE, BECAUSE THE HARVEST IS COME." [ST. MARK IV, 29](http://en.wikisource.org/wiki/Bible_(King_James)/Mark#Chapter_4).*

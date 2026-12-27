@@ -15,7 +15,6 @@ A number of the family are [buried or have memorials here](http://www.gravestone
 # Monuments
 
 ![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Alicia%20Elliott&grave=13642&personid=20623).
 
 *In this Vault repose the mortal remains of [ALICIA](Alicia%20Boileau%20%281779-1851%29.md) the beloved wife of [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
 *Also of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? who died on the 4th May, 1856, Aged 79 Years.*\
@@ -24,7 +23,6 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *Also of [EMILY GERTRUDE](Emily%20Dougan%20%281806-1877%29.md), his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
 ![St Marys Tattingstone monument to Alicia Boileau.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Alicia%20Boileau.jpg "St Marys Tattingstone monument to Alicia Boileau.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Elliott&grave=13639).
 
 *NEAR THIS TABLET REPOSE THE MORTAL REMAINS OF [ALICIA](Alicia%20Boileau%20%281779-1851%29.md). FOR NEARLY FIFTY YEARS THE LOVING AND TENDERLY BELOVED WIFE OF [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE, OF THE EAST INDIA COMPANY'S BENGAL CIVIL SERVICE.*\
 *DESCENDED FROM THE ELDEST BRANCH OF THE [BOILEAUS](_Chronicles%20of%20Boileau.md) DE CASTELNAU, OF THE PROVINCE OF LANGUEDOC, WHO, AT THE REVOCATION OF THE EDICT OF NANTES, CHOOSING RATHER TO ABANDON THEIR COUNTRY THAN THE TRUTH OF GOD, TOOK REFUGE IN IRELAND FROM ROMISH PERSECUTION.*\
@@ -34,7 +32,6 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 [N.B. The vault memorial (above) says she was 71. If her birth year was 1779 then she was 71 years and 10 months old. Of course if you are 71 then you are indeed technically in your 72nd year.]
 
 ![St Marys Tattingstone monument to Charles Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Elliott.jpg "St Marys Tattingstone monument to Charles Elliott.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Elliott&grave=13640&personid=20619).
 
 *SACRED TO THE MEMORY OF [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE, F.R.S. OF PORTLAND PLACE, LONDON.*\
 *FOR MANY YEARS A MAGISTRATE AND DEPUTY LIEUTENANT OF THE COUNTY OF MIDDLESEX, AND FORMERLY OF THE BENGAL CIVIL SERVICE; WHO DIED ON THE 4TH DAY OF MAY, 1856, IN THE 80TH YEAR OF HIS AGE.*\
@@ -42,7 +39,6 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *"BLESSED IS HE THAT CONSIDERETH THE POOR" [PS. XLI 1](http://en.wikisource.org/wiki/Bible_(King_James)/Psalms#Psalm_41)*
 
 ![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Boileau%20Elliott&grave=13641&personid=20620).
 
 *Sacred TO THE MEMORY OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md), FORMERLY OF THE BENGAL CIVIL SERVICE, M.A. F.R.S. AND FOR 38 YEARS RECTOR OF THIS PARISH.*\
 *BORN AT CALCUTTA, FEBY 16TH 1803, DIED AT GENEVA, JULY 1ST 1875.*\
@@ -53,7 +49,6 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *THEREFORE ARE THEY BEFORE THE THRONE OF GOD." [REV. VII 14,15](http://en.wikisource.org/wiki/Bible_(King_James)/Revelation#Chapter_7)*
 
 ![St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Arthur%20Wilmot%20Elliott.jpg "St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Arthur%20Wilmot%20Elliott&grave=13638&personid=20615).
 
 *SACRED TO THE MEMORY OF [ARTHUR WILMOT ELLIOTT](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md), YOUNGEST SON OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) M.A. F.R.S. RECTOR OF THIS PARISH, WHO [FEEL ASLEEP IN JESUS AT INTERLAKEN IN SWITZERLAND](_Memoirs%20of%20Emily%20Elliott.md#death-of-emilys-brother-arthur-in-switzerland-1862), ON THE 15TH AUGUST 1862, AGED 22 YEARS.*\
 *"WHEN THE FRUIT IS BROUGHT FORTH, IMMEDIATELY HE PUTTETH IN THE SICKLE, BECAUSE THE HARVEST IS COME." [ST. MARK IV, 29](http://en.wikisource.org/wiki/Bible_(King_James)/Mark#Chapter_4).*
