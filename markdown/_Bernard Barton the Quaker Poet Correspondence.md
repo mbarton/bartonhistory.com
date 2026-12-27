@@ -247,9 +247,9 @@ They are reproduced here in order to make them readily searchable, and so that I
 *But every Grace, and every Virtue reign,*\
 *And shed their brightest beams on Allerton's domain –*
 
-![Bernard Barton to William Roscoe (R.C.206) p1.jpg](../files/Bernard%20Barton%20to%20William%20Roscoe%20%28R.C.206%29%20p1.jpg "Bernard Barton to William Roscoe (R.C.206) p1.jpg")\
-![Bernard Barton to William Roscoe (R.C.206) p2.jpg](../files/Bernard%20Barton%20to%20William%20Roscoe%20%28R.C.206%29%20p2.jpg "Bernard Barton to William Roscoe (R.C.206) p2.jpg")\
-![Bernard Barton to William Roscoe (R.C.206) p3.jpg](../files/Bernard%20Barton%20to%20William%20Roscoe%20%28R.C.206%29%20p3.jpg "Bernard Barton to William Roscoe (R.C.206) p3.jpg")
+![Bernard Barton to William Roscoe (R.C.206) p1.jpg](../files/Bernard%20Barton%20to%20William%20Roscoe%20%28R.C.206%29%20p1.jpg "Bernard Barton to William Roscoe (R.C.206) p1.jpg"){license="TODO"}\
+![Bernard Barton to William Roscoe (R.C.206) p2.jpg](../files/Bernard%20Barton%20to%20William%20Roscoe%20%28R.C.206%29%20p2.jpg "Bernard Barton to William Roscoe (R.C.206) p2.jpg"){license="TODO"}\
+![Bernard Barton to William Roscoe (R.C.206) p3.jpg](../files/Bernard%20Barton%20to%20William%20Roscoe%20%28R.C.206%29%20p3.jpg "Bernard Barton to William Roscoe (R.C.206) p3.jpg"){license="TODO"}
 
 ---
 
@@ -495,7 +495,7 @@ They are reproduced here in order to make them readily searchable, and so that I
 *Dear Charles;*\
 *My head and heart are full even to overflowing: my eyes are almost dim with gazing at one object, yet are still unsatisfied. I keep thinking of one thing all day, stealing to feast my eyes on it when I can, and lie down to dream of it o' nights. In one sentence, my good cousins at Carlisle have sent me my dear, dear [father's picture](The%20portrait%20of%20John%20Barton%20the%20Elder.md). It is in most excellent preservation, not at all injured by the journey, and I write tonight to a friend in town to arrange for its being neatly framed. But I must describe it.*
 
-[![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg")](The%20portrait%20of%20John%20Barton%20the%20Elder.md)
+[![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg"){license="TODO"}](The%20portrait%20of%20John%20Barton%20the%20Elder.md)
 
 *Its size is about four and a half by rather more than three and a half feet; how I wish our parlour were a little larger! My dear pater is seated at a round table, his elbow resting on it, and his right hand as if partly supporting his head; the little finger folded down, the two fore ones extended up to his temple. Before him is a sheet of paper, headed "Abstract of Locke;" the chapter on Perception, and the first volume of Locke, open, is on his left hand, on his knee. His countenance is full of thought, yet equally full of sweetness. What an ugly fellow I am compared to him ! A little further on the table is a German flute, and a piece of Handel’s music, open, leaning against Akenside's Pleasures of Imagination. A larger volume also lies on the table, lettered “Kenrick's Dictionary,” and several letters, the date of one of which, at the bottom, is March, 1774. (I conclude the picture was painted then.) In the corner, just below the table, stands a globe. On the book-shelves behind him are, first, a volume the first line of the title I can't make out -- "on Euclid;" then, I think, "[Simpson's Algebra](http://books.google.co.uk/books?id=JHo4AAAAMAAJ)," "[Fitzosborne's Letters](http://www.archive.org/details/fitzosborneslett00melmuoft)," another book lettered, I think, "Verularu," "Fordyce," "Pope's Works," "Dictionary of Arts and Sciences," two or three volumes. The titles of the upper row of books are hid by a sort of curtain.*
 
@@ -636,7 +636,7 @@ To see what could be seen by noon."
 
  *[Martin](http://en.wikipedia.org/wiki/John_Martin_(painter))'s Belshazzar (the picture) I have seen; its architectural effect is stupendous, but the human figures, the squalling contorted little antics that are playing at being frightened, like children at a sham ghost who half know it to be a mask, are detestable. Then the letters are nothing more than a transparency lighted up, such as a lord might order to be lit up on a sudden at a Christmas gambol, to scare the ladies. The type is as plain as Baskervil’s; they should have been dim, full of mystery – letters to the mind rather than the eye. Rembrandt has painted a Belshazzar and a courtier or two, (taking a part of the banquet for the whole,) not fribbled out a mob of fine folks. Then every thing is so distinct, to the very necklaces; and that foolish little prophet – what one point is there of interest? The ideal of such a subject is that you, the spectator, should see nothing but what at the time you would have seen – the hand and the king; not to be at leisure to make tailor-remarks on the dresses, or, Doctor-Kitchener-like, to examine the good things at table.*
 
-![external image martin3.jpg](../files/martin3.jpg "external image martin3.jpg")\
+![external image martin3.jpg](../files/martin3.jpg "external image martin3.jpg"){license="TODO"}\
 Belshazzar's Feast, by [John Martin (1789-1854)](http://en.wikipedia.org/wiki/John_Martin_(painter)). Image from <http://madamepickwickartblog.com/distinct-from-the-ambiance-of-history/>.
 
 *Just such a confused piece is his Joshua – frittered into a thousand fragments, little armies here, little armies there; – you should only see the sun and Joshua; if I remember, he has not left out that luminary entirely, but for Joshua, I was ten minutes a finding him.*

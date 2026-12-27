@@ -17,7 +17,7 @@ At any rate, 'Barton' is considered a 'locational surname', given to people who 
 
 The website <http://gbnames.publicprofiler.org/> provides [statistics](http://gbnames.publicprofiler.org/Statistics.aspx?name=BARTON&year=1881&altyear=1998&country=GB&type=name) and distributions for British surnames based mainly on census data from [1881](http://gbnames.publicprofiler.org/Map.aspx?name=BARTON&year=1881&altyear=1998&country=GB&type=name) and [1998](http://gbnames.publicprofiler.org/Map2.aspx?name=BARTON&year=1998&altyear=1881&country=GB&type=name):
 
-![Barton name 1881.jpg](../files/Barton%20name%201881.jpg "Barton name 1881.jpg")![Barton name 1998.jpg](../files/Barton%20name%201998.jpg "Barton name 1998.jpg")
+![Barton name 1881.jpg](../files/Barton%20name%201881.jpg "Barton name 1881.jpg"){license="TODO"}![Barton name 1998.jpg](../files/Barton%20name%201998.jpg "Barton name 1998.jpg"){license="TODO"}
 
 | <u>**Frequency**</u> | <u>**1881**</u> | <u>**1998**</u> | <u>**Change**</u> |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ The website <http://gbnames.publicprofiler.org/> provides [statistics](http://gb
 
 Its companion site <http://worldnames.publicprofiler.org> provides similar maps for the world, and some other countries, but only North America shows any meaningful pattern:
 
-![Barton name North America.jpg](../files/Barton%20name%20North%20America.jpg "Barton name North America.jpg")
+![Barton name North America.jpg](../files/Barton%20name%20North%20America.jpg "Barton name North America.jpg"){license="TODO"}
 
 This site also provides the following statistics:
 

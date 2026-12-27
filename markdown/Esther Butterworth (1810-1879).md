@@ -10,7 +10,7 @@ death_year: 1879
 - Married (on 17 May 1832, in Longwood, Huddersfield), [John Broadbent (1796-1880)](John%20Broadbent%20%281796-1880%29.md).
 - Died 11 October 1879, aged 69.
 
-![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg")
+![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg"){license="TODO"}
 
 # Children
 

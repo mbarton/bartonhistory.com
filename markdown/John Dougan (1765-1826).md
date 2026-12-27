@@ -3,7 +3,6 @@ title: "John Dougan (1765-1826)"
 type: person
 birth_year: 1765
 death_year: 1826
-portrait: "../files/John%20Dougan.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 grandfather.
@@ -14,7 +13,7 @@ portrait: "../files/John%20Dougan.jpg"
 - Father of [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md).
 - See also [www.walkdenfamily.wikispaces.com](http://walkdenfamily.wikispaces.com/Dougan%2C%20John%201765-1826).
 
-![John Dougan.jpg](../files/John%20Dougan.jpg "John Dougan.jpg")\
+![John Dougan.jpg](../files/John%20Dougan.jpg "John Dougan.jpg"){license="TODO"}\
 Portrait of John Dougan. Photo from Tina Woodhead via [Laurel Rockliff](Living%20connections.md#laurel-rockliff).
 
 John's life is detailed in <u>**"John Dougan Remembered" by Mary Kinsman**</u> though I have not yet been able to procure a copy. Happily the basic details have been relayed to me by Dougan descendant Tina Woodhead:

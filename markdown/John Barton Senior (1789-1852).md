@@ -17,7 +17,7 @@ death_year: 1852
 - Wrote a [sweet letter](_Writings%20of%20John%20Barton%20Senior.md#letter-from-john-barton-senior-to-his-children-april-1850) to his children in 1850.
 - Died 10 March 1852, aged 62.
 
-![John Barton of Chicester.jpg](../files/John%20Barton%20of%20Chicester.jpg "John Barton of Chicester.jpg")
+![John Barton of Chicester.jpg](../files/John%20Barton%20of%20Chicester.jpg "John Barton of Chicester.jpg"){license="TODO"}
 
 A [lengthy biography](_Barton%201980s.md) was produced in the 1980s (but not published) by his great grandson Major Robert G.L. Barton.\
 An excellent short biography of John Barton Senior is given in [\*Griffiths 2001-2](_Griffiths%202001-2.md). His life is also briefly discussed on the Bloomsbury People blog [here](http://bloomsburypeople.blogspot.com/2009/10/barton-family-abolition-of-slavery-and.html).
@@ -25,7 +25,7 @@ An excellent short biography of John Barton Senior is given in [\*Griffiths 2001
 # First Marriage
 
 The following is Public Record Office reference RG 6/541:\
-![john barton anne woodrouffe smith 1811 SMALL.jpg](../files/john%20barton%20anne%20woodrouffe%20smith%201811%20SMALL.jpg "john barton anne woodrouffe smith 1811 SMALL.jpg")
+![john barton anne woodrouffe smith 1811 SMALL.jpg](../files/john%20barton%20anne%20woodrouffe%20smith%201811%20SMALL.jpg "john barton anne woodrouffe smith 1811 SMALL.jpg"){license="TODO"}
 
 "*On the <u>twenty ninth</u> Day of the <u>eighth</u> Month, One Thousand <u>Eight</u> Hundred and <u>eleven</u>... <u>John Barton</u> of <u>Chichester in the County of Sussex, Merchant</u>.... Son of <u>John Barton, late</u>.... of <u>Hertford deceased</u>.... and <u>Elizabeth</u>.... his Wife, and <u>Ann Woodrouffe Smith</u>, Daughter of <u>Thomas Woofrouffe Smith</u> of <u>Stockwell in the County of Surry deceased</u>.... and <u>Ann</u>... his Wife, took each other in Marriage in a publick Assembly of the people called Quakers, in <u>their meeting house at Wandsworth in the County of Surry</u> in the presence of us*
 
@@ -40,12 +40,12 @@ The following is Public Record Office reference RG 6/541:\
 # Chichester High School For Boys
 
 John was involved with the school, and his name lives on on these testimonial boards which are preserved at the school. My thanks to Tracey Waller from [CHSB](http://www.chsb.org.uk/) for the information and photo below:\
-![John Barton CHSB Testimonial Boards.JPG](../files/John%20Barton%20CHSB%20Testimonial%20Boards.JPG "John Barton CHSB Testimonial Boards.JPG")
+![John Barton CHSB Testimonial Boards.JPG](../files/John%20Barton%20CHSB%20Testimonial%20Boards.JPG "John Barton CHSB Testimonial Boards.JPG"){license="TODO"}
 
 # Birkbeck College
 
 John was a founder of Birkbeck College when it was called the London Mechanics' Institution. The institute has moved from its original location, but the stone bearing John's name has been moved with it (currently on the ground floor behind the lobby, facing the lifts):\
-![John Barton's name on the foundation stone for Birkbeck College 2.jpg](../files/John%20Barton%27s%20name%20on%20the%20foundation%20stone%20for%20Birkbeck%20College%202.jpg "John Barton's name on the foundation stone for Birkbeck College 2.jpg")\
+![John Barton's name on the foundation stone for Birkbeck College 2.jpg](../files/John%20Barton%27s%20name%20on%20the%20foundation%20stone%20for%20Birkbeck%20College%202.jpg "John Barton's name on the foundation stone for Birkbeck College 2.jpg"){license="TODO"}\
 See <http://bloomsburypeople.blogspot.com/2010/01/john-barton-founder-of-birkbeck-college.html>
 
 # Children

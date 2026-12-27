@@ -21,8 +21,7 @@ High Head chapel, now a private house, was a chapel in the grounds of the now-ru
 
 <a id="Plaque"></a>\
 **The plaque**\
-![HighHeadChapelPlaque.jpg](../files/HighHeadChapelPlaque.jpg "HighHeadChapelPlaque.jpg")\
-(Photo courtesy of Malcolm Barton)
+![HighHeadChapelPlaque.jpg](../files/HighHeadChapelPlaque.jpg "HighHeadChapelPlaque.jpg") {credit="Malcolm Barton" license="TODO"}\
 
 *"A tablet on the outside of the east wall has an undated inscription, but evidently belonging to the same time as that over the door :*\
 *C R ESQ E H ESQ* [1]\
@@ -42,7 +41,7 @@ High Head chapel, now a private house, was a chapel in the grounds of the now-ru
 
 # The bell
 
-![HighHeadChapelBell.jpg](../files/HighHeadChapelBell.jpg "HighHeadChapelBell.jpg")
+![HighHeadChapelBell.jpg](../files/HighHeadChapelBell.jpg "HighHeadChapelBell.jpg"){license="TODO"}
 
 *"The bell, hung in a cot on the west gable, is 14¾ inches in diameter, weight about 90lbs, and bears this inscription:*\
 *1635 + AD **U** IB +* ST\
@@ -54,7 +53,7 @@ The letters "IB" are just like those in the inscription above the door at [Ive B
 
 # The document
 
-![HighHeadChapelDocument.jpg](../files/HighHeadChapelDocument.jpg "HighHeadChapelDocument.jpg")\
+![HighHeadChapelDocument.jpg](../files/HighHeadChapelDocument.jpg "HighHeadChapelDocument.jpg"){license="TODO"}\
 A document dated 1682 and relating to the restoration of High Head chapel contains the signatures or marks of the men on the plaque (plus one more.. a James Leey?)
 
 <a id="Register"></a>

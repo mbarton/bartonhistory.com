@@ -3,7 +3,6 @@ title: "Clarissa Squire (1780-1830)"
 type: person
 birth_year: 1780
 death_year: 1830
-portrait: "../files/Clarissa%20Dougan%20nee%20Squire.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 grandmother.
@@ -12,7 +11,7 @@ portrait: "../files/Clarissa%20Dougan%20nee%20Squire.jpg"
 - Mother of [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md) and [Mary Stephen Dougan (1804-1881)](Mary%20Stephen%20Dougan%20%281804-1881%29.md).
 - Died 11 May 1830, of [dropsy](http://en.wikipedia.org/wiki/Edema).
 
-![Clarissa Dougan nee Squire.jpg](../files/Clarissa%20Dougan%20nee%20Squire.jpg "Clarissa Dougan nee Squire.jpg")\
+![Clarissa Dougan nee Squire.jpg](../files/Clarissa%20Dougan%20nee%20Squire.jpg "Clarissa Dougan nee Squire.jpg"){license="TODO"}\
 Photo of miniature portrait from [Tina Woodhead](Living%20connections.md#tina-woodhead) via [Laurel Rockliff](Living%20connections.md#laurel-rockliff).
 
 # Mentions

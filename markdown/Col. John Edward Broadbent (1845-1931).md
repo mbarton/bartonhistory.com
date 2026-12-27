@@ -3,7 +3,6 @@ title: "Col. John Edward Broadbent (1845-1931)"
 type: person
 birth_year: 1845
 death_year: 1931
-portrait: "../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughter%20Esther%20at%20Woodhall%20Cottage%20in%20Shimla%20India.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandfather.
@@ -16,10 +15,10 @@ portrait: "../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughte
 - Married secondly, on 1 February 1900, the [Honourable Alexandra (Alex) Caroline Frances Twisleton-Wykeham-Fiennes](http://thepeerage.com/p3914.htm#i39137).
 - Died 7 January 1931, aged 85. Buried at Beech Hill, near Reading.
 
-![John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg](../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughter%20Esther%20at%20Woodhall%20Cottage%20in%20Shimla%20India.jpg "John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg")\
+![John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg](../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughter%20Esther%20at%20Woodhall%20Cottage%20in%20Shimla%20India.jpg "John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg"){license="TODO"}\
 **John** with his only daughter [Esther](Esther%20Broadbent%20%281873-1959%29.md) at [Woodhall Cottage, Shimla, India](Shimla%2C%20India.md#Woodhall), ~1887.
 
-![The Broadbents.jpg](../files/The%20Broadbents.jpg "The Broadbents.jpg")\
+![The Broadbents.jpg](../files/The%20Broadbents.jpg "The Broadbents.jpg"){license="TODO"}\
 The Broadbents with friends in [Shimla, India](Shimla%2C%20India.md). **John** and his wife [Dora](Dora%20Nicholson%20%281844-1897%29.md) are standing just behind the wheel. His only daughter [Esther](Esther%20Broadbent%20%281873-1959%29.md) is seated with her hands on her legs at the bottom right. Taken in ~1887.
 
 ---

@@ -3,7 +3,6 @@ title: "Dora Nicholson (1844-1897)"
 type: person
 birth_year: 1844
 death_year: 1897
-portrait: "../files/Dora%20Broadbent%20nee%20Nicholson%20with%20her%20son%20Theo%20at%20%20Woodhall%20Cottage%20in%20Shimla%20India%2C%20~1887.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x2 grandmother.
@@ -13,13 +12,13 @@ portrait: "../files/Dora%20Broadbent%20nee%20Nicholson%20with%20her%20son%20Theo
 - Lived at [Woodhall Cottage, Longwood, Shimla, India](Shimla%2C%20India.md).
 - Died 7 July 1897, aged 53, at [Murree, now in Pakistan](http://en.wikipedia.org/wiki/Murree). She died only 8 months after her [daughter](Esther%20Broadbent%20%281873-1959%29.md)'s marriage.
 
-![The Broadbents.jpg](../files/The%20Broadbents.jpg "The Broadbents.jpg")\
+![The Broadbents.jpg](../files/The%20Broadbents.jpg "The Broadbents.jpg"){license="TODO"}\
 The Broadbents with friends in [Shimla, India](Shimla%2C%20India.md). **Dora** is standing holding a hat just behind the wheel, next to her [husband](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) (wearing a hat). Her only daughter [Esther](Esther%20Broadbent%20%281873-1959%29.md) is seated with her hands on her legs at the bottom right. Taken in ~1887.
 
-![Dora Broadbent nee Nicholson with her son Theo at  Woodhall Cottage in Shimla India, ~1887.jpg](../files/Dora%20Broadbent%20nee%20Nicholson%20with%20her%20son%20Theo%20at%20Woodhall%20Cottage%20in%20Shimla%20India%2C%20~1887.jpg "Dora Broadbent nee Nicholson with her son Theo at  Woodhall Cottage in Shimla India, ~1887.jpg")\
+![Dora Broadbent nee Nicholson with her son Theo at  Woodhall Cottage in Shimla India, ~1887.jpg](../files/Dora%20Broadbent%20nee%20Nicholson%20with%20her%20son%20Theo%20at%20Woodhall%20Cottage%20in%20Shimla%20India%2C%20~1887.jpg "Dora Broadbent nee Nicholson with her son Theo at  Woodhall Cottage in Shimla India, ~1887.jpg"){license="TODO"}\
 Dora with her son Theo at [Woodhall Cottage, Shimla, India](Shimla%2C%20India.md#Woodhall), in ~1887.
 
-![Dora Broadbent nee Nicholson.jpg](../files/Dora%20Broadbent%20nee%20Nicholson.jpg "Dora Broadbent nee Nicholson.jpg")![Dora Broadbent nee Nicholson, painted in India.jpg](../files/Dora%20Broadbent%20nee%20Nicholson%2C%20painted%20in%20India.jpg "Dora Broadbent nee Nicholson, painted in India.jpg")\
+![Dora Broadbent nee Nicholson.jpg](../files/Dora%20Broadbent%20nee%20Nicholson.jpg "Dora Broadbent nee Nicholson.jpg"){license="TODO"}![Dora Broadbent nee Nicholson, painted in India.jpg](../files/Dora%20Broadbent%20nee%20Nicholson%2C%20painted%20in%20India.jpg "Dora Broadbent nee Nicholson, painted in India.jpg"){license="TODO"}\
 Two portraits of Dora, the latter painted in India.
 
 # Mentions in [Emily's Memoir](_Memoirs%20of%20Emily%20Elliott.md)

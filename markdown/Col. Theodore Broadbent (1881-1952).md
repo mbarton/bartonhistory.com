@@ -3,7 +3,6 @@ title: "Col. Theodore Broadbent (1881-1952)"
 type: person
 birth_year: 1881
 death_year: 1952
-portrait: "../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg"
 ---
 
 - Born 1881, youngest son of [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) and [Dora Nicholson (1844-1897)](Dora%20Nicholson%20%281844-1897%29.md).
@@ -13,7 +12,7 @@ portrait: "../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg"
 - Last manager of [Parkwood Mills](Parkwood%20Mills%2C%20Huddersfield.md).
 - Died 1952.
 
-![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg")\
+![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg"){license="TODO"}\
 Theo (left)
 
 # Visiting the Thompsons in Hampstead

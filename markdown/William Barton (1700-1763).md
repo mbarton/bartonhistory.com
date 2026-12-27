@@ -16,7 +16,7 @@ I'm indebted to Richard Hargreaves, a descendant of William, for sharing his inf
 # Marriage Record
 
 The 29 November 1730 wedding of William & Frances Setree is recorded in the register of [Parish of Skelton](Parishes%20of%20Cumberland%20and%20Westmorland.md). A copy of this was kindly provided by Richard Hargreaves:\
-![William Barton Frances Setree marriage Skelton register SNIPPET.jpg](../files/William%20Barton%20Frances%20Setree%20marriage%20Skelton%20register%20SNIPPET.jpg "William Barton Frances Setree marriage Skelton register SNIPPET.jpg")
+![William Barton Frances Setree marriage Skelton register SNIPPET.jpg](../files/William%20Barton%20Frances%20Setree%20marriage%20Skelton%20register%20SNIPPET.jpg "William Barton Frances Setree marriage Skelton register SNIPPET.jpg") {credit="Richard Hargreaves" license="TODO"}
 
 # Children
 
@@ -72,10 +72,10 @@ The following document and transcript was kindly provided by Richard Hargreaves:
 ***John Barton** - sworn*\
 ***Benjamin Barton***"
 
-![William Barton 1763 will signatures.jpg](../files/William%20Barton%201763%20will%20signatures.jpg "William Barton 1763 will signatures.jpg")
+![William Barton 1763 will signatures.jpg](../files/William%20Barton%201763%20will%20signatures.jpg "William Barton 1763 will signatures.jpg"){license="TODO"}
 
 Probate signatures:\
-![William Barton 1763 will probate signatures.jpg](../files/William%20Barton%201763%20will%20probate%20signatures.jpg "William Barton 1763 will probate signatures.jpg")
+![William Barton 1763 will probate signatures.jpg](../files/William%20Barton%201763%20will%20probate%20signatures.jpg "William Barton 1763 will probate signatures.jpg"){license="TODO"}
 
 # Notes on the Will
 

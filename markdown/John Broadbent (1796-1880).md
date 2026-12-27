@@ -3,7 +3,6 @@ title: "John Broadbent (1796-1880)"
 type: person
 birth_year: 1796
 death_year: 1880
-portrait: "../files/John%20and%20Esther%20Broadbent.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x3 grandfather.
@@ -12,7 +11,7 @@ portrait: "../files/John%20and%20Esther%20Broadbent.jpg"
 - Married (on 17 May 1832, in Longwood, Huddersfield), [Esther Butterworth (1810-1879)](Esther%20Butterworth%20%281810-1879%29.md).
 - Died 1880, aged ~84.
 
-![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg")
+![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg"){license="TODO"}
 
 More information is in [\*Broadbent 1976](_Broadbent%201976.md).
 

@@ -3,7 +3,6 @@ title: "Emily Dougan (1806-1877)"
 type: person
 birth_year: 1806
 death_year: 1877
-portrait: "../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Baron%20SMALL.JPG"
 ---
 
 - [DBHB](Living%20connections.md)'s great x3 grandmother.
@@ -16,14 +15,14 @@ portrait: "../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Bar
 - Died 3 January 1877, aged 70. Buried at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md).
 
 <a id="Miniature"></a>\
-![Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG](../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG")
+![Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG](../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG"){license="TODO"}
 
-![Emily Dougan 1806-1877.jpg](../files/Emily%20Dougan%201806-1877.jpg "Emily Dougan 1806-1877.jpg")
+![Emily Dougan 1806-1877.jpg](../files/Emily%20Dougan%201806-1877.jpg "Emily Dougan 1806-1877.jpg"){license="TODO"}
 
 LEFT: A miniature portrait of young Emily, forming a [matching pair with one of her husband](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md#Miniature). Image courtesy of [Charles Baron](Living%20connections.md#charles-baron).\
 RIGHT: Photograph from the [\*NJB family archive](_NJB%20family%20archive.md).
 
-![Emily Gertrude Elliott nee Dougan 1806-1877.jpg](../files/Emily%20Gertrude%20Elliott%20nee%20Dougan%201806-1877.jpg "Emily Gertrude Elliott nee Dougan 1806-1877.jpg")
+![Emily Gertrude Elliott nee Dougan 1806-1877.jpg](../files/Emily%20Gertrude%20Elliott%20nee%20Dougan%201806-1877.jpg "Emily Gertrude Elliott nee Dougan 1806-1877.jpg"){license="TODO"}
 
 # Mentions
 
@@ -41,13 +40,12 @@ RIGHT: Photograph from the [\*NJB family archive](_NJB%20family%20archive.md).
 
 Emily travelled widely with her husband and one of her sketchbooks survives. One sample image is below, the rest are reproduced on [this page](_Emily%20Dougan%27s%201856%20Sketchbook.md); I ([DBHB](Living%20connections.md#David%20Barton)) have had fun trying to identify the subjects of the sketches and matching them to modern photographs where possible.
 
-![Emily Dougan 1856 Sketchbook (7).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%287%29.jpg "Emily Dougan 1856 Sketchbook (7).jpg")
+![Emily Dougan 1856 Sketchbook (7).jpg](../files/Emily%20Dougan%201856%20Sketchbook%20%287%29.jpg "Emily Dougan 1856 Sketchbook (7).jpg"){license="TODO"}
 
 # Memorials
 
 At [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
-![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg")\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Alicia%20Elliott&grave=13642&personid=20623).
+![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 
 *In this Vault repose the mortal remains of [ALICIA](Alicia%20Boileau%20%281779-1851%29.md) the beloved wife of [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
 *Also of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? who died on the 4th May, 1856, Aged 79 Years.*\
@@ -56,8 +54,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *Also of **EMILY GERTRUDE**, his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
 Also at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
-![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg")\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Boileau%20Elliott&grave=13641&personid=20620).
+![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 
 *Sacred TO THE MEMORY OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md), FORMERLY OF THE BENGAL CIVIL SERVICE, M.A. F.R.S. AND FOR 38 YEARS RECTOR OF THIS PARISH.*\
 *BORN AT CALCUTTA, FEBY 16TH 1803, DIED AT GENEVA, JULY 1ST 1875.*\

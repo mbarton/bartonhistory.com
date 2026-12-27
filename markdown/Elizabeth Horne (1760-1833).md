@@ -3,7 +3,6 @@ title: "Elizabeth Horne (1760-1833)"
 type: person
 birth_year: 1760
 death_year: 1833
-portrait: "../files/Elizabeth%20Horne.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David Barton)'s great x4 grandmother.
@@ -12,7 +11,7 @@ portrait: "../files/Elizabeth%20Horne.jpg"
 - Mother of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md), and stepmother to [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md) and [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.md).
 - Died 20 August 1833, aged ~73.
 
-![Elizabeth Horne.jpg](../files/Elizabeth%20Horne.jpg "Elizabeth Horne.jpg")
+![Elizabeth Horne.jpg](../files/Elizabeth%20Horne.jpg "Elizabeth Horne.jpg"){license="TODO"}
 
 # Children
 

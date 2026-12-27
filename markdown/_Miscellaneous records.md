@@ -418,12 +418,12 @@ BARTON-On the 1st Dec., 1902, at Wordsworth Terrace, Cockermouth, Mr. John E. BA
 
 # **1841 census**
 
-![robert barton 1841c.jpg](../files/robert%20barton%201841c.jpg "robert barton 1841c.jpg")\
+![robert barton 1841c.jpg](../files/robert%20barton%201841c.jpg "robert barton 1841c.jpg"){license="TODO"}\
 Robert Barton of Morton Head (see below)
 
 # **1851 census**
 
-![robert barton 1851c.jpg](../files/robert%20barton%201851c.jpg "robert barton 1851c.jpg")
+![robert barton 1851c.jpg](../files/robert%20barton%201851c.jpg "robert barton 1851c.jpg"){license="TODO"}
 
 *"Morton Head; Robert Barton; Head; Mar[ried]; [Aged] 45; Farmer of 11 acres, 3 labourers; [born] Cumb[erland], Ive Gill"*\
 *"------------------; Jane Barton; Wife; Mar[ried]; [Aged] 33; -------------------------------------------------; [born] Cumb[erland], Batown Holme"*\

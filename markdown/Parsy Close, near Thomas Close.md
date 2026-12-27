@@ -21,6 +21,6 @@ The will of [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md):
 The location of this 'Parcy Close' property is not 100% clear, but two fields, 'High Parsy Close' and 'Low Parsy Close' are named on a map of the Howes Estate (below left, highlighted in green. Click on the map to download a full-size readable version, provided courtesy of [Andrew Humphries](_Humphries%201984.md)):\
 :
 
-[![Parsy Close-Up.jpg](../files/Parsy%20Close-Up.jpg "Parsy Close-Up.jpg")](Full%20Howes%20Estate%20map%20with%20Parsy%20Close.jpg.md)
+[![Parsy Close-Up.jpg](../files/Parsy%20Close-Up.jpg "Parsy Close-Up.jpg"){license="TODO"}](Full%20Howes%20Estate%20map%20with%20Parsy%20Close.jpg.md)
 
 These fields, still there with the same boundaries, lie about 3/4 mile WSW of the farmhouse of [Bartons Farm, Thomas Close](Bartons%20Farm%2C%20Thomas%20Close.md). The will of the woman believed to be John's daughter-in-law, [Ann (d.1748)](Ann%20%28d.1748%29.md) - who was the sole beneficiary of her husband's will - leaves her heirs property at Thomas Close. Might these all be part of the same holdings?

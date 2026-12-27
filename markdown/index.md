@@ -3,7 +3,7 @@ title: "home"
 type: page
 ---
 
-[![Barton thumbnail 1.jpg](../files/Barton%20thumbnail%201.jpg "Barton thumbnail 1.jpg")](John%20Barton%20the%20Elder%20%281754-1789%29.md)[![Barton thumbnail 2.jpg](../files/Barton%20thumbnail%202.jpg "Barton thumbnail 2.jpg")](John%20Barton%20Senior%20%281789-1852%29.md)[![Barton thumbnail 3.jpg](../files/Barton%20thumbnail%203.jpg "Barton thumbnail 3.jpg")](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md)[![Barton thumbnail 4.jpg](../files/Barton%20thumbnail%204.jpg "Barton thumbnail 4.jpg")](Rev.%20Cecil%20Barton%20%281870-1909%29.md)[![Barton thumbnail 5.jpg](../files/Barton%20thumbnail%205.jpg "Barton thumbnail 5.jpg")](Ronald%20Barton%20%281901-1986%29.md)
+[![Barton thumbnail 1.jpg](../files/Barton%20thumbnail%201.jpg "Barton thumbnail 1.jpg"){license="TODO"}](John%20Barton%20the%20Elder%20%281754-1789%29.md)[![Barton thumbnail 2.jpg](../files/Barton%20thumbnail%202.jpg "Barton thumbnail 2.jpg"){license="TODO"}](John%20Barton%20Senior%20%281789-1852%29.md)[![Barton thumbnail 3.jpg](../files/Barton%20thumbnail%203.jpg "Barton thumbnail 3.jpg"){license="TODO"}](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md)[![Barton thumbnail 4.jpg](../files/Barton%20thumbnail%204.jpg "Barton thumbnail 4.jpg"){license="TODO"}](Rev.%20Cecil%20Barton%20%281870-1909%29.md)[![Barton thumbnail 5.jpg](../files/Barton%20thumbnail%205.jpg "Barton thumbnail 5.jpg"){license="TODO"}](Ronald%20Barton%20%281901-1986%29.md)
 
 # Welcome!
 
@@ -52,4 +52,4 @@ If you're on Twitter you can follow @BartonHistory for news and updates, also (h
 
 ---
 
-![external image visitors?year=2017](../files/external-7aace2c2dca094f9ae791539af5f687a "external image visitors?year=2017")![external image edits?year=2017](../files/external-5ea9655ffa6622bcec8420509dc4d1c3 "external image edits?year=2017")
+![external image visitors?year=2017](../files/external-7aace2c2dca094f9ae791539af5f687a "external image visitors?year=2017"){license="TODO"}![external image edits?year=2017](../files/external-5ea9655ffa6622bcec8420509dc4d1c3 "external image edits?year=2017"){license="TODO"}

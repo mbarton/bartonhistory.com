@@ -3,7 +3,7 @@ title: "The portrait of John Barton the Elder"
 type: page
 ---
 
-[![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg")](John%20Barton%20the%20Elder%201754-1789%201774%20portrait%20LARGE.jpg.md)\
+[![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg"){license="TODO"}](John%20Barton%20the%20Elder%201754-1789%201774%20portrait%20LARGE.jpg.md)\
 Portrait of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md), dated ~1774. (Click on image to download larger version).
 
 # Provenance
@@ -27,14 +27,14 @@ Now better known for his [animal portraits](http://www.bbc.co.uk/arts/yourpainti
 :::location lat=54.893755 lon=-2.934708
 
 There do appear to be stylistic similarities between the John Barton portrait and one of Haugh's other human portraits: "*The Countess of Effingham with Gun and Shooting Dogs*", particularly in the slender willowy form of the arms:\
-![external image painting1.jpg](http://www.wikigallery.org/paintings/211501-212000/211521/painting1.jpg "external image painting1.jpg")\
+*[Image no longer available: http://www.wikigallery.org/paintings/211501-212000/211521/painting1.jpg](http://www.wikigallery.org/paintings/211501-212000/211521/painting1.jpg)*\
 Image from [Wikigallery.org](http://www.wikigallery.org/wiki/painting_211521/George-Haugh/The-Countess-of-Effingham-with-Gun-and-Shooting-Dogs)
 
 # The name "J. Ware"
 
 Among the letters on the desk in the portrait is the signature "J. Ware".
 
-![John Barton 1774 detail.jpg](../files/John%20Barton%201774%20detail.jpg "John Barton 1774 detail.jpg")
+![John Barton 1774 detail.jpg](../files/John%20Barton%201774%20detail.jpg "John Barton 1774 detail.jpg"){license="TODO"}
 
 [John Ware](http://www.whitehavenandwesternlakeland.co.uk/people/default.htm) was the founder and printer of the Cumberland Pacquet, the local newspaper [published between 1774 and 1882](http://www.whitehavenandwesternlakeland.co.uk/whitehaven/king-st.htm) to which John Barton regularly contributed [opinion pieces under the pseudonym "Hiero"](_John%20Barton%20the%20Elder%20Correspondence.md) (Ware was also the first person to translate the [bible into the Manx language](http://www.isle-of-man.com/manxnotebook/history/manks/script.htm)). Hiero' columns are always addressed "To the Printers of the Cumberland Pacquet": the printer was also the editor in those days.
 

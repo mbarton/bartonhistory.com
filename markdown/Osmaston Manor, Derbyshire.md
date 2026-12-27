@@ -6,7 +6,7 @@ location:
   lon: -1.701308
 ---
 
-[![external image osmaston%20manor%201905.jpg](http://www.ashbourne-town.com/villages/osmaston/osmaston%20manor%201905.jpg "external image osmaston%20manor%201905.jpg")](http://www.ashbourne-town.com/villages/osmaston/index.html)\
+*[Image no longer available: http://www.ashbourne-town.com/villages/osmaston/osmaston%20manor%201905.jpg](http://www.ashbourne-town.com/villages/osmaston/osmaston%20manor%201905.jpg)*\
 <http://www.ashbourne-town.com/villages/osmaston/index.html>.
 
 See also <http://www.osmastonpark.com/about.aspx>.

@@ -3,14 +3,13 @@ title: "Josephina Rickman (1808-1892)"
 type: person
 birth_year: 1808
 death_year: 1892
-portrait: "../files/Aunt%20Rickman.jpg"
 ---
 
 - Born 1808, daughter of Quakers Joseph Rickman (d.1808) and Sarah Rickman, who were second cousins.
 - Known as 'Aunt Rick', she became a guardian to her older [sister](Fanny%20Rickman%20%281807-1842%29.md)'s children, after the latter's death in 1842, and sole guardian after her [brother-in-law](John%20Barton%20Senior%20%281789-1852%29.md)'s death in 1852.
 - Died May 1892, aged ~84.
 
-![Aunt Rickman.jpg](../files/Aunt%20Rickman.jpg "Aunt Rickman.jpg")
+![Aunt Rickman.jpg](../files/Aunt%20Rickman.jpg "Aunt Rickman.jpg"){license="TODO"}
 
 From 1852, she was sole guardian to the surviving children of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md) (her sister):
 

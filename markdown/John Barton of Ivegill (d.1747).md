@@ -46,7 +46,7 @@ The [1737 will of Isabella Miller of Highhead Castle](_Jackson%201892.md#pp130-1
 
 Two manorial documents, found amongst the [\*ABH research notes](_ABH%20research%20notes.md), relate to Ivegill and possibly to Ive Bank. The first is believed to describe the handing over of the property rights from this John to [Bernard](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) his son:
 
-![Richmond 1747 (Bernard Barton Ivegill property) .jpg](../files/Richmond%201747%20%28Bernard%20Barton%20Ivegill%20property%29%20.jpg "Richmond 1747 (Bernard Barton Ivegill property) .jpg")
+![Richmond 1747 (Bernard Barton Ivegill property) .jpg](../files/Richmond%201747%20%28Bernard%20Barton%20Ivegill%20property%29%20.jpg "Richmond 1747 (Bernard Barton Ivegill property) .jpg"){license="TODO"}
 
 "*9 Dec. 1747*
 
@@ -89,12 +89,10 @@ John Barton's will is available from the [\*Cumbria archive service](_Cumbria%20
 
 *[signed and sealed by] John Barton*"
 
-![JohnBarton1747WillSignature.jpg](../files/JohnBarton1747WillSignature.jpg "JohnBarton1747WillSignature.jpg")\
-(Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
+![JohnBarton1747WillSignature.jpg](../files/JohnBarton1747WillSignature.jpg "JohnBarton1747WillSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
 
 (In my view [DBHB], taking into account his frailty when signing his will, the signature above matches that of the son of [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md) in the probate of the latter's will; extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md)):\
-![JohnBarton1747Signature.jpg](../files/JohnBarton1747Signature.jpg "JohnBarton1747Signature.jpg")
+![JohnBarton1747Signature.jpg](../files/JohnBarton1747Signature.jpg "JohnBarton1747Signature.jpg") {credit="Cumbria archive service" license="TODO"}
 
 The probate of the will was signed by [Ann (d.1748)](Ann%20%28d.1748%29.md), John Nicolson, Abraham Bewley and Jonathan Brisco:\
-![AnnBartonSignature.jpg](../files/AnnBartonSignature.jpg "AnnBartonSignature.jpg")\
-(Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
+![AnnBartonSignature.jpg](../files/AnnBartonSignature.jpg "AnnBartonSignature.jpg") {credit="Cumbria archive service" license="TODO"}\

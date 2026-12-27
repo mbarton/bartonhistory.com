@@ -3,7 +3,6 @@ title: "Rev. Edward James Elliott (1863-1927)"
 type: person
 birth_year: 1863
 death_year: 1927
-portrait: "../files/Edward%20James%20Elliott%20SMALL.JPG"
 ---
 
 - Born 6 October 1863, youngest son of [Rev. Edward King Elliott (1828-1920)](Rev.%20Edward%20King%20Elliott%20%281828-1920%29.md) and [Mary Elizabeth Richey](Mary%20Elizabeth%20Richey.md).
@@ -13,7 +12,7 @@ portrait: "../files/Edward%20James%20Elliott%20SMALL.JPG"
 # Portrait
 
 The image of the following portrait, from St. Mary's Church in Broadwater, was kindly provided by Mrs Christina Taylor with help and permission from Rev. Irwin-Clark:\
-![Edward James Elliott SMALL.JPG](../files/Edward%20James%20Elliott%20SMALL.JPG "Edward James Elliott SMALL.JPG")
+![Edward James Elliott SMALL.JPG](../files/Edward%20James%20Elliott%20SMALL.JPG "Edward James Elliott SMALL.JPG") {credit="Mrs Christina Taylor" license="TODO"}
 
 # Children
 
@@ -25,7 +24,7 @@ With [Edith Helen Willey](Edith%20Helen%20Willey.md):
 
 This image of his shared gravestone was kindly provided by Mrs Christina Taylor of the The Friends of Broadwater & Worthing Cemetery ([www.fbwc.co.uk/](http://www.fbwc.co.uk/)):
 
-![Edward James Elliott gravestone SMALL.JPG](../files/Edward%20James%20Elliott%20gravestone%20SMALL.JPG "Edward James Elliott gravestone SMALL.JPG")
+![Edward James Elliott gravestone SMALL.JPG](../files/Edward%20James%20Elliott%20gravestone%20SMALL.JPG "Edward James Elliott gravestone SMALL.JPG"){license="TODO"}
 
 The text reads:
 

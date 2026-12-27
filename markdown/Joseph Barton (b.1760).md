@@ -66,7 +66,7 @@ The [Museums of Liverpool Roscoe Collection](http://www.liverpoolmuseums.org.uk/
 
 *PS --- If your engagement will permit I would be happy in any early communication of your advice, and till something is determined on I would rather not have my name made use of.*
 
-![Joseph Barton to William Roscoe, November 1789 (R.C.259) p6.jpg](../files/Joseph%20Barton%20to%20William%20Roscoe%2C%20November%201789%20%28R.C.259%29%20p6.jpg "Joseph Barton to William Roscoe, November 1789 (R.C.259) p6.jpg")
+![Joseph Barton to William Roscoe, November 1789 (R.C.259) p6.jpg](../files/Joseph%20Barton%20to%20William%20Roscoe%2C%20November%201789%20%28R.C.259%29%20p6.jpg "Joseph Barton to William Roscoe, November 1789 (R.C.259) p6.jpg"){license="TODO"}
 
 ---
 

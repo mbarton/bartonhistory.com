@@ -3,7 +3,6 @@ title: "Rev. Gerard Barton (1834-1889)"
 type: person
 birth_year: 1834
 death_year: 1889
-portrait: "../files/Gerard%20Barton%20b%201834%20m%20Eliza%20Harard.jpg"
 ---
 
 - Born 19 September 1834[1](#cite_note-1) , son of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) and [Fanny Rickman (1807-1842)](Fanny%20Rickman%20%281807-1842%29.md).
@@ -11,7 +10,7 @@ portrait: "../files/Gerard%20Barton%20b%201834%20m%20Eliza%20Harard.jpg"
 - Lived at [Fundenhall, Norfolk](https://maps.google.co.uk/maps?q=Fundenhall,+Norfolk&ie=UTF8&hq=&hnear=Fundenhall,+Norwich,+Norfolk,+United+Kingdom&gl=uk&ei=vSIBTfL2M4fJhAe2sIDuBw&oi=geocode_result&ved=0CBkQ8gEwAA&z=13).
 - Died October 1889, aged 55.
 
-![Gerard Barton b 1834 m Eliza Harard.jpg](../files/Gerard%20Barton%20b%201834%20m%20Eliza%20Harard.jpg "Gerard Barton b 1834 m Eliza Harard.jpg")
+![Gerard Barton b 1834 m Eliza Harard.jpg](../files/Gerard%20Barton%20b%201834%20m%20Eliza%20Harard.jpg "Gerard Barton b 1834 m Eliza Harard.jpg"){license="TODO"}
 
 "*June 20 1887 was our beloved Queen Victoria's Jubilee Anniversary, and we had great illuminations and decorations in Cambridge, though we did not go to London. In July Father and I went to Lowestoft as I had been ill, and took rooms near **Uncle Gerard**, whom I then saw for the last time. [Madge](Madge%20Barton%20%28b.1869%29.md) sat by him shampooing his poor paralized hands and legs to ease him. He was only 52 but had suffered from 'creeping palsey' for 7 years. His was a philosophical and reverent mind; he was a deep student of theology, and something of a mystic. He took a very unusual step in being ordained at 40 by the Bishop of Norwich, after having farmed his own land at [Fundenhall, Norfolk](https://maps.google.co.uk/maps?q=fundenhall,+norfolk&ie=UTF8&hq=&hnear=Fundenhall,+Norwich,+Norfolk,+United+Kingdom&gl=uk&ei=bSXyTOXkC8XMhAfEqriLDA&oi=geocode_result&ved=0CBkQ8gEwAA&z=13) for years; and acted as Chaplain to his tenants there as a layman, no clergyman being resident there. He had a very steady eye, and quiet restrained manner; and impressed you always with the idea that he left unsaid a good deal more than he said of what was in his mind on any given subject.*" [\*Memoirs of Emily Elliott pp95-96](_Memoirs%20of%20Emily%20Elliott.md#95).
 

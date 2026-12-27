@@ -174,7 +174,7 @@ Parkwood Mills (Google StreetView imagery presented though [http://www.streetcit
 *c.1920 - 1938 Benedict*\
 *c. 1950 Theo*
 
-![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg")
+![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg"){license="TODO"}
 
 *{p7}*
 
@@ -504,7 +504,7 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 
 *I feel that as Wordsworth nearly said, "shades of the prison-house closed around this growing boy"; it is greatly to his credit that he accepted his fate, and bent all his energies to shouldering the whole family’s burdens. May Broadbent said of him: "Butterworth..., nearest to [William](Sir%20William%20Henry%20Broadbent%20%281835-1907%29.md) in age, was his constant companion in boyhood and his intimate friend when they grew up to manhood. He was naturally full of life and spirits; his broad forehead, from which the curly hair fell back in waves, and his open face, with its singularly bright smile, were indications of a disposition and character which attracted all who came in contact with him". A photograph which I have shows exactly these characteristics, with the addition that when it was taken he was going slightly bald above the forehead and had a small beard under his chin, going round to his ears. He had very dark hair.*
 
-![Butterworth Broadbent.jpg](../files/Butterworth%20Broadbent.jpg "Butterworth Broadbent.jpg")
+![Butterworth Broadbent.jpg](../files/Butterworth%20Broadbent.jpg "Butterworth Broadbent.jpg"){license="TODO"}
 
 *{p23}*\
 *At 21 he thought of becoming engaged to be married, but held back, partly at the request of his parents. This was as well, because in the summer of the same year, 1858, he met his future wife Julia for the first time. She had just been converted to Methodism.*
@@ -629,7 +629,7 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 
 *On 9 March she made the last entry in her diary, full of resignation. She also says: "I have been so haunted with the idea that I should never go home again alive; then, not being well, I long so intensely to be at home, it never seems to be out of my mind. It is my bedtime; I wish I could sleep better. I often say like poor Ben used to do, 'Smooth my bed and give me sleep.'"*
 
-![Sarah Broadbent.jpg](../files/Sarah%20Broadbent.jpg "Sarah Broadbent.jpg")
+![Sarah Broadbent.jpg](../files/Sarah%20Broadbent.jpg "Sarah Broadbent.jpg"){license="TODO"}
 
 *{p31}*\
 *She returned to Longwood on 24 March with Sarah, who saw at once how much worse she was. At this point there is a gap of over four months in Sarah's record; when it resumes the family is found full of grief; Mary J had died on August 2. William was with her for the last few days of her life. On returning to London he wrote to Sarah: "A sense of our great loss came over me as home receded yesterday. One object of great love and of constant thought gone for ever, as far as this world is concerned — home no longer quite the same — the family circle no longer complete. There seems to be a great blank in everything".*
@@ -1075,6 +1075,6 @@ The existing Wesleyan Chapel (Google StreetView imagery presented though [http:/
 
 *Harry Jessop.*
 
-![Bonny Snowlea by Harry Jessop.jpg](../files/Bonny%20Snowlea%20by%20Harry%20Jessop.jpg "Bonny Snowlea by Harry Jessop.jpg")
+![Bonny Snowlea by Harry Jessop.jpg](../files/Bonny%20Snowlea%20by%20Harry%20Jessop.jpg "Bonny Snowlea by Harry Jessop.jpg"){license="TODO"}
 
 Attached to the bottom of this sweet poem are the reproductions of a medal; presumably both sides of the same one? The lettering is not all clear: around the left face reads "SIR W. H. BROADBENT ?????" while the right reads "IN COMMEMORATION OF THE OPENING OF BROADBENT ????? LONGWOOD"]

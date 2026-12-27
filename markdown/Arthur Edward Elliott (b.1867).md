@@ -2,7 +2,6 @@
 title: "Arthur Edward Elliott (b.1867)"
 type: person
 birth_year: 1867
-portrait: "../files/Arthur%20Edward%20Elliott%20%28nephew%20of%20Emily%29%20and%20Janet%20Chennock-Smith%20married%20June%201895%20B%20SMALL.jpg"
 ---
 
 - Born 4 August 1867, son of [Charles Pearson Elliott (1833-1876)](Charles%20Pearson%20Elliott%20%281833-1876%29.md) and [Hannah Frances Lister (b.1843)](Hannah%20Frances%20Lister%20%28b.1843%29.md).
@@ -11,7 +10,7 @@ portrait: "../files/Arthur%20Edward%20Elliott%20%28nephew%20of%20Emily%29%20and%
 
 # Wedding
 
-[![Arthur Edward Elliott (nephew of Emily) and Janet Chennock-Smith married June 1895 B SMALL.jpg](../files/Arthur%20Edward%20Elliott%20%28nephew%20of%20Emily%29%20and%20Janet%20Chennock-Smith%20married%20June%201895%20B%20SMALL.jpg "Arthur Edward Elliott (nephew of Emily) and Janet Chennock-Smith married June 1895 B SMALL.jpg")](Arthur%20Edward%20Elliott%20%28nephew%20of%20Emily%29%20and%20Janet%20Chennock-Smith%20married%20June%201895%20B.jpg.md)\
+[![Arthur Edward Elliott (nephew of Emily) and Janet Chennock-Smith married June 1895 B SMALL.jpg](../files/Arthur%20Edward%20Elliott%20%28nephew%20of%20Emily%29%20and%20Janet%20Chennock-Smith%20married%20June%201895%20B%20SMALL.jpg "Arthur Edward Elliott (nephew of Emily) and Janet Chennock-Smith married June 1895 B SMALL.jpg"){license="TODO"}](Arthur%20Edward%20Elliott%20%28nephew%20of%20Emily%29%20and%20Janet%20Chennock-Smith%20married%20June%201895%20B.jpg.md)\
 Click on image for larger version.\
 [Emily](Emily%20Elliott%20%281839-1924%29.md) (Arthur's aunt) & [John Barton](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) can be seen on the right, he standing fifth from the right on the back row, she sitting third from the right in the middle row.
 

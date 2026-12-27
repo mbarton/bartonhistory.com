@@ -3,7 +3,6 @@ title: "Charles Elliott (1776-1856)"
 type: person
 birth_year: 1776
 death_year: 1856
-portrait: "../files/Charles%20Elliott%20%281776-1856%29.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 grandfather.
@@ -16,12 +15,12 @@ portrait: "../files/Charles%20Elliott%20%281776-1856%29.jpg"
 
 # Portrait
 
-![Charles Elliott (1776-1856).jpg](../files/Charles%20Elliott%20%281776-1856%29.jpg "Charles Elliott (1776-1856).jpg")\
+![Charles Elliott (1776-1856).jpg](../files/Charles%20Elliott%20%281776-1856%29.jpg "Charles Elliott (1776-1856).jpg"){license="TODO"}\
 This image, believed to be of Charles, was kindly provided by Robin Elliott through his cousin [Charles Baron](Living%20connections.md#charles-baron), and is reproduced with his permission. It is thought to be a photograph of an oil miniature, the location of which is unknown. If you have this original, do please get in touch with us.
 
 # Marriage
 
-![Boileau Elliott arms left male and right female respectively.jpg](../files/Boileau%20Elliott%20arms%20left%20male%20and%20right%20female%20respectively.jpg "Boileau Elliott arms left male and right female respectively.jpg")\
+![Boileau Elliott arms left male and right female respectively.jpg](../files/Boileau%20Elliott%20arms%20left%20male%20and%20right%20female%20respectively.jpg "Boileau Elliott arms left male and right female respectively.jpg"){license="TODO"}\
 These [arms](Coats%20of%20Arms.md) (from the [\*NJB family archive](_NJB%20family%20archive.md)) represent the marriage of **Charles Elliott** to [Alicia Boileau (1779-1851)](Alicia%20Boileau%20%281779-1851%29.md) on 28 May 1802.
 
 The left half (the 'male position') is the Elliott arms while the right half (the 'female position') is the Boileau arms. The elephant is very likely a reference to India where the pair lived for many years. '*Deo non fortuna*' means '*from God, not by chance*'. In the Boileau arms, the castle may represent [Regnaud Boileau (d.1400)](Regnaud%20Boileau%20%28d.1400%29.md) who was supposedly commissioned to build the castles of Nimes by King Charles VI of France in 1391. The crescent supposedly commemorates the death of [Jean Boileau (d.1396)](Jean%20Boileau%20%28d.1396%29.md) at the hands of the Turks whilst on crusade (presumably in the [battle of Nicopolis](http://en.wikipedia.org/wiki/Battle_of_Nicopolis)).
@@ -29,8 +28,7 @@ The left half (the 'male position') is the Elliott arms while the right half (th
 # Memorials
 
 At [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
-![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg")\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Alicia%20Elliott&grave=13642&personid=20623).
+![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 
 *In this Vault repose the mortal remains of [ALICIA](Alicia%20Boileau%20%281779-1851%29.md) the beloved wife of **CHARLES ELLIOTT**, ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
 *Also of the said **CHARLES ELLIOTT**, ???? who died on the 4th May, 1856, Aged 79 Years.*\
@@ -39,8 +37,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *Also of [EMILY GERTRUDE](Emily%20Dougan%20%281806-1877%29.md), his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
 Also at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md):\
-![St Marys Tattingstone monument to Charles Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Elliott.jpg "St Marys Tattingstone monument to Charles Elliott.jpg")\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Elliott&grave=13640&personid=20619).
+![St Marys Tattingstone monument to Charles Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Elliott.jpg "St Marys Tattingstone monument to Charles Elliott.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 
 *SACRED TO THE MEMORY OF [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE, F.R.S. OF [PORTLAND PLACE, LONDON](47%20Portland%20Place%2C%20London.md).*\
 *FOR MANY YEARS A MAGISTRATE AND DEPUTY LIEUTENANT OF THE COUNTY OF MIDDLESEX, AND FORMERLY OF THE BENGAL CIVIL SERVICE; WHO DIED ON THE 4TH DAY OF MAY, 1856, IN THE 80TH YEAR OF HIS AGE.*\

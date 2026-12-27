@@ -3,7 +3,6 @@ title: "Eling Venn (1758-1843)"
 type: person
 birth_year: 1758
 death_year: 1843
-portrait: "../files/Eling%20Venn%201758-1843%20from%20Country%20Life%20v139%20i3598%20article%20by%20NJB.jpg"
 ---
 
 - Born 7 February 1758, daughter of [Henry Venn (1725-1797)](http://en.wikipedia.org/wiki/Henry_Venn_(Clapham_Sect)).
@@ -12,4 +11,4 @@ portrait: "../files/Eling%20Venn%201758-1843%20from%20Country%20Life%20v139%20i3
 - Great aunt of [John Venn (1834-1923)](http://en.wikipedia.org/wiki/John_Venn) the mathematician and inventor of Venn diagrams.
 - Died 17 April 1843, aged 85.
 
-![Eling Venn 1758-1843 from Country Life v139 i3598 article by NJB.jpg](../files/Eling%20Venn%201758-1843%20from%20Country%20Life%20v139%20i3598%20article%20by%20NJB.jpg "Eling Venn 1758-1843 from Country Life v139 i3598 article by NJB.jpg")![Eling Venn 1758-1843 from Country Life v139 i3597 article by NJB.jpg](../files/Eling%20Venn%201758-1843%20from%20Country%20Life%20v139%20i3597%20article%20by%20NJB.jpg "Eling Venn 1758-1843 from Country Life v139 i3597 article by NJB.jpg")
+![Eling Venn 1758-1843 from Country Life v139 i3598 article by NJB.jpg](../files/Eling%20Venn%201758-1843%20from%20Country%20Life%20v139%20i3598%20article%20by%20NJB.jpg "Eling Venn 1758-1843 from Country Life v139 i3598 article by NJB.jpg"){license="TODO"}![Eling Venn 1758-1843 from Country Life v139 i3597 article by NJB.jpg](../files/Eling%20Venn%201758-1843%20from%20Country%20Life%20v139%20i3597%20article%20by%20NJB.jpg "Eling Venn 1758-1843 from Country Life v139 i3597 article by NJB.jpg"){license="TODO"}

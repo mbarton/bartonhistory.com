@@ -54,7 +54,7 @@ I ([DBHB](Living%20connections.md#David Barton)) contacted the [current resident
 # Land opposite Broadfield House
 
 In November 2012, Jacqui kindly contacted me with the following land map dated 1812. It shows that a William Barton (highlighted red) owned land over the road from the Broadfield House estate (this map has been rotated to more closely match the map above). This could easily be part of the Beacon Hill farm lands:\
-![Broadfield House Estate map.jpg](../files/Broadfield%20House%20Estate%20map.jpg "Broadfield House Estate map.jpg")
+![Broadfield House Estate map.jpg](../files/Broadfield%20House%20Estate%20map.jpg "Broadfield House Estate map.jpg"){license="TODO"}
 
 # Relationship to other Ivegill Bartons
 

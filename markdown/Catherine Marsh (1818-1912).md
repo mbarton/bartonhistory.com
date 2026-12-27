@@ -3,14 +3,13 @@ title: "Catherine Marsh (1818-1912)"
 type: person
 birth_year: 1818
 death_year: 1912
-portrait: "../files/Catherine%20Marsh.jpg"
 ---
 
 - Born 15 September 1818, daughter of [Rev. William Marsh (1775-1864)](http://en.wikipedia.org/wiki/William_Marsh) and Maria Chowne Tilson (1776-1833).
 - Friendly with the Elliott family, in particular [Arthur Wilmot Elliott (1841-1862)](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md) and [Rev. Julius Marshall Elliott (1841-1869)](Rev.%20Julius%20Marshall%20Elliott%20%281841-1869%29.md).
 - Died 12 December 1912, aged 94. Buried in [Upshire, Essex](https://maps.google.co.uk/maps?q=Upshire,+Essex&ie=UTF8&hq=&hnear=Upshire,+Waltham+Abbey,+Essex,+United+Kingdom&gl=uk&ei=-M3_TIrxIY2EhQfDkM3qCw&oi=geocode_result&ved=0CBoQ8gEwAA&z=14).
 
-![Catherine Marsh.jpg](../files/Catherine%20Marsh.jpg "Catherine Marsh.jpg")\
+![Catherine Marsh.jpg](../files/Catherine%20Marsh.jpg "Catherine Marsh.jpg"){license="TODO"}\
 Details about her father and family are also given at <http://www.thepeerage.com/p3476.htm#i34756>.
 
 # Mentions in [Emily's memoir](_Memoirs%20of%20Emily%20Elliott.md)

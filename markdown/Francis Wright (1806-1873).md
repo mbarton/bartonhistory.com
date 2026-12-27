@@ -10,7 +10,7 @@ death_year: 1873
 - Lived at [Osmaston Manor, Derbyshire](Osmaston%20Manor%2C%20Derbyshire.md).
 - Died 21 February 1873, aged 66.
 
-![external image 304779_001.jpg](../files/304779_001.jpg "external image 304779_001.jpg")\
+![external image 304779_001.jpg](../files/304779_001.jpg "external image 304779_001.jpg"){license="TODO"}\
 Mr Francis Wright of [Osmaston Manor](Osmaston%20Manor%2C%20Derbyshire.md). He was [High Sheriff of Nottinghamshire](http://en.wikipedia.org/wiki/High_Sheriff_of_Nottinghamshire) in 1842. Image from <http://www.thepeerage.com/p30478.htm#i304779>, which provides a lot more information about his family.
 
 See also <http://descentfromadam.wordpress.com/2010/12/01/francis-wright-of-osmaston-manor/>.

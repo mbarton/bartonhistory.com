@@ -16,9 +16,9 @@ The two Reverend Edwards were rectors of the local church St. Mary's, the latter
 
 The locations of the two remaining headstones are marked on the following map:
 
-![Broadwater and Worthing Cemetery.jpg](../files/Broadwater%20and%20Worthing%20Cemetery.jpg "Broadwater and Worthing Cemetery.jpg")
+![Broadwater and Worthing Cemetery.jpg](../files/Broadwater%20and%20Worthing%20Cemetery.jpg "Broadwater and Worthing Cemetery.jpg"){license="TODO"}
 
-![Edward King Elliott gravestone SMALL.JPG](../files/Edward%20King%20Elliott%20gravestone%20SMALL.JPG "Edward King Elliott gravestone SMALL.JPG")
+![Edward King Elliott gravestone SMALL.JPG](../files/Edward%20King%20Elliott%20gravestone%20SMALL.JPG "Edward King Elliott gravestone SMALL.JPG"){license="TODO"}
 
 The text reads:
 
@@ -32,7 +32,7 @@ The text reads:
 
 According to Christina, the flint wall behind the above grave may have once delineated the Rectory's garden, or other land belonging to Edward King Elliott, who is thought to sold land to the cemetery board. Further information would be appreciated.
 
-![Edward James Elliott gravestone SMALL.JPG](../files/Edward%20James%20Elliott%20gravestone%20SMALL.JPG "Edward James Elliott gravestone SMALL.JPG")
+![Edward James Elliott gravestone SMALL.JPG](../files/Edward%20James%20Elliott%20gravestone%20SMALL.JPG "Edward James Elliott gravestone SMALL.JPG"){license="TODO"}
 
 The text reads:
 

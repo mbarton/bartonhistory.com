@@ -3,7 +3,6 @@ title: "Alicia Boileau (1779-1851)"
 type: person
 birth_year: 1779
 death_year: 1851
-portrait: "../files/Alicia%20Boileau%20%281779-1851%29.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 grandmother.
@@ -18,7 +17,7 @@ The normally reliable [\*Red family tree book](_Red%20family%20tree%20book.md) g
 
 # Portrait
 
-![Alicia Boileau (1779-1851).jpg](../files/Alicia%20Boileau%20%281779-1851%29.jpg "Alicia Boileau (1779-1851).jpg")\
+![Alicia Boileau (1779-1851).jpg](../files/Alicia%20Boileau%20%281779-1851%29.jpg "Alicia Boileau (1779-1851).jpg") {credit="Robin Elliott through Charles Baron" license="TODO"}\
 This image, believed to be of Alicia, was kindly provided by Robin Elliott through his cousin [Charles Baron](Living%20connections.md#charles-baron), and is reproduced with his permission. It is thought to be a photograph of an oil miniature, the location of which is unknown. If you have this original, do please get in touch with us.
 
 # Mentions in [Emily's Memoir](_Memoirs%20of%20Emily%20Elliott.md)
@@ -47,15 +46,14 @@ This image, believed to be of Alicia, was kindly provided by Robin Elliott throu
 
 # Census
 
-![47 Portland Place 1851 census entry.jpg](../files/47%20Portland%20Place%201851%20census%20entry.jpg "47 Portland Place 1851 census entry.jpg")\
-Census image courtesy of [Charles Baron](Living%20connections.md#charles-baron). They had a lot of servants at [47 Portland Place, London](47%20Portland%20Place%2C%20London.md)!\
+![47 Portland Place 1851 census entry.jpg](../files/47%20Portland%20Place%201851%20census%20entry.jpg "47 Portland Place 1851 census entry.jpg") {credit="Charles Baron" license="TODO"}\
+They had a lot of servants at [47 Portland Place, London](47%20Portland%20Place%2C%20London.md)!\
 The census states Alicia's place of birth as Dublin, implying that her [father](Solomon%20Boileau%20%281745-1810%29.md) didn't move from Dublin to Chester until 1779 at the earliest.\
 Alicia died later in this year.
 
 # Memorials
 
-![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg")\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Alicia%20Elliott&grave=13642&personid=20623).
+![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 
 *In this Vault repose the mortal remains of **ALICIA** the beloved wife of [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
 *Also of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? who died on the 4th May, 1856, Aged 79 Years.*\
@@ -63,8 +61,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *Also of the [Rev. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md), Eldest Son of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE who died on the 1st July 1875, Aged 72 Years.*\
 *Also of [EMILY GERTRUDE](Emily%20Dougan%20%281806-1877%29.md), his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
-![St Marys Tattingstone monument to Alicia Boileau.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Alicia%20Boileau.jpg "St Marys Tattingstone monument to Alicia Boileau.jpg")\
-Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Elliott&grave=13639).
+![St Marys Tattingstone monument to Alicia Boileau.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Alicia%20Boileau.jpg "St Marys Tattingstone monument to Alicia Boileau.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 
 *NEAR THIS TABLET REPOSE THE MORTAL REMAINS OF **ALICIA**. FOR NEARLY FIFTY YEARS THE LOVING AND TENDERLY BELOVED WIFE OF [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE, OF THE EAST INDIA COMPANY'S BENGAL CIVIL SERVICE.*\
 *DESCENDED FROM THE ELDEST BRANCH OF THE [BOILEAUS](_Chronicles%20of%20Boileau.md) DE CASTELNAU, OF THE PROVINCE OF LANGUEDOC, WHO, AT THE REVOCATION OF THE EDICT OF NANTES, CHOOSING RATHER TO ABANDON THEIR COUNTRY THAN THE TRUTH OF GOD, TOOK REFUGE IN IRELAND FROM ROMISH PERSECUTION.*\

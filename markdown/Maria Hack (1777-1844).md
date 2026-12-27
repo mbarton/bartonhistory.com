@@ -3,7 +3,6 @@ title: "Maria Hack (1777-1844)"
 type: person
 birth_year: 1777
 death_year: 1844
-portrait: "../files/stephen%20hack%20and%20maria%20barton%201800%20SMALL.jpg"
 ---
 
 - [DBHB](Living%20connections.md#David%20Barton)'s great x4 half-aunt.
@@ -22,7 +21,7 @@ From <u>**The Oxford Encyclopedia of Children’s Literature (2006)**</u>: \
 # Marriage
 
 The following record is Public Record Office reference number RG 6/543:\
-![stephen hack and maria barton 1800 SMALL.jpg](../files/stephen%20hack%20and%20maria%20barton%201800%20SMALL.jpg "stephen hack and maria barton 1800 SMALL.jpg")
+![stephen hack and maria barton 1800 SMALL.jpg](../files/stephen%20hack%20and%20maria%20barton%201800%20SMALL.jpg "stephen hack and maria barton 1800 SMALL.jpg"){license="TODO"}
 
 "*On the <u>Seventh</u> Day of the <u>Second</u> Month, One Thousand <u>Eight</u> Hundred and .. <u>Stephen Hack</u> of <u>Chichester in the county of Sussex, Merchant</u>.... Son of <u>James Hack</u> of <u>the same place, Merchant</u> and <u>Priscilla</u> his Wife, and <u>Mary Barton</u>.... Daughter of <u>John Barton, late</u> of <u>London, Linen draper</u> and <u>Mary --ii--</u> his Wife* [<u>*both deceased*</u>]*, took each other in Marriage in a publick Assembly of the people called Quakers, in <u>Tottenham</u>, in the presence of us.*
 
@@ -41,7 +40,7 @@ The following record is Public Record Office reference number RG 6/543:\
 <u>*Mary Barton*</u>"
 
 **Portrait**\
-![Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg](../files/Maria%20Hack%20nee%20Mary%20Barton%201777-1844%20from%20Iola%20Mathews.jpg "Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg")\
+![Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg](../files/Maria%20Hack%20nee%20Mary%20Barton%201777-1844%20from%20Iola%20Mathews.jpg "Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg"){license="TODO"}\
 The portrait above was passed to me by Chris Durrant from [Iola Mathews](Living%20connections.md#iola-mathews). Note the striking similarity in pose and dress to the [portrait of her stepmother Elizabeth Horne (1760-1833)](Elizabeth%20Horne%20%281760-1833%29.md).
 
 # Publications

@@ -3,7 +3,6 @@ title: "Maria Done (1752-1784)"
 type: person
 birth_year: 1752
 death_year: 1784
-portrait: "../files/Maria%20Done%20silhouette.jpg"
 ---
 
 - Born 'Mary Done' on 12 March 1752, daughter of [John Done (b.1720)](John%20Done%20%28b.1720%29.md) and [Ellen Bradbury (b.1721)](Ellen%20Bradbury%20%28b.1721%29.md).
@@ -13,7 +12,7 @@ portrait: "../files/Maria%20Done%20silhouette.jpg"
 - Mother of [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.md) and [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md).
 - Died 1 March 1784, aged 31.
 
-![Maria Done silhouette.jpg](../files/Maria%20Done%20silhouette.jpg "Maria Done silhouette.jpg")
+![Maria Done silhouette.jpg](../files/Maria%20Done%20silhouette.jpg "Maria Done silhouette.jpg"){license="TODO"}
 
 # Children
 
