@@ -12,7 +12,7 @@ death_year: 1905
 
 This image of her shared gravestone was kindly provided by Mrs Christina Taylor of the The Friends of Broadwater & Worthing Cemetery ([www.fbwc.co.uk/](http://www.fbwc.co.uk/)):
 
-![Edward King Elliott gravestone SMALL.JPG](../files/Edward%20King%20Elliott%20gravestone%20SMALL.JPG "Edward King Elliott gravestone SMALL.JPG")
+![Edward King Elliott gravestone SMALL.JPG](../files/Edward%20King%20Elliott%20gravestone%20SMALL.JPG "Edward King Elliott gravestone SMALL.JPG"){license="TODO"}
 
 The text reads:
 

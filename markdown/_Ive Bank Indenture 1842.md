@@ -7,7 +7,7 @@ The current owners of [Ive Bank in Ivegill](Ive%20Bank%2C%20Ivegill.md) possess 
 
 The Lord of High Head Manor at this time was named 'Thomas Richmond Gale Braddyll*'* and it would seem that he and his ancestors were traditionally paid a small rent for the property, despite it being a 'freehold'!
 
-![Ive Bank Indenture 1842.JPG](../files/Ive%20Bank%20Indenture%201842.JPG "Ive Bank Indenture 1842.JPG")
+![Ive Bank Indenture 1842.JPG](../files/Ive%20Bank%20Indenture%201842.JPG "Ive Bank Indenture 1842.JPG"){license="TODO"}
 
 The following transcript was produced from photographs taken in November 2010. I have inserted paragraph breaks to aid in comprehension:
 

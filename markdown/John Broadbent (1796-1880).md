@@ -12,7 +12,7 @@ portrait: "../files/John%20and%20Esther%20Broadbent.jpg"
 - Married (on 17 May 1832, in Longwood, Huddersfield), [Esther Butterworth (1810-1879)](Esther%20Butterworth%20%281810-1879%29.md).
 - Died 1880, aged ~84.
 
-![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg")
+![John and Esther Broadbent.jpg](../files/John%20and%20Esther%20Broadbent.jpg "John and Esther Broadbent.jpg"){license="TODO"}
 
 More information is in [\*Broadbent 1976](_Broadbent%201976.md).
 

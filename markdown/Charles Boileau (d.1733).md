@@ -11,7 +11,7 @@ portrait: "../files/Charles%20%28ii%29%20Boileau.JPG"
 - Father of [Simeon Boileau (1717-1767)](Simeon%20Boileau%20%281717-1767%29.md).
 - Died 7 March 1733, aged ~60.
 
-![Charles (ii) Boileau.JPG](../files/Charles%20%28ii%29%20Boileau.JPG "Charles (ii) Boileau.JPG")\
+![Charles (ii) Boileau.JPG](../files/Charles%20%28ii%29%20Boileau.JPG "Charles (ii) Boileau.JPG"){license="TODO"}\
 Charles Boileau. Picture via James Sneyd at <http://www.burningviolin.org/family/>
 
 # Children

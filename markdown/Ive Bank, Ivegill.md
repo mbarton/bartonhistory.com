@@ -24,7 +24,7 @@ Certain details here are at variance with the published [\*Dalston parish record
 
 # Inscription
 
-![Ive Bank inscription in Ivegill.JPG](../files/Ive%20Bank%20inscription%20in%20Ivegill.JPG "Ive Bank inscription in Ivegill.JPG")
+![Ive Bank inscription in Ivegill.JPG](../files/Ive%20Bank%20inscription%20in%20Ivegill.JPG "Ive Bank inscription in Ivegill.JPG"){license="TODO"}
 
 Certainly above the door at Ive Bank there is an inscription matching the one described twice above, although it is over an external door not on a stone chimney-piece (unless there are two, or one which was later moved). It reads "IB:IB **U** 1694" (see above). It could perhaps stand for [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md) and <u>Isabell</u> Barton his wife. However at the moment there is scant solid evidence to corroborate the view that Bartons lived in this particular house. It could be a mistake made by earlier family historians.
 
@@ -34,7 +34,7 @@ The current owners of Ive Bank have in their possession a number of ancient deed
 
 There are also two manorial documents, found amongst the [\*ABH research notes](_ABH%20research%20notes.md), which relate to Ivegill and possibly to Ive Bank. The first is believed to describe the handing over of the property rights from the recently deceased [John Barton of Ivegill (d.1747)](John%20Barton%20of%20Ivegill%20%28d.1747%29.md) to his son [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md):
 
-![Richmond 1747 (Bernard Barton Ivegill property) .jpg](../files/Richmond%201747%20%28Bernard%20Barton%20Ivegill%20property%29%20.jpg "Richmond 1747 (Bernard Barton Ivegill property) .jpg")
+![Richmond 1747 (Bernard Barton Ivegill property) .jpg](../files/Richmond%201747%20%28Bernard%20Barton%20Ivegill%20property%29%20.jpg "Richmond 1747 (Bernard Barton Ivegill property) .jpg"){license="TODO"}
 
 "*9 Dec. 1747*
 
@@ -88,7 +88,7 @@ The second document, of which only a transcript is in my possession, then repeat
 
 # The Lanty Trough
 
-![Ive Bank outhouse with trough for ammonia.JPG](../files/Ive%20Bank%20outhouse%20with%20trough%20for%20ammonia.JPG "Ive Bank outhouse with trough for ammonia.JPG")
+![Ive Bank outhouse with trough for ammonia.JPG](../files/Ive%20Bank%20outhouse%20with%20trough%20for%20ammonia.JPG "Ive Bank outhouse with trough for ammonia.JPG"){license="TODO"}
 
 In the garden is a very old outhouse (above) which incorporates in the side wall on the right a 'lanty trough' (named after '[lant](http://en.wikipedia.org/wiki/Lant)') used for aging urine which could then be used for cleaning and bleaching. The inventor [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) was in the bleaching business. He was born in Ivegill (at least according to his [gravestone](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md#gravestone), although this detail was a later addition to a replacement headstone), but his mother [Ann (d.1748)](Ann%20%28d.1748%29.md) left him property not in Ivegill but in [Thomas Close](Bartons%20Farm%2C%20Thomas%20Close.md), a few miles to the south (where there is still a farm called Bartons Farm). There is no mention of Ive Bank in [her will](Ann%20%28d.1748%29.md#will) nor in that of her husband [John Barton of Ivegill (d.1747)](John%20Barton%20of%20Ivegill%20%28d.1747%29.md), who would in any case have been only a small child in 1694 when the inscription is dated.
 

@@ -58,7 +58,7 @@ The famous early travel writer met [Bernard Barton of Carlisle (1728-1773)](Bern
 
 # [Rev. Dr. Joseph Priestley (1733-1804)](http://en.wikipedia.org/wiki/Joseph_Priestley)
 
-[![external image 453px-Priestley.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Priestley.jpg/453px-Priestley.jpg "external image 453px-Priestley.jpg")](http://en.wikipedia.org/wiki/Joseph_Priestley)\
+*[Image no longer available: http://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Priestley.jpg/453px-Priestley.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Priestley.jpg/453px-Priestley.jpg)*\
 Now famous for [discovering oxygen](http://en.wikipedia.org/wiki/Oxygen#Discovery), [Priestley](http://en.wikipedia.org/wiki/Joseph_Priestley) was also a prominent religious non-conformist. [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md) met with Priestley in April 1787. He then wrote to Priestley in June to enlist his support for the anti-slavery cause (see [John Barton to Dr. Joseph Priestley, June 1787](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-dr-joseph-priestley-june-1787)).
 
 Priestley wrote a reply "*in which he tells me that he is now preparing for the press a set of Lectures w’ch he delivered at Warrington some years ago on History & General Policy. In them, he says, he has an article on the Slave Trade, in which he expresses himself pretty strongly. - He is pleased to add that he has particularly acknowledged the obligations "that human nature is under to our people, who have distinguished themselves so much on this occasion. If (says he) Africa be emancipated from their present cruel bondage they will owe it to the Quakers." This is more than common candour as the world now goes.*" (see [John Barton to William Roscoe, July 1787, R.C.246](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-july-1787-rc246)).
@@ -69,7 +69,7 @@ The next year Priestley published a 40 page pamphlet entitled <u>**A Sermon on t
 
 # [Rev. William Paley (1743-1805)](http://en.wikipedia.org/wiki/William_Paley)
 
-[![external image WilliamPaley.jpg](../files/WilliamPaley.jpg "external image WilliamPaley.jpg")](http://en.wikipedia.org/wiki/William_Paley)\
+[![external image WilliamPaley.jpg](../files/WilliamPaley.jpg "external image WilliamPaley.jpg"){license="TODO"}](http://en.wikipedia.org/wiki/William_Paley)\
 Now best known for his famous creationist '[watchmaker analogy](http://en.wikipedia.org/wiki/Watchmaker_analogy)'. Paley was the Vicar of Dalston (in the parish of which lies [Ivegill](Ivegill.md)) from 1780-1782 and then Archdeacon of Carlisle. He evidently knew [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md) who lived in Carlisle (and whose [father](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) was from Ivegill).
 
 In a [letter dated November 1787](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-november-1787-rc251), John writes "*I have not seen the English Review & shall not not till my return to town. The conductor of that publication seems to have a more than common share of malevolence abo’t him, & not infrequently attempts to damn what all the other reviewers agree in praising. I remember my friend **Paley** was one of those whose labours he attempted to depreciate, but to as little purpose as he now, I trust attempts to undervalue the author of the [Wrongs](http://www.brycchancarey.com/slavery/roscoe1.htm).*"
@@ -93,7 +93,7 @@ A new biography of Roscoe, "The Roscoes of Liverpool" has been published online 
 
 # [James Stephen (1758-1832)](http://en.wikipedia.org/wiki/James_Stephen_(politician)) and [Sir James Stephen (1789-1859)](http://en.wikipedia.org/wiki/James_Stephen_(undersecretary))
 
-[![external image James_Stephen_cropped.jpg](../files/James_Stephen_cropped.jpg "external image James_Stephen_cropped.jpg")](http://en.wikipedia.org/wiki/James_Stephen_(politician))\
+[![external image James_Stephen_cropped.jpg](../files/James_Stephen_cropped.jpg "external image James_Stephen_cropped.jpg"){license="TODO"}](http://en.wikipedia.org/wiki/James_Stephen_(politician))\
 James Stephen (above) was a lawyer, prominent abolitionist, and later an MP. His second marriage was to Sarah, sister of [William Wilberforce (see below)](Famous%20connections.md#William%20Wilberforce). He was a friend of [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md), and godfather to his daughters [Mary Stephen Dougan (1804-1881)](Mary%20Stephen%20Dougan%20%281804-1881%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md). A sweet letter written by an elderly James to Mary in 1831 is reproduced [here](_Correspondence%20of%20Mary%20Stephen%20Dougan.md).
 
 His son [Sir James Stephen (1789-1859)](http://en.wikipedia.org/wiki/James_Stephen_(civil_servant)) was British under-secretary of state for the colonies. In 1832 he was an executor of the will of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md). He married Jane Catherine Venn, niece of Charles' second wife [Eling Venn (1758-1843)](Eling%20Venn%20%281758-1843%29.md). Jane was the aunt of the mathematician [John Venn (creator of Venn diagrams)](http://en.wikipedia.org/wiki/John_Venn), and Sir James and Jane were grandparents of [Virginia Woolf](http://en.wikipedia.org/wiki/Virginia_Woolf).
@@ -104,7 +104,7 @@ After the death of [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md)
 
 # [Charles Simeon (1759-1836)](http://en.wikipedia.org/wiki/Charles_Simeon)
 
-[![external image CharlesSimeon.jpg](../files/CharlesSimeon.jpg "external image CharlesSimeon.jpg")](http://en.wikipedia.org/wiki/Charles_Simeon)\
+[![external image CharlesSimeon.jpg](../files/CharlesSimeon.jpg "external image CharlesSimeon.jpg"){license="TODO"}](http://en.wikipedia.org/wiki/Charles_Simeon)\
 The famous evangelist was a friend of the Elliotts, in particular [Mary Sophia Elliott (1790-1843)](Mary%20Sophia%20Elliott%20%281790-1843%29.md), according to the [\*Memoirs of Emily Elliott](_Memoirs%20of%20Emily%20Elliott.md). He performed the marriage of [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md), in 1831 at Holy Trinity Church, Marylebone Road, London (which was then only 3 years old).
 
 <a id="William Wilberforce"></a>
@@ -131,7 +131,7 @@ See also [\*Slave Trade Minutes 1787-1788](_Slave%20Trade%20Minutes%201787-1788.
 
 # [Emperor Akbar Shah II (1760-1837)](http://en.wikipedia.org/wiki/Akbar_Shah_II)
 
-[![external image Akbar_Shah_II_of_India.jpg](../files/Akbar_Shah_II_of_India.jpg "external image Akbar_Shah_II_of_India.jpg")](http://en.wikipedia.org/wiki/Akbar_Shah_II)
+[![external image Akbar_Shah_II_of_India.jpg](../files/Akbar_Shah_II_of_India.jpg "external image Akbar_Shah_II_of_India.jpg"){license="TODO"}](http://en.wikipedia.org/wiki/Akbar_Shah_II)
 
 The second-to-last Mughal Emperor of India, he was essentially a puppet of the [East India Company](http://en.wikipedia.org/wiki/British_East_India_Company), and their agent in his court was [Charles Elliott (1776-1856)](Charles%20Elliott%20%281776-1856%29.md). In his [grand-daughter's memoirs (p4)](_Memoirs%20of%20Emily%20Elliott.md#4), she writes that Shah was a "*state prisoner of Government and never moved out without my Grandfather, and a guard of 300 mounted men. This great man was so grateful to my Grandfather for getting his pension raised from £20,000 to £25,000 per annum, and finding it impossible to get this honorable Englishman to accept any pecuniary compensation for doing what he considered a mere act of justice, he induced my Grandfather to allow the little form of adopting my dear [Grandmother](Alicia%20Boileau%20%281779-1851%29.md) as one of his 'daughters'! - whereupon his real daughter placed on her finger a ring containing a single emerald, the largest I have ever seen except among Royal jewels. She gave this ring to my [Father](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) - and all my life, as long as he lived we knew it, & its story, on his finger.*"
 
@@ -141,7 +141,7 @@ A lengthier account describing Elliott's work in the court is given in [\*Hudson
 
 # The Macaulays
 
-[![external image Zachary_Macaulay.jpg](../files/Zachary_Macaulay.jpg "external image Zachary_Macaulay.jpg")](http://en.wikipedia.org/wiki/Zachary_Macaulay)[![external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg](../files/Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg "external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg"){credit="Maull & Polyblank" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg"}](http://en.wikipedia.org/wiki/Thomas_Babington_Macaulay,_1st_Baron_Macaulay)
+[![external image Zachary_Macaulay.jpg](../files/Zachary_Macaulay.jpg "external image Zachary_Macaulay.jpg"){license="TODO"}](http://en.wikipedia.org/wiki/Zachary_Macaulay)[![external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg](../files/Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg "external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg"){credit="Maull & Polyblank" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg"}](http://en.wikipedia.org/wiki/Thomas_Babington_Macaulay,_1st_Baron_Macaulay)
 
 According to [Emily Elliot's memoirs](_Memoirs%20of%20Emily%20Elliott.md), the Macaulay family were friends of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md). [Zachary Macaulay (1768-1838](http://en.wikipedia.org/wiki/Zachary_Macaulay); ABOVE LEFT), a prominent abolitionist, was also a good friend of [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md) ([Emily Elliott](Emily%20Elliott%20%281839-1924%29.md)'s maternal grandfather).
 
@@ -158,7 +158,7 @@ A well-known writer in his day, and a close friend of [Bernard Barton the Quaker
 
 # [Lord Byron (1788-1824)](http://en.wikipedia.org/wiki/Lord_byron)
 
-[![external image 800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg/800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg "external image 800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg")](http://en.wikipedia.org/wiki/Lord_byron)\
+*[Image no longer available: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg/800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg/800px-George_Gordon_Byron%2C_6th_Baron_Byron_by_Richard_Westall_%282%29.jpg)*\
 The famous "mad, bad and dangerous to know" poet sent a letter in 1812 to [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md), praising his work: "*I think more highly of your poetical talents than it would perhaps gratify you to hear expressed, for I believe from what I observe of your mind that you are above flattery*" while also urging him not to give up the day job: "*do not renounce writing, but never trust entirely to Authorship*" ([\*Byron letters pp178-179](_Byron%20letters.md)).
 
 <a id="Napoleon III"></a>
@@ -191,7 +191,7 @@ A close friend of [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%
 
 # The Keans: [Charles Kean (1811-1868)](http://en.wikipedia.org/wiki/Charles_Kean) and [Ellen Tree (1805-1880)](http://en.wikipedia.org/wiki/Ellen_Tree)
 
-[![external image Charles_Kean_Hamlet_1838.jpg](../files/Charles_Kean_Hamlet_1838.jpg "external image Charles_Kean_Hamlet_1838.jpg")](http://en.wikipedia.org/wiki/Charles_Kean)[![external image Ellen_Kean.jpg](../files/Ellen_Kean.jpg "external image Ellen_Kean.jpg")](http://en.wikipedia.org/wiki/Ellen_Tree)\
+[![external image Charles_Kean_Hamlet_1838.jpg](../files/Charles_Kean_Hamlet_1838.jpg "external image Charles_Kean_Hamlet_1838.jpg"){license="TODO"}](http://en.wikipedia.org/wiki/Charles_Kean)[![external image Ellen_Kean.jpg](../files/Ellen_Kean.jpg "external image Ellen_Kean.jpg"){license="TODO"}](http://en.wikipedia.org/wiki/Ellen_Tree)\
 Shakespearean actors and friends of [Mary Sophia Elliott (1790-1843)](Mary%20Sophia%20Elliott%20%281790-1843%29.md) and her relatives, according to the [\*Memoirs of Emily Elliott p2](_Memoirs%20of%20Emily%20Elliott.md#2).
 
 <a id="Karl Marx"></a>
@@ -220,7 +220,7 @@ In 1892, after [Dr William Henry Broadbent (1835-1907)](Sir%20William%20Henry%20
 
 # The Twisleton-Wykeham-Fiennes family
 
-[![external image Ranulph_Fiennes_2014.jpg](../files/Ranulph_Fiennes_2014.jpg "external image Ranulph_Fiennes_2014.jpg")](http://en.wikipedia.org/wiki/Ranulph_Fiennes)[![external image 430px-Ralph_Fiennes_cropped.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ralph_Fiennes_cropped.jpg/430px-Ralph_Fiennes_cropped.jpg "external image 430px-Ralph_Fiennes_cropped.jpg")](http://en.wikipedia.org/wiki/Ralph_Fiennes)[![external image JosephFiennes.png](../files/JosephFiennes.png "external image JosephFiennes.png"){credit="Sila from Spain" license="CC BY-SA 2.0" source="https://commons.wikimedia.org/wiki/File:JosephFiennes.png"}](http://en.wikipedia.org/wiki/Joseph_Fiennes)
+[![external image Ranulph_Fiennes_2014.jpg](../files/Ranulph_Fiennes_2014.jpg "external image Ranulph_Fiennes_2014.jpg")](http://en.wikipedia.org/wiki/Ranulph_Fiennes)*[Image no longer available: http://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ralph_Fiennes_cropped.jpg/430px-Ralph_Fiennes_cropped.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ralph_Fiennes_cropped.jpg/430px-Ralph_Fiennes_cropped.jpg)*[![external image JosephFiennes.png](../files/JosephFiennes.png "external image JosephFiennes.png"){credit="Sila from Spain" license="CC BY-SA 2.0" source="https://commons.wikimedia.org/wiki/File:JosephFiennes.png"}](http://en.wikipedia.org/wiki/Joseph_Fiennes)
 
 The second wife of [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) was the [Honourable Alexandra (Alex) Caroline Frances Twisleton-Wykeham-Fiennes (1862-1938)](http://thepeerage.com/p3914.htm#i39137) . She was the Great Aunt of the famous explorer [Ranulph Fiennes](http://en.wikipedia.org/wiki/Ranulph_Fiennes), as follows:
 

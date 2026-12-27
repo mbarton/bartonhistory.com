@@ -30,7 +30,7 @@ John Barton's will is available from the [\*Cumbria archive service](_Cumbria%20
 
 *[marked by] John Barton*"
 
-![JohnBarton1720Signature.jpg](../files/JohnBarton1720Signature.jpg "JohnBarton1720Signature.jpg"){credit="Cumbria archive service"}\
+![JohnBarton1720Signature.jpg](../files/JohnBarton1720Signature.jpg "JohnBarton1720Signature.jpg") {credit="Cumbria archive service" license="TODO"}\
 (Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
 
 # Notes on the Will
@@ -43,12 +43,12 @@ John Barton's will is available from the [\*Cumbria archive service](_Cumbria%20
 
 - The will names two sons: the elder called William and the younger called John. Both sons seem to have signed their own names (while their mother Isabell left her mark) on the 1720 probate of John Barton's will (below left):
 
-![JohnBarton1747Signature.jpg](../files/JohnBarton1747Signature.jpg "JohnBarton1747Signature.jpg")![JohnBarton1747WillSignature.jpg](../files/JohnBarton1747WillSignature.jpg "JohnBarton1747WillSignature.jpg"){credit="Cumbria archive service"}\
+![JohnBarton1747Signature.jpg](../files/JohnBarton1747Signature.jpg "JohnBarton1747Signature.jpg"){license="TODO"}![JohnBarton1747WillSignature.jpg](../files/JohnBarton1747WillSignature.jpg "JohnBarton1747WillSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
 (Extracts from scans provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
 
 - Taking into account the passage of years and the frailty of a man writing his will, the 1720 signature of the son John could be said to match that (above right) on the 1747 will of [John Barton of Ivegill (d.1747)](John%20Barton%20of%20Ivegill%20%28d.1747%29.md). However the signature does *also* rather resemble the signature of a John Barton written in 1763, on the probate of the will of [William Barton (1700-1763)](William%20Barton%20%281700-1763%29.md):
 
-![William Barton 1763 will probate signatures.jpg](../files/William%20Barton%201763%20will%20probate%20signatures.jpg "William Barton 1763 will probate signatures.jpg")
+![William Barton 1763 will probate signatures.jpg](../files/William%20Barton%201763%20will%20probate%20signatures.jpg "William Barton 1763 will probate signatures.jpg"){license="TODO"}
 
 - The will states that on the 6 February 1715 the younger son John was under 21 (therefore born after 6 February 1694, though likely not later than 1702).
 

@@ -11,7 +11,7 @@ portrait: "../files/Alicia%20Eling%20Elliott%201832-1912.jpg"
 - Married (on 2 October 1863, in Berne, Switzerland) [Rev. John Brettle Cane (1828-1896)](Rev.%20John%20Brettle%20Cane%20%281828-1896%29.md).
 - Died in 1912, aged ~80.
 
-![Alicia Eling Elliott 1832-1912.jpg](../files/Alicia%20Eling%20Elliott%201832-1912.jpg "Alicia Eling Elliott 1832-1912.jpg")
+![Alicia Eling Elliott 1832-1912.jpg](../files/Alicia%20Eling%20Elliott%201832-1912.jpg "Alicia Eling Elliott 1832-1912.jpg"){license="TODO"}
 
 # Children
 

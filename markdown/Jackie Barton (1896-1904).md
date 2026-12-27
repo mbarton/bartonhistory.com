@@ -10,7 +10,7 @@ portrait: "../files/Jackie%20Jack%20and%20John%20Barton.jpg"
 - Full name 'John Thornton Barton' but known as 'Jackie'.
 - Died 4 November 1904, aged 8.
 
-![Jackie Jack and John Barton.jpg](../files/Jackie%20Jack%20and%20John%20Barton.jpg "Jackie Jack and John Barton.jpg")\
+![Jackie Jack and John Barton.jpg](../files/Jackie%20Jack%20and%20John%20Barton.jpg "Jackie Jack and John Barton.jpg"){license="TODO"}\
 Jackie with his father [Jack](Rev.%20Jack%20Barton%20%281866-1941%29.md) and grandfather [John](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md), ~1901.
 
 "*On May 22nd* [1896] *[Jack](Rev.%20Jack%20Barton%20%281866-1941%29.md)'s first-born was given to us all, and '**Jackie**' was a very special loan to the family for 8½ bright happy years - but God took him November 1904.*" [\*Memoirs of Emily Elliott p112](_Memoirs%20of%20Emily%20Elliott.md#112).

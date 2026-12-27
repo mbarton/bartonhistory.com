@@ -18,7 +18,7 @@ death_year: 1875
 # Portrait
 
 A photographic portrait of Edward Bishop Elliott in the 1860s is in the collection of the National Portrait Gallery (see [here](http://www.npg.org.uk/collections/search/portraitLarge/mw147813/Edward-Bishop-Elliott)):\
-![external image mw147813.jpg](http://images.npg.org.uk/790_500/1/3/mw147813.jpg "external image mw147813.jpg")
+*[Image no longer available: http://images.npg.org.uk/790_500/1/3/mw147813.jpg](http://images.npg.org.uk/790_500/1/3/mw147813.jpg)*
 
 # Children
 

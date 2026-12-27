@@ -18,7 +18,7 @@ portrait: "../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jp
 - Father of [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.md), [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md), and [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md).
 - Died 4 April 1789, aged 34, before his son [John](John%20Barton%20Senior%20%281789-1852%29.md) was born.
 
-![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg")\
+![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg"){license="TODO"}\
 Portrait of John Barton the Elder. See [here](The%20portrait%20of%20John%20Barton%20the%20Elder.md) for more information on the picture.
 
 John Barton (commonly dubbed 'the Elder' to distinguish him from several related John Bartons) was born in [Ivegill](Ivegill.md), Cumbria, the eldest son of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) who moved to the nearby city of Carlisle and established a bleaching business there. Bernard died when John was only 19 or 20 years old, and John took over the family business even though he found much more pleasure in academic interests such as mathematics, theology, philosophy and politics. In his early 20s, John started to write semi-regular [opinion pieces](_John%20Barton%20the%20Elder%20Correspondence.md#John Barton in the Cumberland Pacquet, April 22 1777) which were published in local newspaper 'The Cumberland Pacquet' under the pen-name 'Hiero'. He fell in love with a Quaker girl called [Maria Done (1752-1784)](Maria%20Done%20%281752-1784%29.md), but her family did not approve of him. He attempted to win them over, becoming a Quaker in the process.
@@ -37,11 +37,11 @@ John was schooled by a Mr. Lowthion in Newcastle, and his father received a glow
 
 # A Treatise on Mensuration
 
-![John Barton's Treatise on Mensuration.jpg](../files/John%20Barton%27s%20Treatise%20on%20Mensuration.jpg "John Barton's Treatise on Mensuration.jpg")
+![John Barton's Treatise on Mensuration.jpg](../files/John%20Barton%27s%20Treatise%20on%20Mensuration.jpg "John Barton's Treatise on Mensuration.jpg"){license="TODO"}
 
 This book 'A Treatise on Mensuration' (meaning the art of measurement) was handwritten by John, but does not appear to have been formally published. It demonstrates his love of mathematics.\
-![Page from John Bartons Treatise on Mensuration a.jpg](../files/Page%20from%20John%20Bartons%20Treatise%20on%20Mensuration%20a.jpg "Page from John Bartons Treatise on Mensuration a.jpg")\
-![Page from John Bartons Treatise on Mensuration b.jpg](../files/Page%20from%20John%20Bartons%20Treatise%20on%20Mensuration%20b.jpg "Page from John Bartons Treatise on Mensuration b.jpg")
+![Page from John Bartons Treatise on Mensuration a.jpg](../files/Page%20from%20John%20Bartons%20Treatise%20on%20Mensuration%20a.jpg "Page from John Bartons Treatise on Mensuration a.jpg"){license="TODO"}\
+![Page from John Bartons Treatise on Mensuration b.jpg](../files/Page%20from%20John%20Bartons%20Treatise%20on%20Mensuration%20b.jpg "Page from John Bartons Treatise on Mensuration b.jpg"){license="TODO"}
 
 # Writing
 
@@ -51,7 +51,7 @@ John wrote many letters, especially to his friend [William Roscoe](Famous%20conn
 
 The following advertisement (a photocopy of which was found in the [\*ABH research notes](_ABH%20research%20notes.md)) shows John selling his house prior to his move to London.
 
-![John Barton selling house in English Street 1782 SMALL.jpg](../files/John%20Barton%20selling%20house%20in%20English%20Street%201782%20SMALL.jpg "John Barton selling house in English Street 1782 SMALL.jpg")\
+![John Barton selling house in English Street 1782 SMALL.jpg](../files/John%20Barton%20selling%20house%20in%20English%20Street%201782%20SMALL.jpg "John Barton selling house in English Street 1782 SMALL.jpg"){license="TODO"}\
 "*DWELLING-HOUSE in CARLISLE.*
 
 *TO be LET or SOLD, by Private Contract, a new, handsome and convenient Freehold DWELLING HOUSE, pleasantly situated in **English Street, Carlisle**, and consisting of a Parlour, and Two Kitchens on the Ground Floor; a Drawing Room, and two Lodging-Rooms on the First Floor; Three Lodging-Rooms, with a lagre light Closet on the Second Floor, large Garrets which may be fitted up as Lodging-Rooms at a small Expence; also excellent Cellars, and a good Yard.*
@@ -63,7 +63,7 @@ The following advertisement (a photocopy of which was found in the [\*ABH resear
 # Second Marriage
 
 The following document is Public Record Office reference RG 6/965. This notice shares a page with a 1788 marriage notice for Samuel Hoare of Stoke Newington, who was one of the other members of the [Society for Effecting the Abolition of the Slave Trade](_Slave%20Trade%20Minutes%201787-1788.md):\
-![john barton and elizabeth horne 1787 SMALL.jpg](../files/john%20barton%20and%20elizabeth%20horne%201787%20SMALL.jpg "john barton and elizabeth horne 1787 SMALL.jpg")
+![john barton and elizabeth horne 1787 SMALL.jpg](../files/john%20barton%20and%20elizabeth%20horne%201787%20SMALL.jpg "john barton and elizabeth horne 1787 SMALL.jpg"){license="TODO"}
 
 "*The <u>Thirteenth</u> Day of the <u>Twelfth</u> Month, One Thousand <u>Seven</u> Hundred and <u>Eighty Seven</u>..... <u>John Barton</u> of <u>Hertford, Maltster</u>..... Son of <u>Bernard Barton</u>.... of <u>the City of Carlisle in the County of Cumberland, Linen Manufacturer</u> and <u>Mary</u>.. his Wife..... and <u>Eliz.th Horne</u> ..... Daughter of <u>Thomas Horne, Citizen of London, and Clothworker</u>..... and <u>Mary</u> his Wife, were married in a publick Assembly of the People called QUAKERS, in <u>Red Cross Street, Park</u> in the <u>Boro</u> of <u>Southwark</u>**.*
 

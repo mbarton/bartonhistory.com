@@ -5,7 +5,7 @@ type: page
 
 **<u>The Oeconomy of Charity or an Address to Ladies concerning Sunday Schools; the Establishment of School of Industry under Female Inspection; and the distribution of voluntary benefactions</u> (1787) by [Sarah Trimmer](http://en.wikipedia.org/wiki/Sarah_Trimmer)** (London, Longman T., Robinson G.G.J. & J., Johnson J.).
 
-[![external image 459px-Sarah_Trimmer_by_Henry_Howard.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Sarah_Trimmer_by_Henry_Howard.jpg/459px-Sarah_Trimmer_by_Henry_Howard.jpg "external image 459px-Sarah_Trimmer_by_Henry_Howard.jpg")](http://en.wikipedia.org/wiki/Sarah_Trimmer)\
+*[Image no longer available: http://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Sarah_Trimmer_by_Henry_Howard.jpg/459px-Sarah_Trimmer_by_Henry_Howard.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Sarah_Trimmer_by_Henry_Howard.jpg/459px-Sarah_Trimmer_by_Henry_Howard.jpg)*\
 The author, Mrs. Sarah Trimmer. Image from [Wikipedia](http://en.wikipedia.org/wiki/Sarah_Trimmer).
 
 # Excerpts from 1787 version
@@ -74,7 +74,7 @@ Extracts from the book are in the [\*NJB family archive](_NJB%20family%20archive
 
 *Plate 1st*
 
-![Trimmer Plate 1.jpg](../files/Trimmer%20Plate%201.jpg "Trimmer Plate 1.jpg")
+![Trimmer Plate 1.jpg](../files/Trimmer%20Plate%201.jpg "Trimmer Plate 1.jpg"){license="TODO"}
 
 [What follows is set in columns headed "[Scantling](http://en.wikipedia.org/wiki/Scantling)" with column headers "Inches" and "Inches", however for clarity I have here inserted "inches" and "by" in between the numbers given.]
 
@@ -108,7 +108,7 @@ Extracts from the book are in the [\*NJB family archive](_NJB%20family%20archive
 
 *Plate 2d.*
 
-![Trimmer Plate 2.jpg](../files/Trimmer%20Plate%202.jpg "Trimmer Plate 2.jpg")
+![Trimmer Plate 2.jpg](../files/Trimmer%20Plate%202.jpg "Trimmer Plate 2.jpg"){license="TODO"}
 
 *Represents the full size of the bobbin, which is almost exactly the same as that used in the common spinning-wheel; the principal difference consisting in this, that as the bobbin of the common spinning wheel is carried round by a band, the bobbins of this machine are carried round by pressing on the upper surface of the rim, or pulley, of the large wheel described in plate 1st.*
 

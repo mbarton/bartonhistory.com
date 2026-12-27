@@ -9,9 +9,9 @@ type: page
 
 This letter was kindly sent to me by [Charles Baron](Living%20connections.md#charles-baron).
 
-![Letter from James Stephen to Mary Dougan 1831 p2.jpg](../files/Letter%20from%20James%20Stephen%20to%20Mary%20Dougan%201831%20p2.jpg "Letter from James Stephen to Mary Dougan 1831 p2.jpg")\
-![Letter from James Stephen to Mary Dougan 1831 p3.jpg](../files/Letter%20from%20James%20Stephen%20to%20Mary%20Dougan%201831%20p3.jpg "Letter from James Stephen to Mary Dougan 1831 p3.jpg")\
-![Letter from James Stephen to Mary Dougan 1831 p4.jpg](../files/Letter%20from%20James%20Stephen%20to%20Mary%20Dougan%201831%20p4.jpg "Letter from James Stephen to Mary Dougan 1831 p4.jpg")
+![Letter from James Stephen to Mary Dougan 1831 p2.jpg](../files/Letter%20from%20James%20Stephen%20to%20Mary%20Dougan%201831%20p2.jpg "Letter from James Stephen to Mary Dougan 1831 p2.jpg"){license="TODO"}\
+![Letter from James Stephen to Mary Dougan 1831 p3.jpg](../files/Letter%20from%20James%20Stephen%20to%20Mary%20Dougan%201831%20p3.jpg "Letter from James Stephen to Mary Dougan 1831 p3.jpg"){license="TODO"}\
+![Letter from James Stephen to Mary Dougan 1831 p4.jpg](../files/Letter%20from%20James%20Stephen%20to%20Mary%20Dougan%201831%20p4.jpg "Letter from James Stephen to Mary Dougan 1831 p4.jpg"){license="TODO"}
 
 [Addressed to] *Miss Dougan, [Prospect Street, Reading](https://maps.google.co.uk/maps?ll=51.454488,-0.986302&spn=0.003557,0.009645&t=m&z=17)*
 

@@ -24,7 +24,7 @@ The [Chronicles of Boileau](_Chronicles%20of%20Boileau.md) says that Solomon was
 # Second Marriage
 
 After his first wife Dorothea died in 1789, aged 44, Solomon got remarried three years later, to Lucy Slater, who at ~21 years old was younger than some of Solomon's daughters. In his will (below) Solomon writes "*having been married to my present dear and beloved wife on the fourth day of April 1792 (as will appear by the register book of St Ann's Church Liverpool)*". However the register in question lists the marriage as taking place of 3 April!\
-![Solomon Boileau and Lucy Slater marriage register 1792.jpg](../files/Solomon%20Boileau%20and%20Lucy%20Slater%20marriage%20register%201792.jpg "Solomon Boileau and Lucy Slater marriage register 1792.jpg")
+![Solomon Boileau and Lucy Slater marriage register 1792.jpg](../files/Solomon%20Boileau%20and%20Lucy%20Slater%20marriage%20register%201792.jpg "Solomon Boileau and Lucy Slater marriage register 1792.jpg"){license="TODO"}
 
 # Move from Dublin to Chester
 

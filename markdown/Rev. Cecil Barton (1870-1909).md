@@ -18,7 +18,7 @@ portrait: "../files/Cecil%20Edward%20Barton%201870-1909.jpg"
 - Father of [Ronald Barton (1901-1986)](Ronald%20Barton%20%281901-1986%29.md).
 - Died young 3 October 1909, aged 39.
 
-![Cecil Edward Barton 1870-1909.jpg](../files/Cecil%20Edward%20Barton%201870-1909.jpg "Cecil Edward Barton 1870-1909.jpg")![Rev Cecil Edward Barton.jpg](../files/Rev%20Cecil%20Edward%20Barton.jpg "Rev Cecil Edward Barton.jpg")\
+![Cecil Edward Barton 1870-1909.jpg](../files/Cecil%20Edward%20Barton%201870-1909.jpg "Cecil Edward Barton 1870-1909.jpg"){license="TODO"}![Rev Cecil Edward Barton.jpg](../files/Rev%20Cecil%20Edward%20Barton.jpg "Rev Cecil Edward Barton.jpg"){license="TODO"}\
 Two portraits of Cecil.
 
 # Mentions in the [memoirs of his mother Emily](_Memoirs%20of%20Emily%20Elliott.md)
@@ -37,15 +37,15 @@ Two portraits of Cecil.
 
 *“On October 21* [1896] *Cecil and Esther were married at [Murree](http://en.wikipedia.org/wiki/Murree), in India* [now Pakistan]*, by good [Bishop Matthews](http://en.wikipedia.org/wiki/Henry_James_Matthew) of [Lahore](http://en.wikipedia.org/wiki/Lahore). [Arthur](Arthur%20Elliott%20Barton%20%281864-1931%29.md) was alas! the only one to represent the family, and he sent us a delightful account of that happy and festive occasion. [Colonel](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) & Mrs. Broadbent grudged nothing to their sweet and only daughter - and the Mother (our friend [Dora Nicholson](Dora%20Nicholson%20%281844-1897%29.md) of early Calcutta days) quite accepted Cecil as a son, during the eight months she lived after this marriage - after which a sudden illness called her 'Home'. After a brief honeymoon this young couple settled down in [Multan](http://en.wikipedia.org/wiki/Multan) to work there for two years.”* [p112](_Memoirs%20of%20Emily%20Elliott.md#112)
 
-![Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg](../files/Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20SMALL.jpg "Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg")\
+![Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg](../files/Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20SMALL.jpg "Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg"){license="TODO"}\
 Cecil & Esther's wedding on 21 October 1896 at [Murree, now in Pakistan](http://en.wikipedia.org/wiki/Murree). A larger version of the photograph and information about the guests can be found [here](_Cecil%20%26%20Esther%27s%20wedding%20photos%2C%201896.md).
 
-![Cecil Barton & Esther with Teddie aged 19 months and Dora & Joan aged 4 months Taken April 1899.jpg](../files/Cecil%20Barton%20%26%20Esther%20with%20Teddie%20aged%2019%20months%20and%20Dora%20%26%20Joan%20aged%204%20months%20Taken%20April%201899.jpg "Cecil Barton & Esther with Teddie aged 19 months and Dora & Joan aged 4 months Taken April 1899.jpg")\
+![Cecil Barton & Esther with Teddie aged 19 months and Dora & Joan aged 4 months Taken April 1899.jpg](../files/Cecil%20Barton%20%26%20Esther%20with%20Teddie%20aged%2019%20months%20and%20Dora%20%26%20Joan%20aged%204%20months%20Taken%20April%201899.jpg "Cecil Barton & Esther with Teddie aged 19 months and Dora & Joan aged 4 months Taken April 1899.jpg"){license="TODO"}\
 Cecil with his wife [Esther](Esther%20Broadbent%20%281873-1959%29.md), the twins [Dora](Dora%20Barton%20%281898-1962%29.md) & Joan (on Esther's knee), and ['Teddie'](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md) (standing by Cecil), April 1899.
 
 *“I have omitted to say that in December 1904 the Cecils, and their little family of four (including [Ronald](Ronald%20Barton%20%281901-1986%29.md) and [Douglas](Dr.%20Douglas%20Barton%20%281902-1958%29.md); [Joan](Joan%20Barton%20%281898-1900%29.md), [Dora](Dora%20Barton%20%281898-1962%29.md)'s twin, had died of typhoid in 1900) returned home from Kashmir. Having said farewell to India, at least for a time, on account of his own health, and his children's, Cecil undertook deputation work for C.M.S. for some months; and they found a nice pied-à-terre at [Gishurst Cottage](http://www.exploringsurreyspast.org.uk/GetRecord/SHHER_15251), near us at Weybridge. It was delightful to have them home this quiet winter.”* [p129](_Memoirs%20of%20Emily%20Elliott.md#129)
 
-![Jessie Arthur Jackie Susan Bernard Joan Cecil Ted Esther and Dora.jpg](../files/Jessie%20Arthur%20Jackie%20Susan%20Bernard%20Joan%20Cecil%20Ted%20Esther%20and%20Dora.jpg "Jessie Arthur Jackie Susan Bernard Joan Cecil Ted Esther and Dora.jpg")\
+![Jessie Arthur Jackie Susan Bernard Joan Cecil Ted Esther and Dora.jpg](../files/Jessie%20Arthur%20Jackie%20Susan%20Bernard%20Joan%20Cecil%20Ted%20Esther%20and%20Dora.jpg "Jessie Arthur Jackie Susan Bernard Joan Cecil Ted Esther and Dora.jpg"){license="TODO"}\
 From left to right: [Jessie](Jessie%20Barton%20%281874-1955%29.md), [Jack](Rev.%20Jack%20Barton%20%281866-1941%29.md), [Jackie](Jackie%20Barton%20%281896-1904%29.md), [Susan](Susan%20Thornton%20%281875-1958%29.md), [Bernard](Bernard%20Cecil%20Leslie%20Barton%20%281898-1992%29.md), [Joan](Joan%20Barton%20%281898-1900%29.md), **Cecil**, [Ted](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md), [Esther](Esther%20Broadbent%20%281873-1959%29.md) and [Dora](Dora%20Barton%20%281898-1962%29.md).
 
 # Mountaineering Journals

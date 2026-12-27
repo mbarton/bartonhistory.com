@@ -658,7 +658,7 @@ type: page
 *Most affectionately etc.*\
 *M. Done*
 
-![Maria Done to Betty Griffies, ~1774 (R.C.1259) p3.jpg](../files/Maria%20Done%20to%20Betty%20Griffies%2C%20~1774%20%28R.C.1259%29%20p3.jpg "Maria Done to Betty Griffies, ~1774 (R.C.1259) p3.jpg")
+![Maria Done to Betty Griffies, ~1774 (R.C.1259) p3.jpg](../files/Maria%20Done%20to%20Betty%20Griffies%2C%20~1774%20%28R.C.1259%29%20p3.jpg "Maria Done to Betty Griffies, ~1774 (R.C.1259) p3.jpg"){license="TODO"}
 
 ---
 
@@ -1012,7 +1012,7 @@ type: page
 
 *M. Bewley*
 
-![Martha Done, February 1784 p3.jpg](../files/Martha%20Done%2C%20February%201784%20p3.jpg "Martha Done, February 1784 p3.jpg")
+![Martha Done, February 1784 p3.jpg](../files/Martha%20Done%2C%20February%201784%20p3.jpg "Martha Done, February 1784 p3.jpg"){license="TODO"}
 
 ---
 

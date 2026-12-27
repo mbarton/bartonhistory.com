@@ -10,7 +10,7 @@ Property apparently left to [Bernard Barton of Carlisle (1728-1773)](Bernard%20B
 
 According to Andrew Humphries, most of the current buildings date to the 19th century, but there is one inscription that certainly seems older:
 
-![Bartons Farm Thomas Close inscription.JPG](../files/Bartons%20Farm%20Thomas%20Close%20inscription.JPG "Bartons Farm Thomas Close inscription.JPG")\
+![Bartons Farm Thomas Close inscription.JPG](../files/Bartons%20Farm%20Thomas%20Close%20inscription.JPG "Bartons Farm Thomas Close inscription.JPG"){license="TODO"}\
 It appears to read "17 BB 14": possibly meaning "B. Barton 1714"?
 
 [\*Maupin 1980](_Maupin%201980.md) suggests that the ancestors of [Robert Barton (1747-1795)](Robert%20Barton%20%281747-1795%29.md) were from "*Ivegill and Thomasclose*", although Richard Hargreaves disputes that lineage and has Robert as the son of [William Barton (1700-1763)](William%20Barton%20%281700-1763%29.md), finding no reference to Thomas Close.

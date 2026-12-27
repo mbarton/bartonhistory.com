@@ -10,7 +10,7 @@ portrait: "../files/Butterworth%20Broadbent.jpg"
 - Married (in 1862 at St John's Church, Holmfirth) [Julia Minerva Harpin](Julia%20Minerva%20Harpin.md).
 - Died in 1873, aged ~36.
 
-![Butterworth Broadbent.jpg](../files/Butterworth%20Broadbent.jpg "Butterworth Broadbent.jpg")
+![Butterworth Broadbent.jpg](../files/Butterworth%20Broadbent.jpg "Butterworth Broadbent.jpg"){license="TODO"}
 
 Biography in [\*Broadbent 1976 p22](_Broadbent%201976.md#2. Butterworth).
 

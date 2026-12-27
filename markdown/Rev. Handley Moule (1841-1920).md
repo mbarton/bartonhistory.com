@@ -15,10 +15,10 @@ portrait: "http://freepages.genealogy.rootsweb.ancestry.com/~fordingtondorset/Im
 - Wrote the preface in '[John Barton: a Memoir (1910)](_Barton%201910.md)' by John's son [Cecil](Rev.%20Cecil%20Barton%20%281870-1909%29.md).
 - Died 8 May 1920, aged 78.
 
-![external image HandleyCarrGlynMoule.jpg](http://freepages.genealogy.rootsweb.ancestry.com/~fordingtondorset/Images/HandleyCarrGlynMoule.jpg "external image HandleyCarrGlynMoule.jpg")\
+*[Image no longer available: http://freepages.genealogy.rootsweb.ancestry.com/~fordingtondorset/Images/HandleyCarrGlynMoule.jpg](http://freepages.genealogy.rootsweb.ancestry.com/~fordingtondorset/Images/HandleyCarrGlynMoule.jpg)*\
 (Image from <http://freepages.genealogy.rootsweb.ancestry.com/~fordingtondorset/Files/FordingtonHandleyCarrGlynMoule1841-1920.html>)
 
-![external image dur_dac_39_624x544.jpg](http://static.bbci.co.uk/arts/yourpaintings/images/paintings/dac/624x544/dur_dac_39_624x544.jpg "external image dur_dac_39_624x544.jpg")\
+*[Image no longer available: http://static.bbci.co.uk/arts/yourpaintings/images/paintings/dac/624x544/dur_dac_39_624x544.jpg](http://static.bbci.co.uk/arts/yourpaintings/images/paintings/dac/624x544/dur_dac_39_624x544.jpg)*\
 (Image from the [Auckland Castle collection](http://www.bbc.co.uk/arts/yourpaintings/galleries/collections/auckland-castle-352), reproduced on the [BBC's "Your Paintings" site](http://www.bbc.co.uk/arts/yourpaintings/paintings/handley-moule-18411920-bishop-of-durham-19011920-43621).)
 
 # Children

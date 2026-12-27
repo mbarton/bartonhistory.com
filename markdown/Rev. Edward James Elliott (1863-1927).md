@@ -13,7 +13,7 @@ portrait: "../files/Edward%20James%20Elliott%20SMALL.JPG"
 # Portrait
 
 The image of the following portrait, from St. Mary's Church in Broadwater, was kindly provided by Mrs Christina Taylor with help and permission from Rev. Irwin-Clark:\
-![Edward James Elliott SMALL.JPG](../files/Edward%20James%20Elliott%20SMALL.JPG "Edward James Elliott SMALL.JPG"){credit="Mrs Christina Taylor"}
+![Edward James Elliott SMALL.JPG](../files/Edward%20James%20Elliott%20SMALL.JPG "Edward James Elliott SMALL.JPG") {credit="Mrs Christina Taylor" license="TODO"}
 
 # Children
 
@@ -25,7 +25,7 @@ With [Edith Helen Willey](Edith%20Helen%20Willey.md):
 
 This image of his shared gravestone was kindly provided by Mrs Christina Taylor of the The Friends of Broadwater & Worthing Cemetery ([www.fbwc.co.uk/](http://www.fbwc.co.uk/)):
 
-![Edward James Elliott gravestone SMALL.JPG](../files/Edward%20James%20Elliott%20gravestone%20SMALL.JPG "Edward James Elliott gravestone SMALL.JPG")
+![Edward James Elliott gravestone SMALL.JPG](../files/Edward%20James%20Elliott%20gravestone%20SMALL.JPG "Edward James Elliott gravestone SMALL.JPG"){license="TODO"}
 
 The text reads:
 

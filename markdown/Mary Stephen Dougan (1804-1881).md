@@ -45,5 +45,5 @@ With [Richard Walkden (d.1880)](Richard%20Walkden%20%28d.1880%29.md):
 
 # Gravestone
 
-![Mary Stephen Walkden nee Dougan gravestone in Christchurch NZ.jpg](../files/Mary%20Stephen%20Walkden%20nee%20Dougan%20gravestone%20in%20Christchurch%20NZ.jpg "Mary Stephen Walkden nee Dougan gravestone in Christchurch NZ.jpg"){credit="Laurel Rockliff"}\
+![Mary Stephen Walkden nee Dougan gravestone in Christchurch NZ.jpg](../files/Mary%20Stephen%20Walkden%20nee%20Dougan%20gravestone%20in%20Christchurch%20NZ.jpg "Mary Stephen Walkden nee Dougan gravestone in Christchurch NZ.jpg") {credit="Laurel Rockliff" license="TODO"}\
 Gravestone in [Barrhill](https://maps.google.co.uk/maps?f=q&source=s_q&hl=en&geocode=&q=Barrhill,+NZ&aq=&sll=-43.6711,171.855011&sspn=0.0632,0.154324&ie=UTF8&hq=&hnear=Barrhill,+Canterbury,+New+Zealand&z=12) cemetery, New Zealand. Photo courtesy of [Laurel Rockliff](Living%20connections.md#Laurel%20Rockliff).

@@ -9,7 +9,7 @@ type: person
 - [Provost](http://en.wikipedia.org/wiki/Provost_(civil)#France) of Paris from 1261, appointed by [King Louis IX of France (Saint Louis)](http://en.wikipedia.org/wiki/King_Louis_IX). Etienne's wikipedia entry is [here](http://en.wikipedia.org/wiki/%C3%89tienne_Boileau).
 - Died ~1269-1271.
 
-[![external image 450px-Hotel_de_ville_paris039.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Hotel_de_ville_paris039.jpg/450px-Hotel_de_ville_paris039.jpg "external image 450px-Hotel_de_ville_paris039.jpg")](http://fr.wikipedia.org/wiki/%C3%89tienne_Boileau)\
+*[Image no longer available: http://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Hotel_de_ville_paris039.jpg/450px-Hotel_de_ville_paris039.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Hotel_de_ville_paris039.jpg/450px-Hotel_de_ville_paris039.jpg)*\
 Statue (non-contemporaneous) of Etienne Boileau on the facade of the [Hotel De Ville in Paris](http://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Paris). (from [French Wikipedia](http://fr.wikipedia.org/wiki/%C3%89tienne_Boileau))
 
 Ironically, although [Emily Elliott's](Emily%20Elliott%20%281839-1924%29.md) descent from Etienne Boileau is uncertain, her descent from [King Louis IX](http://en.wikipedia.org/wiki/King_Louis_IX)'s great grandfather [Louis VII](http://en.wikipedia.org/wiki/Louis_VII_of_France) is [rather better documented](Royal%20ancestry.md#french-kings)!

@@ -6,7 +6,7 @@ type: page
 <u>**Fair Minute book of the [London Committee for the Abolition of the Slave Trade](http://en.wikipedia.org/wiki/Committee_for_the_Abolition_of_the_Slave_Trade) 1787-1788.**</u>
 
 Held at the British Library, which shows the first page at <http://www.bl.uk/onlinegallery/takingliberties/staritems/66minutesofcommitteeabolitionpic.html>:\
-![external image 66minutesofcommitteeabolitionbig.jpg](http://www.bl.uk/onlinegallery/takingliberties/images/66minutesofcommitteeabolitionbig.jpg "external image 66minutesofcommitteeabolitionbig.jpg")
+*[Image no longer available: http://www.bl.uk/onlinegallery/takingliberties/images/66minutesofcommitteeabolitionbig.jpg](http://www.bl.uk/onlinegallery/takingliberties/images/66minutesofcommitteeabolitionbig.jpg)*
 
 The following summary is taken from the [\*NJB family archive](_NJB%20family%20archive.md):
 

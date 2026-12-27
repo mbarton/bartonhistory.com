@@ -20,7 +20,7 @@ Her father was friends with the poet Robert Southey, according to a [letter from
 # Marriage
 
 The following is Public Record Office reference RG 6/541:\
-![john barton anne woodrouffe smith 1811 SMALL.jpg](../files/john%20barton%20anne%20woodrouffe%20smith%201811%20SMALL.jpg "john barton anne woodrouffe smith 1811 SMALL.jpg")
+![john barton anne woodrouffe smith 1811 SMALL.jpg](../files/john%20barton%20anne%20woodrouffe%20smith%201811%20SMALL.jpg "john barton anne woodrouffe smith 1811 SMALL.jpg"){license="TODO"}
 
 "*On the <u>twenty ninth</u> Day of the <u>eighth</u> Month, One Thousand <u>Eight</u> Hundred and <u>eleven</u>... <u>John Barton</u> of <u>Chichester in the County of Sussex, Merchant</u>.... Son of <u>John Barton, late</u>.... of <u>Hertford deceased</u>.... and <u>Elizabeth</u>.... his Wife, and <u>Ann Woodrouffe Smith</u>, Daughter of <u>Thomas Woofrouffe Smith</u> of <u>Stockwell in the County of Surry deceased</u>.... and <u>Ann</u>... his Wife, took each other in Marriage in a publick Assembly of the people called Quakers, in <u>their meeting house at Wandsworth in the County of Surry</u> in the presence of us*
 

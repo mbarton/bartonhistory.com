@@ -12,7 +12,7 @@ The [Dublin Boileaus](Simeon%20Boileau%20%281717-1767%29.md) are buried in the [
 
 A booklet about the cemetery was published by the Dublin Family History Society in 1988: **<u>"Huguenot Cemetery 1693: Merrion Row, Stephens Green, Dublin 2" (1988) by Danny Parkinson</u>** (listed in Google Books [here](http://books.google.co.uk/books?vid=ISBN1871352002) but not viewable). The booklet reprints the following map:
 
-![Huguenot Cemetery MAP.jpg](../files/Huguenot%20Cemetery%20MAP.jpg "Huguenot Cemetery MAP.jpg")
+![Huguenot Cemetery MAP.jpg](../files/Huguenot%20Cemetery%20MAP.jpg "Huguenot Cemetery MAP.jpg"){license="TODO"}
 
 # Gravestone of [Simeon Boileau](Simeon%20Boileau%20%281717-1767%29.md)
 

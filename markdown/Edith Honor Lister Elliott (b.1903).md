@@ -11,7 +11,7 @@ birth_year: 1903
 # Letter About Marriage
 
 Provided by [Charles Baron](Living%20connections.md#charles-baron):\
-![Letter from Arthur E to W Robert Elliott informing of marriage of Honour p2 SMALL.jpg](../files/Letter%20from%20Arthur%20E%20to%20W%20Robert%20Elliott%20informing%20of%20marriage%20of%20Honour%20p2%20SMALL.jpg "Letter from Arthur E to W Robert Elliott informing of marriage of Honour p2 SMALL.jpg"){credit="Charles Baron"}
+![Letter from Arthur E to W Robert Elliott informing of marriage of Honour p2 SMALL.jpg](../files/Letter%20from%20Arthur%20E%20to%20W%20Robert%20Elliott%20informing%20of%20marriage%20of%20Honour%20p2%20SMALL.jpg "Letter from Arthur E to W Robert Elliott informing of marriage of Honour p2 SMALL.jpg") {credit="Charles Baron" license="TODO"}
 
 Written by Edith's father [Arthur Edward Elliott (b.1867)](Arthur%20Edward%20Elliott%20%28b.1867%29.md) to his brother [William Robert Elliott (b.1871)](William%20Robert%20Elliott%20%28b.1871%29.md):
 

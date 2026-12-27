@@ -10,7 +10,7 @@ death_year: 1907
 - Famed neurologist and physician to the royal family, and the target of attempted extortion by the [Lambeth Poisoner](http://en.wikipedia.org/wiki/Thomas_Neill_Cream). Broadbent's Wikipedia entry is [here](http://en.wikipedia.org/wiki/William_Broadbent).
 - Died 1907, aged ~72.
 
-[![external image William_Broadbent_Vanity_Fair_30_October_1902.jpg](http://upload.wikimedia.org/wikipedia/commons/d/d6/William_Broadbent_Vanity_Fair_30_October_1902.jpg "external image William_Broadbent_Vanity_Fair_30_October_1902.jpg")](http://en.wikipedia.org/wiki/William_Broadbent)
+*[Image no longer available: http://upload.wikimedia.org/wikipedia/commons/d/d6/William_Broadbent_Vanity_Fair_30_October_1902.jpg](http://upload.wikimedia.org/wikipedia/commons/d/d6/William_Broadbent_Vanity_Fair_30_October_1902.jpg)*
 
 See also <http://thepeerage.com/p17842.htm#i178417>. More information in [\*Broadbent 1976](_Broadbent%201976.md).
 

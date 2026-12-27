@@ -13,7 +13,7 @@ portrait: "../files/Maria%20Done%20silhouette.jpg"
 - Mother of [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.md) and [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md).
 - Died 1 March 1784, aged 31.
 
-![Maria Done silhouette.jpg](../files/Maria%20Done%20silhouette.jpg "Maria Done silhouette.jpg")
+![Maria Done silhouette.jpg](../files/Maria%20Done%20silhouette.jpg "Maria Done silhouette.jpg"){license="TODO"}
 
 # Children
 

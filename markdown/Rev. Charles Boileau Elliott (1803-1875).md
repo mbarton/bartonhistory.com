@@ -16,13 +16,13 @@ portrait: "../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Ba
 - Died 1 July 1875, aged 72, in Geneva. Buried at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md).
 
 <a id="watercolour"></a>\
-![Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg](../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Barton%29%20CROPPED.jpg "Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg")![Charles Boileau Elliott (water-damaged) TINY.jpg](../files/Charles%20Boileau%20Elliott%20%28water-damaged%29%20TINY.jpg "Charles Boileau Elliott (water-damaged) TINY.jpg")\
+![Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg](../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Barton%29%20CROPPED.jpg "Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg"){license="TODO"}![Charles Boileau Elliott (water-damaged) TINY.jpg](../files/Charles%20Boileau%20Elliott%20%28water-damaged%29%20TINY.jpg "Charles Boileau Elliott (water-damaged) TINY.jpg"){license="TODO"}\
 Charles Boileau Elliott as a boy. This digital restoration (LEFT) was kindly and skilfully performed by Justin Barton ([www.justinbarton.com/](http://www.justinbarton.com/)); unfortunately the original watercolour was heavily water-damaged in a flooding incident in the 1980s (see RIGHT).
 
 <a id="Miniature"></a>\
-![Charles Boileau Elliott miniature from Charles Baron SMALL.JPG](../files/Charles%20Boileau%20Elliott%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Charles Boileau Elliott miniature from Charles Baron SMALL.JPG")
+![Charles Boileau Elliott miniature from Charles Baron SMALL.JPG](../files/Charles%20Boileau%20Elliott%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Charles Boileau Elliott miniature from Charles Baron SMALL.JPG"){license="TODO"}
 
-![Rev Charles Boileau Elliott FRS 1803-1875.jpg](../files/Rev%20Charles%20Boileau%20Elliott%20FRS%201803-1875.jpg "Rev Charles Boileau Elliott FRS 1803-1875.jpg")
+![Rev Charles Boileau Elliott FRS 1803-1875.jpg](../files/Rev%20Charles%20Boileau%20Elliott%20FRS%201803-1875.jpg "Rev Charles Boileau Elliott FRS 1803-1875.jpg"){license="TODO"}
 
 LEFT: CBE as a younger man, from a miniature portrait that forms a [matching pair with one of his wife](Emily%20Dougan%20%281806-1877%29.md#Miniature). Image courtesy of [Charles Baron](Living%20connections.md#charles-baron).\
 RIGHT: CBE as an older man. From the [\*NJB family archive](_NJB%20family%20archive.md).
@@ -168,7 +168,7 @@ He went to India in the Bengal Civil Service in 1821, and returned home invalide
 # Memorials & Graffiti
 
 Charles' name can be found on monuments around the world! For example:\
-![C B Elliott Abu Simbel graffiti.jpg](../files/C%20B%20Elliott%20Abu%20Simbel%20graffiti.jpg "C B Elliott Abu Simbel graffiti.jpg")\
+![C B Elliott Abu Simbel graffiti.jpg](../files/C%20B%20Elliott%20Abu%20Simbel%20graffiti.jpg "C B Elliott Abu Simbel graffiti.jpg"){license="TODO"}\
 Graffiti on the [Great Temple of Abu Simbel](http://en.wikipedia.org/wiki/Abu_Simbel_temples), Egypt (I am indebted to [Roger De Keersmaecker](http://www.egypt-sudan-graffiti.be/) for contacting me with this information). It is on the buttock of a broken colossi, to the left of the Great Hall's entrance. There is also - in the sanctum of the same temple - a piece of graffiti reading "Dougan 1850" but presumeably this is coincidence. This 1863 trip to Egypt is [mentioned briefly in Emily's memoir.](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md#Egypt) It took place only one year after the death of his son [Arthur](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md) and on the same trip Charles said goodbye to his daughter [Emily](Emily%20Elliott%20%281839-1924%29.md), having arranged her [expulsion](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md#Expulsion) to India. She would get married there in 1863 without her parents attending.
 
 In the [Church of the Holy Trinity in Nice, France](http://www.anglican-nice.com/english/sommaire.html) is a memorial (I am indebted to Judit Kiraly of Nice for contacting me with this information.) reading:\
@@ -177,7 +177,7 @@ Emily's memoir mentions that her parents had a winter home in Nice and visited t
 
 Though he died in Geneva, his remains are said to be buried at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md) where he had been rector. There are two memorials bearing his name there:
 
-![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg"){credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com"}\
+![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Alicia%20Elliott&grave=13642&personid=20623).
 
 *In this Vault repose the mortal remains of [ALICIA](Alicia%20Boileau%20%281779-1851%29.md) the beloved wife of [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
@@ -186,7 +186,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *Also of the **Rev. CHARLES BOILEAU ELLIOTT**, Eldest Son of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE who died on the 1st July 1875, Aged 72 Years.*\
 *Also of [EMILY GERTRUDE](Emily%20Dougan%20%281806-1877%29.md), his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
-![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg"){credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com"}\
+![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Boileau%20Elliott&grave=13641&personid=20620).
 
 *Sacred TO THE MEMORY OF THE **REV. CHARLES BOILEAU ELLIOTT**, FORMERLY OF THE BENGAL CIVIL SERVICE, M.A. F.R.S. AND FOR 38 YEARS RECTOR OF THIS PARISH.*\

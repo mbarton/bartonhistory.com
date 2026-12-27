@@ -10,7 +10,7 @@ death_year: 1748
 - Mother of [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md)?
 
 Ann's signature is on the 1747 probate of her [husband](John%20Barton%20of%20Ivegill%20%28d.1747%29.md)'s will:\
-![AnnBartonSignature.jpg](../files/AnnBartonSignature.jpg "AnnBartonSignature.jpg"){credit="Cumbria archive service"}\
+![AnnBartonSignature.jpg](../files/AnnBartonSignature.jpg "AnnBartonSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
 (Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
 
 # Birth
@@ -51,11 +51,11 @@ Ann Barton's own will is available from the [\*Cumbria archive service](_Cumbria
 
 *[signed by] Ann Barton*"
 
-![AnneBarton1749WillSignature.jpg](../files/AnneBarton1749WillSignature.jpg "AnneBarton1749WillSignature.jpg"){credit="Cumbria archive service"}\
+![AnneBarton1749WillSignature.jpg](../files/AnneBarton1749WillSignature.jpg "AnneBarton1749WillSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
 (Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
 
 Thomas Close is a small village about 2 miles SSE of Ivegill, at which there is to this day a "[Bartons Farm](Bartons%20Farm%2C%20Thomas%20Close.md)".
 
 Her son [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) signs the 1749 probate of this will:\
-![BernardBartonOfCarlisleSignature.jpg](../files/BernardBartonOfCarlisleSignature.jpg "BernardBartonOfCarlisleSignature.jpg"){credit="Cumbria archive service"}\
+![BernardBartonOfCarlisleSignature.jpg](../files/BernardBartonOfCarlisleSignature.jpg "BernardBartonOfCarlisleSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
 (Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))

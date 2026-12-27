@@ -14,7 +14,7 @@ death_year: 1773
 - Father of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md).
 - Died 6 January 1773/4, aged 44 or 45.
 
-![Horizontal Flax Wheel replica.jpg](../files/Horizontal%20Flax%20Wheel%20replica.jpg "Horizontal Flax Wheel replica.jpg")\
+![Horizontal Flax Wheel replica.jpg](../files/Horizontal%20Flax%20Wheel%20replica.jpg "Horizontal Flax Wheel replica.jpg"){license="TODO"}\
 Bernard Barton invented a 'horizontal flax wheel' (replica above), allowing up to 12 people to spin flax yarn from a single centrally powered wheel. Less physically demanding to operate than an ordinary spinning wheel, it helped children to learn the craft of spinning, as well as creating employment for them or for the infirm. Bernard's grandson, [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md) claimed in a letter (printed in [\*Fitzgerald 1849 p213](_Fitzgerald%201849.md#212-216) and [\*Barton 1850 p14](_Barton%201850.md)) that the inventor was awarded "*a medal from the Royal Society? - so says Pennant.*" but this is dubious for several reasons. For a start [Pennant](_Pennant%201774%20%26%201776.md), though he does describe the wheel, makes no mention of a medal. Secondly, it was not the [Royal Society of London for the Improvement of Natural Knowledge](http://en.wikipedia.org/wiki/Royal_Society) (the organization usually referred to as 'the Royal Society'), but the [Royal Society for the encouragement of Arts, Manufactures and Commerce](http://en.wikipedia.org/wiki/Royal_Society_for_the_encouragement_of_Arts,_Manufactures_&_Commerce) (which at that time had not yet been granted the 'Royal' prefix), and the device came to their attention through a [letter](_John%20Barton%20the%20Elder%20Correspondence.md) written by Bernard's son [John](John%20Barton%20the%20Elder%20%281754-1789%29.md) 20 years after Bernard's death. Although, as a consequence, the wheel received a brief mention in the [Transactions](_Transactions%20SEAMC%20v6%201788.md) of the latter society, there does not seem to be any evidence of a medal being awarded posthumously. (The error is repeated and amplified in [\*Smith 1878 p241](_Smith%201878.md#241-245), which says it was a 'gold medal'). A good overview of what little is known of Bernard's life, business and invention can be found in [\*Humphries 1984](_Humphries%201984.md).
 
 # Birth
@@ -26,7 +26,7 @@ The same [register](_High%20Head%20baptismal%20register.md) and [online records]
 # Signature
 
 This is believed to be Bernard's signature, on the probate of his [mother's will](Ann%20%28d.1748%29.md):\
-![BernardBartonOfCarlisleSignature.jpg](../files/BernardBartonOfCarlisleSignature.jpg "BernardBartonOfCarlisleSignature.jpg"){credit="Cumbria archive service"}\
+![BernardBartonOfCarlisleSignature.jpg](../files/BernardBartonOfCarlisleSignature.jpg "BernardBartonOfCarlisleSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
 (Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
 
 Bernard would have been only 19-20 years old when his parents died (and his son [John](John%20Barton%20the%20Elder%20%281754-1789%29.md) was about the same age when Bernard died).
@@ -35,7 +35,7 @@ Bernard would have been only 19-20 years old when his parents died (and his son 
 
 Two manorial documents, found amongst the [\*ABH research notes](_ABH%20research%20notes.md), relate to Ivegill and possibly to Ive Bank. The first is believed to describe the handing over of the property rights to Bernard from his father, the recently deceased [John Barton of Ivegill (d.1747)](John%20Barton%20of%20Ivegill%20%28d.1747%29.md):
 
-![Richmond 1747 (Bernard Barton Ivegill property) .jpg](../files/Richmond%201747%20%28Bernard%20Barton%20Ivegill%20property%29%20.jpg "Richmond 1747 (Bernard Barton Ivegill property) .jpg")
+![Richmond 1747 (Bernard Barton Ivegill property) .jpg](../files/Richmond%201747%20%28Bernard%20Barton%20Ivegill%20property%29%20.jpg "Richmond 1747 (Bernard Barton Ivegill property) .jpg"){license="TODO"}
 
 "*9 Dec. 1747*
 
@@ -138,7 +138,7 @@ A letter written by Bernard to his son [John](John%20Barton%20the%20Elder%20%281
 # Will
 
 Photocopies of Bernard's 1773/4 will are in [\*ABH research notes](_ABH%20research%20notes.md):\
-[![Bernard Barton of Carlisle 1773 will.jpg](../files/Bernard%20Barton%20of%20Carlisle%201773%20will.jpg "Bernard Barton of Carlisle 1773 will.jpg")](Bernard%20Barton%20of%20Carlisle%201773%20will.jpg.md)
+[![Bernard Barton of Carlisle 1773 will.jpg](../files/Bernard%20Barton%20of%20Carlisle%201773%20will.jpg "Bernard Barton of Carlisle 1773 will.jpg"){license="TODO"}](Bernard%20Barton%20of%20Carlisle%201773%20will.jpg.md)
 
 *In the name of God amen I Bernard Barton of the City of Carlisle in the County of Cumberland Manufacturer being sick and Weak in Body but of sound and perfect disproving Mind, Memory, and Understanding, Do make this my last Will and Testament in Manner and Form following that is to say. First it is my will and order that all such just Debts as I shall owe at the time of my Decease, shall be paid and satisfied and whereas the principle part of my personal Estate is now in Trade, and therefore subject to many Carnathis[?], I do hereby nominate, constitute and appoint Isaac Robson of Grap Garth, William Halton, and Thomas Hodgson Weaver of Carlisle my Sole Executors, & Trustees of this my last Will and Testament with full power to sell and dispose of my real and personal Estate for the Discharge of my just Debts, and for the Maintenance & support of my dear Wife and Children. And I will and order that my Son [John](John%20Barton%20the%20Elder%20%281754-1789%29.md) shall act in Conjunction with my said trustees in adjusting and settling my affairs, and in prosecuting my Business of Manufacturing and Bleaching if it shall be thought Necessary, by my Trustees for the advantages of my Family. And if after discharging all my just Debts, any part of my Estate shall remain, I leave it to the Choice of my said Son John, whether he reserve my Messuage or Tenament at [Hivegill](Ivegill.md) or my Houses, Shops & Gardens at Carlisle, and whatever more shall remain, besides one of the above mentioned Tenements it shall be divided amongst my dear Wife and Children in such proportion as my aforesaid Executors & Trustees shall think proper. And it is my will and Desire that my said Executors and Trustees shall not be charged or accountable for any Loss that shall happen in the Management or Disposal of my Estate in Effects, they respectively acting bona fide and according to the best of their Discretion. And I will and order that my said Executors shall have a reasonable satisfaction for their trouble and be reimbursed any reasonable Charges that may be incurred in the Execution of this my last will and Testament. And lastly revoking all former Wills, by me at any time heretofore made I declare this to be my last Will and Testament. In Witness whereof thereunto set my hand and Seal this 2d. Day of January in the year of our Lord 1773. Bernard Barton \**
 
@@ -179,4 +179,4 @@ BELOW LEFT: the replacement headstone, brand new in 1888, with corrections marke
 
 BELOW RIGHT: the replacement headstone as it looked in 2009. It would appear that John's corrections were made! Photo courtesy of [Malcolm Barton](Living%20connections.md#Malcolm Barton).
 
-![Bernard Barton of Carlisle Gravestone new version with John Barton's corrections.jpg](../files/Bernard%20Barton%20of%20Carlisle%20Gravestone%20new%20version%20with%20John%20Barton%27s%20corrections.jpg "Bernard Barton of Carlisle Gravestone new version with John Barton's corrections.jpg")![BernardBartonCarlisleGravestone.jpg](../files/BernardBartonCarlisleGravestone.jpg "BernardBartonCarlisleGravestone.jpg")
+![Bernard Barton of Carlisle Gravestone new version with John Barton's corrections.jpg](../files/Bernard%20Barton%20of%20Carlisle%20Gravestone%20new%20version%20with%20John%20Barton%27s%20corrections.jpg "Bernard Barton of Carlisle Gravestone new version with John Barton's corrections.jpg"){license="TODO"}![BernardBartonCarlisleGravestone.jpg](../files/BernardBartonCarlisleGravestone.jpg "BernardBartonCarlisleGravestone.jpg"){license="TODO"}

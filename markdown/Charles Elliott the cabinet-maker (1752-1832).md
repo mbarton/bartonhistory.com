@@ -16,7 +16,7 @@ portrait: "../files/Charles%20Elliott%201762-1832%20cabinet%20maker.JPG"
 - Father (with Sarah) of [Charles Elliott (1776-1856)](Charles%20Elliott%20%281776-1856%29.md).
 - Died 15 October 1832, aged 80.
 
-![Charles Elliott 1762-1832 cabinet maker.JPG](../files/Charles%20Elliott%201762-1832%20cabinet%20maker.JPG "Charles Elliott 1762-1832 cabinet maker.JPG")\
+![Charles Elliott 1762-1832 cabinet maker.JPG](../files/Charles%20Elliott%201762-1832%20cabinet%20maker.JPG "Charles Elliott 1762-1832 cabinet maker.JPG"){license="TODO"}\
 Oil-painting by [John Russell](http://en.wikipedia.org/wiki/John_Russell_(painter)) R.A., painted ~1777/8
 
 # Mentions
@@ -43,8 +43,8 @@ There is some conflict on the subject of Charles' birth date. [\*Hole 1896](_Hol
 # Will
 
 The following [Bank of England Wills Extract](http://www.findmypast.co.uk/content/sog/wills-extracts) was kindly provided by [Charles Baron](Living%20connections.md#charles-baron):\
-![Charles Elliott of Clapham Bank of England Will 1832 a.jpg](../files/Charles%20Elliott%20of%20Clapham%20Bank%20of%20England%20Will%201832%20a.jpg "Charles Elliott of Clapham Bank of England Will 1832 a.jpg"){credit="Charles Baron"}\
-![Charles Elliott of Clapham Bank of England Will 1832 b.jpg](../files/Charles%20Elliott%20of%20Clapham%20Bank%20of%20England%20Will%201832%20b.jpg "Charles Elliott of Clapham Bank of England Will 1832 b.jpg")
+![Charles Elliott of Clapham Bank of England Will 1832 a.jpg](../files/Charles%20Elliott%20of%20Clapham%20Bank%20of%20England%20Will%201832%20a.jpg "Charles Elliott of Clapham Bank of England Will 1832 a.jpg") {credit="Charles Baron" license="TODO"}\
+![Charles Elliott of Clapham Bank of England Will 1832 b.jpg](../files/Charles%20Elliott%20of%20Clapham%20Bank%20of%20England%20Will%201832%20b.jpg "Charles Elliott of Clapham Bank of England Will 1832 b.jpg"){license="TODO"}
 
 "*No. 132353*\
 *noja*[?]\

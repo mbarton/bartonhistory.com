@@ -13,7 +13,7 @@ portrait: "../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg"
 - Last manager of [Parkwood Mills](Parkwood%20Mills%2C%20Huddersfield.md).
 - Died 1952.
 
-![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg")\
+![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg"){license="TODO"}\
 Theo (left)
 
 # Visiting the Thompsons in Hampstead

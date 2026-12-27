@@ -36,29 +36,29 @@ From [\*Broadbent 1976](_Broadbent%201976.md):\
 
 The pictures below, thought to date from the late 1920s, were provided by Roger Broadbent (grandson of the author of the above) and are published here with his permission:
 
-![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg")\
+![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg"){license="TODO"}\
 [J.T.C. Broadbent](Col.%20Theodore%20Broadbent%20%281881-1952%29.md) & W.K.B. Broadbent, ~1929?
 
-![General Office.jpg](../files/General%20Office.jpg "General Office.jpg")\
+![General Office.jpg](../files/General%20Office.jpg "General Office.jpg"){license="TODO"}\
 General Office
 
-![Engine House.jpg](../files/Engine%20House.jpg "Engine House.jpg")\
+![Engine House.jpg](../files/Engine%20House.jpg "Engine House.jpg"){license="TODO"}\
 Engine House
 
-![Teasing Dept.jpg](../files/Teasing%20Dept.jpg "Teasing Dept.jpg")\
+![Teasing Dept.jpg](../files/Teasing%20Dept.jpg "Teasing Dept.jpg"){license="TODO"}\
 Teasing department
 
-![Scribbling Dept.jpg](../files/Scribbling%20Dept.jpg "Scribbling Dept.jpg")\
+![Scribbling Dept.jpg](../files/Scribbling%20Dept.jpg "Scribbling Dept.jpg"){license="TODO"}\
 Scribbling department
 
-![Spinning Dept.jpg](../files/Spinning%20Dept.jpg "Spinning Dept.jpg")\
+![Spinning Dept.jpg](../files/Spinning%20Dept.jpg "Spinning Dept.jpg"){license="TODO"}\
 Spinning department
 
-![Twisting.jpg](../files/Twisting.jpg "Twisting.jpg")\
+![Twisting.jpg](../files/Twisting.jpg "Twisting.jpg"){license="TODO"}\
 Twisting
 
-![Warping.jpg](../files/Warping.jpg "Warping.jpg")\
+![Warping.jpg](../files/Warping.jpg "Warping.jpg"){license="TODO"}\
 Warping
 
-![Weaving Shed.jpg](../files/Weaving%20Shed.jpg "Weaving Shed.jpg")\
+![Weaving Shed.jpg](../files/Weaving%20Shed.jpg "Weaving Shed.jpg"){license="TODO"}\
 Weaving shed

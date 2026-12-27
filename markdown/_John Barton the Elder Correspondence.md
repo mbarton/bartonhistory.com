@@ -290,7 +290,7 @@ Original copies of the letters from JB to [William Roscoe](Famous%20connections.
 
 # Advertisement in the Cumberland Pacquet, summer 1775
 
-*![Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg](../files/Barton%20%26%20Hodgson%2C%20Weavers%20Wanted%201775%20SMALL.jpg "Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg")WEAVERS WANTED*
+*![Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg](../files/Barton%20%26%20Hodgson%2C%20Weavers%20Wanted%201775%20SMALL.jpg "Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg"){license="TODO"}WEAVERS WANTED*
 
 *ANY Number, acquainted with the Check, Stripe, and Linen branches, may depend on meeting with employment, and all due encouragement, by applying to Mr. Forster, Mr. Ferguson, Messrs. Jos. Stodart & Co. Mr. Robert Stodart, or **Barton & Hodgson**, Manufacturers in CARLISLE.*
 
@@ -767,7 +767,7 @@ Original copies of the letters from JB to [William Roscoe](Famous%20connections.
 
 *P.S. - My best respects wait on all my good friends in Liverpool - particularly on your Sister & the Ladies in Castle Street - I have not got any letter yet from Rogers----.*
 
-![John Barton to William Roscoe, January 1780 (R.C.223) p3.jpg](../files/John%20Barton%20to%20William%20Roscoe%2C%20January%201780%20%28R.C.223%29%20p3.jpg "John Barton to William Roscoe, January 1780 (R.C.223) p3.jpg")
+![John Barton to William Roscoe, January 1780 (R.C.223) p3.jpg](../files/John%20Barton%20to%20William%20Roscoe%2C%20January%201780%20%28R.C.223%29%20p3.jpg "John Barton to William Roscoe, January 1780 (R.C.223) p3.jpg"){license="TODO"}
 
 ---
 
@@ -1145,7 +1145,7 @@ Original copies of the letters from JB to [William Roscoe](Famous%20connections.
 
 The following advertisement (a photocopy of which was found in the [\*ABH research notes](_ABH%20research%20notes.md)) shows John selling his house prior to his move to London. The date on the following article (28 October 1782) gives a rough indication of the date of the advert.
 
-![John Barton selling house in English Street 1782 SMALL.jpg](../files/John%20Barton%20selling%20house%20in%20English%20Street%201782%20SMALL.jpg "John Barton selling house in English Street 1782 SMALL.jpg")\
+![John Barton selling house in English Street 1782 SMALL.jpg](../files/John%20Barton%20selling%20house%20in%20English%20Street%201782%20SMALL.jpg "John Barton selling house in English Street 1782 SMALL.jpg"){license="TODO"}\
 *DWELLING-HOUSE in CARLISLE.*
 
 *TO be LET or SOLD, by Private Contract, a new, handsome and convenient Freehold DWELLING HOUSE, pleasantly situated in **English Street, Carlisle**, and consisting of a Parlour, and Two Kitchens on the Ground Floor; a Drawing Room, and two Lodging-Rooms on the First Floor; Three Lodging-Rooms, with a lagre light Closet on the Second Floor, large Garrets which may be fitted up as Lodging-Rooms at a small Expence; also excellent Cellars, and a good Yard.*
@@ -1262,7 +1262,7 @@ The following advertisement (a photocopy of which was found in the [\*ABH resear
 
 *M. Bewley*
 
-![Martha Done, February 1784 p3.jpg](../files/Martha%20Done%2C%20February%201784%20p3.jpg "Martha Done, February 1784 p3.jpg")
+![Martha Done, February 1784 p3.jpg](../files/Martha%20Done%2C%20February%201784%20p3.jpg "Martha Done, February 1784 p3.jpg"){license="TODO"}
 
 ---
 
@@ -1285,7 +1285,7 @@ The following advertisement (a photocopy of which was found in the [\*ABH resear
 *Thy sincere & affect. Fr’d*\
 *John Barton*
 
-![John Barton to William Roscoe, March 1784 (R.C.235) p1.jpg](../files/John%20Barton%20to%20William%20Roscoe%2C%20March%201784%20%28R.C.235%29%20p1.jpg "John Barton to William Roscoe, March 1784 (R.C.235) p1.jpg")
+![John Barton to William Roscoe, March 1784 (R.C.235) p1.jpg](../files/John%20Barton%20to%20William%20Roscoe%2C%20March%201784%20%28R.C.235%29%20p1.jpg "John Barton to William Roscoe, March 1784 (R.C.235) p1.jpg"){license="TODO"}
 
 ---
 
@@ -1659,7 +1659,7 @@ The next year Priestley published a 40 page pamphlet: <u>**A Sermon on the Subje
 
 [N.B. [Andrew Humphries](_Humphries%201984.md) was never able to locate the model of the wheel mentioned in this letter; the RSA must have lost it.]
 
-![John Barton the Elder letter to RSA about spinning wheel 1787.jpg](../files/John%20Barton%20the%20Elder%20letter%20to%20RSA%20about%20spinning%20wheel%201787.jpg "John Barton the Elder letter to RSA about spinning wheel 1787.jpg")
+![John Barton the Elder letter to RSA about spinning wheel 1787.jpg](../files/John%20Barton%20the%20Elder%20letter%20to%20RSA%20about%20spinning%20wheel%201787.jpg "John Barton the Elder letter to RSA about spinning wheel 1787.jpg"){license="TODO"}
 
 ---
 

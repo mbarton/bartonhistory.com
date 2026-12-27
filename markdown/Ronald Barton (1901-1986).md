@@ -18,13 +18,13 @@ portrait: "../files/Ronald%20Douglas%20Esther%20Ted%20Dora%20Barton.jpg"
 - Father of [Nicholas J. Barton](Living%20connections.md#Nicholas Barton).
 - Died 1986.
 
-![Ronald Douglas Esther Ted Dora Barton.jpg](../files/Ronald%20Douglas%20Esther%20Ted%20Dora%20Barton.jpg "Ronald Douglas Esther Ted Dora Barton.jpg")\
+![Ronald Douglas Esther Ted Dora Barton.jpg](../files/Ronald%20Douglas%20Esther%20Ted%20Dora%20Barton.jpg "Ronald Douglas Esther Ted Dora Barton.jpg"){license="TODO"}\
 Left to right: **Ronald**, [Douglas](Dr.%20Douglas%20Barton%20%281902-1958%29.md), [Esther](Esther%20Broadbent%20%281873-1959%29.md), [Ted](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md) and [Dora](Dora%20Barton%20%281898-1962%29.md), in ~1918.
 
-![Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg](../files/Douglas%20Molly%20Ted%20Dora%20Ronald%20Barton%20possibly%20at%20Teds%20wedding.jpg "Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg")\
+![Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg](../files/Douglas%20Molly%20Ted%20Dora%20Ronald%20Barton%20possibly%20at%20Teds%20wedding.jpg "Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg"){license="TODO"}\
 [Douglas](Dr.%20Douglas%20Barton%20%281902-1958%29.md), Molly Bushby, [Ted](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md), [Dora](Dora%20Barton%20%281898-1962%29.md) and **Ronald**, possibly at Ted & Molly's wedding on 17 September 1924 at Chester Cathedral.
 
-![Ronald Barton.jpg](../files/Ronald%20Barton.jpg "Ronald Barton.jpg")\
+![Ronald Barton.jpg](../files/Ronald%20Barton.jpg "Ronald Barton.jpg"){license="TODO"}\
 **Ronald** (probably in the 1950s).
 
 Latterly lived at Wylde Green, Jackman's Lane, Woking

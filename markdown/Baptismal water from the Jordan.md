@@ -11,7 +11,7 @@ From [\*Memoirs of Emily Elliott p26](_Memoirs%20of%20Emily%20Elliott.md#26):
 
 "*I had a curious adventure with the Prince of Wales, who was then a youth, and spending the winter with his tutor in Rome. It came round to him through his chaplain whom our Father knew, that I had been baptized in Jordan water from the same bottle as himself - (brought by my [Father](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) from Palestine, as before mentioned) - and he dubbed me his "baptismal sister"! So one day during the Carnival - at which time all things are permissible - we exchanged bouquets and bows and smiles by means of a string let down from the balcony we were in, to H.R.H! I dried the flowers - and still have some camelias left as a relic of that little episode.*"
 
-![Baptismal water from the Jordan with case.JPG](../files/Baptismal%20water%20from%20the%20Jordan%20with%20case.JPG "Baptismal water from the Jordan with case.JPG")
+![Baptismal water from the Jordan with case.JPG](../files/Baptismal%20water%20from%20the%20Jordan%20with%20case.JPG "Baptismal water from the Jordan with case.JPG"){license="TODO"}
 
 Handwritten on the bottle:
 

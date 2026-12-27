@@ -11,4 +11,4 @@ death_year: 1944
 - Married Anna Florence ???? (d.1958). No known children.
 - Died 18 June 1944, buried at Magdalen Hill Cemetery, Winchester, UK
 
-![external image 52629168_127438823663.jpg](http://image1.findagrave.com/photos/2010/139/52629168_127438823663.jpg "external image 52629168_127438823663.jpg")
+*[Image no longer available: http://image1.findagrave.com/photos/2010/139/52629168_127438823663.jpg](http://image1.findagrave.com/photos/2010/139/52629168_127438823663.jpg)*

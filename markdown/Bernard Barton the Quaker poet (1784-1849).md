@@ -15,14 +15,14 @@ death_year: 1849
 - Father of [Lucy Barton (1808-1903)](Lucy%20Barton%20%281808-1903%29.md), who married his friend [Edward Fitzgerald](Famous%20connections.md#Edward Fitzgerald) in 1856 after Bernard's death. It was evidently a marriage of duty and did not last.
 - Died 19 February 1849, aged 65.
 
-![Bernard Barton.jpg](../files/Bernard%20Barton.jpg "Bernard Barton.jpg")
+![Bernard Barton.jpg](../files/Bernard%20Barton.jpg "Bernard Barton.jpg"){license="TODO"}
 
 Many of Bernard's works are collected at <http://spenserians.cath.vt.edu/AuthorRecord.php?&method=GET&recordid=33394>, each accompanied with fascinating snippets of critical reviews and pertinent letters.
 
 # Marriage
 
 The following is Public Record Office reference RG 6/695:\
-![bernard and lucy marriage 1807 SMALL.jpg](../files/bernard%20and%20lucy%20marriage%201807%20SMALL.jpg "bernard and lucy marriage 1807 SMALL.jpg")
+![bernard and lucy marriage 1807 SMALL.jpg](../files/bernard%20and%20lucy%20marriage%201807%20SMALL.jpg "bernard and lucy marriage 1807 SMALL.jpg"){license="TODO"}
 
 "*On the <u>sixth</u> Day of the <u>eighth</u> Month, One Thousand <u>eight</u> hundred and <u>seven</u>.... <u>Bernard Barton</u>... of <u>Woodbridge, Merchant</u>.... Son of <u>John Barton, late</u>.... of <u>London</u>... and <u>Mary</u>.... his Wife, and <u>Lucy Jesup</u>... Daughter of <u>Benjamin Jesup</u>.... of <u>Woodbridge in the County of Suffolk</u>... and <u>Martha</u>.... his Wife.... took each other in Marriage, in a publick Assembly of the people called Quakers, in <u>Woodbridge aforesaid</u>.... in the presence of us.*
 
@@ -40,7 +40,7 @@ The following is Public Record Office reference RG 6/695:\
 
 :::location lat=52.091779 lon=1.314781
 
-![Bernard Barton's house Barton Cottage in Woodbridge.jpg](../files/Bernard%20Barton%27s%20house%20Barton%20Cottage%20in%20Woodbridge.jpg "Bernard Barton's house Barton Cottage in Woodbridge.jpg")\
+![Bernard Barton's house Barton Cottage in Woodbridge.jpg](../files/Bernard%20Barton%27s%20house%20Barton%20Cottage%20in%20Woodbridge.jpg "Bernard Barton's house Barton Cottage in Woodbridge.jpg"){license="TODO"}\
 (see [here](http://woodbridgesuffolk.info/Woodbridge/circularwalk.htm) and [here](http://woodbridgesuffolk.info/Woodbridge/blueplaques.html))
 
 ---
@@ -147,7 +147,7 @@ William Roscoe papers. Liverpool Public Library.
 
 Bernard died 19 February 1849 and is buried in the Quaker burial ground off Turn Lane in Woodbridge, Suffolk
 
-![external image 6826133_108639462589.jpg](http://image2.findagrave.com/photos/2004/155/6826133_108639462589.jpg "external image 6826133_108639462589.jpg")\
+*[Image no longer available: http://image2.findagrave.com/photos/2004/155/6826133_108639462589.jpg](http://image2.findagrave.com/photos/2004/155/6826133_108639462589.jpg)*\
 (Image from findagrave.com, [here](http://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GSln=barton&GSfn=bernard&GSbyrel=all&GSdyrel=all&GSob=n&GRid=6826133&))
 
 After his death, his friend Edward Fitzgerald published a 'memoir' about the life of Bernard Barton ([\*Fitzgerald 1849](_Fitzgerald%201849.md)) which was included in a volume of Bernard's letters and poetry edited by Bernard's daughter ([\*Barton 1850](_Barton%201850.md)).

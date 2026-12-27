@@ -21,13 +21,13 @@ A biography of Edward was written by Mrs Christina Taylor, a member of the Frien
 
 The image of the following portrait, from St. Mary's Church in Broadwater, was kindly provided by Mrs Christina Taylor with help and permission from Rev. Irwin-Clark. Though there was no caption, they believed it to be Edward King Elliott based on its position in a chronological series of portraits of previous Rectors at the church, (and there was a familial resemblance to his [father](Rev.%20Edward%20Bishop%20Elliott%20%281793-1875%29.md#portrait)). Mrs Taylor was then able to confirm his identity because there is another photograph of Edward, clearly from the same sitting, held by Worthing Reference Library (Richmond Road, Worthing, BN11 1HD). This other photograph was taken by Elliott and Fry Studio (no relation?) of 55 Baker Street, London. On the reverse was written: "*Rev. E. K. Elliott*" (with "*or Elliot?*" added in pencil in a different hand) "*Rector of Broadwater 1853-1905 - died 1920*".
 
-![Edward King Elliott probably SMALL.JPG](../files/Edward%20King%20Elliott%20probably%20SMALL.JPG "Edward King Elliott probably SMALL.JPG")
+![Edward King Elliott probably SMALL.JPG](../files/Edward%20King%20Elliott%20probably%20SMALL.JPG "Edward King Elliott probably SMALL.JPG"){license="TODO"}
 
 # Gravestone
 
 This image of his shared gravestone was kindly provided by Mrs Christina Taylor of 'The Friends of Broadwater & Worthing Cemetery' ([www.fbwc.co.uk/](http://www.fbwc.co.uk/)):
 
-![Edward King Elliott gravestone SMALL.JPG](../files/Edward%20King%20Elliott%20gravestone%20SMALL.JPG "Edward King Elliott gravestone SMALL.JPG")
+![Edward King Elliott gravestone SMALL.JPG](../files/Edward%20King%20Elliott%20gravestone%20SMALL.JPG "Edward King Elliott gravestone SMALL.JPG"){license="TODO"}
 
 The text reads:
 

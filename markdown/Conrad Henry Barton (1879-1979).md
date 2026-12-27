@@ -10,5 +10,5 @@ portrait: "https://dl.dropboxusercontent.com/u/2324445/Conrad%20Henry%20Barton%2
 - Full name "Conrad Henry Barton"
 - Died 8 June 1979, aged 99.
 
-![external image Conrad%20Henry%20Barton%20%281879-1979%29.jpg](https://dl.dropboxusercontent.com/u/2324445/Conrad%20Henry%20Barton%20%281879-1979%29.jpg "external image Conrad%20Henry%20Barton%20%281879-1979%29.jpg")\
+*[Image no longer available: https://dl.dropboxusercontent.com/u/2324445/Conrad%20Henry%20Barton%20%281879-1979%29.jpg](https://dl.dropboxusercontent.com/u/2324445/Conrad%20Henry%20Barton%20%281879-1979%29.jpg)*\
 Image courtesy of his grandson Simon Taylor.
