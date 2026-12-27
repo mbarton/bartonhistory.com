@@ -25,8 +25,6 @@ The location of the **Three Crowns Inn**, determined from [this old map](http://
 
 :::location lat=54.892545 lon=-2.933940
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.93394&y=54.892545&z=15&t=0&c=1&s=0&b=69&p=-15&m=0&j=1&k=1&v=1)
-
 # Children
 
 With [William Barton (1785-1846)](William%20Barton%20%281785-1846%29.md):

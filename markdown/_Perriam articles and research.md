@@ -229,9 +229,7 @@ This article describes the artist George Haugh, the likely painter of the [portr
 
 *No partnership agreement has survived for the formation of the “Stampery Company”, which was situated at Long Island, a piece of land in Wapping, on the banks of the River Caldew opposite Denton Holme.*
 
-[[Embedded Bing map]](http://www.bing.com/maps/embed/?lvl=17&cp=54.88843643752348~-2.935477972030638&sty=r&draggable=true&v=2&dir=0&eo=0&form=LMLTEW&mkt=en-gb&emid=c330a7c1-bbb5-9649-e500-c3d9c6900294&w=800&h=400)
-
-[View Larger Map](http://www.bing.com/maps/?cp=54.888436437523481~-2.9354779720306379&sty=r&lvl=17&where1=&mm_embed=map&form=LMLTEW) [Get Directions](http://www.bing.com/maps/?cp=54.888436437523481~-2.9354779720306379&sty=r&lvl=17&rtp=~pos.54.888436437523481_-2.9354779720306379_&mm_embed=dir&form=LMLTEW) [View Bird's Eye](http://www.bing.com/maps/?cp=t4f7yxgrnv57&sty=b&lvl=18&where1=&mm_embed=be&form=LMLTEW)
+:::location lat=54.888436 lon=-2.935478
 
 *All that we have is a city council lease to [Bernard Barton](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) at a rent of £10 per annum for 30 years for use as a printfield.*
 

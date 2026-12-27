@@ -20,11 +20,11 @@ Every custom-map directive also records the original viewport centre (`lat`/`lon
 
 This is a custom Markdown directive — the renderer must support it (or an allowlisted HTML equivalent such as `<location lat="…" lon="…">`); until then the directive is inert text. Conversion is renderer-gated per the conversion plan. When an embed is converted, its orphaned widget helper links (`View Larger Map`, `Get Directions`, `View Bird's Eye`) should be removed too, as was done for the place pages.
 
-**Progress: 103 of 117 converted** (33 pins embeds → `:::geojson` directives; 70 single-location embeds → `:::location` directives). Line numbers below are as of this file's creation.
+**Progress: 104 of 117 converted, 2 removed as duplicates** (33 pins embeds → `:::geojson` directives; 71 single-location embeds → `:::location` directives). Line numbers below are as of this file's creation.
 
 ## Categories and conflicts
 
-- **Single location (79 embeds):** **70 CONVERTED** to `:::location lat=… lon=…` directives (41 Bing, 15 Google, 14 MapChannels), with orphaned widget helper links removed (56 Bing/Google helper lines; the MapChannels embeds had none). Decision (2026-12-26): the 14 MapChannels embeds were single-location pins, so they stay as `:::location` lat/lon directives **without zoom** — no zoom-adding or link-conversion follow-up (MapChannels is a deprecated service and cannot render). **9 rows remain pending**: 6 cp-vs-pp coordinate conflicts and 3 duplicate-point rows need a decision before conversion.
+- **Single location (79 embeds):** **71 CONVERTED** to `:::location lat=… lon=…` directives (42 Bing, 15 Google, 14 MapChannels), with orphaned widget helper links removed (57 Bing/Google helper lines; the MapChannels embeds had none). Decision (2026-12-26): the 14 MapChannels embeds were single-location pins, so they stay as `:::location` lat/lon directives **without zoom** — no zoom-adding or link-conversion follow-up (MapChannels is a deprecated service and cannot render). **Duplicate decisions (2026-12-26):** Mary Irving L34 and Penfold L44 MapChannels embeds **removed** (adjacent same-sentence provider duplicates of the Google embed); Perriam L238 **kept and converted** (separate Long Island article section). **6 rows remain pending**: the cp-vs-pp coordinate conflicts.
 - **Custom maps with pins (33 embeds, 16 distinct maps):** **CONVERTED.** The pins, outlines and labels were recovered as KML into [custom-maps/](custom-maps/) and merged to one GeoJSON FeatureCollection per map in `files/geo-json/<msid>.geojson` (379 placemarks total). Each embed was replaced 1:1 with a `:::geojson` directive and its orphaned `View … in a larger map` helper link removed. Most original viewports were panned away from any pin, so only centre/zoom is recorded there. Two maps are routes rather than pins (LineStrings: the South India tour and Ronald's blitz route). Note: `_Cecil Barton Mountaineering Journals.md` had 16 embeds of the same map at different viewports — each directive records its own centre/zoom (and pin where applicable). **Decision (2026-12-26): keep all 16 directives; do not collapse to a single directive** — collapsing would discard those per-viewport centres.
 - **Regional overviews (5 embeds):** **CONFLICT** — lat/long captures only the centre; the regional extent (span/zoom) would be lost. Needs a decision: extend the directive with span/zoom, or keep as a link.
 
@@ -54,7 +54,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | Mary Irving (1804-1890).md | 14 | Bing | single | 54.849979 | -3.178601 | converted | replaced with :::location lat=54.849979 lon=-3.178601 |
 | Mary Irving (1804-1890).md | 18 | Bing | single | 55.096316 | -2.755959 | converted | replaced with :::location lat=55.096316 lon=-2.755959 |
 | Mary Irving (1804-1890).md | 30 | Google | single | 54.892545 | -2.933940 | converted | replaced with :::location lat=54.892545 lon=-2.933940 |
-| Mary Irving (1804-1890).md | 34 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L30; decision: single pin → lat/lon directive without zoom (no follow-up) |
+| Mary Irving (1804-1890).md | 34 | MapChannels | single | 54.892545 | -2.933940 | removed | duplicate of L30; decision 2026-12-26: embed removed (adjacent same-sentence provider duplicate); kept :::location lat=54.892545 lon=-2.933940 at L30 |
 | Mary Richardson (1746-1821).md | 20 | Bing | single | 54.950927 | -2.734748 | converted | replaced with :::location lat=54.950927 lon=-2.734748 |
 | Ormside Hall.md | 70 | Bing | single | 54.519607 | -2.464381 | converted | replaced with :::location lat=54.519607 lon=-2.464381 |
 | Ormside Hall.md | 83 | Bing | single | 54.516593 | -2.933075 | converted | replaced with :::location lat=54.516593 lon=-2.933075 |
@@ -127,7 +127,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | _Penfold.md | 22 | Bing | single | 54.845032 | -3.166434 | converted | replaced with :::location lat=54.845032 lon=-3.166434 |
 | _Penfold.md | 26 | Bing | single | 54.958024 | -2.719727 | converted | replaced with :::location lat=54.958024 lon=-2.719727 |
 | _Penfold.md | 40 | Google | single | 54.892545 | -2.933940 | converted | replaced with :::location lat=54.892545 lon=-2.933940 |
-| _Penfold.md | 44 | MapChannels | single | 54.892545 | -2.933940 | pending | duplicate of L40; decision: single pin → lat/lon directive without zoom (no follow-up) |
+| _Penfold.md | 44 | MapChannels | single | 54.892545 | -2.933940 | removed | duplicate of L40; decision 2026-12-26: embed removed (adjacent same-sentence provider duplicate); kept :::location lat=54.892545 lon=-2.933940 at L40 |
 | _Penfold.md | 48 | Google | single | 54.890499 | -2.922192 | converted | replaced with :::location lat=54.890499 lon=-2.922192 |
 | _Penfold.md | 52 | Bing | single | 54.866491 | -2.931921 | converted | replaced with :::location lat=54.866491 lon=-2.931921 |
 | _Penfold.md | 64 | Bing | single | 54.868990 | -2.962103 | converted | replaced with :::location lat=54.868990 lon=-2.962103 |
@@ -139,7 +139,7 @@ This is a custom Markdown directive — the renderer must support it (or an allo
 | _Perriam articles and research.md | 124 | MapChannels | single | 54.892189 | -2.930802 | converted | replaced with :::location lat=54.892189 lon=-2.930802; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Perriam articles and research.md | 134 | Bing | single | 54.892129 | -2.932584 | converted | replaced with :::location lat=54.892129 lon=-2.932584 |
 | _Perriam articles and research.md | 138 | MapChannels | single | 54.892340 | -2.932730 | converted | replaced with :::location lat=54.892340 lon=-2.932730; decision: single pin → lat/lon directive without zoom (no follow-up) |
-| _Perriam articles and research.md | 238 | Bing | single | 54.888436 | -2.935478 | pending | duplicate of L30 |
+| _Perriam articles and research.md | 238 | Bing | single | 54.888436 | -2.935478 | converted | duplicate of L30; decision 2026-12-26: kept — separate Long Island article section; replaced with :::location lat=54.888436 lon=-2.935478; helper links removed |
 | _Ronald Barton Diary and Letters.md | 19 | Google | pins | 51.592429 | -0.280151 | converted | custom map …771672acf026; viewport 51.592429,-0.280151, z=10; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.00049a4c7771672acf026.geojson" |
 | _Ronald Barton Diary and Letters.md | 23 | MapChannels | single | 51.580816 | -0.176840 | converted | replaced with :::location lat=51.580816 lon=-0.176840; decision: single pin → lat/lon directive without zoom (no follow-up) |
 | _Ronald Barton Diary and Letters.md | 516 | Google | pins | 51.511180 | -0.117915 | converted | custom map …8c93840d8dcb; viewport 51.51118,-0.117915, z=?; pins not in URL; replaced with :::geojson src="../files/geo-json/204227934348798681488.0004b62bf8c93840d8dcb.geojson" |

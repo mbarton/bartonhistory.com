@@ -31,8 +31,6 @@ The location of the **Three Crowns Inn**, determined from [this old map](http://
 
 :::location lat=54.892545 lon=-2.933940
 
-[[Embedded MapChannels map]](http://data.mapchannels.com/streetmap/v101/streetmap101.htm?x=-2.93394&y=54.892545&z=15&t=0&c=1&s=0&b=69&p=-15&m=0&j=1&k=1&v=1)
-
 *As a boy he remembers the old thached*[?] *Red Lion Repl*[?] *by Mary Bonstead & the pig market when held in Lowther Street near the Warwick road [**& could remember his father having a herd of Cows in the incuuly*[?!] *of **Fusehill Street** which after being cut and stroked - every tenth stroke was marked & claimed for tithe they being afterwards sold by the Dean & Chapter to John Armstrong of **Blackwell Wood**]*
 
 :::location lat=54.890499 lon=-2.922192
