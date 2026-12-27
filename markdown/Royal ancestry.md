@@ -130,7 +130,7 @@ Margaret, Countess of Blois, was also the granddaughter of the redoubtable Elean
 
 # Alfred the Great (849-899)
 
-[![external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg](../files/400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg "external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg")](http://en.wikipedia.org/wiki/Alfred_the_Great)\
+[![external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg](../files/400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg "external image 400px-Statue_of_King_Alfred_in_Wantage_Market_Square.jpg"){credit="Steve Daniels" license="CC BY-SA 2.0" source="https://commons.wikimedia.org/wiki/File:Statue_of_King_Alfred_in_Wantage_Market_Square.jpg"}](http://en.wikipedia.org/wiki/Alfred_the_Great)\
 Matilda of Flanders, [DBHB](Living%20connections.md#David%20Barton)'s great x27 (or x28) grandmother was a descendant of Alfred 'whoops I burnt the cakes' the Great:
 
 **[gx27] [Matilda of Flanders (~1031-1083)](http://en.wikipedia.org/wiki/Matilda_of_Flanders)**, daughter of\
@@ -180,7 +180,7 @@ Yes, the Norse god: [DBHB](Living%20connections.md#David%20Barton)'s great x56 g
 
 # Emperor Charlemagne
 
-[![external image Karl_der_gro%C3%9Fe.jpg](../files/Karl_der_gro%C3%9Fe.jpg "external image Karl_der_gro%C3%9Fe.jpg")](http://en.wikipedia.org/wiki/Charlemagne)\
+[![external image Karl_der_gro%C3%9Fe.jpg](../files/Karl_der_gro%C3%9Fe.jpg "external image Karl_der_gro%C3%9Fe.jpg"){credit="Lokilech" license="CC BY-SA 3.0" source="https://commons.wikimedia.org/wiki/File:Karl_der_gro%C3%9Fe.jpg"}](http://en.wikipedia.org/wiki/Charlemagne)\
 Matilda of Flanders was also (it was claimed) a descendant of Emperor Charlemagne:
 
 **[gx27] [Matilda of Flanders (~1031-1083)](http://en.wikipedia.org/wiki/Matilda_of_Flanders)**, daughter of\

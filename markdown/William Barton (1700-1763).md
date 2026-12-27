@@ -16,7 +16,7 @@ I'm indebted to Richard Hargreaves, a descendant of William, for sharing his inf
 # Marriage Record
 
 The 29 November 1730 wedding of William & Frances Setree is recorded in the register of [Parish of Skelton](Parishes%20of%20Cumberland%20and%20Westmorland.md). A copy of this was kindly provided by Richard Hargreaves:\
-![William Barton Frances Setree marriage Skelton register SNIPPET.jpg](../files/William%20Barton%20Frances%20Setree%20marriage%20Skelton%20register%20SNIPPET.jpg "William Barton Frances Setree marriage Skelton register SNIPPET.jpg")
+![William Barton Frances Setree marriage Skelton register SNIPPET.jpg](../files/William%20Barton%20Frances%20Setree%20marriage%20Skelton%20register%20SNIPPET.jpg "William Barton Frances Setree marriage Skelton register SNIPPET.jpg"){credit="Richard Hargreaves"}
 
 # Children
 

@@ -43,7 +43,7 @@ There is some conflict on the subject of Charles' birth date. [\*Hole 1896](_Hol
 # Will
 
 The following [Bank of England Wills Extract](http://www.findmypast.co.uk/content/sog/wills-extracts) was kindly provided by [Charles Baron](Living%20connections.md#charles-baron):\
-![Charles Elliott of Clapham Bank of England Will 1832 a.jpg](../files/Charles%20Elliott%20of%20Clapham%20Bank%20of%20England%20Will%201832%20a.jpg "Charles Elliott of Clapham Bank of England Will 1832 a.jpg")\
+![Charles Elliott of Clapham Bank of England Will 1832 a.jpg](../files/Charles%20Elliott%20of%20Clapham%20Bank%20of%20England%20Will%201832%20a.jpg "Charles Elliott of Clapham Bank of England Will 1832 a.jpg"){credit="Charles Baron"}\
 ![Charles Elliott of Clapham Bank of England Will 1832 b.jpg](../files/Charles%20Elliott%20of%20Clapham%20Bank%20of%20England%20Will%201832%20b.jpg "Charles Elliott of Clapham Bank of England Will 1832 b.jpg")
 
 "*No. 132353*\

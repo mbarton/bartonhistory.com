@@ -13,7 +13,7 @@ portrait: "../files/Edward%20James%20Elliott%20SMALL.JPG"
 # Portrait
 
 The image of the following portrait, from St. Mary's Church in Broadwater, was kindly provided by Mrs Christina Taylor with help and permission from Rev. Irwin-Clark:\
-![Edward James Elliott SMALL.JPG](../files/Edward%20James%20Elliott%20SMALL.JPG "Edward James Elliott SMALL.JPG")
+![Edward James Elliott SMALL.JPG](../files/Edward%20James%20Elliott%20SMALL.JPG "Edward James Elliott SMALL.JPG"){credit="Mrs Christina Taylor"}
 
 # Children
 

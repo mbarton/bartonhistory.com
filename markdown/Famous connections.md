@@ -49,7 +49,7 @@ Even discounting some distant [royal ancestry](Royal%20ancestry.md), many of the
 
 # [Thomas Pennant (1726-1798)](http://en.wikipedia.org/wiki/Thomas_Pennant)
 
-[![external image ThomasPennant_oil.jpeg](../files/ThomasPennant_oil.jpeg "external image ThomasPennant_oil.jpeg")](http://en.wikipedia.org/wiki/Thomas_Pennant)\
+[![external image ThomasPennant_oil.jpeg](../files/ThomasPennant_oil.jpeg "external image ThomasPennant_oil.jpeg"){credit="Thomas Gainsborough" license="Public domain" source="https://commons.wikimedia.org/wiki/File:ThomasPennant_oil.jpeg"}](http://en.wikipedia.org/wiki/Thomas_Pennant)\
 The famous early travel writer met [Bernard Barton of Carlisle (1728-1773)](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md) and wrote about his spinning wheel in his ["A Tour in Scotland and Voyage to the Hebrides, 1772, volume 1" (1774) p68](_Pennant%201774%20%26%201776.md):
 
 "*May. 28* [1772]*. Saw at Mr [Bernard Burton](Bernard%20Barton%20of%20Carlisle%20%281728-1773%29.md)'s, a pleasing sight of twelve little industrious girls spinning at once at a horizontal wheel, which set twelve bobbins in motion; yet so contrived that should any accident happen to one, the motion of that might be stopped without any impediment to the others.*"
@@ -84,7 +84,7 @@ John's eldest daughter [Maria Hack (1777-1844)](Maria%20Hack%20%281777-1844%29.m
 
 # [William Roscoe (1753-1831)](http://en.wikipedia.org/wiki/William_Roscoe)
 
-[![external image Williamroscoe.jpg](../files/Williamroscoe.jpg "external image Williamroscoe.jpg")](http://en.wikipedia.org/wiki/William_Roscoe)\
+[![external image Williamroscoe.jpg](../files/Williamroscoe.jpg "external image Williamroscoe.jpg"){credit="Martin Archer Shee" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Williamroscoe.jpg"}](http://en.wikipedia.org/wiki/William_Roscoe)\
 When he was ~19, Roscoe attempted to woo [Maria Done (1752-1784)](Maria%20Done%20%281752-1784%29.md) but she saw him more as a friend, as her [correspondence](_Maria%20Done%20Correspondence.md) makes clear. A few years later, Maria married [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md), who became good friends with Roscoe until Barton's premature death, and much of their [correspondence](_John%20Barton%20the%20Elder%20Correspondence.md) survives. Roscoe became a lawyer but continued to write poetry. His anti-slavery piece '[The Wrongs of Africa](http://www.brycchancarey.com/slavery/roscoe1.htm)' was proof-read by Barton and published by Barton's brother-in-law Robert Faulder. His best known poetical work was probably '[The Butterfly's Ball and the Grasshopper's Feast (1802)](http://www.archive.org/details/butterflysballa00roscgoog)'. Roscoe later became better known for his historical writings, such as '[The Life of Lorenzo De' Medici, Called the Magnificent (1796)](http://www.archive.org/details/lifelorenzodeme02roscgoog)', and '[The Life and Pontificate of Leo the Tenth (1805)](http://www.archive.org/details/lifeandpontific08roscgoog)'.
 
 A new biography of Roscoe, "The Roscoes of Liverpool" has been published online by Kevin Littlewood, who found use for the [letters](_John%20Barton%20the%20Elder%20Correspondence.md) on this site and as a consequence gives rather more credit to the Barton-Roscoe friendship than previous biographers have. It is available for purchase as an e-Book (PDF) from <http://roscoesofliverpool.blogspot.com/> and is highly recommended.
@@ -111,7 +111,7 @@ The famous evangelist was a friend of the Elliotts, in particular [Mary Sophia E
 
 # [William Wilberforce (1759-1833)](http://en.wikipedia.org/wiki/William_Wilberforce)
 
-[![external image William_wilberforce.jpg](../files/William_wilberforce.jpg "external image William_wilberforce.jpg")](http://en.wikipedia.org/wiki/William_Wilberforce)\
+[![external image William_wilberforce.jpg](../files/William_wilberforce.jpg "external image William_wilberforce.jpg"){credit="Anton Hickel" license="Public domain" source="https://commons.wikimedia.org/wiki/File:William_wilberforce.jpg"}](http://en.wikipedia.org/wiki/William_Wilberforce)\
 Politician, leading abolitionist, and a key ally of the [Society for Effecting the Abolition of the Slave Trade](http://en.wikipedia.org/wiki/Committee_for_the_Abolition_of_the_Slave_Trade) , of which [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md) was a founding member. [Mary Sophia Elliott (1790-1843)](Mary%20Sophia%20Elliott%20%281790-1843%29.md) was his secretary. His sister Sarah married [James Stephen (1758-1832)](Famous%20connections.md#James%20Stephen). Wilberforce's life and struggles against slavery were dramatized in the 2006 film '[Amazing Grace](http://en.wikipedia.org/wiki/Amazing_Grace_(2006_film))'.
 
 See also [\*Slave Trade Minutes 1787-1788](_Slave%20Trade%20Minutes%201787-1788.md).
@@ -120,7 +120,7 @@ See also [\*Slave Trade Minutes 1787-1788](_Slave%20Trade%20Minutes%201787-1788.
 
 # [Thomas Clarkson (1760-1846)](http://en.wikipedia.org/wiki/Thomas_Clarkson)
 
-[![external image Thomas_Clarkson_by_Carl_Frederik_at_the_National_Portrait_Galery.jpg](../files/Thomas_Clarkson_by_Carl_Frederik_at_the_National_Portrait_Galery.jpg "external image Thomas_Clarkson_by_Carl_Frederik_at_the_National_Portrait_Galery.jpg")](http://en.wikipedia.org/wiki/Thomas_Clarkson)\
+[![external image Thomas_Clarkson_by_Carl_Frederik_at_the_National_Portrait_Galery.jpg](../files/Thomas_Clarkson_by_Carl_Frederik_at_the_National_Portrait_Galery.jpg "external image Thomas_Clarkson_by_Carl_Frederik_at_the_National_Portrait_Galery.jpg"){credit="Carl Frederik von Breda" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Thomas_Clarkson_by_Carl_Frederik_at_the_National_Portrait_Galery.jpg"}](http://en.wikipedia.org/wiki/Thomas_Clarkson)\
 Leading abolitionist, and one of the founders of the [Society for Effecting the Abolition of the Slave Trade](http://en.wikipedia.org/wiki/Committee_for_the_Abolition_of_the_Slave_Trade) along with [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md). John wasn't always confident of Clarkson however, once writing of the younger man:
 
 "***Clarkson*** *is still at Bristol, & has been ill there; which is not to be wondered at, for he has exerted himself beyond the strength of any ordinary mortal. His zeal and activity are wonderful, but I am really afraid he will at times be deficient in caution and prudence, and lay himself open to imposition as well as incur much expence; perhaps sometimes unnecessarily. I wo'd not however have this go further than ourselves, & I am sure it will not.*" ([John Barton to William Roscoe, August 1787, R.C.247](_John%20Barton%20the%20Elder%20Correspondence.md#john-barton-to-william-roscoe-august-1787-rc247)).
@@ -141,7 +141,7 @@ A lengthier account describing Elliott's work in the court is given in [\*Hudson
 
 # The Macaulays
 
-[![external image Zachary_Macaulay.jpg](../files/Zachary_Macaulay.jpg "external image Zachary_Macaulay.jpg")](http://en.wikipedia.org/wiki/Zachary_Macaulay)[![external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg](../files/Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg "external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg")](http://en.wikipedia.org/wiki/Thomas_Babington_Macaulay,_1st_Baron_Macaulay)
+[![external image Zachary_Macaulay.jpg](../files/Zachary_Macaulay.jpg "external image Zachary_Macaulay.jpg")](http://en.wikipedia.org/wiki/Zachary_Macaulay)[![external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg](../files/Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg "external image Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg"){credit="Maull & Polyblank" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Thomas_Babington_Macaulay%2C_Baron_Macaulay.jpg"}](http://en.wikipedia.org/wiki/Thomas_Babington_Macaulay,_1st_Baron_Macaulay)
 
 According to [Emily Elliot's memoirs](_Memoirs%20of%20Emily%20Elliott.md), the Macaulay family were friends of [Charles Elliott the cabinet-maker (1752-1832)](Charles%20Elliott%20the%20cabinet-maker%20%281752-1832%29.md). [Zachary Macaulay (1768-1838](http://en.wikipedia.org/wiki/Zachary_Macaulay); ABOVE LEFT), a prominent abolitionist, was also a good friend of [John Dougan (1765-1826)](John%20Dougan%20%281765-1826%29.md) ([Emily Elliott](Emily%20Elliott%20%281839-1924%29.md)'s maternal grandfather).
 
@@ -151,7 +151,7 @@ His son [Baron Thomas Babington Macaulay (1800-1859](http://en.wikipedia.org/wik
 
 # [Charles Lamb (1775-1834)](http://en.wikipedia.org/wiki/Charles_Lamb_(writer))
 
-[![external image CharlesLamb_01.jpg](../files/CharlesLamb_01.jpg "external image CharlesLamb_01.jpg")](http://en.wikipedia.org/wiki/Charles_Lamb_(writer))\
+[![external image CharlesLamb_01.jpg](../files/CharlesLamb_01.jpg "external image CharlesLamb_01.jpg"){credit="James Kenny" license="Public domain" source="https://commons.wikimedia.org/wiki/File:CharlesLamb_01.jpg"}](http://en.wikipedia.org/wiki/Charles_Lamb_(writer))\
 A well-known writer in his day, and a close friend of [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md).
 
 <a id="Lord Byron"></a>
@@ -165,7 +165,7 @@ The famous "mad, bad and dangerous to know" poet sent a letter in 1812 to [Berna
 
 # [Louis-Napoléon Bonaparte (1808-1873)](http://en.wikipedia.org/wiki/Napoleon_III_of_France)
 
-[![external image Franz_Xaver_Winterhalter_Napoleon_III.jpg](../files/Franz_Xaver_Winterhalter_Napoleon_III.jpg "external image Franz_Xaver_Winterhalter_Napoleon_III.jpg")](http://en.wikipedia.org/wiki/Napoleon_III_of_France)\
+[![external image Franz_Xaver_Winterhalter_Napoleon_III.jpg](../files/Franz_Xaver_Winterhalter_Napoleon_III.jpg "external image Franz_Xaver_Winterhalter_Napoleon_III.jpg"){credit="Franz Xaver Winterhalter" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Napoleon_III.jpg"}](http://en.wikipedia.org/wiki/Napoleon_III_of_France)\
 Nephew of [Napoléon Bonaparte](http://en.wikipedia.org/wiki/Napoleon_I). In 1848 he became Emperor Napoléon III. In ~1835/6, while exiled, he shared a room and had breakfast with [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) and [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md) in a Spanish inn, as recounted in the [memoirs of Emily Elliott (p10)](_Memoirs%20of%20Emily%20Elliott.md#10):
 
 "*It was at this time our parents travelled in Spain and Portugal. One curious little incident my [Father](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) used to tell of this time, in addition to scenes of Bullfights, Tournaments etc. Putting up their carriage at a country inn for the night, the Innkeeper apologized for limited room - and said there was but a wooden partition between the bedroom he could offer them, and that of a single gentleman who was in the other part of the room - 'but he was a very quiet gentleman'. To such good travellers this mattered not - and next morning their quiet friend and they breakfasted together, and had a little conversation on travelling in Spain, politics etc. When this young man, then about 20, left the room the Innkeeper said confidentially to my Father 'Who do you think that is, Segnor? Prince Louis Napoleon! now exiled from his country'. It was little thought at that time that he would ever be Emperor of France.*"
@@ -174,7 +174,7 @@ Nephew of [Napoléon Bonaparte](http://en.wikipedia.org/wiki/Napoleon_I). In 184
 
 # [Edward Fitzgerald (1809-1883)](http://en.wikipedia.org/wiki/Edward_FitzGerald_(poet))
 
-[![external image Edward_FitzGerald.jpg](../files/Edward_FitzGerald.jpg "external image Edward_FitzGerald.jpg")](http://en.wikipedia.org/wiki/Edward_FitzGerald_(poet))\
+[![external image Edward_FitzGerald.jpg](../files/Edward_FitzGerald.jpg "external image Edward_FitzGerald.jpg"){credit="Eva Rivett-Carnac" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Edward_FitzGerald.jpg"}](http://en.wikipedia.org/wiki/Edward_FitzGerald_(poet))\
 A close friend of [Bernard Barton the Quaker poet (1784-1849)](Bernard%20Barton%20the%20Quaker%20poet%20%281784-1849%29.md). After Bernard's death Fitzgerald wrote a 'memoir' about him (see [\*Fitzgerald 1849](_Fitzgerald%201849.md) and also [\*Barton 1850](_Barton%201850.md)), and then married Bernard's daughter [Lucy Barton (1808-1903)](Lucy%20Barton%20%281808-1903%29.md), apparently an act of guardianship more than love. Fitzgerald later became famous for his poetry, in particular his English versions of [The Rubaiyat of Omar Khayyam](http://en.wikipedia.org/wiki/Rubaiyat_of_Omar_Khayyam#Edward_FitzGerald_versions), from which the following quite famous lines are taken:
 
 "*The Moving Finger writes: and, having writ,*\
@@ -198,7 +198,7 @@ Shakespearean actors and friends of [Mary Sophia Elliott (1790-1843)](Mary%20Sop
 
 # [Karl Marx (1818-1883)](http://en.wikipedia.org/wiki/Karl_marx)
 
-[![external image Karl_Marx_001.jpg](../files/Karl_Marx_001.jpg "external image Karl_Marx_001.jpg")](http://en.wikipedia.org/wiki/Karl_marx)
+[![external image Karl_Marx_001.jpg](../files/Karl_Marx_001.jpg "external image Karl_Marx_001.jpg"){credit="John Jabez Edwin Mayall" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg"}](http://en.wikipedia.org/wiki/Karl_marx)
 
 Marx discussed the economic works of [John Barton Senior (1789-1852)](John%20Barton%20Senior%20%281789-1852%29.md) in his [Theories of Surplus Value (1861-3)](_Marx%201861-3.md), which is sometimes regarded as Volume IV of [Das Kapital](http://en.wikipedia.org/wiki/Das_kapital).
 
@@ -208,7 +208,7 @@ He describes the economic works of [David Ricardo (1772-1823)](http://en.wikiped
 
 # [Edward VII (1841-1910)](http://en.wikipedia.org/wiki/Edward_VII_of_the_United_Kingdom)
 
-[![external image Eduard_VII.jpg](../files/Eduard_VII.jpg "external image Eduard_VII.jpg")](http://en.wikipedia.org/wiki/Edward_VII_of_the_United_Kingdom)
+[![external image Eduard_VII.jpg](../files/Eduard_VII.jpg "external image Eduard_VII.jpg"){credit="W. & D. Downey" license="Public domain" source="https://commons.wikimedia.org/wiki/File:Eduard_VII.jpg"}](http://en.wikipedia.org/wiki/Edward_VII_of_the_United_Kingdom)
 
 Christened 'Albert Edward', he was the son and heir of [Queen Victoria](http://en.wikipedia.org/wiki/Victoria_of_the_United_Kingdom). He was baptised from a [bottle of water](Baptismal%20water%20from%20the%20Jordan.md) taken from the River Jordan and presented to the Queen for that purpose by [Rev. Charles Boileau Elliott (1803-1875)](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md). Elliott's daughter [Emily Elliott (1839-1924)](Emily%20Elliott%20%281839-1924%29.md) and some of her siblings were baptised from the same bottle, and in ~1858 she met the young Prince of Wales in Rome and he called her his 'baptismal sister':
 
@@ -220,7 +220,7 @@ In 1892, after [Dr William Henry Broadbent (1835-1907)](Sir%20William%20Henry%20
 
 # The Twisleton-Wykeham-Fiennes family
 
-[![external image Ranulph_Fiennes_2014.jpg](../files/Ranulph_Fiennes_2014.jpg "external image Ranulph_Fiennes_2014.jpg")](http://en.wikipedia.org/wiki/Ranulph_Fiennes)[![external image 430px-Ralph_Fiennes_cropped.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ralph_Fiennes_cropped.jpg/430px-Ralph_Fiennes_cropped.jpg "external image 430px-Ralph_Fiennes_cropped.jpg")](http://en.wikipedia.org/wiki/Ralph_Fiennes)[![external image JosephFiennes.png](../files/JosephFiennes.png "external image JosephFiennes.png")](http://en.wikipedia.org/wiki/Joseph_Fiennes)
+[![external image Ranulph_Fiennes_2014.jpg](../files/Ranulph_Fiennes_2014.jpg "external image Ranulph_Fiennes_2014.jpg")](http://en.wikipedia.org/wiki/Ranulph_Fiennes)[![external image 430px-Ralph_Fiennes_cropped.jpg](http://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ralph_Fiennes_cropped.jpg/430px-Ralph_Fiennes_cropped.jpg "external image 430px-Ralph_Fiennes_cropped.jpg")](http://en.wikipedia.org/wiki/Ralph_Fiennes)[![external image JosephFiennes.png](../files/JosephFiennes.png "external image JosephFiennes.png"){credit="Sila from Spain" license="CC BY-SA 2.0" source="https://commons.wikimedia.org/wiki/File:JosephFiennes.png"}](http://en.wikipedia.org/wiki/Joseph_Fiennes)
 
 The second wife of [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) was the [Honourable Alexandra (Alex) Caroline Frances Twisleton-Wykeham-Fiennes (1862-1938)](http://thepeerage.com/p3914.htm#i39137) . She was the Great Aunt of the famous explorer [Ranulph Fiennes](http://en.wikipedia.org/wiki/Ranulph_Fiennes), as follows:
 

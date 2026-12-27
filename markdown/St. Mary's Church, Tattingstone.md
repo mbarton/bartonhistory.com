@@ -14,7 +14,7 @@ A number of the family are [buried or have memorials here](http://www.gravestone
 
 # Monuments
 
-![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg")\
+![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg"){credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com"}\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Alicia%20Elliott&grave=13642&personid=20623).
 
 *In this Vault repose the mortal remains of [ALICIA](Alicia%20Boileau%20%281779-1851%29.md) the beloved wife of [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
@@ -23,7 +23,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *Also of the [Rev. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md), Eldest Son of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE who died on the 1st July 1875, Aged 72 Years.*\
 *Also of [EMILY GERTRUDE](Emily%20Dougan%20%281806-1877%29.md), his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
-![St Marys Tattingstone monument to Alicia Boileau.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Alicia%20Boileau.jpg "St Marys Tattingstone monument to Alicia Boileau.jpg")\
+![St Marys Tattingstone monument to Alicia Boileau.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Alicia%20Boileau.jpg "St Marys Tattingstone monument to Alicia Boileau.jpg"){credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com"}\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Elliott&grave=13639).
 
 *NEAR THIS TABLET REPOSE THE MORTAL REMAINS OF [ALICIA](Alicia%20Boileau%20%281779-1851%29.md). FOR NEARLY FIFTY YEARS THE LOVING AND TENDERLY BELOVED WIFE OF [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE, OF THE EAST INDIA COMPANY'S BENGAL CIVIL SERVICE.*\
@@ -33,7 +33,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *BLAMELESS AS SHE APPEARED TO OTHERS IN ALL THE RELATIONS OF LIFE, SHE YET SAW HERSELF IN THE LIGHT OF GOD'S WORD, A SINNER JUSTLY CONDEMNED. AS SUCH, SHE CAST HERSELF AT THE FOOT OF THE CROSS OF CHRIST;* *AND, PLEADING HIS ONLY MERITS* *WITH A HOPE FULL OF IMMORTALITY* *SHE FELL ASLEEP IN HIM* *ON THE 5TH DAY OF JULY 1851,* *IN THE 72ND YEAR OF HER AGE.*\
 [N.B. The vault memorial (above) says she was 71. If her birth year was 1779 then she was 71 years and 10 months old. Of course if you are 71 then you are indeed technically in your 72nd year.]
 
-![St Marys Tattingstone monument to Charles Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Elliott.jpg "St Marys Tattingstone monument to Charles Elliott.jpg")\
+![St Marys Tattingstone monument to Charles Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Elliott.jpg "St Marys Tattingstone monument to Charles Elliott.jpg"){credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com"}\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Elliott&grave=13640&personid=20619).
 
 *SACRED TO THE MEMORY OF [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE, F.R.S. OF PORTLAND PLACE, LONDON.*\
@@ -41,7 +41,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *IN PUBLIC, AS IN PRIVATE LIFE, HER WAS REMARKABLE FOR INTEGRITY, DECISION, AND SOUNDNESS OF JUDGMENT, WHILE HIS LIBERALITY CONSTITUTED HIM THE FRIEND OF THE POOR AND NEEDY.*\
 *"BLESSED IS HE THAT CONSIDERETH THE POOR" [PS. XLI 1](http://en.wikisource.org/wiki/Bible_(King_James)/Psalms#Psalm_41)*
 
-![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg")\
+![St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Charles%20Boileau%20Elliott%20and%20Emily%20Dougan.jpg "St Marys Tattingstone monument to Charles Boileau Elliott and Emily Dougan.jpg"){credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com"}\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Charles%20Boileau%20Elliott&grave=13641&personid=20620).
 
 *Sacred TO THE MEMORY OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md), FORMERLY OF THE BENGAL CIVIL SERVICE, M.A. F.R.S. AND FOR 38 YEARS RECTOR OF THIS PARISH.*\
@@ -52,7 +52,7 @@ Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestone
 *IN THE BLOOD OF THE LAMB.*\
 *THEREFORE ARE THEY BEFORE THE THRONE OF GOD." [REV. VII 14,15](http://en.wikisource.org/wiki/Bible_(King_James)/Revelation#Chapter_7)*
 
-![St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Arthur%20Wilmot%20Elliott.jpg "St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg")\
+![St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Arthur%20Wilmot%20Elliott.jpg "St Marys Tattingstone monument to Arthur Wilmot Elliott.jpg"){credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com"}\
 Image courtesy of Charles Sale, [www.gravestonephotos.com](http://www.gravestonephotos.com/public/gravedetails.php?available=yes&fullname=Arthur%20Wilmot%20Elliott&grave=13638&personid=20615).
 
 *SACRED TO THE MEMORY OF [ARTHUR WILMOT ELLIOTT](Arthur%20Wilmot%20Elliott%20%281841-1862%29.md), YOUNGEST SON OF THE [REV. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md) M.A. F.R.S. RECTOR OF THIS PARISH, WHO [FEEL ASLEEP IN JESUS AT INTERLAKEN IN SWITZERLAND](_Memoirs%20of%20Emily%20Elliott.md#death-of-emilys-brother-arthur-in-switzerland-1862), ON THE 15TH AUGUST 1862, AGED 22 YEARS.*\

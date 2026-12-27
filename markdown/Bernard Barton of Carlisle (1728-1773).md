@@ -26,7 +26,7 @@ The same [register](_High%20Head%20baptismal%20register.md) and [online records]
 # Signature
 
 This is believed to be Bernard's signature, on the probate of his [mother's will](Ann%20%28d.1748%29.md):\
-![BernardBartonOfCarlisleSignature.jpg](../files/BernardBartonOfCarlisleSignature.jpg "BernardBartonOfCarlisleSignature.jpg")\
+![BernardBartonOfCarlisleSignature.jpg](../files/BernardBartonOfCarlisleSignature.jpg "BernardBartonOfCarlisleSignature.jpg"){credit="Cumbria archive service"}\
 (Extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md))
 
 Bernard would have been only 19-20 years old when his parents died (and his son [John](John%20Barton%20the%20Elder%20%281754-1789%29.md) was about the same age when Bernard died).

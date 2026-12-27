@@ -21,7 +21,7 @@ High Head chapel, now a private house, was a chapel in the grounds of the now-ru
 
 <a id="Plaque"></a>\
 **The plaque**\
-![HighHeadChapelPlaque.jpg](../files/HighHeadChapelPlaque.jpg "HighHeadChapelPlaque.jpg")\
+![HighHeadChapelPlaque.jpg](../files/HighHeadChapelPlaque.jpg "HighHeadChapelPlaque.jpg"){credit="Malcolm Barton"}\
 (Photo courtesy of Malcolm Barton)
 
 *"A tablet on the outside of the east wall has an undated inscription, but evidently belonging to the same time as that over the door :*\

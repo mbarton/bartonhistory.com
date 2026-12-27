@@ -11,14 +11,14 @@ portrait: "../files/Charles%20Arthur%20Boileau%20Elliott%20and%20sister%20and%20
 - Served with 4th Battalion [Royal Norfolk Regiment](http://en.wikipedia.org/wiki/Royal_Norfolk_Regiment), Gallipoli 1915 & Egypt 1916, then as a Second Lieutenant in 1st Battalion [Somerset Light Infantry](http://en.wikipedia.org/wiki/Somerset_Light_Infantry).
 - Died of wounds sustained in the [Battle of Arras](http://en.wikipedia.org/wiki/Battle_of_Arras_(1917)) , on 12 April 1917, aged 24. Buried at [Duisans British Cemetery](http://twgpp.org/information.php?id=2671313) near [Arras](http://en.wikipedia.org/wiki/Arras,_France).
 
-![Charles Arthur Boileau Elliott and sister and father.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%20and%20sister%20and%20father.jpg "Charles Arthur Boileau Elliott and sister and father.jpg")\
+![Charles Arthur Boileau Elliott and sister and father.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%20and%20sister%20and%20father.jpg "Charles Arthur Boileau Elliott and sister and father.jpg"){credit="Charles Baron"}\
 Charles (left) with his sister [Katherine Frances Boileau Elliott (b.1896)](Katherine%20Frances%20Boileau%20Elliott%20%28b.1896%29.md) and their father [Charles Lister Boileau Elliott (1864-1940)](Charles%20Lister%20Boileau%20Elliott%20%281864-1940%29.md). Photo courtesy of [Charles Baron](Living%20connections.md#charles-baron).
 
 ![Charles Arthur Boileau Elliott 1.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%201.jpg "Charles Arthur Boileau Elliott 1.jpg")\
-![Charles Arthur Boileau Elliott 2.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%202.jpg "Charles Arthur Boileau Elliott 2.jpg")\
+![Charles Arthur Boileau Elliott 2.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%202.jpg "Charles Arthur Boileau Elliott 2.jpg"){credit="Charles Baron"}\
 Charles Arthur Boileau Elliott. Photos courtesy of [Charles Baron](Living%20connections.md#charles-baron).
 
-![Charles Arthur Boileau Elliott and sister.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%20and%20sister.jpg "Charles Arthur Boileau Elliott and sister.jpg")\
+![Charles Arthur Boileau Elliott and sister.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%20and%20sister.jpg "Charles Arthur Boileau Elliott and sister.jpg"){credit="Charles Baron"}\
 Charles in uniform with his sister [Katherine Frances Boileau Elliott (b.1896)](Katherine%20Frances%20Boileau%20Elliott%20%28b.1896%29.md). Photo courtesy of [Charles Baron](Living%20connections.md#charles-baron).
 
 # Pocket Watch
