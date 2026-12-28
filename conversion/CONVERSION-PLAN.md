@@ -154,6 +154,32 @@ Keep the 341 working local image references source-relative and let the renderer
 - `markdown/Dora Nicholson (1844-1897).md:19` — the Woodhall Cottage image target.
 - `markdown/Living connections.md:32` — `mdbarton.jpg`.
 
+### Caption presentation — design proposal
+
+The caption review ([CAPTION_REVIEW.md](CAPTION_REVIEW.md)) is an inventory, not an instruction to inline long captions into attributes. Use a block directive for captions that need more than a short phrase:
+
+```markdown
+:::figure
+![John Barton and family](../files/john-barton-family.jpg)
+
+John Barton with his family at Holy Trinity Vicarage, 1884.
+
+Back row: Ethel, Jack, Cecil, Jessie and Fred.
+:::
+```
+
+This is a proposed source representation, not yet implemented. It keeps the Markdown source readable and maps to a semantic figure in the renderer and a future ProseMirror `figure` node. GitHub may show the directive markers as plain text; the inner Markdown remains visible.
+
+For rendered output:
+
+- Use `<figure>` with the image and `<figcaption>` directly attached below it. Keep the existing `image-with-metadata` structure as the starting point, but separate visible caption text from credit/license/source metadata.
+- Style captions with Matcha's existing muted colors, background, radius, spacing, and smaller-text utilities (`var(--muted)`, `var(--bg-muted)`, `var(--bd-radius)`, and Matcha utility classes). Use border-box sizing and constrain caption/flex children with `min-width: 0` and `max-width: 100%`; allow the caption row to wrap on narrow screens so padding and long text cannot overflow the viewport. Do not introduce a new palette, font, icon font, or CSS framework. Only add layout CSS where Matcha utilities cannot keep the image and caption together.
+- Put credit/license/source details in an inline region below the caption row. Use a right-aligned button with an emoji information icon, `aria-expanded`, `aria-controls`, and an accessible label; toggle the region's `hidden` state with a small script. Reuse Matcha button styles and do not use a modal or side panel. Do not place the disclosure inside a flex item, which causes the details to open beside the caption.
+- Treat `TODO` and missing licence values as unknown. Do not show a disclosure for images with no usable metadata. Where only some metadata is known, show the icon and list the known details, explicitly marking any unknown licence inside the disclosure.
+- Preserve alt text and semantic caption content independently of the visual treatment. The future editor should edit figure/caption nodes rather than raw HTML strings.
+
+A temporary static preview can exercise short/long captions, known metadata, partial metadata, and unknown licences before renderer changes are implemented.
+
 ## 4. Repair links, fragments, and encoding
 
 - Address the 396 broken internal links/missing files across 157 pages recorded in the original review, or document explicit exceptions.
@@ -197,3 +223,4 @@ Keep each workstream in a separate reviewable commit so content semantics can be
 - Standard hard breaks and tables remain intact.
 - All 373 content pages remain present and render successfully in the future renderer.
 - DOMPurify remains enabled regardless of the final source cleanliness.
+- Caption and metadata regions stay within the viewport at mobile widths, with no horizontal overflow caused by figure captions or disclosure content.
