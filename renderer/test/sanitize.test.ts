@@ -30,7 +30,7 @@ describe('sanitization', () => {
       <u>underlined</u><sup>sup</sup><sub>sub</sub>
       <a name="legacy" id="legacy">anchor</a>
       <figure class="image-with-metadata"><img src="image.jpg" alt="alt"><figcaption class="image-metadata"><span class="credit">Credit: A</span></figcaption></figure>
-      <div class="map-placeholder" data-directive="location" data-lat="54.1"><span class="map-placeholder-text">Map coming soon</span></div>
+      <div class="map-placeholder" data-directive="location" data-lat="54.1"><span class="map-placeholder-text">Maps require JavaScript</span></div>
     `);
     expect(html).toContain('<u>underlined</u>');
     expect(html).toContain('<sup>sup</sup>');

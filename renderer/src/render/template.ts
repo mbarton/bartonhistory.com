@@ -37,6 +37,7 @@ export function renderTemplate(data: TemplateInput): string {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(documentTitle)}</title>
   <link rel="stylesheet" href="static/matcha.css">
+  <link rel="stylesheet" href="static/leaflet.css">
   <link rel="stylesheet" href="static/site.css">
 </head>
 <body class="${escapeHtml(pageClass)}" data-page-type="${escapeHtml(data.type)}">
@@ -57,6 +58,8 @@ export function renderTemplate(data: TemplateInput): string {
   </main>
   <footer class="site-footer"><p>Barton History</p></footer>
   <script src="static/figure-metadata.js" defer></script>
+  <script src="static/leaflet.js" defer></script>
+  <script src="static/map.js" defer></script>
 </body>
 </html>
 `;
