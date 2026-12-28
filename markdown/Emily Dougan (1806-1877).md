@@ -15,12 +15,14 @@ death_year: 1877
 - Died 3 January 1877, aged 70. Buried at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md).
 
 <a id="Miniature"></a>\
-![Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG](../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG"){license="TODO"}
+:::figure license="TODO"
 
-![Emily Dougan 1806-1877.jpg](../files/Emily%20Dougan%201806-1877.jpg "Emily Dougan 1806-1877.jpg"){license="TODO"}
+![Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG](../files/Emily%20Gertrude%20Dougan%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Emily Gertrude Dougan miniature from Charles Baron SMALL.JPG")
+![Emily Dougan 1806-1877.jpg](../files/Emily%20Dougan%201806-1877.jpg "Emily Dougan 1806-1877.jpg")
 
 LEFT: A miniature portrait of young Emily, forming a [matching pair with one of her husband](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md#Miniature). Image courtesy of [Charles Baron](Living%20connections.md#charles-baron).\
 RIGHT: Photograph from the [\*NJB family archive](_NJB%20family%20archive.md).
+:::
 
 ![Emily Gertrude Elliott nee Dougan 1806-1877.jpg](../files/Emily%20Gertrude%20Elliott%20nee%20Dougan%201806-1877.jpg "Emily Gertrude Elliott nee Dougan 1806-1877.jpg"){license="TODO"}
 

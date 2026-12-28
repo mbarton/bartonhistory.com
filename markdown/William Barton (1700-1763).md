@@ -72,9 +72,13 @@ The following document and transcript was kindly provided by Richard Hargreaves:
 ***John Barton** - sworn*\
 ***Benjamin Barton***"
 
-![William Barton 1763 will signatures.jpg](../files/William%20Barton%201763%20will%20signatures.jpg "William Barton 1763 will signatures.jpg"){license="TODO"}
+:::figure license="TODO"
 
-Probate signatures:\
+![William Barton 1763 will signatures.jpg](../files/William%20Barton%201763%20will%20signatures.jpg "William Barton 1763 will signatures.jpg")
+
+Probate signatures:
+:::
+
 ![William Barton 1763 will probate signatures.jpg](../files/William%20Barton%201763%20will%20probate%20signatures.jpg "William Barton 1763 will probate signatures.jpg"){license="TODO"}
 
 # Notes on the Will

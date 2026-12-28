@@ -10,5 +10,9 @@ death_year: 1530
 - Purchased, in 1500, Castelnau-de-la-Garde (now called [Chateau Castelnau](Chateau%20Castelnau.md)-Valence) in southern France near Uzès.
 - Father of [Jean Boileau (1500-1562)](Jean%20Boileau%20%281500-1562%29.md).
 
-![Antoine (ii) Boileau.JPG](../files/Antoine%20%28ii%29%20Boileau.JPG "Antoine (ii) Boileau.JPG"){license="TODO"}\
+:::figure license="TODO"
+
+![Antoine (ii) Boileau.JPG](../files/Antoine%20%28ii%29%20Boileau.JPG "Antoine (ii) Boileau.JPG")
+
 Antoine and Francoise. Picture via James Sneyd at <http://www.burningviolin.org/family/>.
+:::

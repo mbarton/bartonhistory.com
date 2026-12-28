@@ -636,8 +636,12 @@ To see what could be seen by noon."
 
  *[Martin](http://en.wikipedia.org/wiki/John_Martin_(painter))'s Belshazzar (the picture) I have seen; its architectural effect is stupendous, but the human figures, the squalling contorted little antics that are playing at being frightened, like children at a sham ghost who half know it to be a mask, are detestable. Then the letters are nothing more than a transparency lighted up, such as a lord might order to be lit up on a sudden at a Christmas gambol, to scare the ladies. The type is as plain as Baskervil’s; they should have been dim, full of mystery – letters to the mind rather than the eye. Rembrandt has painted a Belshazzar and a courtier or two, (taking a part of the banquet for the whole,) not fribbled out a mob of fine folks. Then every thing is so distinct, to the very necklaces; and that foolish little prophet – what one point is there of interest? The ideal of such a subject is that you, the spectator, should see nothing but what at the time you would have seen – the hand and the king; not to be at leisure to make tailor-remarks on the dresses, or, Doctor-Kitchener-like, to examine the good things at table.*
 
-![external image martin3.jpg](../files/martin3.jpg "external image martin3.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![external image martin3.jpg](../files/martin3.jpg "external image martin3.jpg")
+
 Belshazzar's Feast, by [John Martin (1789-1854)](http://en.wikipedia.org/wiki/John_Martin_(painter)). Image from <http://madamepickwickartblog.com/distinct-from-the-ambiance-of-history/>.
+:::
 
 *Just such a confused piece is his Joshua – frittered into a thousand fragments, little armies here, little armies there; – you should only see the sun and Joshua; if I remember, he has not left out that luminary entirely, but for Joshua, I was ten minutes a finding him.*
 

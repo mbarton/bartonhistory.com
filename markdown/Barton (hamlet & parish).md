@@ -13,8 +13,12 @@ The tiny Cumbrian hamlet of [Barton](http://en.wikipedia.org/wiki/Barton,_Cumbri
 [View Larger Map](http://www.bing.com/maps/?mm_embed=map&cp=54.624372782626786~-2.8022941946983337&lvl=14&sty=s&where1=United+Kingdom) [Get Directions](http://www.bing.com/maps/?mm_embed=dir&cp=54.624372782626786~-2.8022941946983337&rtp=~pos.54.07100021839142_-2.783999517560005_United+Kingdom&lvl=14&sty=s)
 -->
 
-![external image 279418_ead410b3.jpg](../files/279418_ead410b3.jpg "external image 279418_ead410b3.jpg"){credit="Humphrey Bolton" license="CC BY-SA 2.0" source="https://www.geograph.org.uk/photo/279418"}\
+:::figure credit="Humphrey Bolton" license="CC BY-SA 2.0" source="https://www.geograph.org.uk/photo/279418"
+
+![external image 279418_ead410b3.jpg](../files/279418_ead410b3.jpg "external image 279418_ead410b3.jpg")
+
 St Michael's Church, Barton (from <http://www.geograph.org.uk/photo/279418>). There is a [coat of arms on the church which may be connected with the Barton family](Coats%20of%20Arms.md).
+:::
 
 <a id="Bartons"></a>
 

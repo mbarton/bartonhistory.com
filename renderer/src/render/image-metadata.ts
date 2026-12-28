@@ -10,6 +10,11 @@ export interface PreservedImageMetadata {
   raw: Map<string, string>;
 }
 
+export interface ApplyImageMetadataOptions {
+  wrap?: boolean;
+  onMetadata?: (metadata: ImageMetadata) => void;
+}
+
 export function findClosingDelimiter(
   source: string,
   start: number,
@@ -84,7 +89,7 @@ function findAttributeBlockEnd(source: string, start: number): number {
   return -1;
 }
 
-function readMetadata(attributes: Record<string, string>): ImageMetadata | undefined {
+export function metadataFromAttributes(attributes: Record<string, string>): ImageMetadata | undefined {
   const metadata: ImageMetadata = {};
   for (const key of METADATA_KEYS) {
     const value = attributes[key];
@@ -135,7 +140,7 @@ export function preserveImageMetadata(markdown: string): PreservedImageMetadata 
 
     let imageMetadata: ImageMetadata | undefined;
     try {
-      imageMetadata = readMetadata(parseAttributes(markdown.slice(attributesStart + 1, attributesEnd)));
+      imageMetadata = metadataFromAttributes(parseAttributes(markdown.slice(attributesStart + 1, attributesEnd)));
     } catch {
       imageMetadata = undefined;
     }
@@ -157,14 +162,139 @@ export function preserveImageMetadata(markdown: string): PreservedImageMetadata 
   return { markdown: result, metadata, raw };
 }
 
-function appendTextSpan(document: Document, caption: HTMLElement, className: string, label: string, value: string): void {
-  const span = document.createElement('span');
-  span.className = className;
-  span.textContent = `${label}: ${value}`;
-  caption.appendChild(span);
+function isKnownValue(value: string | undefined): value is string {
+  if (value === undefined) {
+    return false;
+  }
+  const normalized = value.trim().toLowerCase();
+  return normalized !== '' && normalized !== 'todo' && normalized !== 'unknown';
 }
 
-export function applyImageMetadata(document: Document, preserved: PreservedImageMetadata): void {
+function hasUsableMetadata(metadata: ImageMetadata): boolean {
+  return isKnownValue(metadata.credit) || isKnownValue(metadata.license) || isKnownValue(metadata.source);
+}
+
+function appendDetail(document: Document, details: HTMLElement, label: string, value: string): void {
+  const paragraph = document.createElement('p');
+  paragraph.className = 'm-0';
+  const strong = document.createElement('strong');
+  strong.textContent = `${label}:`;
+  paragraph.appendChild(strong);
+  paragraph.appendChild(document.createTextNode(` ${value}`));
+  details.appendChild(paragraph);
+}
+
+function appendSourceDetail(document: Document, details: HTMLElement, value: string): void {
+  const paragraph = document.createElement('p');
+  paragraph.className = 'm-0';
+  const strong = document.createElement('strong');
+  strong.textContent = 'Source:';
+  paragraph.appendChild(strong);
+  paragraph.appendChild(document.createTextNode(' '));
+  const source = document.createElement('a');
+  source.href = value;
+  source.rel = 'noopener noreferrer';
+  source.textContent = value;
+  paragraph.appendChild(source);
+  details.appendChild(paragraph);
+}
+
+export function createFigureCaption(
+  document: Document,
+  metadata: ImageMetadata,
+  captionNodes: readonly Node[] = [],
+  id?: string,
+): HTMLElement | undefined {
+  const hasCaption = captionNodes.some((node) => (
+    node.nodeType === 1 || Boolean(node.textContent?.trim())
+  ));
+  const usableMetadata = hasUsableMetadata(metadata);
+  if (!hasCaption && !usableMetadata) {
+    return undefined;
+  }
+
+  const caption = document.createElement('figcaption');
+  caption.className = 'image-metadata border-box bg-muted rounded p-1 smaller muted';
+  const row = document.createElement('div');
+  row.className = 'flex row wrap space-between align-start width';
+  const content = document.createElement('div');
+  content.className = 'grow image-caption';
+  for (const node of captionNodes) {
+    content.appendChild(node);
+  }
+  row.appendChild(content);
+
+  if (usableMetadata) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'image-metadata-toggle m-0 p-0 shrink';
+    button.setAttribute('data-metadata-toggle', '');
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-controls', id ?? '');
+    button.setAttribute('aria-label', 'Show image credit and licence details');
+    const icon = document.createElement('span');
+    icon.setAttribute('aria-hidden', 'true');
+    icon.textContent = 'ℹ️';
+    button.appendChild(icon);
+    row.appendChild(button);
+  }
+  caption.appendChild(row);
+
+  if (usableMetadata) {
+    const details = document.createElement('div');
+    details.className = 'image-metadata-details border-box p-1 bg-default rounded mt-1';
+    if (id) {
+      details.id = id;
+    }
+    details.hidden = true;
+    if (isKnownValue(metadata.credit)) {
+      appendDetail(document, details, 'Credit', metadata.credit);
+    }
+    if (isKnownValue(metadata.license)) {
+      appendDetail(document, details, 'Licence', metadata.license);
+    } else {
+      appendDetail(document, details, 'Licence', 'Not yet recorded');
+    }
+    if (isKnownValue(metadata.source)) {
+      appendSourceDetail(document, details, metadata.source);
+    }
+    caption.appendChild(details);
+  }
+
+  return caption;
+}
+
+export function ensureMetadataDisclosureIds(document: Document): void {
+  const buttons = Array.from(document.querySelectorAll('[data-metadata-toggle]'));
+  const usedIds = new Set(
+    Array.from(document.querySelectorAll('[id]'))
+      .map((element) => element.getAttribute('id'))
+      .filter((id): id is string => Boolean(id)),
+  );
+  buttons.forEach((button, index) => {
+    const details = button.closest('figcaption')?.querySelector('.image-metadata-details');
+    if (details?.nodeType !== 1) {
+      return;
+    }
+    const detailsElement = details as HTMLElement;
+    let id = `image-metadata-${index + 1}`;
+    let suffix = index + 1;
+    while (usedIds.has(id)) {
+      suffix += 1;
+      id = `image-metadata-${suffix}`;
+    }
+    detailsElement.id = id;
+    usedIds.add(id);
+    button.setAttribute('aria-controls', id);
+  });
+}
+
+export function applyImageMetadata(
+  document: Document,
+  preserved: PreservedImageMetadata,
+  options: ApplyImageMetadataOptions = {},
+): void {
+  const wrap = options.wrap ?? true;
   const walker = document.createTreeWalker(document.body, 4);
   const textNodes: Text[] = [];
   let current = walker.nextNode();
@@ -182,14 +312,31 @@ export function applyImageMetadata(document: Document, preserved: PreservedImage
     }
     const token = match[2];
     const imageMetadata = token ? preserved.metadata.get(token) : undefined;
-    const image = node.previousSibling;
-    if (!imageMetadata || !token || !image || image.nodeName !== 'IMG' || !image.parentNode) {
+    const sibling = node.previousSibling;
+    const siblingElement = sibling?.nodeType === 1 ? sibling as Element : undefined;
+    const image = siblingElement?.nodeName === 'IMG'
+      ? siblingElement
+      : siblingElement?.nodeName === 'A' ? siblingElement.querySelector('img') : undefined;
+    if (!imageMetadata || !token || !image) {
+      continue;
+    }
+
+    if (!wrap) {
+      options.onMetadata?.(imageMetadata);
+      node.data = node.data.slice(match[0].length);
+      continue;
+    }
+    if (image.closest('figure[data-figure-directive="true"]')) {
+      node.data = node.data.slice(match[0].length);
       continue;
     }
 
     const figure = document.createElement('figure');
     figure.className = 'image-with-metadata';
     const parent = image.parentNode;
+    if (!parent) {
+      continue;
+    }
     if (parent.nodeName === 'A' && parent.parentNode) {
       parent.parentNode.insertBefore(figure, parent);
       figure.appendChild(parent);
@@ -198,23 +345,10 @@ export function applyImageMetadata(document: Document, preserved: PreservedImage
       figure.appendChild(image);
     }
 
-    const caption = document.createElement('figcaption');
-    caption.className = 'image-metadata';
-    if (imageMetadata.credit !== undefined) {
-      appendTextSpan(document, caption, 'credit', 'Credit', imageMetadata.credit);
+    const caption = createFigureCaption(document, imageMetadata);
+    if (caption) {
+      figure.appendChild(caption);
     }
-    if (imageMetadata.license !== undefined) {
-      appendTextSpan(document, caption, 'license', 'License', imageMetadata.license);
-    }
-    if (imageMetadata.source !== undefined) {
-      const source = document.createElement('a');
-      source.className = 'source';
-      source.href = imageMetadata.source;
-      source.rel = 'noopener noreferrer';
-      source.textContent = 'Source';
-      caption.appendChild(source);
-    }
-    figure.appendChild(caption);
     node.data = node.data.slice(match[0].length);
   }
 

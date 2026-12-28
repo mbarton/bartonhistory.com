@@ -11,6 +11,7 @@
 | Raw HTML cleanup (`<u>`, `<sup>`, `<a id>`, `<br>`) | **All done.** `<u>`: retain in allowlist. `<sup>`: 7 ordinal suffixes retain in allowlist. `<a id>`: 461 converted from `<a name>`, needs allowlist. `<br>`: all 5 removed. |
 | External image normalization | Outstanding — IMAGE-REVIEW.md complete, decisions pending implementation |
 | Local image fixes (2 missing targets) | **Done.** Both were filename mismatches: Dora Broadbent image (double space in URL), mdbarton.jpg (extension case `.jpg` → `.JPG`). |
+| Caption figures | **Clear candidates done.** 190 image occurrences converted to `:::figure` blocks; 124 judgment entries remain in [CAPTION_REVIEW.md](CAPTION_REVIEW.md). |
 | Anchor convention and fragment cleanup | **Partial.** `<a name>` → `<a id>` conversion done (461 anchors). Convention decision (heading IDs vs inline `<a id>`) and full fragment validation still outstanding. |
 | Broken link repair (396 items) | **Partial.** Tracking tables created (MISSING.md, MATCHES.md). 11 confirmed matches fixed (44 link replacements). 2 capitalization fixes. 1 page rename fix (Living descendants → Living connections, 12 links). ~363 remaining are red links — renderer concern (added to renderer plan, PR #3). |
 | Encoding fixes (mojibake) | **Done.** Renamed `FranÃ]oise` → `Françoise` (filename). Fixed double-encoded UTF-8 in `_Nicolson et al 1777.md` (Â£→£, Â«→«, etc., 44 lines). |
@@ -154,9 +155,9 @@ Keep the 341 working local image references source-relative and let the renderer
 - `markdown/Dora Nicholson (1844-1897).md:19` — the Woodhall Cottage image target.
 - `markdown/Living connections.md:32` — `mdbarton.jpg`.
 
-### Caption presentation — design proposal
+### Caption presentation — implemented
 
-The caption review ([CAPTION_REVIEW.md](CAPTION_REVIEW.md)) is an inventory, not an instruction to inline long captions into attributes. Use a block directive for captions that need more than a short phrase:
+The caption review ([CAPTION_REVIEW.md](CAPTION_REVIEW.md)) tracks the remaining judgment entries; clear candidates have already been converted. Use a block directive for captions that need more than a short phrase:
 
 ```markdown
 :::figure
@@ -168,7 +169,7 @@ Back row: Ethel, Jack, Cecil, Jessie and Fred.
 :::
 ```
 
-This is a proposed source representation, not yet implemented. It keeps the Markdown source readable and maps to a semantic figure in the renderer and a future ProseMirror `figure` node. GitHub may show the directive markers as plain text; the inner Markdown remains visible.
+This is the implemented source representation. It keeps the Markdown source readable and maps to a semantic figure in the renderer and a future ProseMirror `figure` node. GitHub may show the directive markers as plain text; the inner Markdown remains visible.
 
 For rendered output:
 

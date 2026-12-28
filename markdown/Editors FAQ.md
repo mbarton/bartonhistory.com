@@ -41,8 +41,12 @@ If you've offered to help me by becoming an editor for [bartonhistory.wikispaces
 
 # How can I rename a page, and what happens if I do?
 
-![Tabbar.jpg](../files/Tabbar.jpg "Tabbar.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Tabbar.jpg](../files/Tabbar.jpg "Tabbar.jpg")
+
 ***Wikispaces tabs**. Left-click on the triangle next to 'Page' to view the dropdown menu shown here. Left-click on the 'EDIT' button at the right end to edit pages.*
+:::
 
 Obviously renaming a page (for example to insert a date or change a spelling) may break any links pointing to the old name, but it doesn't have to. The Rename option is shown above. When you click on it, you are taken to a page asking for the new page name, and telling you how many pages contain links to the old page name (and if there aren't too many - what those pages are).
 
@@ -85,8 +89,12 @@ Specific problems I've noticed:
 - If you embed the 'Reference' widget in a page (for footnotes), within a bit of text that contains ongoing formatting (such as italics, bold, underlining or coloured text), the Visual editor doesn't close the tags properly and it mucks up all subsequent formatting. For this reason I have stopped using this widget for the time being.
 
 Solutions:\
-![Toolbar.jpg](../files/Toolbar.jpg "Toolbar.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Toolbar.jpg](../files/Toolbar.jpg "Toolbar.jpg")
+
 ***Wikispaces editing toolbar**. Left-click on the triangle to the right of the 'Save' button (5) to access the following extra options: 'Save with Comment', 'Save and Continue', and 'Wikitext Editor' (or if using the Wikitext Editor this shows 'Visual Editor').*
+:::
 
 Firstly you can highlight text, hit the Text formatting button (1 above), and click on 'Clear Styles'. This doesn't always work though.
 

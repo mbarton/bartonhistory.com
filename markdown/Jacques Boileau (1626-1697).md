@@ -12,6 +12,9 @@ death_year: 1697
 
 Imprisoned for nearly 10 years in the tower of Pierre-Cise near Lyons, for being a protestant.
 
-![Jacques (ii) Boileau.JPG](../files/Jacques%20%28ii%29%20Boileau.JPG "Jacques (ii) Boileau.JPG"){license="TODO"}
+:::figure license="TODO"
+
+![Jacques (ii) Boileau.JPG](../files/Jacques%20%28ii%29%20Boileau.JPG "Jacques (ii) Boileau.JPG")
 
 Jacques Boileau. Picture via James Sneyd at <http://www.burningviolin.org/family/>.
+:::

@@ -2,8 +2,8 @@ import GithubSlugger from 'github-slugger';
 import { JSDOM } from 'jsdom';
 import { marked } from 'marked';
 import { addLegacyAliases } from './anchors.js';
-import { renderMapDirectives } from './directives.js';
-import { applyImageMetadata, preserveImageMetadata } from './image-metadata.js';
+import { renderFigureDirectives, renderMapDirectives, preserveFigureDirectives } from './directives.js';
+import { applyImageMetadata, ensureMetadataDisclosureIds, preserveImageMetadata } from './image-metadata.js';
 import { transformUrls } from './links.js';
 import { normalizeLinkDestinations } from './markdown-links.js';
 import { sanitizeHtml } from './sanitize.js';
@@ -44,11 +44,13 @@ function restoreSanitizedAttributes(document: Document, headingIds: readonly str
 
 export function renderMarkdown(markdown: string, context?: RenderContext): string {
   const withDirectives = renderMapDirectives(normalizeLinkDestinations(markdown));
-  const preserved = preserveImageMetadata(withDirectives);
+  const figures = preserveFigureDirectives(withDirectives);
+  const preserved = preserveImageMetadata(figures.markdown);
   const rendered = marked.parse(preserved.markdown, { gfm: true, async: false }) as string;
   const dom = new JSDOM(`<!doctype html><html><body>${rendered}</body></html>`);
   const { document } = dom.window;
 
+  renderFigureDirectives(document, figures);
   applyImageMetadata(document, preserved);
 
   const slugger = new GithubSlugger();
@@ -59,6 +61,8 @@ export function renderMarkdown(markdown: string, context?: RenderContext): strin
     }
     headingIds.push(heading.id);
   }
+
+  ensureMetadataDisclosureIds(document);
 
   for (const anchor of Array.from(document.querySelectorAll('a[name], a[id]'))) {
     const id = anchor.getAttribute('id');

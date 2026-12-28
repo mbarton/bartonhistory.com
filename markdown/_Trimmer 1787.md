@@ -108,9 +108,12 @@ Extracts from the book are in the [\*NJB family archive](_NJB%20family%20archive
 
 *Plate 2d.*
 
-![Trimmer Plate 2.jpg](../files/Trimmer%20Plate%202.jpg "Trimmer Plate 2.jpg"){license="TODO"}
+:::figure license="TODO"
+
+![Trimmer Plate 2.jpg](../files/Trimmer%20Plate%202.jpg "Trimmer Plate 2.jpg")
 
 *Represents the full size of the bobbin, which is almost exactly the same as that used in the common spinning-wheel; the principal difference consisting in this, that as the bobbin of the common spinning wheel is carried round by a band, the bobbins of this machine are carried round by pressing on the upper surface of the rim, or pulley, of the large wheel described in plate 1st.*
+:::
 
 *A The rim, or pulley, of the large wheel*
 

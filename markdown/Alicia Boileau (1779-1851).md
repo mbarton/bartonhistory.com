@@ -17,8 +17,12 @@ The normally reliable [\*Red family tree book](_Red%20family%20tree%20book.md) g
 
 # Portrait
 
-![Alicia Boileau (1779-1851).jpg](../files/Alicia%20Boileau%20%281779-1851%29.jpg "Alicia Boileau (1779-1851).jpg") {credit="Robin Elliott through Charles Baron" license="TODO"}\
+:::figure credit="Robin Elliott through Charles Baron" license="TODO"
+
+![Alicia Boileau (1779-1851).jpg](../files/Alicia%20Boileau%20%281779-1851%29.jpg "Alicia Boileau (1779-1851).jpg")
+
 This image, believed to be of Alicia, was kindly provided by Robin Elliott through his cousin [Charles Baron](Living%20connections.md#charles-baron), and is reproduced with his permission. It is thought to be a photograph of an oil miniature, the location of which is unknown. If you have this original, do please get in touch with us.
+:::
 
 # Mentions in [Emily's Memoir](_Memoirs%20of%20Emily%20Elliott.md)
 

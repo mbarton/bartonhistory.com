@@ -15,11 +15,19 @@ death_year: 1931
 - Married secondly, on 1 February 1900, the [Honourable Alexandra (Alex) Caroline Frances Twisleton-Wykeham-Fiennes](http://thepeerage.com/p3914.htm#i39137).
 - Died 7 January 1931, aged 85. Buried at Beech Hill, near Reading.
 
-![John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg](../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughter%20Esther%20at%20Woodhall%20Cottage%20in%20Shimla%20India.jpg "John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg"){license="TODO"}\
-**John** with his only daughter [Esther](Esther%20Broadbent%20%281873-1959%29.md) at [Woodhall Cottage, Shimla, India](Shimla%2C%20India.md#Woodhall), ~1887.
+:::figure license="TODO"
 
-![The Broadbents.jpg](../files/The%20Broadbents.jpg "The Broadbents.jpg"){license="TODO"}\
+![John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg](../files/John%20Edward%20Broadbent%201845-1931%20with%20his%20daughter%20Esther%20at%20Woodhall%20Cottage%20in%20Shimla%20India.jpg "John Edward Broadbent 1845-1931 with his daughter Esther at Woodhall Cottage in Shimla India.jpg")
+
+**John** with his only daughter [Esther](Esther%20Broadbent%20%281873-1959%29.md) at [Woodhall Cottage, Shimla, India](Shimla%2C%20India.md#Woodhall), ~1887.
+:::
+
+:::figure license="TODO"
+
+![The Broadbents.jpg](../files/The%20Broadbents.jpg "The Broadbents.jpg")
+
 The Broadbents with friends in [Shimla, India](Shimla%2C%20India.md). **John** and his wife [Dora](Dora%20Nicholson%20%281844-1897%29.md) are standing just behind the wheel. His only daughter [Esther](Esther%20Broadbent%20%281873-1959%29.md) is seated with her hands on her legs at the bottom right. Taken in ~1887.
+:::
 
 ---
 

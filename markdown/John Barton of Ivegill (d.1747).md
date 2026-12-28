@@ -92,7 +92,11 @@ John Barton's will is available from the [\*Cumbria archive service](_Cumbria%20
 ![JohnBarton1747WillSignature.jpg](../files/JohnBarton1747WillSignature.jpg "JohnBarton1747WillSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
 
 (In my view [DBHB], taking into account his frailty when signing his will, the signature above matches that of the son of [John Barton (d.1720)](John%20Barton%20%28d.1720%29.md) in the probate of the latter's will; extract from a scan provided by the [\*Cumbria archive service](_Cumbria%20archive%20service.md)):\
-![JohnBarton1747Signature.jpg](../files/JohnBarton1747Signature.jpg "JohnBarton1747Signature.jpg") {credit="Cumbria archive service" license="TODO"}
+:::figure credit="Cumbria archive service" license="TODO"
 
-The probate of the will was signed by [Ann (d.1748)](Ann%20%28d.1748%29.md), John Nicolson, Abraham Bewley and Jonathan Brisco:\
+![JohnBarton1747Signature.jpg](../files/JohnBarton1747Signature.jpg "JohnBarton1747Signature.jpg")
+
+The probate of the will was signed by [Ann (d.1748)](Ann%20%28d.1748%29.md), John Nicolson, Abraham Bewley and Jonathan Brisco:
+:::
+
 ![AnnBartonSignature.jpg](../files/AnnBartonSignature.jpg "AnnBartonSignature.jpg") {credit="Cumbria archive service" license="TODO"}\

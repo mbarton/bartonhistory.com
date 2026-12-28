@@ -42,6 +42,7 @@ type: page
       write(root, 'Child.html', '<h1 id="toc0"><a name="Children"></a>Children</h1>');
       write(root, 'files/image.jpg', 'image bytes');
       write(root, 'renderer/static/site.css', 'body { color: black; }');
+      write(root, 'renderer/static/figure-metadata.js', 'document.querySelectorAll("[data-metadata-toggle]");');
 
       const outputDir = join(root, 'dist');
       const reportPath = join(root, 'render-report.json');
@@ -49,11 +50,12 @@ type: page
 
       expect(report.pages).toHaveLength(2);
       expect(report.assets).toBe(1);
-      expect(report.staticAssets).toBe(1);
+      expect(report.staticAssets).toBe(2);
       expect(existsSync(join(outputDir, 'index.html'))).toBe(true);
       expect(existsSync(join(outputDir, 'Child.html'))).toBe(true);
       expect(readFileSync(join(outputDir, 'files/image.jpg'), 'utf8')).toBe('image bytes');
       expect(readFileSync(join(outputDir, 'static/site.css'), 'utf8')).toBe('body { color: black; }');
+      expect(readFileSync(join(outputDir, 'static/figure-metadata.js'), 'utf8')).toContain('data-metadata-toggle');
       expect(readFileSync(join(outputDir, 'Child.html'), 'utf8')).toContain('id="Children"');
       expect(readFileSync(join(outputDir, 'Child.html'), 'utf8')).toContain('name="Children"');
       expect(readFileSync(join(outputDir, 'index.html'), 'utf8')).toContain('href="Child.html#Children"');

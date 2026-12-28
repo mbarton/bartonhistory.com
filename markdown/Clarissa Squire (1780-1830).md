@@ -11,8 +11,12 @@ death_year: 1830
 - Mother of [Emily Dougan (1806-1877)](Emily%20Dougan%20%281806-1877%29.md) and [Mary Stephen Dougan (1804-1881)](Mary%20Stephen%20Dougan%20%281804-1881%29.md).
 - Died 11 May 1830, of [dropsy](http://en.wikipedia.org/wiki/Edema).
 
-![Clarissa Dougan nee Squire.jpg](../files/Clarissa%20Dougan%20nee%20Squire.jpg "Clarissa Dougan nee Squire.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Clarissa Dougan nee Squire.jpg](../files/Clarissa%20Dougan%20nee%20Squire.jpg "Clarissa Dougan nee Squire.jpg")
+
 Photo of miniature portrait from [Tina Woodhead](Living%20connections.md#tina-woodhead) via [Laurel Rockliff](Living%20connections.md#laurel-rockliff).
+:::
 
 # Mentions
 

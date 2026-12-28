@@ -3,8 +3,12 @@ title: "The portrait of John Barton the Elder"
 type: page
 ---
 
-[![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg"){license="TODO"}](John%20Barton%20the%20Elder%201754-1789%201774%20portrait%20LARGE.jpg.md)\
+:::figure license="TODO"
+
+[![John Barton the Elder 1754-1789 1774 portrait.jpg](../files/John%20Barton%20the%20Elder%201754-1789%201774%20portrait.jpg "John Barton the Elder 1754-1789 1774 portrait.jpg")](John%20Barton%20the%20Elder%201754-1789%201774%20portrait%20LARGE.jpg.md)
+
 Portrait of [John Barton the Elder (1754-1789)](John%20Barton%20the%20Elder%20%281754-1789%29.md), dated ~1774. (Click on image to download larger version).
+:::
 
 # Provenance
 
