@@ -69,7 +69,7 @@ export function renderMapDirectives(markdown: string): string {
           .map(([key, value]) => ` data-${escapeHtml(key)}="${escapeHtml(value)}"`)
           .join('');
         return `<div class="map-placeholder" data-directive="${directive}"${dataAttributes}>\n`
-          + '<span class="map-placeholder-text">Map coming soon</span>\n</div>';
+          + '<span class="map-placeholder-text">Maps require JavaScript</span>\n</div>';
       } catch {
         return match;
       }

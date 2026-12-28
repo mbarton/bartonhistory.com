@@ -201,7 +201,10 @@ describe('Markdown rendering', () => {
     expect(html).toContain('data-directive="geojson"');
     expect(html).toContain('data-src="files/geo-json/map.geojson"');
     expect(html).toContain('data-pin="Pin &amp; name"');
-    expect(html.match(/Map coming soon/g)).toHaveLength(2);
+    expect(html.match(/Maps require JavaScript/g)).toHaveLength(2);
+    expect(html).toContain('static/leaflet.css');
+    expect(html).toContain('static/leaflet.js');
+    expect(html).toContain('static/map.js');
     expect(html).not.toContain(':::location');
     expect(html).not.toContain(':::geojson');
   });

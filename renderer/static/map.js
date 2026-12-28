@@ -1,0 +1,98 @@
+/*
+ * Renders :::location and :::geojson map directives as interactive Leaflet
+ * maps on Esri World Imagery tiles. The server-rendered .map-placeholder
+ * stays in place as the no-JavaScript fallback ("Maps require JavaScript");
+ * when Leaflet loads, each placeholder is replaced with a map.
+ *
+ * Directive data attributes (rendered by src/render/directives.ts):
+ *   data-directive="location" data-lat="…" data-lon="…"
+ *   data-directive="geojson" data-src="files/geo-json/…" data-lat="…"
+ *     data-lon="…" data-z="…" [data-pin="Pin name"]
+ */
+(function () {
+  'use strict';
+
+  if (typeof L === 'undefined') {
+    return;
+  }
+
+  var TILE_URL = 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
+  var TILE_ATTRIBUTION = 'Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community';
+  var DEFAULT_ZOOM = 13;
+  var MAX_ZOOM = 19;
+
+  function numberAttribute(element, name) {
+    if (!element.hasAttribute(name)) {
+      return undefined;
+    }
+    var value = parseFloat(element.getAttribute(name));
+    return isFinite(value) ? value : undefined;
+  }
+
+  function createMap(placeholder, lat, lon, zoom) {
+    var canvas = document.createElement('div');
+    canvas.className = 'map-canvas';
+    placeholder.textContent = '';
+    placeholder.classList.add('map-enhanced');
+    placeholder.appendChild(canvas);
+    var map = L.map(canvas, { maxZoom: MAX_ZOOM }).setView([lat, lon], zoom);
+    L.tileLayer(TILE_URL, { attribution: TILE_ATTRIBUTION, maxZoom: MAX_ZOOM }).addTo(map);
+    return map;
+  }
+
+  function addGeoJson(map, placeholder, pinName) {
+    var src = placeholder.getAttribute('data-src');
+    if (!src) {
+      return;
+    }
+    fetch(src)
+      .then(function (response) {
+        if (!response.ok) {
+          throw new Error('Failed to fetch ' + src + ': ' + response.status);
+        }
+        return response.json();
+      })
+      .then(function (data) {
+        var pinLayer = null;
+        L.geoJSON(data, {
+          onEachFeature: function (feature, layer) {
+            var name = feature.properties && feature.properties.name;
+            if (!name) {
+              return;
+            }
+            layer.bindPopup(name);
+            if (pinName && name === pinName) {
+              pinLayer = layer;
+            }
+          },
+        }).addTo(map);
+        if (pinLayer) {
+          pinLayer.openPopup();
+        }
+      })
+      .catch(function () {
+        // Leave the base map in place when the overlay cannot be loaded.
+      });
+  }
+
+  function enhance(placeholder) {
+    var lat = numberAttribute(placeholder, 'data-lat');
+    var lon = numberAttribute(placeholder, 'data-lon');
+    if (lat === undefined || lon === undefined) {
+      return;
+    }
+    var recordedZoom = numberAttribute(placeholder, 'data-z');
+    var zoom = recordedZoom === undefined ? DEFAULT_ZOOM : recordedZoom;
+    var map = createMap(placeholder, lat, lon, zoom);
+    if (placeholder.getAttribute('data-directive') === 'geojson') {
+      addGeoJson(map, placeholder, placeholder.getAttribute('data-pin'));
+    } else {
+      L.marker([lat, lon]).addTo(map);
+    }
+  }
+
+  var placeholders = document.querySelectorAll('.map-placeholder[data-directive]');
+  for (var i = 0; i < placeholders.length; i += 1) {
+    enhance(placeholders[i]);
+  }
+})();
