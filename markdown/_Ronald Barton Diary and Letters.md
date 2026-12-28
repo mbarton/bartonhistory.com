@@ -5,8 +5,12 @@ type: page
 
 [Ronald Barton (1901-1986)](Ronald%20Barton%20%281901-1986%29.md) began this diary on his 40th birthday, in the middle of World War 2. It is stylishly written and contains some wonderfully [haunting descriptions](_Ronald%20Barton%20Diary%20and%20Letters.md#february-9th-sunday) of blitz devastation. At this time, he was a copywriter (i.e. composing slogans) at the advertising firm S. H. Benson Ltd. (where [Dorothy L. Sayers](http://en.wikipedia.org/wiki/Dorothy_L._Sayers) had also worked as a copywriter from 1922-1931), which handled advertising for Guinness, amongst others. Some of Ronald's work on that campaign is [described in this diary](_Ronald%20Barton%20Diary%20and%20Letters.md#march-5th-wednesday), and also in [this 2009 Independent article](http://www.independent.co.uk/news/media/advertising/guinness-a-campaign-thats-been-brewing-for-80-years-1419144.html).
 
-![Ronald Barton War Diary v1 cover & inscription - Small.jpg](../files/Ronald%20Barton%20War%20Diary%20v1%20cover%20%26%20inscription%20-%20Small.jpg "Ronald Barton War Diary v1 cover & inscription - Small.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Ronald Barton War Diary v1 cover & inscription - Small.jpg](../files/Ronald%20Barton%20War%20Diary%20v1%20cover%20%26%20inscription%20-%20Small.jpg "Ronald Barton War Diary v1 cover & inscription - Small.jpg")
+
 Cover of the first diary (left) and (right) endsheet inscription by Ronald's son [Nicholas](Living%20connections.md#Nicholas%20Barton), age 5 years, 7 months.
+:::
 
 The diary consists of three volumes, written over eight months up until August 1941 when Ronald joined the RAF. Most of the first volume was transcribed by his wife [Molly](Mary%20Carty%20Farrell%20%281907-1999%29.md), and I ([DBHB](Living%20connections.md#David%20Barton)) initially used this transcript, and have embedded her footnotes in the text, as well as adding some notes of my own. I expanded most of the abbreviations (e.g. N. to Nick - which is what he calls his son in a post-war letter, also reproduced [below](_Ronald%20Barton%20Diary%20and%20Letters.md#Ronald%20Barton%20to%20'Freddy',%20July%201946)). After borrowing some of the original diaries (volumes 1 & 3), I am able to continue the transcription where Molly left off. However in looking at the originals I have found a number of sections - crossed out in the original, probably by Ronald himself - that Molly did not transcribe, and other sections that are not crossed out but which Molly omitted anyway. These tracts seem to have been omitted either because they were considered not interesting enough, or else because they were perhaps *too* interesting (i.e. a trifle *impolitic*!). Feeling that enough time has passed, I have restored these parts but in grey text. There are some later corrections, clarifications or changes as well; where I consider it informative to do so I have included the original version in ~~grey text with a strike through effect~~. I have also found places where Molly altered the text - for clarity perhaps, but I have reverted to the original. One recurring case concerns what Ronald called his wife: in the original he wrote 'B.', for Bunny - his pet name for her (perhaps to distinguish her from his elder brother [Ted](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md)'s wife who was also called Molly). In her transcript she altered 'B.' to 'M.'; I have gone with the original, but expanded the abbreviation.
 
@@ -388,8 +392,12 @@ The house at [1 Rowan Walk, Hampstead Garden Suburb](https://maps.google.com/map
 
 *Bound for Kingsway, I was walking along Market Place buswards when I became aware that a female figure had attached itself to me and was even plucking at my sleeve. My astonishment was not much the less when I recognised [Dora](Dora%20Barton%20%281898-1962%29.md). She is apparently sharing a flat with two other Missionary Misses, and though she has been in residence for some time, has not thought fit to make her presence known. Strange, unsisterly behaviour, to be sure, but if she wants it that way she can have it that way.*
 
-![Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg](../files/Douglas%20Molly%20Ted%20Dora%20Ronald%20Barton%20possibly%20at%20Teds%20wedding.jpg "Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg](../files/Douglas%20Molly%20Ted%20Dora%20Ronald%20Barton%20possibly%20at%20Teds%20wedding.jpg "Douglas Molly Ted Dora Ronald Barton possibly at Teds wedding.jpg")
+
 [Douglas](Dr.%20Douglas%20Barton%20%281902-1958%29.md), Molly Bushby, [Ted](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md), [Dora](Dora%20Barton%20%281898-1962%29.md) and **Ronald**; probably at Ted & Molly's wedding in 1924.
+:::
 
 *On my way home, called at Thurlow Road* [No. 17 Thurlow Road was the post-Moorcroft home of Aunt [Jessie Barton](Jessie%20Barton%20%281874-1955%29.md) and Sarah, now evacuated, used as a kind of London base by all Bartons] *where I found the caretaker Mrs. Burr, dutifully taking care. Having succeeded in assuring her of my bona fides, I was permitted to pack up [Ted](Lt.%20Col.%20Ted%20Barton%20%281897-1971%29.md)'s wireless which was standing silent beneath a protective layer of cushions in the study. Unable to phone for a taxi, I had to go down to the rank, where I secured the last and lonely cab to convey me, with the wireless set, back home. I had it functioning before supper - a great improvement on Elizabeth's brassy-voiced baby, though it did not succeed in bringing in [Lord Haw-haw](http://en.wikipedia.org/wiki/Lord_Haw-Haw).* *Another "Lullablitz",as the ever-fertile Daily Express now calls it.* **{p1.26}<a id="1.26"></a>**
 
@@ -1184,8 +1192,12 @@ Image from [Museum of London](http://col.museumoflondon.org.uk/media/CCity/full/
 
 *The day at Rickmansworth was as dreary and depressing as usual. Lewitt and Him have completely fallen down on my "Mixed Metaphors" page for Guinness* [see [March 5th](_Ronald%20Barton%20Diary%20and%20Letters.md#march-5th-wednesday)]*. They turned out a wildly Surréaliste composition of vanishing perspectives and fantastic proportions, the pair of socks standing upright without visible means of support on the distant horizon, being in proportion about 2¼ miles high. It has now returned to Gilroy whom I found at work on it entrenched behind a parapet of flints, models for the stone (for not leaving unturned).*
 
-![Guinness - What The Situation Demands.jpg](../files/Guinness%20-%20What%20The%20Situation%20Demands.jpg "Guinness - What The Situation Demands.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Guinness - What The Situation Demands.jpg](../files/Guinness%20-%20What%20The%20Situation%20Demands.jpg "Guinness - What The Situation Demands.jpg")
+
 Gilroy's completed Guinness advert.
+:::
 
 *It is increasingly a relief to get home to my family and fireside and domestic busyness and restfulness.* **{p1.149}<a id="1.149"></a>**
 
@@ -1303,8 +1315,12 @@ The following note on super-thin paper is also attached by paperclip to the ends
 
 *And yet... and yet... all I know is that I meant, and still mean, what I said afterwards about never producing another amateur performance, not because I thought the Pageant wasn't good enough for me, but because it was, to me, so completely good. And why that should be so, I think you probably understand even better than I do.*
 
-![Ronald Barton in pageant to celebrate end of war. High Wycombe bomber command.jpg](../files/Ronald%20Barton%20in%20pageant%20to%20celebrate%20end%20of%20war.%20High%20Wycombe%20bomber%20command.jpg "Ronald Barton in pageant to celebrate end of war. High Wycombe bomber command.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Ronald Barton in pageant to celebrate end of war. High Wycombe bomber command.jpg](../files/Ronald%20Barton%20in%20pageant%20to%20celebrate%20end%20of%20war.%20High%20Wycombe%20bomber%20command.jpg "Ronald Barton in pageant to celebrate end of war. High Wycombe bomber command.jpg")
+
 Ronald Barton (as Richard the Lionheart?) in the Pageant which he produced, directed and acted in at High Wycombe Bomber Command, to celebrate the end of the war. Ronald's son Nicholas attended, as did ["Bomber" Harris](http://en.wikipedia.org/wiki/Sir_Arthur_Harris,_1st_Baronet) himself.
+:::
 
 *But that was all a year ago, and God forbid that we should wax wistful and nostalgic about the Pageant or anything else. By a curious coincidence, I find myself today in the same sort of approaching-zero-hour ferment and flatness, thinking of all the things I could have done a better way and dismissing such thoughts with an "Oh, well!…"*
 

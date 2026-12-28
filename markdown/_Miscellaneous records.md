@@ -418,8 +418,12 @@ BARTON-On the 1st Dec., 1902, at Wordsworth Terrace, Cockermouth, Mr. John E. BA
 
 # **1841 census**
 
-![robert barton 1841c.jpg](../files/robert%20barton%201841c.jpg "robert barton 1841c.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![robert barton 1841c.jpg](../files/robert%20barton%201841c.jpg "robert barton 1841c.jpg")
+
 Robert Barton of Morton Head (see below)
+:::
 
 # **1851 census**
 

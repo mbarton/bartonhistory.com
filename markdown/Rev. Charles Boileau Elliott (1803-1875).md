@@ -15,16 +15,23 @@ death_year: 1875
 - Died 1 July 1875, aged 72, in Geneva. Buried at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md).
 
 <a id="watercolour"></a>\
-![Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg](../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Barton%29%20CROPPED.jpg "Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg"){license="TODO"}![Charles Boileau Elliott (water-damaged) TINY.jpg](../files/Charles%20Boileau%20Elliott%20%28water-damaged%29%20TINY.jpg "Charles Boileau Elliott (water-damaged) TINY.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg](../files/Charles%20Boileau%20Elliott%20%28repaired%20by%20Justin%20Barton%29%20CROPPED.jpg "Charles Boileau Elliott (repaired by Justin Barton) CROPPED.jpg")
+![Charles Boileau Elliott (water-damaged) TINY.jpg](../files/Charles%20Boileau%20Elliott%20%28water-damaged%29%20TINY.jpg "Charles Boileau Elliott (water-damaged) TINY.jpg")
+
 Charles Boileau Elliott as a boy. This digital restoration (LEFT) was kindly and skilfully performed by Justin Barton ([www.justinbarton.com/](http://www.justinbarton.com/)); unfortunately the original watercolour was heavily water-damaged in a flooding incident in the 1980s (see RIGHT).
+:::
 
 <a id="Miniature"></a>\
-![Charles Boileau Elliott miniature from Charles Baron SMALL.JPG](../files/Charles%20Boileau%20Elliott%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Charles Boileau Elliott miniature from Charles Baron SMALL.JPG"){license="TODO"}
+:::figure license="TODO"
 
-![Rev Charles Boileau Elliott FRS 1803-1875.jpg](../files/Rev%20Charles%20Boileau%20Elliott%20FRS%201803-1875.jpg "Rev Charles Boileau Elliott FRS 1803-1875.jpg"){license="TODO"}
+![Charles Boileau Elliott miniature from Charles Baron SMALL.JPG](../files/Charles%20Boileau%20Elliott%20miniature%20from%20Charles%20Baron%20SMALL.JPG "Charles Boileau Elliott miniature from Charles Baron SMALL.JPG")
+![Rev Charles Boileau Elliott FRS 1803-1875.jpg](../files/Rev%20Charles%20Boileau%20Elliott%20FRS%201803-1875.jpg "Rev Charles Boileau Elliott FRS 1803-1875.jpg")
 
 LEFT: CBE as a younger man, from a miniature portrait that forms a [matching pair with one of his wife](Emily%20Dougan%20%281806-1877%29.md#Miniature). Image courtesy of [Charles Baron](Living%20connections.md#charles-baron).\
 RIGHT: CBE as an older man. From the [\*NJB family archive](_NJB%20family%20archive.md).
+:::
 
 He went to India in the Bengal Civil Service in 1821, and returned home invalided in 1829. He then went to Cambridge & was ordained in 1834. Became vicar of Godalming, until ~1839, when he moved instead to [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md), though spent more time abroad than working there!
 

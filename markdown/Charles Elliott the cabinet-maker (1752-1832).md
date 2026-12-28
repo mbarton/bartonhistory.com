@@ -15,8 +15,12 @@ death_year: 1832
 - Father (with Sarah) of [Charles Elliott (1776-1856)](Charles%20Elliott%20%281776-1856%29.md).
 - Died 15 October 1832, aged 80.
 
-![Charles Elliott 1762-1832 cabinet maker.JPG](../files/Charles%20Elliott%201762-1832%20cabinet%20maker.JPG "Charles Elliott 1762-1832 cabinet maker.JPG"){license="TODO"}\
+:::figure license="TODO"
+
+![Charles Elliott 1762-1832 cabinet maker.JPG](../files/Charles%20Elliott%201762-1832%20cabinet%20maker.JPG "Charles Elliott 1762-1832 cabinet maker.JPG")
+
 Oil-painting by [John Russell](http://en.wikipedia.org/wiki/John_Russell_(painter)) R.A., painted ~1777/8
+:::
 
 # Mentions
 

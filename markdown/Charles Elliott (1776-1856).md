@@ -15,13 +15,21 @@ death_year: 1856
 
 # Portrait
 
-![Charles Elliott (1776-1856).jpg](../files/Charles%20Elliott%20%281776-1856%29.jpg "Charles Elliott (1776-1856).jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Charles Elliott (1776-1856).jpg](../files/Charles%20Elliott%20%281776-1856%29.jpg "Charles Elliott (1776-1856).jpg")
+
 This image, believed to be of Charles, was kindly provided by Robin Elliott through his cousin [Charles Baron](Living%20connections.md#charles-baron), and is reproduced with his permission. It is thought to be a photograph of an oil miniature, the location of which is unknown. If you have this original, do please get in touch with us.
+:::
 
 # Marriage
 
-![Boileau Elliott arms left male and right female respectively.jpg](../files/Boileau%20Elliott%20arms%20left%20male%20and%20right%20female%20respectively.jpg "Boileau Elliott arms left male and right female respectively.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Boileau Elliott arms left male and right female respectively.jpg](../files/Boileau%20Elliott%20arms%20left%20male%20and%20right%20female%20respectively.jpg "Boileau Elliott arms left male and right female respectively.jpg")
+
 These [arms](Coats%20of%20Arms.md) (from the [\*NJB family archive](_NJB%20family%20archive.md)) represent the marriage of **Charles Elliott** to [Alicia Boileau (1779-1851)](Alicia%20Boileau%20%281779-1851%29.md) on 28 May 1802.
+:::
 
 The left half (the 'male position') is the Elliott arms while the right half (the 'female position') is the Boileau arms. The elephant is very likely a reference to India where the pair lived for many years. '*Deo non fortuna*' means '*from God, not by chance*'. In the Boileau arms, the castle may represent [Regnaud Boileau (d.1400)](Regnaud%20Boileau%20%28d.1400%29.md) who was supposedly commissioned to build the castles of Nimes by King Charles VI of France in 1391. The crescent supposedly commemorates the death of [Jean Boileau (d.1396)](Jean%20Boileau%20%28d.1396%29.md) at the hands of the Turks whilst on crusade (presumably in the [battle of Nicopolis](http://en.wikipedia.org/wiki/Battle_of_Nicopolis)).
 

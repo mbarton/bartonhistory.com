@@ -12,8 +12,12 @@ death_year: 1952
 - Last manager of [Parkwood Mills](Parkwood%20Mills%2C%20Huddersfield.md).
 - Died 1952.
 
-![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![J.T.C. & W.K.B Broadbent.jpg](../files/J.T.C.%20%26%20W.K.B%20Broadbent.jpg "J.T.C. & W.K.B Broadbent.jpg")
+
 Theo (left)
+:::
 
 # Visiting the Thompsons in Hampstead
 

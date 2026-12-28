@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { JSDOM } from 'jsdom';
 import { describe, expect, it } from 'vitest';
 import { renderMarkdown } from '../src/render/markdown.js';
 import { renderPage } from '../src/render/template.js';
@@ -21,9 +22,9 @@ describe('Markdown rendering', () => {
   it('renders image metadata in any order with safe source links', () => {
     const html = renderPage(fixture);
     expect(html).toContain('<figure class="image-with-metadata">');
-    expect(html).toContain('<figcaption class="image-metadata">');
-    expect(html).toContain('Credit: A &amp; B');
-    expect(html).toContain('License: TODO');
+    expect(html).toContain('<figcaption class="image-metadata ');
+    expect(html).toContain('<strong>Credit:</strong> A &amp; B');
+    expect(html).toContain('<strong>Licence:</strong> Not yet recorded');
     expect(html).toContain('href="https://example.com/photo?a=1&amp;b=2"');
     expect(html).toContain('rel="noopener noreferrer"');
     expect(html).not.toContain('{source=');
@@ -44,14 +45,151 @@ describe('Markdown rendering', () => {
       '![plain](plain.jpg)',
     ].join('\n'));
     expect(html.match(/<figure class="image-with-metadata">/g)).toHaveLength(5);
-    expect(html.match(/<figcaption class="image-metadata">/g)).toHaveLength(5);
-    expect(html).toContain('Credit: C');
-    expect(html).toContain('License: L');
-    expect(html).toContain('Credit: Linked');
+    expect(html.match(/<figcaption class="image-metadata /g)).toHaveLength(5);
+    expect(html).toContain('<strong>Credit:</strong> C');
+    expect(html).toContain('<strong>Licence:</strong> L');
+    expect(html).toContain('<strong>Credit:</strong> Linked');
     expect(html).toContain('<img src="plain.jpg" alt="plain">');
     expect(html).not.toContain('<a href="https://example.com"><figure');
     expect(html.match(/href="https:\/\/example.com"/g)).toHaveLength(1);
     expect(html).not.toContain('BARTONHISTORY_IMAGE_');
+  });
+
+  it('renders figure directives with shared images and Markdown caption paragraphs', () => {
+    const html = renderMarkdown([
+      ':::figure credit="A & B" license="CC0" source="https://example.com/source"',
+      '',
+      '![first](first.jpg)',
+      '[![second](second.jpg)](https://example.com/second)',
+      '',
+      'First **caption** paragraph.',
+      '',
+      'Second caption paragraph.',
+      ':::',
+    ].join('\n'));
+
+    expect(html.match(/<figure class="image-with-metadata"/g)).toHaveLength(1);
+    expect(html.match(/<img /g)).toHaveLength(2);
+    expect(html).toContain('<a href="https://example.com/second"><img src="second.jpg" alt="second"></a>');
+    expect(html).toContain('First <strong>caption</strong> paragraph.');
+    expect(html).toContain('Second caption paragraph.');
+    expect(html).toContain('<strong>Credit:</strong> A &amp; B');
+    expect(html).toContain('<strong>Licence:</strong> CC0');
+    expect(html).toContain('href="https://example.com/source"');
+    expect(html).toContain('aria-controls="image-metadata-1"');
+    expect(html).toContain('id="image-metadata-1"');
+    expect(html).toContain('hidden=""');
+    expect(html).not.toContain('BARTONHISTORY_');
+    expect(html).not.toContain(':::figure');
+  });
+
+  it('keeps captions without disclosure noise for unknown metadata', () => {
+    const html = renderMarkdown([
+      ':::figure license="TODO"',
+      '',
+      '![captioned](captioned.jpg)',
+      '',
+      'Caption remains visible.',
+      ':::',
+      '',
+      ':::figure license="unknown"',
+      '',
+      '![uncaptioned](uncaptioned.jpg)',
+      ':::',
+    ].join('\n'));
+
+    expect(html.match(/<figure class="image-with-metadata"/g)).toHaveLength(2);
+    expect(html.match(/<figcaption /g)).toHaveLength(1);
+    expect(html).toContain('Caption remains visible.');
+    expect(html).not.toContain('data-metadata-toggle');
+    expect(html).not.toContain('<strong>Licence:</strong>');
+  });
+
+  it('preserves formatted and inline images outside the caption', () => {
+    const html = renderMarkdown([
+      ':::figure',
+      '',
+      '*![formatted](formatted.jpg)*',
+      ':::',
+      '',
+      ':::figure',
+      '',
+      '![inline](inline.jpg) Inline caption.',
+      ':::',
+      '',
+      ':::figure',
+      '',
+      '[![linked](linked.jpg) Linked caption](https://example.com)',
+      ':::',
+    ].join('\n'));
+    const dom = new JSDOM(`<body>${html}</body>`);
+    const figures = dom.window.document.querySelectorAll('figure');
+
+    expect(figures).toHaveLength(3);
+    for (const figure of figures) {
+      expect(figure.querySelector('img')).not.toBeNull();
+      expect(figure.querySelector('figcaption img')).toBeNull();
+    }
+    expect(figures[0]?.querySelector('em img')).not.toBeNull();
+    expect(figures[1]?.querySelector('figcaption')?.textContent).toContain('Inline caption.');
+    expect(figures[2]?.querySelector('a[href="https://example.com"] img')).not.toBeNull();
+    expect(figures[2]?.querySelector('figcaption')?.textContent).toContain('Linked caption');
+    dom.window.close();
+  });
+
+  it('keeps disclosure IDs distinct from heading IDs', () => {
+    const html = renderMarkdown([
+      '# Image metadata 1',
+      '',
+      ':::figure credit="A"',
+      '',
+      '![image](image.jpg)',
+      '',
+      'Caption.',
+      ':::',
+    ].join('\n'));
+    const dom = new JSDOM(`<body>${html}</body>`);
+    const document = dom.window.document;
+    const ids = Array.from(document.querySelectorAll('[id]')).map((element) => element.id);
+    const button = document.querySelector('[data-metadata-toggle]');
+    const controls = button?.getAttribute('aria-controls');
+
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(document.querySelector('h1')?.id).toBe('image-metadata-1');
+    expect(controls).toBeTruthy();
+    expect(document.getElementById(controls ?? '')?.classList.contains('image-metadata-details')).toBe(true);
+    dom.window.close();
+  });
+
+  it('does not confuse literal tokens or inline code fences with directives', () => {
+    const html = renderMarkdown([
+      'BARTONHISTORY_FIGURE_0_TOKEN',
+      '',
+      '```code```',
+      '',
+      ':::figure',
+      '',
+      '![image](image.jpg)',
+      '',
+      'Caption.',
+      ':::',
+    ].join('\n'));
+
+    expect(html).toContain('BARTONHISTORY_FIGURE_0_TOKEN');
+    expect(html.match(/<figure class="image-with-metadata"/g)).toHaveLength(1);
+    expect(html).not.toContain(':::figure');
+  });
+
+  it('rejects conflicting inline metadata on shared figures', () => {
+    expect(() => renderMarkdown([
+      ':::figure',
+      '',
+      '![one](one.jpg){credit="A"}',
+      '![two](two.jpg){credit="B"}',
+      '',
+      'Caption.',
+      ':::',
+    ].join('\n'))).toThrow(/Multiple images in a figure/);
   });
 
   it('renders map directives as placeholders with stored data attributes', () => {
@@ -82,6 +220,7 @@ describe('Markdown rendering', () => {
     expect(person).toContain('<p class="life-dates">1861–1932</p>');
     expect(person).toContain('href="static/matcha.css"');
     expect(person).toContain('href="static/site.css"');
+    expect(person).toContain('<script src="static/figure-metadata.js" defer></script>');
 
     const home = renderPage('---\ntitle: home\ntype: page\n---\n\n# Welcome!', { isHome: true });
     expect(home).toContain('<title>Barton History</title>');

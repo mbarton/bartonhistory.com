@@ -10,8 +10,12 @@ death_year: 1931
 - Believed to be the principle author of the [\*Red family tree book](_Red%20family%20tree%20book.md).
 - Died 1931, aged ~67.
 
-![Arthur John and Keith Barton.jpg](../files/Arthur%20John%20and%20Keith%20Barton.jpg "Arthur John and Keith Barton.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Arthur John and Keith Barton.jpg](../files/Arthur%20John%20and%20Keith%20Barton.jpg "Arthur John and Keith Barton.jpg")
+
 Arthur with his father [John](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md) and son [Keith](Keith%20Barton%20%281896-1916%29.md), ~1901
+:::
 
 <a id="Children"></a>
 

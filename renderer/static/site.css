@@ -64,25 +64,42 @@ body > footer:last-child {
 figure.image-with-metadata {
   display: block;
   max-width: 100%;
+  min-width: 0;
   margin: 1.5rem auto;
 }
 
 figure.image-with-metadata img {
   display: block;
+  max-width: 100%;
+  height: auto;
   margin: 0 auto;
 }
 
 figcaption.image-metadata {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.25rem 0.75rem;
-  margin-top: 0.5rem;
-  font-size: 0.85rem;
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0.5rem 0 0;
 }
 
-figcaption.image-metadata a.source {
-  font-weight: 600;
+figcaption.image-metadata .flex {
+  flex-wrap: wrap;
+}
+
+figcaption.image-metadata .grow,
+figcaption.image-metadata .image-metadata-details {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+figcaption.image-metadata .image-metadata-toggle {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+figcaption.image-metadata .image-metadata-details[hidden] {
+  display: none;
 }
 
 .map-placeholder {

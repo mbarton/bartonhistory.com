@@ -3,9 +3,12 @@ title: "*Cecil & Esther's wedding photos, 1896"
 type: page
 ---
 
-[![Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg](../files/Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20SMALL.jpg "Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg"){license="TODO"}](Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20LARGE.jpg.md)
+:::figure license="TODO"
+
+[![Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg](../files/Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20SMALL.jpg "Cecil Barton married Esther Broadbent Oct 21 1896 at Murree Punjahb SMALL.jpg")](Cecil%20Barton%20married%20Esther%20Broadbent%20Oct%2021%201896%20at%20Murree%20Punjahb%20LARGE.jpg.md)
 
 Cecil & Esther's wedding on 21 October 1896 at [Murree, now in Pakistan](http://en.wikipedia.org/wiki/Murree). Click on the image to download a larger version.
+:::
 
 The caption at the top reads "*BARTON:BROADBENT.--On the 21st Oct., at Murree, Punjaub, By the Right Reverend the [Bishop of Lahore](http://en.wikipedia.org/wiki/Henry_James_Matthew), the [REV. CECIL E. BARTON](Rev.%20Cecil%20Barton%20%281870-1909%29.md), Church Missionary Society, Mooltan, son of the [Rev. John Barton](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md), Secy. Church Pastoral Aid Society, to [ESTHER MARY](Esther%20Broadbent%20%281873-1959%29.md), only daughter of [LT.-COLONEL BROADBENT](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md), R.E. (By telegram.)*".
 
@@ -35,9 +38,12 @@ Mr. Smith first spotted the General in a photograph labelled 'Miss Broadbent's w
 
 Richard Wheatcroft contacted me with copies of these same photographs, but his copies carry a legend which - though written in the left margin of the larger group picture, appears to match the smaller group picture much better:
 
-![The Broadbent Barton Wedding - 1896 Murree WHEATCROFT LEGEND.jpg](../files/The%20Broadbent%20Barton%20Wedding%20-%201896%20Murree%20WHEATCROFT%20LEGEND.jpg "The Broadbent Barton Wedding - 1896 Murree WHEATCROFT LEGEND.jpg"){license="TODO"}
+:::figure license="TODO"
+
+![The Broadbent Barton Wedding - 1896 Murree WHEATCROFT LEGEND.jpg](../files/The%20Broadbent%20Barton%20Wedding%20-%201896%20Murree%20WHEATCROFT%20LEGEND.jpg "The Broadbent Barton Wedding - 1896 Murree WHEATCROFT LEGEND.jpg")
 
 *Mr Warlow; Mr Turner; Miss Wyllie; [Majr. Barton](Arthur%20Elliott%20Barton%20%281864-1931%29.md); [Mr. Barton](Rev.%20Cecil%20Barton%20%281870-1909%29.md); [Esther](Esther%20Broadbent%20%281873-1959%29.md); Primrose Warlow; Mary; [Mrs Broadbent](Dora%20Nicholson%20%281844-1897%29.md); Miss Scott; [Col. Broadbent](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md); Mr. Broadbent; [Bishop Matthews](http://en.wikipedia.org/wiki/Henry_James_Matthew); Lady Lockhart; [Sir W. Lockhart](http://en.wikipedia.org/wiki/William_Lockhart_(Indian_Army_officer)); ~~Mr. Broadbe~~*
+:::
 
 "**Bishop Matthews**" was the man who married them, according to Emily's memoir, [p112](_Memoirs%20of%20Emily%20Elliott.md#112):
 

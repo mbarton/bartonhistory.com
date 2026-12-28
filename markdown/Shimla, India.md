@@ -10,13 +10,22 @@ location:
 
 Shimla (Simla) is also mentioned several times in the [memoir of Esther's mother-in-law Emily Elliott](_Memoirs%20of%20Emily%20Elliott.md), who travelled there with her husband [John](Rev.%20John%20Barton%20of%20Cambridge%20%281836-1908%29.md).
 
-![Shimla, India with Christ Church prominently visible.jpg](../files/Shimla%2C%20India%20with%20Christ%20Church%20prominently%20visible.jpg "Shimla, India with Christ Church prominently visible.jpg"){license="TODO"}\
-Shimla with Christ Church prominently visible. Picture taken ~1887.\
+:::figure license="TODO"
+
+![Shimla, India with Christ Church prominently visible.jpg](../files/Shimla%2C%20India%20with%20Christ%20Church%20prominently%20visible.jpg "Shimla, India with Christ Church prominently visible.jpg")
+
+Shimla with Christ Church prominently visible. Picture taken ~1887.
+:::
+
 *[Image no longer available: http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/13209483.jpg](http://commondatastorage.googleapis.com/static.panoramio.com/photos/original/13209483.jpg)*\
 Shimla now (image from <http://www.panoramio.com/photo/13209483>).
 
-![Christ Church, Shimla, India c.1887.jpg](../files/Christ%20Church%2C%20Shimla%2C%20India%20c.1887.jpg "Christ Church, Shimla, India c.1887.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Christ Church, Shimla, India c.1887.jpg](../files/Christ%20Church%2C%20Shimla%2C%20India%20c.1887.jpg "Christ Church, Shimla, India c.1887.jpg")
+
 Christ Church, Shimla, in ~1887.
+:::
 
 *[Image no longer available: http://mw2.google.com/mw-panoramio/photos/medium/1135216.jpg](http://mw2.google.com/mw-panoramio/photos/medium/1135216.jpg)*\
 Christ Church, Shimla, now (image from <http://www.panoramio.com/photo/1135216>)
@@ -25,8 +34,12 @@ Christ Church, Shimla, now (image from <http://www.panoramio.com/photo/1135216>)
 
 ![Shimla, India in the snow.jpg](../files/Shimla%2C%20India%20in%20the%20snow.jpg "Shimla, India in the snow.jpg"){license="TODO"}
 
-![Shimla, India (possibly Longwood, with Woodhall Cottage near the middle).jpg](../files/Shimla%2C%20India%20%28possibly%20Longwood%2C%20with%20Woodhall%20Cottage%20near%20the%20middle%29.jpg "Shimla, India (possibly Longwood, with Woodhall Cottage near the middle).jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Shimla, India (possibly Longwood, with Woodhall Cottage near the middle).jpg](../files/Shimla%2C%20India%20%28possibly%20Longwood%2C%20with%20Woodhall%20Cottage%20near%20the%20middle%29.jpg "Shimla, India (possibly Longwood, with Woodhall Cottage near the middle).jpg")
+
 Shimla, possibly looking towards [Longwood](http://en.wikipedia.org/wiki/Longwood,_Shimla).
+:::
 
 <a id="Woodhall"></a>
 
@@ -34,15 +47,23 @@ Shimla, possibly looking towards [Longwood](http://en.wikipedia.org/wiki/Longwoo
 
 The residence of [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md) and his family. It is in a neighbourhood now called [Longwood](http://en.wikipedia.org/wiki/Longwood,_Shimla), almost certainly because John Broadbent's family home in Huddersfield, where he grew up, was called Longwood Edge. [DBHB](Living%20connections.md#David Barton)'s great grandmother [Esther Broadbent (1873-1959)](Esther%20Broadbent%20%281873-1959%29.md) spent some of her childhood here:
 
-![John Edward Broadbent 1845-1931, Esther, Vishnu, Mallu, Theo, Mrs Broadbent, Martha Cooke at family house Woodhall Cottage in Shimla India.jpg](../files/John%20Edward%20Broadbent%201845-1931%2C%20Esther%2C%20Vishnu%2C%20Mallu%2C%20Theo%2C%20Mrs%20Broadbent%2C%20Martha%20Cooke%20at%20family%20house%20Woodhall%20Cottage%20in%20Shimla%20India.jpg "John Edward Broadbent 1845-1931, Esther, Vishnu, Mallu, Theo, Mrs Broadbent, Martha Cooke at family house Woodhall Cottage in Shimla India.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![John Edward Broadbent 1845-1931, Esther, Vishnu, Mallu, Theo, Mrs Broadbent, Martha Cooke at family house Woodhall Cottage in Shimla India.jpg](../files/John%20Edward%20Broadbent%201845-1931%2C%20Esther%2C%20Vishnu%2C%20Mallu%2C%20Theo%2C%20Mrs%20Broadbent%2C%20Martha%20Cooke%20at%20family%20house%20Woodhall%20Cottage%20in%20Shimla%20India.jpg "John Edward Broadbent 1845-1931, Esther, Vishnu, Mallu, Theo, Mrs Broadbent, Martha Cooke at family house Woodhall Cottage in Shimla India.jpg")
+
 (Left to right) [Col. John Edward Broadbent (1845-1931)](Col.%20John%20Edward%20Broadbent%20%281845-1931%29.md), his daughter [Esther Broadbent (1873-1959)](Esther%20Broadbent%20%281873-1959%29.md), Vishnu, Mallu, [Col. Theodore Broadbent (b.1881)](Col.%20Theodore%20Broadbent%20%281881-1952%29.md), Esther's mother [Dora Nicholson (1844-1897)](Dora%20Nicholson%20%281844-1897%29.md), and friend Martha Cooke, at Woodhall Cottage, Longwood, Shimla. Picture probably taken ~1887 (making Esther 14 years old).
+:::
 
 ![Woodhall Cottage, Shimla, India, home of the Broadbents.jpg](../files/Woodhall%20Cottage%2C%20Shimla%2C%20India%2C%20home%20of%20the%20Broadbents.jpg "Woodhall Cottage, Shimla, India, home of the Broadbents.jpg"){license="TODO"}
 
 ![Woodhall Cottage, Shimla, India home of J E Broadbent Chief Engineer in the Punjab.jpg](../files/Woodhall%20Cottage%2C%20Shimla%2C%20India%20home%20of%20J%20E%20Broadbent%20Chief%20Engineer%20in%20the%20Punjab.jpg "Woodhall Cottage, Shimla, India home of J E Broadbent Chief Engineer in the Punjab.jpg"){license="TODO"}
 
-![Woodhall Cottage, Shimla, India, home of the Broadbents (2).jpg](../files/Woodhall%20Cottage%2C%20Shimla%2C%20India%2C%20home%20of%20the%20Broadbents%20%282%29.jpg "Woodhall Cottage, Shimla, India, home of the Broadbents (2).jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Woodhall Cottage, Shimla, India, home of the Broadbents (2).jpg](../files/Woodhall%20Cottage%2C%20Shimla%2C%20India%2C%20home%20of%20the%20Broadbents%20%282%29.jpg "Woodhall Cottage, Shimla, India, home of the Broadbents (2).jpg")
+
 Woodhall Cottage from above.
+:::
 
 ---
 

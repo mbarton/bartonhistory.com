@@ -53,8 +53,12 @@ The letters "IB" are just like those in the inscription above the door at [Ive B
 
 # The document
 
-![HighHeadChapelDocument.jpg](../files/HighHeadChapelDocument.jpg "HighHeadChapelDocument.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![HighHeadChapelDocument.jpg](../files/HighHeadChapelDocument.jpg "HighHeadChapelDocument.jpg")
+
 A document dated 1682 and relating to the restoration of High Head chapel contains the signatures or marks of the men on the plaque (plus one more.. a James Leey?)
+:::
 
 <a id="Register"></a>
 

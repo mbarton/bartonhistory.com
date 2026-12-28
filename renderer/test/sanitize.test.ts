@@ -43,6 +43,23 @@ describe('sanitization', () => {
     expect(html).toContain('data-lat="54.1"');
   });
 
+  it('preserves accessible metadata disclosures and removes event handlers', () => {
+    const html = sanitizeHtml(`
+      <figure class="image-with-metadata"><figcaption class="image-metadata">
+        <button type="button" data-metadata-toggle aria-expanded="false" aria-controls="details" aria-label="Show details" onclick="alert(1)"><span aria-hidden="true">i</span></button>
+        <div id="details" hidden><p>Credit: A</p></div>
+      </figcaption></figure>
+    `);
+    expect(html).toContain('data-metadata-toggle=""');
+    expect(html).toContain('aria-expanded="false"');
+    expect(html).toContain('aria-controls="details"');
+    expect(html).toContain('aria-label="Show details"');
+    expect(html).toContain('aria-hidden="true"');
+    expect(html).toContain('id="details"');
+    expect(html).toContain('hidden=""');
+    expect(html).not.toContain('onclick');
+  });
+
   it('adds rel to external links that open in a new tab', () => {
     const html = renderMarkdown('<a href="https://example.com" target="_blank">external</a>');
     expect(html).toContain('rel="noopener noreferrer"');

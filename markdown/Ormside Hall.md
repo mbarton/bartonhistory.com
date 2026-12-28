@@ -13,8 +13,12 @@ Great Ormside is only 24 miles SE of [Ivegill](Ivegill.md).
 "*<u>Ormside Hall</u>.*\
 *The seat of the **Barton family** until they sold it, temp. Queen Elizabeth* [meaning 'in the reign of Queen Elizabeth I', i.e. 1558-1603]*, to Sir Christopher Pickering, who died in 1620, from whom it passed to Cyprian Hylton, who died in 1652. The history of the building, which clearly started as a small peel tower in the 14th century, is unknown. Since 1811 the embattled roof has been taken off and a slated gable erected in its place. The Hall faces the church and forms three sides of a quadrangle, there are a number of arched stone passages, but the rooms possess no features of interest.*" [\*Curwen 1932](_Curwen%201932.md#189-194) [pp189-194](_Curwen%201932.md#189-194)
 
-![external image 383197_3961e9f4.jpg](../files/383197_3961e9f4.jpg "external image 383197_3961e9f4.jpg"){credit="mauldy" license="CC BY-SA 2.0" source="https://www.geograph.org.uk/photo/383197"}\
+:::figure credit="mauldy" license="CC BY-SA 2.0" source="https://www.geograph.org.uk/photo/383197"
+
+![external image 383197_3961e9f4.jpg](../files/383197_3961e9f4.jpg "external image 383197_3961e9f4.jpg")
+
 Ormside Hall (from <http://www.geograph.org.uk/photo/383197>)
+:::
 
 <a id="Bartons"></a>
 
@@ -53,8 +57,12 @@ In 1541, "*there is an exchange of lands at Ormeshead, between Roland Hartley an
 
 [\*Curwen 1932 pp189-194](_Curwen%201932.md#189-194) doesn't list any Bartons amongst the list of those buried in the churchyard at Ormside, although there is one Robert B<u>u</u>rton (1591-1635).
 
-![external image 237258_181deced.jpg](../files/237258_181deced.jpg "external image 237258_181deced.jpg"){credit="Alexander P Kapp" license="CC BY-SA 2.0" source="https://www.geograph.org.uk/photo/237258"}\
+:::figure credit="Alexander P Kapp" license="CC BY-SA 2.0" source="https://www.geograph.org.uk/photo/237258"
+
+![external image 237258_181deced.jpg](../files/237258_181deced.jpg "external image 237258_181deced.jpg")
+
 St James Church, Ormside (from <http://www.geograph.org.uk/photo/237258>)
+:::
 
 # The Breeks
 

@@ -40,8 +40,12 @@ The following record is Public Record Office reference number RG 6/543:\
 <u>*Mary Barton*</u>"
 
 **Portrait**\
-![Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg](../files/Maria%20Hack%20nee%20Mary%20Barton%201777-1844%20from%20Iola%20Mathews.jpg "Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg](../files/Maria%20Hack%20nee%20Mary%20Barton%201777-1844%20from%20Iola%20Mathews.jpg "Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg")
+
 The portrait above was passed to me by Chris Durrant from [Iola Mathews](Living%20connections.md#iola-mathews). Note the striking similarity in pose and dress to the [portrait of her stepmother Elizabeth Horne (1760-1833)](Elizabeth%20Horne%20%281760-1833%29.md).
+:::
 
 # Publications
 

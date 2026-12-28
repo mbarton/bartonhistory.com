@@ -39,16 +39,18 @@ describe('full corpus build', () => {
         expect(existsSync(join(outputDir, page.output))).toBe(true);
       }
       expect(report.diagnostics.filter((diagnostic) => diagnostic.category === 'missing-media')).toHaveLength(0);
-      expect(report.staticAssets).toBe(4);
+      expect(report.staticAssets).toBe(5);
       expect(readFileSync(join(outputDir, 'static/matcha.css'), 'utf8')).toContain('matcha.css — 3.0.1');
       expect(existsSync(join(outputDir, 'static/matcha.LICENSE'))).toBe(true);
       expect(readFileSync(join(outputDir, 'static/site.css'), 'utf8')).toContain('@media (max-width: 40rem)');
+      expect(existsSync(join(outputDir, 'static/figure-metadata.js'))).toBe(true);
       const home = readFileSync(join(outputDir, 'index.html'), 'utf8');
       expect(home).toContain('href="Living%20connections.html"');
       expect(home).toContain('class="map-placeholder"');
       const imagePage = readFileSync(join(outputDir, 'Baptismal water from the Jordan.html'), 'utf8');
       expect(imagePage).toContain('src="files/Baptismal%20water%20from%20the%20Jordan%20with%20case.JPG"');
-      expect(imagePage).toContain('License: TODO');
+      expect(imagePage).not.toContain('<strong>Licence:</strong>');
+      expect(imagePage).not.toContain('data-metadata-toggle');
     } finally {
       rmSync(temporaryDir, { recursive: true, force: true });
     }

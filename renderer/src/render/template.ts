@@ -56,6 +56,7 @@ export function renderTemplate(data: TemplateInput): string {
     </article>
   </main>
   <footer class="site-footer"><p>Barton History</p></footer>
+  <script src="static/figure-metadata.js" defer></script>
 </body>
 </html>
 `;

@@ -10,8 +10,13 @@ death_year: 1862
 - Died in Switzerland on 15 August 1862, of typhoid. He was aged 21.
 - Buried at G'Steig, with a memoiral at [St. Mary's Church, Tattingstone](St.%20Mary%27s%20Church%2C%20Tattingstone.md).
 
-![Emily Eugenia Elliott aged 15 and brother Arthur, by R A Heapy 1854.jpg](../files/Emily%20Eugenia%20Elliott%20aged%2015%20and%20brother%20Arthur%2C%20by%20R%20A%20Heapy%201854.jpg "Emily Eugenia Elliott aged 15 and brother Arthur, by R A Heapy 1854.jpg"){license="TODO"}![Arthur Wilmot Elliott 1841-1862.jpg](../files/Arthur%20Wilmot%20Elliott%201841-1862.jpg "Arthur Wilmot Elliott 1841-1862.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![Emily Eugenia Elliott aged 15 and brother Arthur, by R A Heapy 1854.jpg](../files/Emily%20Eugenia%20Elliott%20aged%2015%20and%20brother%20Arthur%2C%20by%20R%20A%20Heapy%201854.jpg "Emily Eugenia Elliott aged 15 and brother Arthur, by R A Heapy 1854.jpg")
+![Arthur Wilmot Elliott 1841-1862.jpg](../files/Arthur%20Wilmot%20Elliott%201841-1862.jpg "Arthur Wilmot Elliott 1841-1862.jpg")
+
 LEFT: Arthur (aged 13) with his sister [Emily](Emily%20Elliott%20%281839-1924%29.md) (aged 15) in ~1854. RIGHT: Arthur as a young man.
+:::
 
 # Mentions in his sister [Emily's Memoir](_Memoirs%20of%20Emily%20Elliott.md):
 

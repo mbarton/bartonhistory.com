@@ -290,7 +290,12 @@ Original copies of the letters from JB to [William Roscoe](Famous%20connections.
 
 # Advertisement in the Cumberland Pacquet, summer 1775
 
-*![Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg](../files/Barton%20%26%20Hodgson%2C%20Weavers%20Wanted%201775%20SMALL.jpg "Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg"){license="TODO"}WEAVERS WANTED*
+:::figure license="TODO"
+
+![Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg](../files/Barton%20%26%20Hodgson%2C%20Weavers%20Wanted%201775%20SMALL.jpg "Barton & Hodgson, Weavers Wanted 1775 SMALL.jpg")
+
+*WEAVERS WANTED*
+:::
 
 *ANY Number, acquainted with the Check, Stripe, and Linen branches, may depend on meeting with employment, and all due encouragement, by applying to Mr. Forster, Mr. Ferguson, Messrs. Jos. Stodart & Co. Mr. Robert Stodart, or **Barton & Hodgson**, Manufacturers in CARLISLE.*
 
@@ -1145,8 +1150,12 @@ Original copies of the letters from JB to [William Roscoe](Famous%20connections.
 
 The following advertisement (a photocopy of which was found in the [\*ABH research notes](_ABH%20research%20notes.md)) shows John selling his house prior to his move to London. The date on the following article (28 October 1782) gives a rough indication of the date of the advert.
 
-![John Barton selling house in English Street 1782 SMALL.jpg](../files/John%20Barton%20selling%20house%20in%20English%20Street%201782%20SMALL.jpg "John Barton selling house in English Street 1782 SMALL.jpg"){license="TODO"}\
+:::figure license="TODO"
+
+![John Barton selling house in English Street 1782 SMALL.jpg](../files/John%20Barton%20selling%20house%20in%20English%20Street%201782%20SMALL.jpg "John Barton selling house in English Street 1782 SMALL.jpg")
+
 *DWELLING-HOUSE in CARLISLE.*
+:::
 
 *TO be LET or SOLD, by Private Contract, a new, handsome and convenient Freehold DWELLING HOUSE, pleasantly situated in **English Street, Carlisle**, and consisting of a Parlour, and Two Kitchens on the Ground Floor; a Drawing Room, and two Lodging-Rooms on the First Floor; Three Lodging-Rooms, with a lagre light Closet on the Second Floor, large Garrets which may be fitted up as Lodging-Rooms at a small Expence; also excellent Cellars, and a good Yard.*
 

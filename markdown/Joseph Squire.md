@@ -9,11 +9,19 @@ type: person
 - Married secondly Elizabeth Spurrell.
 - Parent, with Elizabeth, of [Clarissa Squire (1780-1830)](Clarissa%20Squire%20%281780-1830%29.md).
 
-![Joseph Squire 1776 oil painting by Northcote.jpg](../files/Joseph%20Squire%201776%20oil%20painting%20by%20Northcote.jpg "Joseph Squire 1776 oil painting by Northcote.jpg"){license="TODO"}\
-1776 Oil painting by [Northcote](http://en.wikipedia.org/wiki/James_Northcote). Photo from Tina Woodhead via [Laurel Rockliff](Living%20connections.md#Laurel%20Rockliff).
+:::figure license="TODO"
 
-![Ann Dunning Squire, first wife of Joseph Squire 1777 oil painting by Northcote.jpg](../files/Ann%20Dunning%20Squire%2C%20first%20wife%20of%20Joseph%20Squire%201777%20oil%20painting%20by%20Northcote.jpg "Ann Dunning Squire, first wife of Joseph Squire 1777 oil painting by Northcote.jpg"){license="TODO"}\
+![Joseph Squire 1776 oil painting by Northcote.jpg](../files/Joseph%20Squire%201776%20oil%20painting%20by%20Northcote.jpg "Joseph Squire 1776 oil painting by Northcote.jpg")
+
+1776 Oil painting by [Northcote](http://en.wikipedia.org/wiki/James_Northcote). Photo from Tina Woodhead via [Laurel Rockliff](Living%20connections.md#Laurel%20Rockliff).
+:::
+
+:::figure license="TODO"
+
+![Ann Dunning Squire, first wife of Joseph Squire 1777 oil painting by Northcote.jpg](../files/Ann%20Dunning%20Squire%2C%20first%20wife%20of%20Joseph%20Squire%201777%20oil%20painting%20by%20Northcote.jpg "Ann Dunning Squire, first wife of Joseph Squire 1777 oil painting by Northcote.jpg")
+
 Elizabeth Spurrell, Joseph's second wife. 1777 Oil painting by [Northcote](http://en.wikipedia.org/wiki/James_Northcote). Photo from Tina Woodhead via [Laurel Rockliff](Living%20connections.md#Laurel%20Rockliff).
+:::
 
 # Other Children?
 
