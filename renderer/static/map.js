@@ -18,6 +18,9 @@
 
   var TILE_URL = 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
   var TILE_ATTRIBUTION = 'Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community';
+  var LABEL_URL = 'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}';
+  var LABEL_ATTRIBUTION = 'Esri, HERE, Garmin, &copy; OpenStreetMap contributors, and the GIS User Community';
+  var ROADS_URL = 'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}';
   var DEFAULT_ZOOM = 13;
   var MAX_ZOOM = 19;
 
@@ -47,6 +50,12 @@
     placeholder.appendChild(canvas);
     var map = L.map(canvas, { maxZoom: MAX_ZOOM }).setView([lat, lon], zoom);
     var tileLayer = L.tileLayer(TILE_URL, { attribution: TILE_ATTRIBUTION, maxZoom: MAX_ZOOM }).addTo(map);
+    // Transparent reference overlays: place names/boundaries and roads, so the
+    // satellite view reads like a standard satellite map rather than bare imagery.
+    // The roads layer shares the labels layer's data credits, so it needs no
+    // separate attribution string.
+    L.tileLayer(LABEL_URL, { attribution: LABEL_ATTRIBUTION, maxZoom: MAX_ZOOM }).addTo(map);
+    L.tileLayer(ROADS_URL, { maxZoom: MAX_ZOOM }).addTo(map);
     var loadedAnyTile = false;
     tileLayer.on('tileload', function () {
       loadedAnyTile = true;
