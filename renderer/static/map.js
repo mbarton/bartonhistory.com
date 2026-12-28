@@ -29,6 +29,16 @@
     return isFinite(value) ? value : undefined;
   }
 
+  function showTileWarning(canvas) {
+    if (canvas.querySelector('.map-tile-warning')) {
+      return;
+    }
+    var warning = document.createElement('div');
+    warning.className = 'map-tile-warning';
+    warning.textContent = 'Map background tiles could not be loaded. The Esri tile server is unreachable from this network (firewall, DNS filter, or ad blocker). Pins and map controls still work.';
+    canvas.appendChild(warning);
+  }
+
   function createMap(placeholder, lat, lon, zoom) {
     var canvas = document.createElement('div');
     canvas.className = 'map-canvas';
@@ -36,7 +46,16 @@
     placeholder.classList.add('map-enhanced');
     placeholder.appendChild(canvas);
     var map = L.map(canvas, { maxZoom: MAX_ZOOM }).setView([lat, lon], zoom);
-    L.tileLayer(TILE_URL, { attribution: TILE_ATTRIBUTION, maxZoom: MAX_ZOOM }).addTo(map);
+    var tileLayer = L.tileLayer(TILE_URL, { attribution: TILE_ATTRIBUTION, maxZoom: MAX_ZOOM }).addTo(map);
+    var loadedAnyTile = false;
+    tileLayer.on('tileload', function () {
+      loadedAnyTile = true;
+    });
+    tileLayer.on('tileerror', function () {
+      if (!loadedAnyTile) {
+        showTileWarning(canvas);
+      }
+    });
     return map;
   }
 
