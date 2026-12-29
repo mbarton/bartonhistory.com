@@ -1,8 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import {
-  diagnoseUnresolvedFragments,
-  inspectRenderedPage,
-} from '../src/render/links.js';
+import { diagnoseUnresolvedFragments } from '../src/render/links.js';
+import { inspectRenderedPage } from '../src/render/link-inspection.js';
 import { renderMarkdown } from '../src/render/markdown.js';
 import type { RenderContext, RenderDiagnostic } from '../src/render/types.js';
 

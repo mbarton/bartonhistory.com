@@ -11,9 +11,12 @@ function openingFence(source: string, start: number): { marker: string; end: num
   if (start !== 0 && source[start - 1] !== '\n') {
     return undefined;
   }
-  const line = source.slice(start, nextLineEnd(source, start));
-  const match = /^ {0,3}(`{3,}|~{3,})/.exec(line);
+  const line = source.slice(start, nextLineEnd(source, start)).replace(/\r?\n$/, '');
+  const match = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
   const marker = match?.[1];
+  if (marker && match && marker[0] === '`' && match[2]?.includes('`')) {
+    return undefined;
+  }
   return marker ? { marker, end: nextLineEnd(source, start) } : undefined;
 }
 

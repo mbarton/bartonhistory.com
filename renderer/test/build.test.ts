@@ -43,6 +43,9 @@ type: page
       write(root, 'files/image.jpg', 'image bytes');
       write(root, 'renderer/static/site.css', 'body { color: black; }');
       write(root, 'renderer/static/figure-metadata.js', 'document.querySelectorAll("[data-metadata-toggle]");');
+      write(root, 'renderer/static/map.js', 'map bytes');
+      write(root, 'renderer/static/editor/editor.js', 'editor bytes');
+      write(root, 'renderer/static/editor/editor.css', 'editor styles');
 
       const outputDir = join(root, 'dist');
       const reportPath = join(root, 'render-report.json');
@@ -50,12 +53,17 @@ type: page
 
       expect(report.pages).toHaveLength(2);
       expect(report.assets).toBe(1);
-      expect(report.staticAssets).toBe(2);
+      expect(report.staticAssets).toBe(5);
       expect(existsSync(join(outputDir, 'index.html'))).toBe(true);
       expect(existsSync(join(outputDir, 'Child.html'))).toBe(true);
+      expect(existsSync(join(outputDir, 'editor.html'))).toBe(true);
+      expect(readFileSync(join(outputDir, 'editor.html'), 'utf8')).toContain('static/editor/editor.js');
+      expect(readFileSync(join(outputDir, 'static/editor/editor.js'), 'utf8')).toBe('editor bytes');
+      expect(readFileSync(join(outputDir, 'static/editor/editor.css'), 'utf8')).toBe('editor styles');
       expect(readFileSync(join(outputDir, 'files/image.jpg'), 'utf8')).toBe('image bytes');
       expect(readFileSync(join(outputDir, 'static/site.css'), 'utf8')).toBe('body { color: black; }');
       expect(readFileSync(join(outputDir, 'static/figure-metadata.js'), 'utf8')).toContain('data-metadata-toggle');
+      expect(readFileSync(join(outputDir, 'static/map.js'), 'utf8')).toBe('map bytes');
       expect(readFileSync(join(outputDir, 'Child.html'), 'utf8')).toContain('id="Children"');
       expect(readFileSync(join(outputDir, 'Child.html'), 'utf8')).toContain('name="Children"');
       expect(readFileSync(join(outputDir, 'index.html'), 'utf8')).toContain('href="Child.html#Children"');

@@ -3,3 +3,6 @@ dist/
 coverage/
 *.tsbuildinfo
 render-report.json
+static/map.js
+static/figure-metadata.js
+static/editor/

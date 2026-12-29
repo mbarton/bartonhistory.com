@@ -8,6 +8,8 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
+    "build:browser": "tsx scripts/build-browser.ts",
+    "pretest": "npm run build:browser",
     "test": "vitest run",
     "build": "tsx src/build.ts"
   },
@@ -16,11 +18,23 @@
     "github-slugger": "^2.0.0",
     "gray-matter": "^4.0.3",
     "jsdom": "^31.3.0",
-    "marked": "^18.4.4"
+    "marked": "^18.4.4",
+    "prosemirror-commands": "^1.7.3",
+    "prosemirror-history": "^1.5.3",
+    "prosemirror-inputrules": "^1.7.0",
+    "prosemirror-keymap": "^1.2.3",
+    "prosemirror-markdown": "^1.14.3",
+    "prosemirror-model": "^1.26.0",
+    "prosemirror-schema-list": "^1.6.1",
+    "prosemirror-state": "^1.4.4",
+    "prosemirror-view": "^1.46.0"
   },
   "devDependencies": {
+    "@types/geojson": "^7946.0.16",
     "@types/jsdom": "^30.0.0",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
     "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"

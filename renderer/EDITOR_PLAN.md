@@ -11,7 +11,7 @@ The editor will be available as `renderer/dist/editor.html` after a build. It wi
 - `renderer/` is a TypeScript static-site generator. `src/build.ts` reads `markdown/*.md` and writes HTML to `renderer/dist/`.
 - `src/render/markdown.ts` uses `marked`, custom directive handling, URL transformation, heading IDs, and sanitization. It currently uses `jsdom`, so it cannot be bundled directly for a browser.
 - The corpus uses more than basic Markdown: GFM tables, hard breaks, raw HTML, image metadata attributes, and `:::figure`, `:::location`, and `:::geojson` directives.
-- `static/map.js` and `static/figure-metadata.js` currently enhance a page once on load. A live preview will need to enhance newly rendered content as well.
+- `src/browser/map.ts` and `src/browser/figure-metadata.ts` provide progressive enhancement. Generated static scripts enhance a page once on load; a live preview needs to enhance newly rendered content as well.
 - There is no existing browser application, bundler, authentication system, or server-side editing API.
 
 ## Scope
@@ -42,13 +42,19 @@ A file input loads a local `.md` file. The page shows the current file name, an 
 
 YAML front matter is preserved verbatim and parsed for preview metadata. The first iteration edits the Markdown body, not the front matter fields. This is an explicit assumption to confirm during plan review.
 
+## Implementation decisions
+
+- Browser bundles are built by `scripts/build-browser.ts` with esbuild and executed through `tsx`. The `pretest` script generates assets before tests, and `src/build.ts` invokes the same browser build before the static build.
+- Progressive enhancement source lives in `src/browser/*.ts`. Generated `static/map.js`, `static/figure-metadata.js`, and `static/editor/` files are build outputs and are ignored by git.
+- `src/render/markdown-core.ts` is the browser-safe rendering core. The existing `src/render/markdown.ts` remains the Node/`jsdom` wrapper.
+
 ## Implementation plan
 
 ### 1. Add the editor shell and browser build
 
 Create a browser-only module under `renderer/editor/` for the page bootstrap, schema, Markdown adapter, and preview controller. Add editor-specific CSS while reusing `static/site.css` and `static/matcha.css` where practical.
 
-Add a small browser bundle step, using esbuild or an equivalent lightweight bundler, rather than introducing a frontend framework. The build should:
+Add a small browser bundle step using esbuild, executed through the existing `tsx` pipeline by `scripts/build-browser.ts`, rather than introducing a frontend framework. The build should:
 
 1. Bundle the editor TypeScript and CSS into static editor assets.
 2. Emit a standalone `editor.html` into the built site.
@@ -70,7 +76,7 @@ The Markdown adapter will contain explicit parsers and serializers for:
 - `:::location` and `:::geojson` block directives and their attributes.
 - `:::figure` blocks, including their Markdown caption content.
 
-Use atom or raw-block nodes for constructs that should not be edited as arbitrary rich text. In particular, unsupported raw HTML must remain visible as source or be represented by a deliberate raw node; it must not disappear during a ProseMirror round trip. Figure directives should support nested Markdown editing if the parser can do so losslessly, with a raw-block fallback for constructs that cannot yet be represented safely.
+Use raw-block nodes for constructs that should not be edited as arbitrary rich text. Inline raw HTML and image metadata use an editable raw mark so their source remains visible and editable. Unsupported constructs must not disappear during a ProseMirror round trip. Figure directives should support nested Markdown editing if the parser can do so losslessly, with a raw-block fallback for constructs that cannot yet be represented safely.
 
 Add fixture-based tests before connecting the UI. Tests should parse and serialize the representative fixture and verify that supported syntax survives editing and serialization. Exact byte-for-byte preservation is not required for normal Markdown formatting, but no supported construct may be silently lost.
 
@@ -102,7 +108,7 @@ The file reader is the only new input mechanism. It reads text locally in the br
 
 ### 5. Refresh preview enhancements
 
-Refactor `static/map.js` and `static/figure-metadata.js` from one-time page load side effects into reusable enhancement functions that accept a root element.
+Refactor the progressive enhancement sources in `src/browser/` from one-time page load side effects into reusable enhancement functions that accept a root element.
 
 After each preview render:
 

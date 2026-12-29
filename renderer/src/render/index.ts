@@ -1,5 +1,6 @@
 export { parseFrontMatter } from './frontmatter.js';
-export { diagnoseUnresolvedFragments, inspectRenderedPage, internalPageReference, transformUrls } from './links.js';
+export { diagnoseUnresolvedFragments, internalPageReference, transformUrls } from './links.js';
+export { inspectRenderedPage } from './link-inspection.js';
 export { renderMarkdown } from './markdown.js';
 export { renderPage, renderTemplate } from './template.js';
 export type {
