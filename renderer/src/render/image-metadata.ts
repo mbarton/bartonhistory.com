@@ -100,7 +100,15 @@ export function metadataFromAttributes(attributes: Record<string, string>): Imag
   return METADATA_KEYS.some((key) => metadata[key] !== undefined) ? metadata : undefined;
 }
 
-export function preserveImageMetadata(markdown: string): PreservedImageMetadata {
+export interface PreserveImageMetadataOptions {
+  isProtected?: (index: number) => boolean;
+  reservedSource?: string;
+}
+
+export function preserveImageMetadata(
+  markdown: string,
+  options: PreserveImageMetadataOptions = {},
+): PreservedImageMetadata {
   const metadata = new Map<string, ImageMetadata>();
   const raw = new Map<string, string>();
   let result = '';
@@ -112,6 +120,10 @@ export function preserveImageMetadata(markdown: string): PreservedImageMetadata 
     const imageStart = markdown.indexOf('![', searchFrom);
     if (imageStart === -1) {
       break;
+    }
+    if (options.isProtected?.(imageStart)) {
+      searchFrom = imageStart + 2;
+      continue;
     }
     const altEnd = findClosingDelimiter(markdown, imageStart + 1, '[', ']', false);
     if (altEnd === -1 || markdown[altEnd + 1] !== '(') {
@@ -149,8 +161,11 @@ export function preserveImageMetadata(markdown: string): PreservedImageMetadata 
       continue;
     }
 
-    const token = `BARTONHISTORY_IMAGE_${counter}_TOKEN`;
-    counter += 1;
+    let token: string;
+    do {
+      token = `BARTONHISTORY_IMAGE_${counter}_TOKEN`;
+      counter += 1;
+    } while (markdown.includes(token) || options.reservedSource?.includes(token));
     result += markdown.slice(cursor, imageEnd + 1) + token;
     cursor = attributesEnd + 1;
     metadata.set(token, imageMetadata);

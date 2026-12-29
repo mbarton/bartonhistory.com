@@ -1,6 +1,6 @@
-import { JSDOM } from 'jsdom';
 import { marked } from 'marked';
 import { escapeHtml, parseAttributes } from './html.js';
+import { findProtectedRanges, isProtected } from './protected.js';
 import type { ImageMetadata } from './types.js';
 import {
   applyImageMetadata,
@@ -33,7 +33,7 @@ function openingFence(source: string, start: number): { marker: string; end: num
   if (start !== 0 && source[start - 1] !== '\n') {
     return undefined;
   }
-  const line = source.slice(start, nextLineEnd(source, start));
+  const line = source.slice(start, nextLineEnd(source, start)).replace(/\r?\n$/, '');
   const match = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
   const marker = match?.[1];
   if (marker && match && marker[0] === '`' && match[2]?.includes('`')) {
@@ -58,10 +58,13 @@ function closingFence(source: string, start: number, marker: string): number {
   return source.length;
 }
 
-export function renderMapDirectives(markdown: string): string {
+function transformMapDirectives(markdown: string, protectedRanges: ReturnType<typeof findProtectedRanges>): string {
   return markdown.replace(
     DIRECTIVE_PATTERN,
-    (match: string, directive: string, attributeText: string | undefined) => {
+    (match: string, directive: string, attributeText: string | undefined, offset: number) => {
+      if (isProtected(protectedRanges, offset)) {
+        return match;
+      }
       try {
         const attributes = parseAttributes(attributeText ?? '');
         const dataAttributes = Object.entries(attributes)
@@ -77,17 +80,28 @@ export function renderMapDirectives(markdown: string): string {
   );
 }
 
+export function renderMapDirectives(markdown: string): string {
+  const normalized = markdown.replace(/\r\n?/g, '\n');
+  return transformMapDirectives(normalized, findProtectedRanges(normalized));
+}
+
 export function preserveFigureDirectives(markdown: string): PreservedFigureDirectives {
+  markdown = markdown.replace(/\r\n?/g, '\n');
   const figures = new Map<string, FigureDirective>();
   let result = '';
   let cursor = 0;
   let index = 0;
   let counter = 0;
+  const protectedRanges = findProtectedRanges(markdown);
 
   while (index < markdown.length) {
     const fence = openingFence(markdown, index);
     if (fence) {
       index = closingFence(markdown, fence.end, fence.marker);
+      continue;
+    }
+    if (isProtected(protectedRanges, index)) {
+      index = nextLineEnd(markdown, index);
       continue;
     }
 
@@ -111,6 +125,10 @@ export function preserveFigureDirectives(markdown: string): PreservedFigureDirec
     let closingStart = -1;
     let closingEnd = -1;
     while (contentStart < markdown.length) {
+      if (isProtected(protectedRanges, contentStart)) {
+        contentStart = nextLineEnd(markdown, contentStart);
+        continue;
+      }
       const candidateFence = openingFence(markdown, contentStart);
       if (candidateFence) {
         contentStart = closingFence(markdown, candidateFence.end, candidateFence.marker);
@@ -118,7 +136,7 @@ export function preserveFigureDirectives(markdown: string): PreservedFigureDirec
       }
       const candidateEnd = nextLineEnd(markdown, contentStart);
       const candidate = markdown.slice(contentStart, candidateEnd).replace(/\r?\n$/, '');
-      if (FIGURE_CLOSING_PATTERN.test(candidate)) {
+      if (FIGURE_CLOSING_PATTERN.test(candidate) && !isProtected(protectedRanges, contentStart)) {
         closingStart = contentStart;
         closingEnd = candidateEnd;
         break;
@@ -195,10 +213,15 @@ function moveImageContent(source: ParentNode, figure: HTMLElement): void {
 }
 
 function renderFigure(document: Document, directive: FigureDirective): HTMLElement {
-  const inner = preserveImageMetadata(directive.markdown);
-  const rendered = marked.parse(inner.markdown, { gfm: true, async: false }) as string;
-  const dom = new JSDOM(`<!doctype html><html><body>${rendered}</body></html>`);
-  const { document: innerDocument } = dom.window;
+  const source = directive.markdown.replace(/\r\n?/g, '\n');
+  const protectedRanges = findProtectedRanges(source, false);
+  const preserved = preserveImageMetadata(source, {
+    isProtected: (index) => isProtected(protectedRanges, index),
+    reservedSource: source,
+  });
+  const rendered = marked.parse(preserved.markdown, { gfm: true, async: false }) as string;
+  const innerDocument = document.implementation.createHTMLDocument('');
+  innerDocument.body.innerHTML = rendered;
   const figure = innerDocument.createElement('figure');
   figure.className = 'image-with-metadata';
   figure.setAttribute('data-figure-directive', 'true');
@@ -206,7 +229,7 @@ function renderFigure(document: Document, directive: FigureDirective): HTMLEleme
   const metadata = metadataFromAttributes(directive.attributes) ?? {};
   const inlineMetadata: ImageMetadata[] = [];
   const imageCount = innerDocument.querySelectorAll('img').length;
-  applyImageMetadata(innerDocument, inner, {
+  applyImageMetadata(innerDocument, preserved, {
     wrap: false,
     onMetadata: (imageMetadata) => {
       inlineMetadata.push(imageMetadata);
@@ -219,7 +242,6 @@ function renderFigure(document: Document, directive: FigureDirective): HTMLEleme
       || inlineMetadata.every((item) => JSON.stringify(item) === JSON.stringify(first))
     );
     if (!compatible) {
-      dom.window.close();
       throw new Error('Multiple images in a figure must have identical inline metadata or use directive-level attributes.');
     }
     Object.assign(metadata, first);
@@ -234,9 +256,7 @@ function renderFigure(document: Document, directive: FigureDirective): HTMLEleme
     figure.appendChild(caption);
   }
 
-  const imported = document.importNode(figure, true);
-  dom.window.close();
-  return imported;
+  return document.importNode(figure, true);
 }
 
 export function renderFigureDirectives(document: Document, preserved: PreservedFigureDirectives): void {

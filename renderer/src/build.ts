@@ -1,5 +1,7 @@
+import { buildBrowser } from '../scripts/build-browser.js';
 import { buildSite } from './render/site-build.js';
 
+await buildBrowser();
 const report = buildSite();
 const warnings = new Map<string, number>();
 for (const diagnostic of report.diagnostics) {

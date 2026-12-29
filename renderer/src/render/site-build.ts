@@ -14,7 +14,9 @@ import { JSDOM } from 'jsdom';
 import { addLegacyAliases, findLegacyAliases } from './anchors.js';
 import type { LegacyPage } from './anchors.js';
 import { parseFrontMatter } from './frontmatter.js';
-import { diagnoseUnresolvedFragments, inspectRenderedPage } from './links.js';
+import { diagnoseUnresolvedFragments } from './links.js';
+import { inspectRenderedPage } from './link-inspection.js';
+import { renderEditorTemplate } from './editor-template.js';
 import { renderMarkdown } from './markdown.js';
 import { renderTemplate } from './template.js';
 import type { PageFrontMatter, RenderContext, RenderDiagnostic } from './types.js';
@@ -156,7 +158,13 @@ export function buildSite(options: BuildOptions = {}): BuildReport {
 
   const markdownDir = join(rootDir, 'markdown');
   const filesDir = join(rootDir, 'files');
+  const staticDir = join(rootDir, 'renderer', 'static');
   const manifest = manifestFor(markdownDir);
+  for (const asset of ['editor/editor.js', 'editor/editor.css', 'map.js', 'figure-metadata.js']) {
+    if (!existsSync(join(staticDir, ...asset.split('/')))) {
+      throw new Error(`Missing browser asset ${asset}; run npm run build:browser`);
+    }
+  }
   const pageNames = new Set(manifest);
   const assetFiles = collectFiles(filesDir);
   const assetNames = new Set(assetFiles);
@@ -223,8 +231,9 @@ export function buildSite(options: BuildOptions = {}): BuildReport {
     writeFileSync(join(outputDir, output), html, 'utf8');
     return { source: page.name, output };
   });
+  writeFileSync(join(outputDir, 'editor.html'), renderEditorTemplate(), 'utf8');
+
   const copiedAssets = copyFiles(filesDir, join(outputDir, 'files'), assetFiles);
-  const staticDir = join(rootDir, 'renderer', 'static');
   const staticFiles = collectFiles(staticDir);
   const copiedStaticAssets = staticFiles.length > 0
     ? copyFiles(staticDir, join(outputDir, 'static'), staticFiles)

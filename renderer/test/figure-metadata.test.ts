@@ -1,8 +1,6 @@
-import { readFileSync } from 'node:fs';
 import { JSDOM } from 'jsdom';
 import { describe, expect, it } from 'vitest';
-
-const script = readFileSync(new URL('../static/figure-metadata.js', import.meta.url), 'utf8');
+import { enhanceFigureMetadata } from '../src/browser/figure-metadata.js';
 
 describe('figure metadata disclosure', () => {
   it('toggles only the controlled details and updates accessibility state', () => {
@@ -11,8 +9,9 @@ describe('figure metadata disclosure', () => {
       <div id="first-details" hidden>First</div>
       <button type="button" data-metadata-toggle aria-expanded="false" aria-controls="second-details" aria-label="Show image credit and licence details">i</button>
       <div id="second-details" hidden>Second</div>
-    `, { runScripts: 'outside-only' });
-    dom.window.eval(script);
+    `);
+    enhanceFigureMetadata(dom.window.document);
+    enhanceFigureMetadata(dom.window.document);
     const first = dom.window.document.querySelector<HTMLButtonElement>('[aria-controls="first-details"]')!;
     const second = dom.window.document.querySelector<HTMLButtonElement>('[aria-controls="second-details"]')!;
     const firstDetails = dom.window.document.getElementById('first-details')!;
