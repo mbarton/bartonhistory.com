@@ -970,8 +970,8 @@ Original copies of the letters from JB to [William Roscoe](Famous%20connections.
 *Unalterably*\
 *Thy Maria*
 
-[Footnotes by NJB:\
-1) John's sister [Margaret](Margaret%20Barton%20%281755-1836%29.md), born on 5 Oct. 1755, married a Robert Faulder about 1785.\
+[Footnotes by NJB:
+1) John's sister [Margaret](Margaret%20Barton%20%281755-1836%29.md), born on 5 Oct. 1755, married a Robert Faulder about 1785.
 2) This letter has been endorsed by [Lucy Fitzgerald](Lucy%20Barton%20%281808-1903%29.md): "Letters from my Grandmother to her husband - my Grandfather whose portrait they have at Thornhaugh L.F.G."]
 
 ---
@@ -1833,8 +1833,8 @@ The next year Priestley published a 40 page pamphlet: <u>**A Sermon on the Subje
 *John Barton*\
 *Hertford 7th Feb’y, 1787\**
 
-[Note by NJB: \*this date must be wrong (though quite clearly written):\
-1) Last para - "my wife". He had none at this time. See in confirmation letter of 19th March 1787 (R.C.242); [It must mean] his second wife Elizabeth Horne, whom he married at the Friend's Meeting House, Red Cross Street, Southwark, on 13th Dec. 1787. The Homes were Quakers and came originally from Arundel in Sussex. Elizabeth’s father Thomas was "of St. Saviour's Southwark, citizen, clothworker and coalfactor" when he married in 1753. I think he lived on Bankside.\
+[Note by NJB: \*this date must be wrong (though quite clearly written):
+1) Last para - "my wife". He had none at this time. See in confirmation letter of 19th March 1787 (R.C.242); [It must mean] his second wife Elizabeth Horne, whom he married at the Friend's Meeting House, Red Cross Street, Southwark, on 13th Dec. 1787. The Homes were Quakers and came originally from Arundel in Sussex. Elizabeth’s father Thomas was "of St. Saviour's Southwark, citizen, clothworker and coalfactor" when he married in 1753. I think he lived on Bankside.
 2) Third para, p.2 - re Faulder and the "[Wrongs of Africa](http://www.brycchancarey.com/slavery/roscoe1.htm)". This must surely come <u>after</u> the references in the letter of 17th March 1787 (R.C.243). It seems likely that, like so many of us, he forgot that he was six weeks into the new year and wrote the date of the last year.]
 
 ---

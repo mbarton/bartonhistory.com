@@ -57,7 +57,7 @@ Alicia died later in this year.
 
 # Memorials
 
-![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
+![St Marys Tattingstone vault stone.jpg](../files/St%20Marys%20Tattingstone%20vault%20stone.jpg "St Marys Tattingstone vault stone.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}
 
 *In this Vault repose the mortal remains of **ALICIA** the beloved wife of [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? of [Portland Place, London](47%20Portland%20Place%2C%20London.md), who departed this Life on the 5th July, 1851, Aged 71 Years.*\
 *Also of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md), ???? who died on the 4th May, 1856, Aged 79 Years.*\
@@ -65,7 +65,7 @@ Alicia died later in this year.
 *Also of the [Rev. CHARLES BOILEAU ELLIOTT](Rev.%20Charles%20Boileau%20Elliott%20%281803-1875%29.md), Eldest Son of the said [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE who died on the 1st July 1875, Aged 72 Years.*\
 *Also of [EMILY GERTRUDE](Emily%20Dougan%20%281806-1877%29.md), his wife, who fell asleep on the 3rd January 1877, Aged 70 Years.*
 
-![St Marys Tattingstone monument to Alicia Boileau.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Alicia%20Boileau.jpg "St Marys Tattingstone monument to Alicia Boileau.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}\
+![St Marys Tattingstone monument to Alicia Boileau.jpg](../files/St%20Marys%20Tattingstone%20monument%20to%20Alicia%20Boileau.jpg "St Marys Tattingstone monument to Alicia Boileau.jpg") {credit="Charles Sale, gravestonephotos.com" source="http://www.gravestonephotos.com" license="TODO"}
 
 *NEAR THIS TABLET REPOSE THE MORTAL REMAINS OF **ALICIA**. FOR NEARLY FIFTY YEARS THE LOVING AND TENDERLY BELOVED WIFE OF [CHARLES ELLIOTT](Charles%20Elliott%20%281776-1856%29.md) ESQUIRE, OF THE EAST INDIA COMPANY'S BENGAL CIVIL SERVICE.*\
 *DESCENDED FROM THE ELDEST BRANCH OF THE [BOILEAUS](_Chronicles%20of%20Boileau.md) DE CASTELNAU, OF THE PROVINCE OF LANGUEDOC, WHO, AT THE REVOCATION OF THE EDICT OF NANTES, CHOOSING RATHER TO ABANDON THEIR COUNTRY THAN THE TRUTH OF GOD, TOOK REFUGE IN IRELAND FROM ROMISH PERSECUTION.*\

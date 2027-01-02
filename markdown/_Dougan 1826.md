@@ -46,20 +46,20 @@ It seems proper that I should add a brief description of these papers, which for
 I.—Copy of a Letter from my Father to Your Lordship, dated 27th October 1825; and of a Letter to him from Mr. Wilmot Horton, dated 12th November 1825.
 
 II.— A Statement communicated to Your Lordship by my Father, in August 1822, of the facts which obliged him to desist from continuing to act with Major Moody under the Commission, and to return to England; comprising an account of the case of Mr. Maclean's Apprentices, which led to that determination.\
-To this statement are annexed the following papers:—\
-1. Copy of the original Minute of the Commission in the case of Mr. Maclean's Apprentices.\
-2. Copy of a Letter from Mr. Maclean to the Commissioners, dated Tortola, 28th May 1823.\
+To this statement are annexed the following papers:—
+1. Copy of the original Minute of the Commission in the case of Mr. Maclean's Apprentices.
+2. Copy of a Letter from Mr. Maclean to the Commissioners, dated Tortola, 28th May 1823.
 3. Copies of the Affidavits of John Lettsom and others.
 
 III.— The unfinished draft of a letter from my Father to Your Lordship, which the state of his health prevented him from completing. It is accompanied by a solemn declaration, signed by him in the presence of a friend, of his firm belief of the truth of all the assertions and information contained in it.
 
 IV.— Remarks on the testimony afforded by Major Moody, Mr. Crabb, Mr. Isaacs, and other inhabitants of Tortola, respecting the character and conduct of the African Apprentices; with a view of their character and conduct drawn by my Father, from the official records of the Commission.\
-To these remarks (the accuracy of which is also solemnly attested by my father), is attached one explanatory paper; viz.—\
+To these remarks (the accuracy of which is also solemnly attested by my father), is attached one explanatory paper; viz.—
 4. Results of the Examinations of the Commissioners into each individual case of 291 African Apprentices in Tortola.
 
 V.—Remarks on Major Moody's Returns of African and Creole Negroes captured in small vessels; similarly attested by my Father.
 
-VI.—Remarks on various Statements made by Major Moody, which appeared to my Father to be unfounded, and not supported by the minutes originally taken by the secretary, or by the facts of the case. This paper is similarly attested; and there is annexed to it, as an illustrative document,—\
+VI.—Remarks on various Statements made by Major Moody, which appeared to my Father to be unfounded, and not supported by the minutes originally taken by the secretary, or by the facts of the case. This paper is similarly attested; and there is annexed to it, as an illustrative document,—
 5. The special case of the Apprentice Adeline Ejogo.
 
 My father was also preparing a list of some mistakes, chiefly clerical, which had crept into his first Report, but he has left it unfinished, and none of them appear to have been very important, consisting chiefly of errors in the numbering of the African apprentices, and in one or two dates of seizures; one statement, however, he was anxious to correct, which occurs in his first Report, p. 35. He had there said that the free black persons, the Nottinghams, "had chiefly intermarried with each other;" but this he afterwards found to be a mistake.

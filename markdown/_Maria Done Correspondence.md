@@ -881,8 +881,8 @@ type: page
 *Unalterably*\
 *Thy Maria*
 
-[Footnotes by NJB:\
-1) John's sister [Margaret](Margaret%20Barton%20%281755-1836%29.md), born on 5 Oct. 1755, married a Robert Faulder about 1785.\
+[Footnotes by NJB:
+1) John's sister [Margaret](Margaret%20Barton%20%281755-1836%29.md), born on 5 Oct. 1755, married a Robert Faulder about 1785.
 2) This letter has been endorsed by [Lucy Fitzgerald](Lucy%20Barton%20%281808-1903%29.md): "Letters from my Grandmother to her husband - my Grandfather whose portrait they have at Thornhaugh L.F.G."]
 
 ---

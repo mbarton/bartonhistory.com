@@ -547,7 +547,7 @@ obtained a grant of a market at Barton X\*
 
 IV.
 
-A confiderable part c^ Ui.i:eswater, from the middle eaftward^ is withia\
+A confiderable part c^ Ui.i:eswater, from the middle eaftward^ is withia
 >be manor of Bartom It has its name probablj^ from UJf^ a name frequent in\
 okl time : Lyulf (VUlf) was the firft baron of Grayftock, to whom tbk kke\
 did belong. It is a large mere of 7 or 8 miles in length, and of a great breaNlltk\
@@ -647,7 +647,7 @@ is a dcduftion of 4/ a yearpkid to the vicar bf the parifli, who ia pblig(r^ tO;
 preach in the chapel four\* times a year 5 and 6s yearly to ,thc it;ftor of\
 Grayftock. - . .
 
-The i&^// belongs to Mr. John Mounfcy, whdfe anceftors purchafeJ the fame\
+The i&^// belongs to Mr. John Mounfcy, whdfe anceftors purchafeJ the fame
 >^ of the Threlkcids in whom it had continued for many generations. This Mr..\
 ^ Moupfey and his forefathers for time in)memorial have been called kings of\
 Patterdale, living as it were in another world, and having' no dnc ncir thcm\
@@ -828,7 +828,7 @@ Weftmorlandf. but to haiie been pari of the large barony of Kendale, even all\
 that which belonged to the Lancailers as aforefaid.
 
 In the 8 Ed. 2. after the death of Robert lord Clifford,. Ralph fon of Wil-\
-liam baron of. Grayftock held the manor of Yanewith.\
+liam baron of. Grayftock held the manor of Yanewith.
 - In the 10 He^n^ 5., Jol\n de Grayftock held the manor of Yevenwith" by the\
 cornage of 8s 6d.
 

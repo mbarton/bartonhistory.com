@@ -88,7 +88,7 @@ Specific problems I've noticed:
 - Lists and header styles can be difficuly to eradicate, especially if copied from another page.
 - If you embed the 'Reference' widget in a page (for footnotes), within a bit of text that contains ongoing formatting (such as italics, bold, underlining or coloured text), the Visual editor doesn't close the tags properly and it mucks up all subsequent formatting. For this reason I have stopped using this widget for the time being.
 
-Solutions:\
+Solutions:
 :::figure license="TODO"
 
 ![Toolbar.jpg](../files/Toolbar.jpg "Toolbar.jpg")

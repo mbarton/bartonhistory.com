@@ -17,7 +17,7 @@ death_year: 1917
 Charles (left) with his sister [Katherine Frances Boileau Elliott (b.1896)](Katherine%20Frances%20Boileau%20Elliott%20%28b.1896%29.md) and their father [Charles Lister Boileau Elliott (1864-1940)](Charles%20Lister%20Boileau%20Elliott%20%281864-1940%29.md).
 :::
 
-![Charles Arthur Boileau Elliott 1.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%201.jpg "Charles Arthur Boileau Elliott 1.jpg"){license="TODO"}\
+![Charles Arthur Boileau Elliott 1.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%201.jpg "Charles Arthur Boileau Elliott 1.jpg"){license="TODO"}
 :::figure credit="Charles Baron" license="TODO"
 
 ![Charles Arthur Boileau Elliott 2.jpg](../files/Charles%20Arthur%20Boileau%20Elliott%202.jpg "Charles Arthur Boileau Elliott 2.jpg")

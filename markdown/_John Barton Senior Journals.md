@@ -47,7 +47,7 @@ Bentham's Theorie des Peines^'first six chapters abstracted.\
 Proceeded with the 4th Book Burnett's Own Times.\
 Mme. de Stael's Considerations. ' Part 4. Chap. 1 to 10.\
 Lady of the Lake\*?'\
-1st Part of Dryden's Absalom and Achitophel\
+1st Part of Dryden's Absalom and Achitophel
 - 1 -\
 E.BEL, Johann Gottfried; Schllderung der Gebirgevolker der\
 Schweitz. 2 parts. Leipzig 1798-1802\
@@ -109,13 +109,13 @@ into the sentiments of the guardians from time to time while these rules\
 2.\
 were under consideration, and to accommodate them so far as might be,\
 to the taste of the majority - 2ndly - some articles were\
-Footnotes -\
+Footnotes -
 1. Probably BESCHREIBUNG BER STADT UND REFUBLIK BERN by Porch ho l d\
-Freidrich von Mailer, pub. Born, 179'' •\
+Freidrich von Mailer, pub. Born, 179'' •
 2. CONFER, William (1?31-1800)t "Table Talk" pub. in his first volume\
 of poems 1702. "The Task", blank verse; pub. I785 - said to have\
 been inspired by Lady Austen, a widow who came to reside near\
-OIney. Chambers Literature 185^.\
+OIney. Chambers Literature 185^.
 3. Court of Guardians.\
 Horsfield's History of Sussex states 1-\
 "POOR - an act of parliament passed in 1753» having among other\
@@ -137,9 +137,9 @@ Mayor, etc.\
 given by him, were applied to the general purposes of the act.\
 Several additional buildings, including one appropriated distinctly\
 for lunatics, have been made, and the whole regulation of the\
-establishment is so conducted as to answer its beneficial intention".\
-4. GUY, Francis; surgeon, died 1821.\
-5. TUBB, James.\
+establishment is so conducted as to answer its beneficial intention".
+4. GUY, Francis; surgeon, died 1821.
+5. TUBB, James.
 - 4 -\
 NEWLAND, William, partner in Chichester Old Bank.\
 Childe Harold's Pilgrimage, Canto the Third by Lord Byron.\
@@ -197,28 +197,28 @@ After dinner walked over to Harringay to see Mr Wright.\
 Finished Mme. de Stael's Considerations\
 Bentham's Theorie des Peines C. 7 and 8. Book 2.\
 Read a little of Burnett.\
-Footnotes -\
+Footnotes -
 1. John Foster Reynolds, probably brother of William Foster\
-Reynolds, uncle of Anne Barton.\
+Reynolds, uncle of Anne Barton.
 2. London Institution"for the advancement of literature and the\
 diffusion of useful knowledge" in imitation of the Royal\
 Institution, founded 1805 at 8 Old Jewry, Cheapside and\
 incorporated 30th April I 8 I 5 . The building in Finsbury\
-Circus opened 21 April I8I9.\
+Circus opened 21 April I8I9.
 3. Campbell's Selections; perhaps Thomas Campbell (I79O-I858)\
-sculptor; exhibited R.A. 1827~\57«\
+sculptor; exhibited R.A. 1827~\57«
 4. Probably William Foster Reynolds - uncle of Anne Barton,\
-who lived at Carshalton House from 1815 onwards.\
+who lived at Carshalton House from 1815 onwards.
 5. Wm. and Jas. Home, sons of Anthony Home, brother of\
-Elizabeth, John Barton's mother.\
+Elizabeth, John Barton's mother.
 6. Teddington - land round there belonged to Woodrouffe Smith\
-Trust.\
+Trust.
 7. Panoramas, invented by Robert Barker, are bird's eye views\
 painted round the wall of a circular building. First\
 exhibited Edinburgh 1785- Started similar exhibitions in\
 London in I789, calling them "Panoramas"; built commodious\
 premises in Leicester Square. R. Barker died 1806 (Haydn's\
-Dictionary of Dates and Universal Information; pub. 1876.)\
+Dictionary of Dates and Universal Information; pub. 1876.)
 - 7 -\
 "Thomas Horner's view of London, depicted as it was in 1821, spread\
 over 46,000 square feet of canvas, at the Colosseum, Regent's Park"\
@@ -229,22 +229,22 @@ Colosseum. Londoners could thus ascend and take in the immense\
 prospect, from Windsor to Epping Fore§t, as though from a height normally\
 attainable only by steeple jacks or aeronauts". (From an article in a\
 cutting kindly provided by "Die Raymond Mander and Joe Mitchenson Theatre\
-Collection, London SE.26.)\
+Collection, London SE.26.)
 8. Monte Cavallo is the Quirinal Hill j the cast, was presumably a reduction\
 of the Alexander and Bucephalus group. T&ste and the Antique by\
 F. Haskell and N. Penny, pub. New Haven and London 18.11, gives the\
 fullest account of later copies of this celebrated work. The Mews\
 was the King's Mews, demolished in I89.I, now forming part of the site\
-of the National Gallery.\
+of the National Gallery.
 9. Joseph Janson (see the Homes' and Jansons' Tree.) Banker; educationist;\
-Quaker; great friend of John Barton; lived then at Stamford Hill.\
-10. Joseph Woods (1776-1864). Architect and botanist.\
-11. Samuel Sharp, 5 Essex Court, Temple - the Law List 1820.\
+Quaker; great friend of John Barton; lived then at Stamford Hill.
+10. Joseph Woods (1776-1864). Architect and botanist.
+11. Samuel Sharp, 5 Essex Court, Temple - the Law List 1820.
 12. He appears to have written Prins of Walduch; it is difficult to read.\
 He was probably the Prince of Waldeck and lyrmont, united German\
 principalities, estab. 1682. The reigning family then claimed descent\
 from the Saxon hero Witikind, who flourished about 772. (Haydn's\
-Dictionary of Dates, I876).\
+Dictionary of Dates, I876).
 - s -\
 DOVER\
 August 16. 1819\
@@ -277,7 +277,7 @@ Dover '. Looked over Ellis Early English Metrical\
 Romancesthe latter I bought with other books at\
 a sale on Thursday for M.W.S.b' ^kin s Biograph\
 ical Dictionary/''bound in calf rather scratched\
-£7.11. Lord Byron's English Bards and Scotch\
+£7.11. Lord Byron's English Bards and Scotch
 8. 5/\
 Reviewers I am told some editions of the\
 latter have lately been printed in Ireland which\
@@ -289,7 +289,7 @@ to apply myself as usual - partly perhaps arising from the heat of the weather -
 the unsettled nature of a watering place. Friday I walked to the South Foreland by\
 myself. Saturday with Anne and Sophia to St. Rhadagund's Abbey,"1"0'which I had not\
 seen for 21 years. I found my recollection of the place tolerably accurate.\
-Footnotea-\
+Footnotea-
 1. Easthope, Sir John, 1 Baronet (1784-1865). Stockbroker, made £150,000 in a few\
 years. M.P. St. Albans 1826-30, Banbury I 8 3 I - 3 2 , Leicester 1837-47; purchased\
 Horning Chronicle 1834. Director of Canada Land Company and chairman United\
@@ -299,27 +299,27 @@ Who of British M.P.s Vol.1 I832-85. (Harvester Press I976).\
 The London directories list him, in I 8 I 7 - I 9 at 2 Hercules Court, Threadneedle\
 St. The firm then became Easthope & Allen (later Easthope & Son) and\
 moved to Exchange Bldgs., Cornhill.\
-He no doubt acted for the Woodrouffe Smith Trust, besides John Barton.\
+He no doubt acted for the Woodrouffe Smith Trust, besides John Barton.
 2. Dalrymple, Sir John (1726-18l0)i Scottish judge. Pub. "Memoirs of Great\
-Britain and Ireland (I68I-I692)", I77I.\
-3. George Long (1780-1868); police magistrate; barrister 1811.\
+Britain and Ireland (I68I-I692)", I77I.
+3. George Long (1780-1868); police magistrate; barrister 1811.
 4. Wm. Phillips (1775-1828); mineralogist and geologist. F.G.S. 1807. F.R.S. 1827.\
-F.L.S. pub. "Outlines of the Geology of England and Wales" 1822.\
+F.L.S. pub. "Outlines of the Geology of England and Wales" 1822.
 5. Ellis, George (1753-1815); author, pub. "Specimens of Early English Romances\
-in Metre", I805. Friend of Sir Walter Scott.\
-6. Maria Woodrouffe Smith, sister of Anne Barton.\
-7. Dr. Aikin's Biographical Dictionary, bound in ten vols, quarto, pub. 1799-1815.\
+in Metre", I805. Friend of Sir Walter Scott.
+6. Maria Woodrouffe Smith, sister of Anne Barton.
+7. Dr. Aikin's Biographical Dictionary, bound in ten vols, quarto, pub. 1799-1815.
 8. Lord Byron's "English Bards and Scotch Reviewers", a satire, pub. as reply\
-to a witty critique in Edinburgh Review of his "House of Idlensess" pub. 1807.\
+to a witty critique in Edinburgh Review of his "House of Idlensess" pub. 1807.
 9. Pinkerton, John (1758-1825); "distinguished himself by the fierce controversial\
 tone of his historical writings, yet was a learned and industrious\
 collector of forgotten fragments of ancient history and of national\
 antiquities".\
 (Chambers Literature 1854). 1796 pub. a "History of Scotland During the\
-Reign of the Stuarts"; compiled a Modern Geography-; edited a\
+Reign of the Stuarts"; compiled a Modern Geography-; edited a
 - / o -\
 Collection of Voyages and Travels; some time editor\
-of the Critical Review; wrote a Treatise on Rocks.\
+of the Critical Review; wrote a Treatise on Rocks.
 10. St. Rhadigund's Abbey; 3 miles west of Dover; founded I I 9 I.\
 DOVER\
 Sunday Spptember 5, I8I9\
@@ -353,7 +353,7 @@ Castle Rackrentl0"\
 11\
 Some of the stories in Kinder and Haus Marchen 'which was sent down\
 to me by J.J. together with his critique on Mme.de Stae l's considerations.\
-Wrote to him 10th inst.\
+Wrote to him 10th inst.
 - II -\
 13-.\
 From Miss T., Lord Guildford"\*^as a seat at Waldershare, 7 miles\
@@ -369,33 +369,33 @@ Waldershare.'\
 Some French dramatist has introduced Mam and Eve characters in\
 a play. At the first dinner to which they sit down in Paradise, Adam\
 says, "Buvons, buvons a la sante de ma charmante epouse".\
-Footnotes -\
+Footnotes -
 1. Kirby, William and Spence, William« An Introduction to Entomology;\
 or, Elements of the Natural History of Insects. 4 vols.\
-London 1815-26.\
+London 1815-26.
 2. Miss Thornton; no doubt daughter of Henry Thornton (I76O-I8I5),\
 banker, authority on finance and philanthropist. Governor of\
 Bank of England. M.P. for Southwark I783-I8I5. Owned Battersea\
 Rise House, Clapham Common; member of Clapham Sect. His wife\
-died soon after him in I8I5.\
-3. Referring to Robert Peel.\
+died soon after him in I8I5.
+3. Referring to Robert Peel.
 4. Henry Brougham (I778-I868); later created Lord Brougham and\
-Vaux.\
+Vaux.
 5. Copley, John Singleton (1772-1863)5 barrister Lincoln's Inn 1804.\
 Tory M.P. 1818-26. Solicitor General I8I9. Conducted\
 prosecution of Queen Caroline 1820. Attorney-General 1824-6.\
-Lord Chancellor 1827"30, 1834-5, 1841-6. Created Baron Lyndhurst\
+Lord Chancellor 1827"30, 1834-5, 1841-6. Created Baron Lyndhurst
 1827. So at this time he seems in facb to have been Solicitor\
-General.\
-6. Lord Castlereagh was then Foreign Secretary.\
+General.
+6. Lord Castlereagh was then Foreign Secretary.
 7. Harvey, Daniel Whittle (I786-I863); radical politician, Fellow\
 Inner Temple 1818. M.P. Colchester 1818-20 and 1826-34;\
 Southwark 1835\*40.\
 — I a -\
-L_Cfcr\
+L_Cfcr
 8. Lever, Darcy of Pontefract - "The Young Sea Officer's Sheet\
 Anchor; or a Key to the leading of rigging and to practical ceamanship",\
-Leeds 1808. 2nd edn. London I8I9.\
+Leeds 1808. 2nd edn. London I8I9.
 9. Franklin, Benjamin Dr. (1706-1790). Chambers Literature 1854 -\
 "By his admirable writings, and still more admirable life, he\
 inculcated the virtues of industry, frugality and independence\
@@ -404,20 +404,20 @@ mankind". Native of Boston, America. Ambassador for the States\
 of America, after independence, at court of France. "His memoir\
 of himself is the most valuable of his miscellaneous pieces".\
 The identity of lightning with electricity was clearly manifested\
-by his experiments.\
+by his experiments.
 10. Castle Rackrent, an Hibernian tale by Maria Etigeworth, pub.\
-J. Johnson, London 1800.\
+J. Johnson, London 1800.
 11. Kinder und Hausmarchen (Nursery Household Tales); original title\
-in German of Grimm's Fairy Tales; first vol. pub. 1812.\
+in German of Grimm's Fairy Tales; first vol. pub. 1812.
 12. Frederick 5th Earl of Guilford (I766-I827); succeeded to title\
 I8I7. Chancellor of University of the Ionian Islands; Knight\
-Grand Cross of the Ionian Order.\
+Grand Cross of the Ionian Order.
 13. Sir James Mackintosh (I765-I832) -"one of the last of the\
 Scottish metaphysicians and one of the most brilliant conversers\
-of his time". Chambers Literature 1854.\
+of his time". Chambers Literature 1854.
 14. Lord Pevensey, Son of 1st Earl of Sheffield, who married in\
-1798 Lady Anne North, daughter of 2nd Earl of Guilford, K.G.\
-15. Waldershare Park, Dover, Kent, Seatcf the Earl of Guilford.\
+1798 Lady Anne North, daughter of 2nd Earl of Guilford, K.G.
+15. Waldershare Park, Dover, Kent, Seatcf the Earl of Guilford.
 16. G. Harrison Junr. Probably son of George Harrison, a member of\
 the Committee assembled on 22 May 1787 to take steps for the\
 abolition of the Slave Trade.\
@@ -466,23 +466,23 @@ Life of Macauley?'13/t>., Bertrand de Moleville's Annals of the Fr.Rev.^'\
 5 vol. iii calf 1 5 / - . The sane for myself 16/- and Hosheim's\
 Ecclesiastical History^'Br. 39/"\* 7 vols. Splendid Costumes bound\
 Nor. offd' at 22 guineas in (Boards published at £40.\
-Footnotes-\
-1. Frederick, 2nd Earl of Guilford and 8th Lord North (I732-L792)\
+Footnotes-
+1. Frederick, 2nd Earl of Guilford and 8th Lord North (I732-L792)
 - as Lord North was Prime Minister 1770-1301. Edmund Burke\
 described him as "a man of admirable parts, of general knowledge,\
 of a versatile understanding, fitted for every sort of business;\
 of infinite wit and pleasantry; of a delightful temper and with\
-a mind most disinterested".\
+a mind most disinterested".
 2. Mr. Inglis - Robert Harry Inglis (1736-1055). Private Sec.\
 to Lord Sidinouth (who was Homo Secretary in Lord Liverpool's\
 administration until 1322; a Tory politician; F.3.A.-; Opposed\
-repeal of Corn Laws). Editwl works of Henry Thornton.\
+repeal of Corn Laws). Editwl works of Henry Thornton.
 3. Sir Jolui Barrow (1764-1343), explorer, private sec. to Ambassador\
 to China, who was Lord MacCartney 1792-y4, whom he followed to\
 Cape Colony when he became Governor in 1797\* Pub. Travels in\
 China 1307 - "long our most valuable work 011 that country",\
-Chambers Literature 1054.\
-4. Bertrand de Moleville - see footnote to page 7\*\
+Chambers Literature 1054.
+4. Bertrand de Moleville - see footnote to page 7\*
 5. Mosheim, Johann Lorenz von (1694-1755)\* An Ecclesiastical\
 History, ancient and modern, from the birth of Christ to the\
 beginning of the present century. Translated by A. Maclaine.\
@@ -512,13 +512,13 @@ invariably in close attention to study, never failing to begin with\
 earnestly supplicating divine help, to animate and render profitable\
 my endeavour.\
 So far as I can see at present, my objects of pursuit this winter\
-will be -\
+will be -
 1. The composition or recomposition of Further Observations on the\
 Circumstances which influence the Condition of the Labouring\
-Classes.\
-2. Greek.\
+Classes.
+2. Greek.
 3. A course of theological enquiries, beginning with Mosheim's\
-Ecclesiastical History.\
+Ecclesiastical History.
 4. Historical reading of Evenings - Comprehending the Second Volume\
 of Burnett's History, Watson's Phillip 2nd1.| Hallam's Middle Ages. 2\
 Hi is plan of study is independent of that formed with J.J. which is\
@@ -531,12 +531,12 @@ c\
 The Antiquary.\
 -/ ( r -\
 Finished the 5th book of Burnett's Own Times.\
-Footnotes -\
+Footnotes -
 1. Watson, Robert (I73O-I78I), historian; professor of logic,\
-St. Andrews; pub. history of Phillip II of Spain 1777.\
+St. Andrews; pub. history of Phillip II of Spain 1777.
 2. Henry Hallam's "View of the State of Europe during the Middle Ages"\
 1810.\
-3- Joseph Janson.\
+3- Joseph Janson.
 4. Antoine Francois Bertrand de Moleville - "Annals of the French\
 Revolution" 4 vols. T. Gassell and W. Davies , London 1800.\
 2nd edition, Vols. 5 _ 9- T. Gassell and W. Davies, London 1809.\
@@ -590,7 +590,7 @@ Your favour of this morning is truly alarming and I fear that you have\
 but too much cause for it, although I was glad to see the annexed sheet\
 mentioned fox hunting. The question is one of those on which our\
 opinions are more particularly influenced by previous sentiments, yet I\
-1\
+1
 1. 5th Earl Fitzwilliam (.L7O6-I857)\
 9-\
 will just venture to give mine upon 1st the extent of the danger,\
@@ -622,7 +622,7 @@ to allay the flame, only watches the opportunity to get rid of some\
 constitutional barrier to their power - xxxxxxx I quite agree with Earl\
 Fitzwilliam that the most likely way to quiet the minds of the distressed,\
 and to curb the designs of the artful is\
-Footnote -\
+Footnote -
 1. Henry Hunt, the orator; see footnote to page 69 of Part I\
 for the real aristocracy of England, under whose guidance she has\
 prospered for centuries beyond ancient or modern rivalry to put themselves\
@@ -729,7 +729,7 @@ carrying it into effect. Instead of raising the men's wages, the\
 masters should lay out an equal sum in providing for them when sick,\
 in maintaining their widows and orphans and now that the demand for\
 labour is reviving, this would be the time to begin such a scheme.\
-Footnote 1. This word is not clearly written; he may have written\
+Footnote 1. This word is not clearly written; he may have written
 >z\
 "Spenham" and was probably referring to th6 Speenham land\
 meeting held in Hay 1795 at which instead of fixing and\
@@ -771,12 +771,12 @@ and in one place December 20th 1811 he says he is satisfied the\
 exclusion of our goods from the Continent will in the end be a\
 benefit to the people of England. He means, I suppose by overturning\
 the\
-Foot notes -\
+Foot notes -
 1. Sussmilch, Johann Feter (I708-I767) pub. "Die Gottliche\
-Ordnung in den Veranderunger des Menschlichen Geschlechts"17,l2.\
+Ordnung in den Veranderunger des Menschlichen Geschlechts"17,l2.
 2. 1'ownsend, Joseph (I739-I8I6) geologist; Fellow Clare College,\
 Cambridge; studied medicine Edinburgh; travelled; chaplain to\
-Duke of Atholl; Rector of Pewsey.\
+Duke of Atholl; Rector of Pewsey.
 3. George Long (1780-1868j.; Barrister 1811; police magistrate\
 (see also footnote p.146).\
 Disturbances in the No rth of England\
@@ -795,7 +795,7 @@ an end; if they will condescend to a frequent kind intercourse with\
 their inferiors, and anxiously attempt to refine and enlarge their\
 understandings. But I hold it equally certain that without such aid,\
 the lower classes are not likely, by their, own unassisted reading and\
-reflexion, to perceive and appreciate the superiority of the\
+reflexion, to perceive and appreciate the superiority of the
 - 2 4 -\
 constitution under which they live. It is precisely to the want of\
 this frequent kind intercourse that I attribute the disaffection\
@@ -817,11 +817,11 @@ Blaquiere's Sicily.' De 1'Allemagne, Levis Souvenirs and Portraits\
 Moreau.^' Forsyth's Italy'''and Glover's Memoirs®'in Vol. 22nd. and\
 Lallen Rookh?" Bentham's Codification1®'in Vol. 29. Looked over\
 a work entitled Remarks on Mme de Stael's Germany.11'\
-Footnotes-\
+Footnotes-
 1. Perceval, Spencer; Prime Minister; assassinated 1812 by a\
 trader made bankrupt by the Orders in Council. His chair in\
 which he was assassinated was on sale in Grosvenor House\
-Antiques Fair I986.\
+Antiques Fair I986.
 2. Owen, Robert; whose new Lanark Mills in the early 19th century\
 were a model ready to hand, to teach the world how the new\
 industrial system could be made the instrument of standardised\
@@ -854,7 +854,7 @@ his domestic letters, which were published a few years ago,\
 show him in a totally different light - tender, playful,\
 and alive to all the affections of a husband, a father and\
 a son". (Chambers Literature 1854).\
-Of Villiers, Duke of Buckingham, John Dryden wrote -\
+Of Villiers, Duke of Buckingham, John Dryden wrote -
 - 2 - 6 -\
 "Was everything by starts, and nothing long;\
 But in the course of one revolving moon,\
@@ -918,12 +918,12 @@ Attraction of Mountains, Corn and Money Feb. 1816.\
 Foster's Essays 011 the Aversion of Men of Taste to the Evangelical Religion\
 and on the Application of the Epithet Romantic\
 Proceeded with Further Observations.\
-Footnotes\
+Footnotes
 1. Mackintosh, Sir James (1765-1832)\
 John Barton's opinion of this article was not so high when he had read\
-Thomas Chalmer's Bridgowater Treatise in I833. (See Part I of this book).\
+Thomas Chalmer's Bridgowater Treatise in I833. (See Part I of this book).
 2. MONTAGU, Basil (I77O-IO5I) legal and misc. writer. Pub. "Essays"\
-and pamphlets.\
+and pamphlets.
 3. FOSTER, John (1770-184-3) Baptist Minister and essayist, pub.1805\
 a volume of 3~nays is a Series of Letters - "which was justly\
 ranked among the most original and valuable works of the day.\
@@ -931,7 +931,7 @@ The essays are four in number - on a man's writing memoirs of\
 himself; on decision of character; on the application of the\
 epithet romantic; and on some of the causes by which evangelical\
 religion has been rendered less acceptable to persona of\
-cultivated taste". Chambers Literature 1354.\
+cultivated taste". Chambers Literature 1354.
 4. Leckie, Gould Francis.\
 Resume of Year's Reading\
 Tt is just twelve months since I resumed the plan of writing down an\
@@ -985,14 +985,14 @@ Vansittart and Thornton's Speeches on Bullion.'2" 16'\
 27\
 Brougham on Abuse of Charities.\
 Edinburgh and Quar terly Reviews.\
-Footnotes-\
-1. MACDIARMID, John (I770-IS02) journalist and author. Settled in London\
+Footnotes-
+1. MACDIARMID, John (I770-IS02) journalist and author. Settled in London
 1301. Eiited St. James's Chronicle. Author of two works on military\
-topics 1305 and 1306.\
+topics 1305 and 1306.
 2. Dr. Robertson, Mm. (I721-I703), historian.\
 Pub. History of Charles V. 1796.\
 Pub. History of America. 1797.\
-The Knowledge which the Ancients had of India I 7 9 I.\
+The Knowledge which the Ancients had of India I 7 9 I.
 - B o -\
 Watson: , Robert (1730?-1306) historian.\
 Philip 2rid of Spain, pub. 1777-\
@@ -1036,10 +1036,10 @@ published by Henry Colburn of London the following year, with\
 the title "Rome, Naples and Florence in 181?. Sketches of the\
 present state of Society, manners, arts, literature etc. in\
 these celebrated cities". Later editions recorded under his\
-pseudonym "M. de Stendhal" or "Count de Stendhal".\
+pseudonym "M. de Stendhal" or "Count de Stendhal".
 9. PITKIN, Timothyj aStatistical View of the Commerce of the\
 United States of America. Hartford 1316. (2nd edition N.Y.\
-1817).\
+1817).
 10. FEARON, Henry Bradshaw1\
 Mo work of which the title begins "Letters from " but he\
 pub.»\
@@ -1050,7 +1050,7 @@ America... with remarks on Nr. Birkbeck's "Notes" and\
 (b) Suggestions and Correspondence relative to Magistrates'\
 Licences; the consumption of British and Colonial spirits\
 and their effects upon the habirs and morals of society.\
-London 1930.\
+London 1930.
 11. BIRKBECK, Morris. Descended from a Settle, Yorkshire, family,\
 ©nigrated early 19th century to America, becoming one of the\
 prioneers in colonisation of far West. Purchased 16,000 acres\
@@ -1063,14 +1063,14 @@ of Virginia to the Territory of Illinois. With proposals for the\
 establishment of a colony of English. Philadelphia 1317.\
 4th edn. London 1818. (See "Biographical Catalogue of the "Lives\
 of Friends and Others whose portraits are in the London Friends'\
-Institute". (London$ Friends' Institute, 1338).\
-- 3 2\
-34.\
+Institute". (London$ Friends' Institute, 1338).
+- 3 2
+34.
 12. BIRKBECK, Morris. Letters from Illinois. Illustrated by a\
 map of the United States, showing his journey from Norfolk to\
 Illinois, and a map of English Prairie and adjacent country.\
 2nd. edn. Philadelphia 1819. Another so-called "Second FtUtiion"\
-London 1813.\
+London 1813.
 13. HUMBOLDT, Fried.rich Heinrich Alexander, Baron von: Q-773~1359)\
 Political Essay on the Kingdom of New Spain. Dictionary of\
 Scientific Biography 1°72, U.S.A. states 1\
@@ -1083,18 +1083,18 @@ aux regions equinoxialos du Nouveau Continent, fair en 1799 > 1800,\
 1801, 1302, 1303 et 13o4 par Alexandre) de Humboldt eb A(ime)\
 Bonpland....(Paris 1805-1334)....Croup III (3 vols) contains the\
 work on Mexico 1 "Rssai politique sur Nouvelle Espagne" and "Ablas\
-de la Nouvelle "spagne".\
+de la Nouvelle "spagne".
 14. G0L0VNIN, Vasily Mikhailovich pub. Narrative of My Captivity in\
-Japan. 2 Vol. London 1813.\
+Japan. 2 Vol. London 1813.
 15. Lady Morgan (Sidney Owenson). (1733?~1359). Writer of poetry,\
 drama, novels, biography, ethics, politics and books of travel.\
 Chambers Literature - "We are indebted to her for a number of\
 clever, lively, national sketches and anecdotes". Pub. France 131.7\
 and "Italy" (1321) on state of society, maimers, literature,\
-government etc. of those nations.\
+government etc. of those nations.
 16. Edward Gibbon (1737-1794) wrote "Decline and F a l l of Roman lilnpire"\
 1776-1737)- His "Miscellaneous Works" edited by Ld. Sheffield 1796\
-contained an autobiographical memoir.\
+contained an autobiographical memoir.
 17. Dr. Benjamin Franklin (1706-1790). Chambers Literature 1854,\
 "By his admirable writings, and still more admirable life, he\
 inculcated the virtues of industry, frugality and independence of\
@@ -1104,36 +1104,36 @@ after Independence, at court of France. "His memoir of himself is\
 n\
 S--7s —\
 the most valuable of his miscellaneous pieces". The identity of\
-lightning with electricity was clearly manifested by his experiments.\
+lightning with electricity was clearly manifested by his experiments.
 18. BATEMAN, Thomas. A succinct account of the Contagious Fever of this\
-Country. Longman & Co. London 1818.\
+Country. Longman & Co. London 1818.
 19. HEBERDEN,Wm. (1767-1845) physician and scholar. Pub, Observations on\
 the Increase and Decrease of Different diseases and particularly of\
 the Plague. 1801.\
 20 RUBER, Francois. Nouvelles Observations sur les Abeilles. 2nd. edn.\
 Paris 1814. Trans, into English as "New Observations on the Natural\
-History of Bees (by Sir J.G. Dalyell). Edinburgh I806.\
+History of Bees (by Sir J.G. Dalyell). Edinburgh I806.
 21. Antiquary. Sir Walter Scott pub. 1816. "Less romantic and bustling in\
 incidents than either of its predecessors, but infinitely richer in\
 character dialogue and humour. In this work Scott displayed his thorough\
 knowledge of the middle and lower ranks of Scottish Life". Chambers\
-Literature I854.\
+Literature I854.
 22. Wm. Hazlitt's Table Talk (2 vols.)(See footnote to page 30 Vol. 2 of his\
-Journal).\
+Journal).
 23. Courtenay, John. (1741-1816) politician M.P.(I780-I807) and 1812.\
-Advocated abolition of slavery.\
+Advocated abolition of slavery.
 24. Lord Sheffield. John Baker Holroyd. (I735-I83I) Earl of Sheffield 1806.\
-President, Board of Agriculture and Board of Trade.\
+President, Board of Agriculture and Board of Trade.
 25. Coplestone, Edward. (1776-1849) Bishop of Llandaff pub. pamphlets on\
 education, currency and pauperism. He lived at Offwe11, near Honiton,\
 Devon, where he built a massive stone and flint tower in 1842; according\
 to local legend, to keep watch over his Bishopric of Llandaff across the\
 British Channel; but perhaps it was to provide work for local labourers\
 on hard times. The Daily Telegraph reported on 13th August I986 that\
-the tower is up for sale.\
+the tower is up for sale.
 26. THORNTON, Henry. (I76O-I8I5). Banker, authority on finance and\
 philanthropist. Governor of Bank of England. M.P. for Southwark\
-1783-1815.\
+1783-1815.
 27. Brougham, Henry Peter. Baron Brougham and Vaux (I778-I868).\
 Lord Chancellor. Drew attention to importance of popular education\
 and instituted inquiry into charity abuses.\
@@ -1173,16 +1173,16 @@ Copplestone\*s Second Letter to Mr. Feel on the Poor.\
 Edinburgh Review /art. Stewart's Introduction to the Encyclopaedia\
 Sep. 1316.5"\
 Proceeded with Further Observations.\
-Footnotes-\
+Footnotes-
 1. Halsey Janson, An eMtr brother of Joseph Janson, and a\
-rmardian of Maria Hack's children.\
-2. Thonas Janson, another elder brother of Joseph's.\
+rmardian of Maria Hack's children.
+2. Thonas Janson, another elder brother of Joseph's.
 3. H4LI-AM, Henry (1777-1159). View of the State of Europe\
 during the Middle Ages pub. 1813. Chambers Literature\
 185/1 describes Henry Hallan as "The greatest historical\
-name in his period, and our greatest living historian".\
+name in his period, and our greatest living historian".
 4. MACKINTOSH, Sir James - Vindiciae Gallicae; or a defence\
-of the French Revolution. London I79I.\
+of the French Revolution. London I79I.
 6. A general view of the progress of metaphysical, ethical and\
 political philosophy, since the revival of letters in\
 Europe. By Dugald Stewart. (Prefixed to thr- Supplement\
@@ -1221,7 +1221,7 @@ a little remarkable that 1735 is just the period when corn wages were\
 lowest. This is rather an alarming fact. What does "died of drinking!'\
 mean 1 not I presume, died of diseases induced by habitual drunkenness,\
 but died under the immediate effects of liquor. It would be well to\
-complete the table from 1758 to the present time.\
+complete the table from 1758 to the present time.
 - 3 7 -\
 18.\
 Effect of Paper Currency on Prices and on Foreign Exchanges\
@@ -1229,12 +1229,12 @@ In the Bank Reports I find ample confirmation of an opinion which\
 I have formed some years - that an excess of paper issue cannot affect\
 the exchange or the price of bullion, unless accompanied by an unfavourable\
 balance of trade - that in fact the balance of trade\
-Footnotes-\
+Footnotes-
 1. Campbell, Thomas. (1777-1844) poet. Pub. Specimens of the\
 British Poets I8I9. Chambers Literature ldj4 - "The justness\
 and beauty of his critical dissertations have been universally\
 admitted; some of them are periect models of chaste yet\
-animated criticism".\
+animated criticism".
 2. Traites de Legislation Civile et Penale.... Par M. Jeremie\
 Bentham, Juris Consulte Anglais. Publics en Fran^ais par\
 M. JJumont de Geneve, d'apres les Manuscrits Confres par\
@@ -1307,15 +1307,15 @@ Reflections on the French Revolution,^'his conscience not permitting him to read
 answer first. He had finished Burke before I came away and gave me his paper of\
 annotations. Quite a convert. Acknowledgesit is the most wonderful book he ever\
 read.\
-Footnotes-\
+Footnotes-
 1. BARRINGTON, Hon. Daines. The Possibility of Approaching the North Pole\
-asserted. T. & J. Allman, London 1818.\
-2. Stamford Hill - Joseph Janson lived there.\
-3. WOODS, Joseph (1776-1864) Architect and botanist.\
+asserted. T. & J. Allman, London 1818.
+2. Stamford Hill - Joseph Janson lived there.
+3. WOODS, Joseph (1776-1864) Architect and botanist.
 4. Models at Somerset House, presented by the Prince Regent to the Royal Academy -\
 these were almost certainly the plaster casts, after antique sculptures,\
 presented in two batches, in 1816 and 1817. This was at the King's Mews.\
-5- Aunt M.H. - probably Martha Horne, younger sister of his mother.\
+5- Aunt M.H. - probably Martha Horne, younger sister of his mother.
 6. BURKE, Edmund.\
 He became a Whig politician in 1765- Chambers Literature 1854 - "the French\
 Revolution was then "blackening the horizon" (to use one of his own metaphors) and\
@@ -1327,7 +1327,7 @@ January 7th. Proceeded with Ribbon Weaver's Evidence. The Chairman appears\
 to be an illiberal, vulgar, ignorant man, who enquires, not for the purpose\
 of procuring information, but to serve a party purpose. See Ambrose Morris's\
 Evidence. In Supt. Wilson's Evidence (p.l73~179) there is much curious\
-information respecting the silk trade. The subsequent Evidence of\
+information respecting the silk trade. The subsequent Evidence of
 - 4 o --\
 S. Wilson p.190 et.seq. is also very curious and important.\
 Sunday January, ,9 th lq20\
@@ -1360,8 +1360,8 @@ Edinburgh Review - Articles "Letters of Hme.du Deffand".3'\
 February 11th Proceeded with my pamphlet which I have determined to entitle\
 "An Enquiry into the Causes of the progressive depreciation of Human Labour\
 during the last 70 years".\
-Footnotes--\
-1. Torrens, Robert Col. (1730-1864), economist.\
+Footnotes--
+1. Torrens, Robert Col. (1730-1864), economist.
 2. HUME, David ( I 7 I I - I 7 7 6)\
 Relying on the valuable collections of Carte; animated by a strong love\
 of literary fame, which he avowed to be his ruling passion; desirous also\
@@ -1378,16 +1378,16 @@ sentiment to which the rest of mankind are strangers. The emotions\
 which they excite are soft and tender. They draw off the mind from\
 the hurry of business and interest, cherish reflection; dispose of\
 tranquillity; and produce an a^reable melancholy, which of all\
-dispositions of the mind, is best suited to love and friendship...."\
+dispositions of the mind, is best suited to love and friendship...."
 3. Letters of the Marquise du Deffand to the Hon. Horace Walpole,\
 Afterwards E rl a of Oxford from the year 1766 to the year I78O.\
 To which are added Letters of Mme. du Deffand to Voltaire.\
 London 1810.\
-Edinburgh Review 1811. P.29O-3II.\
+Edinburgh Review 1811. P.29O-3II.
 4. Reflexions philosophiques et politiques sur la tolerance\
 religieuse.... par J. P. de NH-+\
 Paris I809.\
-Edinburgh Review Aug. 1810 p.4l3~430.\
+Edinburgh Review Aug. 1810 p.4l3~430.
 5. Sur la Souverainete,par M. J. Clias, Ancien Juris Consulte.\
 Seconde edition, revue et augmentee. Paris 1810.\
 Edinburgh Review Feb. 1811. p.409-428.\
@@ -1434,7 +1434,7 @@ Thus a cold body set before a fire becomes continually warmer and\
 warmer up to a certain point, when this accession of heat ceases.\
 At the time the body has thus attained its maximum temperature, the\
 warmth of its different parts will be, I apprehend\
-Footnote -\
+Footnote -
 1. David HUME - "Essays, Moral, Political and Literary" pub. 1?42.\
 Described in Chambers Literature as "A miscellany of thoughts\
 at once original, and calculated for popularity".\
@@ -1475,7 +1475,7 @@ than they would be if bare of vegetation but the temperature of the\
 whole globe would not be diminished by its surface being overgrown.\
 The following moae of calculation might furnish a test of this theory.\
 If the earth is not as I have supposed, continuously growing warmer\
-by the influence of the sun, the quantity radiated from it must equal\
+by the influence of the sun, the quantity radiated from it must equal
 - U L -\
 that which it received", that is it has reached its maximum temperature.\
 But in a body so circumstanced, there must be a certain definable\
@@ -1596,7 +1596,7 @@ the author's account to be depended on, I do not think the subject is\
 worth studying. Unless our historical information is correct to a\
 certain point, it seems impossible to draw any sate conclusions in\
 political philosophy from the data which it affordjf.\
-Fuotnote-\
+Fuotnote-
 1. MACHIAVELLI, Niccolo. (l%9-±3\*7). II Principe. Rome 1532.\
 Translated into many languages and into English as "The\
 Prince".\
@@ -1650,20 +1650,20 @@ great a probability existed of success as in some measure renovated my\
 hopes. Friday morning I saw several of the most zealous} but could\
 get nothing decisive from them as to the measures to be pursued, a,nd\
 .Humboldt's Personal Narrative,\*" and Herbert's Helga5; June I815.\
-Engaged with my pamphlet.\
+Engaged with my pamphlet.
 - i f l -\
 gave it up in despair. In the evening however Jas. Powell called, and\
 greatly lamenting the state of things, asked whether I would come down\
 if he could persuade four or five to meet at his house. I agreed to\
 do so, and went with him to Mr. Freeland,^'who accompanied me to the\
 Hornet, where we found 3. Itendy,'Wickham,\
-Footnotes--\
+Footnotes--
 1. Rocca, Albert Jean Michel de, Officer of Hussars, and knight\
 of the order of the Legion of Honour. Memoires sur la guerre des\
 Francais en Espagne. 2nd edn. Paris, 1314. (and in English);\
 Memoirs of the War of the French in Spain....translated from\
 the French (by Maria Graham). J. Murray, LONDON 1315.\
-Edinburgh Review 1315 p.63-36.\
+Edinburgh Review 1315 p.63-36.
 2. Humboldt's Personal Narrative. Humboldt, F.H. Alexander von,\
 Baron. Personal narrative of travels to the Equinoctial Regions\
 of the New Continent during the years 1799-1304, by A. de Humboldt\
@@ -1687,7 +1687,7 @@ Fribergonsis (1793)» be held a post in the mining department in\
 Upper Franconia. In 1799 be sailed with Aime Bonpland for South\
 America. In 5 years they exposed a vast extent of previously\
 unknown territory in Venezuela, Colombia, Ecuador, Perus, Cuba\
-and Mexico. At Paris he made, with Gay-Lussac, experiments on the\
+and Mexico. At Paris he made, with Gay-Lussac, experiments on the
 - r o -\
 chemical constitution of the atmosphere; in 1307, after visiting Italy, he\
 returned to France until 1327, for the publication of his travels. (Chambers's\
@@ -1712,19 +1712,19 @@ He spent the later years of his life at Berlin, occupying a high position\
 at the Prussian Court. He was past seventy when ho started Kosmos, and was\
 writing it till his death at ninety.\
 Kosmost Rntwurfeiner physischen Weltbeschreibung, 5 vols. pub. StuttgartiSbingen\
-1345-1362. (Dictionary of Scientific Biog. 1972. U.S.A.\
+1345-1362. (Dictionary of Scientific Biog. 1972. U.S.A.
 3. Hon. and Rev. ',/n. Herbert. "Helga" a poem in seven cantos founded on\
 Scandinavian history and manners, pub. 1315•\
-Edinburgh Review 1315, p.146-163.\
-4. WOOLDRIDGE, Stephen, maltster.\
-5. BULLAGAR, Jolm, Minister, Gen. Baptist Chapel, Chichester 1813-61.\
+Edinburgh Review 1315, p.146-163.
+4. WOOLDRIDGE, Stephen, maltster.
+5. BULLAGAR, Jolm, Minister, Gen. Baptist Chapel, Chichester 1813-61.
 6. POWELL, James, collector of Customs.\
-7- WICKHAH, Wm. butcher dealer and chapman.\
-3. CROSBIE, Gen. Joint Gustavus, of Northlands, FUNTINGTON.\
+7- WICKHAH, Wm. butcher dealer and chapman.
+3. CROSBIE, Gen. Joint Gustavus, of Northlands, FUNTINGTON.
 9. Probably THOMAS, George White of Watergate House, Stoughton.\
 -if\ -\
-2?\
-10. Probably FRETLAND, J.P.., solicitor.\
+2?
+10. Probably FRETLAND, J.P.., solicitor.
 11. DHJiDY, Stephen, Merchant.\
 City election 28\
 Wooldridge, Biffin, iir. Cooper Junr. and Mr. Fullagar. After a great\
@@ -1758,7 +1758,7 @@ never difficulty of the language to consist in the vast variety of its\
 carried\
 into inflections, I propose to construct for myself a terminational\
 effect.\
-Jan.1321.\
+Jan.1321.
 - 6-JLdictionary,\
 comprizing all those inflections arranged in alphabetical\
 order,, but beginning with the last letter instead of the first. Thus\
@@ -1768,8 +1768,8 @@ labour of acquiring them all by rote in the first instance. What a\
 task it would be to acquire all the words of a new language, by\
 learning them successively out of a dictionary, instead of picking them\
 up gradually as one went on.\
-Footnotes -\
-1. BIFFIN, James; timber and coal merchant.\
+Footnotes -
+1. BIFFIN, James; timber and coal merchant.
 2. Probably COOPER, Charles "\
 3- POYNTZ, William Stephen; m. Elizabeth Mary Browne, daughter of\
 7th Viscount Montague, who inherited COWDRAY estate in 1797 on\
@@ -1787,14 +1787,14 @@ French Rev., and continued to agitate both France and England\
 for some years, induced a disregard of vital piety long afterwards\
 in the higher circles of British Society. To counteract\
 this, Mr Wiiberforce, then a member of Parliament for the\
-county of York, published this book. (Cnambers Literature 1854).\
+county of York, published this book. (Cnambers Literature 1854).
 6. "Port Royal Grammar", Port Ruyal, Paris, being an abbey which\
 had its own school in 17th Cent, and issued its own books for\
 language teaching, which were reprinted into the 19th century\
 with varying titles. This grammar may have been "A new method\
 of learning with greater facility the Greek tongue.... Translated\
 from the French of the Messieurs de Port Royal (by T. Nugent).\
-This was reprinted many times including in .LtiOti and I«17."\
+This was reprinted many times including in .LtiOti and I«17."
 - 5 3 -\
 29-.\
 Hal lam - Enthusiasm of 12th Century the\
@@ -1835,7 +1835,7 @@ sometime after sanctity has given way to concealed profligacy; but I do\
 not think any dexterity of knavery would be sufficient originally to gain\
 such influence by mere pretences; particularly when the secret must of\
 necessity be confided to so many hundreds of thousands\
-Footnote -\
+Footnote -
 1. The Flagellants were a group of religious fanatics, who during the\
 13th and 15th Cents, urged and exaggerated the efficacy of selfinflicted\
 scourging by way of atonement for sin. In 1260 numbers\
@@ -1899,7 +1899,7 @@ accessaries and tributaries - the art of war, philosophy,\
 theology, jurisprudence, geography (uown to the minutest point),\
 every shade of manners, opinions,and public character, in Roman\
 and contemporaneous history, he had studied with laborious\
-diligence and complete success".\
+diligence and complete success".
 2. FLIHDER. Matthew 177M-101'f\
 A voyage to Terra Australis in 18UL-18U3 in H.M.S. Investigator.\
 London L8iq-.\
@@ -2042,7 +2042,7 @@ that would trace them all from one and the same root.\
 The further we carry back our researches to the infancy of society\
 and civilization, the greater, T apprehend, shall we f3rd the variety\
 of dialects. We are apt to deceive ourselves into a belief that some one\
-of these, of which the memory has been accidentally preserved,\
+of these, of which the memory has been accidentally preserved,
 - r s -\
 Origin ol' Languages\
 prevailed over a much larger portion of the earth than it ever actually\
@@ -2116,19 +2116,19 @@ speech to them, and so did I. Freeland had a bad headache and could\
 not come, there was a pretty full attendance, but all of the middle\
 or lower class. Diggens kept away, but sent his servant to see what\
 was doing. The next morning it was intended tha,t Sir G. should\
-Footnotes -\
+Footnotes -
 1. Cicero de Legibus\
 This work probably started 52 BC but pub. after Cicero's death\
 DC; it is one of a philosophical series in which he\
 exa.mmes the theory and practice of the subject. Only three\
 books of his "de Legibus" are preserved, but a filth was quoted\
-by an author about W U A.D.\
+by an author about W U A.D.
 2. Sir Godfrey Vassal Webster, 6th Bart. Patron of living of\
 BATTLE, Sussex. Had been an M.P. tor Sussex since 1012;\
 elected on Tory interest, d.IO53. (For more details see Part I\
-of this book).\
+of this book).
 3. Probably James Florance, Barrister.\
-M-. Probably Henry Cobden, gentleman.\
+M-. Probably Henry Cobden, gentleman.
 5. Francis DIGGENS, banker of Chichester.\
 County and City Election 36•\
 go to Brighton, but j^st as he was about setting off, a false report\
@@ -2152,7 +2152,7 @@ occurred to me that to counteract the operations of their party, it\
 would answer a good purpose to put Sir G. Webster in nomination for\
 the City. Indeed it had been previously discussed among us, on the\
 Saturday, whether it might not have a good effect to stir up an opposition\
-for the purpose of keeping the high party employed at home, and\
+for the purpose of keeping the high party employed at home, and
 - C o -\
 J6.\
 the notion haa so tax got round as to excite a general sort of expectation\
@@ -2168,10 +2168,10 @@ when they recognised me, fancying that I was come either to propose a\
 third candidate, or to be proposed, they set up a universal shout and\
 made way for me to pass. I tound my way to the table, at which S.H.\
 was standing, and proposed to him my plan.\
-Footnotes -\
-1. CURTEIS, Ettward Jeremiah of Windmill Place, Nr. Herstmonceux.\
+Footnotes -
+1. CURTEIS, Ettward Jeremiah of Windmill Place, Nr. Herstmonceux.
 2. BURRELL, Walter, of West Grinstead House, M.P. ior Sussex\
-for 5 successive parliaments. Died 1031 aged 5^\*\
+for 5 successive parliaments. Died 1031 aged 5^\*
 3. Lord John George GORDON-LENNOX (1793-1075) 2nd son of 4th Duke\
 of Richmond, city councillor.\
 «+. HUSKISSON, Wm. (1770-1030) of Eartham. M.P. for Chichester\
@@ -2212,13 +2212,13 @@ pursued an opposite line of conduct. That if the British constitution\
 be a blessing, it must be a great public calamity for any place to be\
 represented like Chichester; the members being so completely under\
 the influence of the Crown as to render their control over the\
-measures of administration altogether nominal etc. Huskisson replied\
+measures of administration altogether nominal etc. Huskisson replied
 - £ 1 -\
 37-.\
 at considerable length, alter I had procured him a hearing by reproaching\
 the people tor their unfairness in not suffering him to speak. I then\
 replied in turn, disclaimed all imputation on the\
-Footnote -\
+Footnote -
 1. Colonel William BRERTOH (175Z-10JU) of Chichester.\
 City and County Election 30.\
 purity of his motivesj admitted the existence of a. dreadful spirit of\
@@ -2256,8 +2256,8 @@ of his observations nettled Lord G- Cavendish, who darted looks of\
 lofty aristocratical disdain on him under which he shrank like an\
 insect. The poll has however been uniformly against us, and we\
 are now 397 behind Curteis. We still hope\
-Footnotesi-\
-1. Loid George CAVENDISH (1754-1034-) had 4- sons a.nd 2 daughters.\
+Footnotesi-
+1. Loid George CAVENDISH (1754-1034-) had 4- sons a.nd 2 daughters.
 2. Charles Compton Cavendish, a relative on the maternal side\
 of Hon. Spencer Compton who had represented the County\
 1715-1720.\
@@ -2325,16 +2325,16 @@ an article\* without saying one word of its merits or demerits. I received\
 the Review on Wednesday.\
 County Election Couple t i o n j j f j a y P ^ p p st ko\
 22\
-Footnotes-"\
+Footnotes-"
 1. Henry fit. John, Viscount Bolingbroke (1672-1751) pub. 1735 (appro::.)\
 Letters on the Study of History. Chambers Literature 1854 -\
 "In his own day the most conspicuous and illustrious of that friendly\
-band of Jacobite wits and poets who adorned the reigns of Anne and\
+band of Jacobite wits and poets who adorned the reigns of Anne and
 2. His reply to the ti'inburgh Reviewers appears as a postoript to his\
 second pamphlet -\
 An Inquiry into the Causes of the Proyretirsivo Depredation\
 of ,'irrricultural Labour in Modern Times; with Suggestions\
-for its Remedy.\
+for its Remedy.
 3. The 65th number of the HUnburgh Review. The article was 011 "Taxation\
 and the Corn Laws", at the head of which stood the title of\
 the "Observations on the Circumstances which influence the\
@@ -2379,7 +2379,7 @@ Proctor, Bryan Waller (1787-L874) poet; practised as\
 Solicitor; intimate with Leigh Hunt, Charles Lamb and\
 Dickens; barrister and 1032-61 metropoliton commissioner\
 in lunacy; produced successful tragedy "Mirandola" at\
-Cuvent Gc^rden Tneatre, under pseudonym "Barry Cornwall"\
+Cuvent Gc^rden Tneatre, under pseudonym "Barry Cornwall"
 1821. Songs pub. I832. pub. biog. of Cnarles Lamb 1864.\
 His poems include - Marcian Colonna, The Flood of\
 Tnessaly and Gertrude of Wyoming.\
@@ -2434,25 +2434,25 @@ Inflexions are often dropped in the lapse of time, and their place\
 supplied by auxiliaries, but such as arc found still existing in any\
 language may b° safely taken, I apprehend, for relics of that language\
 in its most ancient form. Our modern\
-Footnotes-\
+Footnotes-
 1. Lanjuinais, Jean Denis, Counts Constitution !e la Nation Francaise,\
 avec un essai de trait" hi torique et politique sur la Charte, ot\
-un recueil de pieces coirelatives. 2 Vols. Paris 1.319.\
+un recueil de pieces coirelatives. 2 Vols. Paris 1.319.
 2. Dugald Stewart. (1753-1320) Philosopher.\
 3- Wm. Nciloon D.D. pub. "Greek Zeroises in Syntax, ellipsis, dialects,\
 prosody and metaplirasis", to which i" prefixed a concise syntax.\
-First pub. 1304 . 5th edn. 3.1inburgh 1313.\
+First pub. 1304 . 5th edn. 3.1inburgh 1313.
 4. Cottu, Charles5 He 1'administration de la justice criminelle en\
 Angleterre, et de 1'esprit du gouvernment anglais. Paris 1320.\
 (N.B. ,'ji English translation nub. in a periodical "The Pamphleteer"\
 London 1320 and another by Richard Stevens and Charles Reader,\
-London 1322.\
+London 1322.
 5. Clay, John (of Oxford). \ Free Trade essential to the Welfare of\
 Great Britain, or, an enquiry into the cause of the present distressed\
 state of the Country.... to which ajre added some observations on two\
 letters to the ilt. Hon. Robert Peel... by one of his Constituents (i.e.\
 El ward Copiestone, Bishop of Llaniaff. Sherwood, Neely and Jones\
-London l31o.\
+London l31o.
 - U -\
 Affinity of Languages 43\
 English, for example, has so totally departed from the Anglo-Saxon as to\
@@ -2505,7 +2505,7 @@ the most ordinary discourse, are as little likely to be imputed almost as inflex
 Epotnotes-\
 1 . A Grammar of the Welsh language by William Owen F.A.S. London 1803\*\
 To avoid double letters Owen used ^ for ch and z for dd (pronounced\
-as a soft th).\
+as a soft th).
 2. Adeilio now seems to be obsolete - replaced by adeiladu.\
 3- Etiificio is now spelt "aedificio".\
 Welch I or Mi Ti E\
@@ -2528,7 +2528,7 @@ corff Welch Corpus Latin A body\
 Both these words seem to be indigenous to the Welch, for they are connected closely\
 with many other words, e.g., Corphi, to feed, to recruit the body -• Corphuy,\
 Corpulent and Coryn, is the crown of the head; the top or summit - and Crwn or\
-Cron is round.\
+Cron is round.
 - £ 7 —\
 Cost a side or coast.\
 Crefft handicraft; a trade\
@@ -2550,15 +2550,15 @@ Aur gold\
 2\
 See Edinburgh-Review Vol.2 - Art Valiancy's 'Prospectus p.116 and vindication\
 of the Celts,-,'p.355.\
-Footnotest\
-1. Elrnes now seems to be obsolete.\
+Footnotest
+1. Elrnes now seems to be obsolete.
 2. Prospectus of a Dictionary of the Language of the Ajie Coti or\
 Ancient Irish, compared with the language of the Cuti, or Ancient\
 Persians, with the Hindostanee, the Arabic and the Chaldean Languages.\
 By Lieutenant-Ceneral Charles Vallancey (1721-1812); antiquary;\
 son of French protestant; officer of engineers; engineer in ordinary\
 in Ireland I762. Gen. 1803. FRS 1784.\
-Edinburgh Review, July 1803 p.116-128.\
+Edinburgh Review, July 1803 p.116-128.
 3. A vindication of the Celts, from ancient authorities; with observations\
 on Mr. Pinkerton's hypothesis, concerning the origin of the European\
 nations in his modern Geography and dissertation on the Scythians or\
@@ -2592,9 +2592,9 @@ Apprehending that a transparent substance, like water, not intercepting\
 the sun's rays, did not acquire its due proportion of heat, I substituted\
 steel filings. (4 oz).\
 11.\<+0 79 72 75 70 74 65i\
-11.50 02 74 771 70 77 6bf\
+11.50 02 74 771 70 77 6bf
 12. uo 04 75 70 79 77a 65 +\
-12.15 05 74 77 70 7bf 64\
+12.15 05 74 77 70 7bf 64
 + In the two last experiments the ther. in the shade was moved round\
 into the inside of the window.\
 Exxp.e rimm ents 011 H—ea b of Sun's Hays 4b.\
@@ -2625,16 +2625,16 @@ exhausted the air; keeping the pump worked now and then during the\
 progress of the observations. Before exhaustion the small T. stood\
 at 5b , the large at 57 • This was at 4 o'clock p.m.\
 \<+b.\
-Footnotes-\
+Footnotes-
 1. Humbolat, Alexander, Freiherr von (1709-1059). Personal\
 narrative of travels to the equinoctial regions of the new\
 continent, duringthe years 1799-iaw, by Alexander de\
 Humboldt and Aime Bonpland translated into English\
 by Helen Maria Williams. London. Longman, Hurst, Hees\
 Orme and Brown. 1010. 3 Vols.\
-Guiilaum de Humboldt, Sur la Mvnographie des Langues\
+Guiilaum de Humboldt, Sur la Mvnographie des Langues
 2. Schlegel, Carl Wilheim Friedrich von: Uber die Sprache unt\
-Weisheit der Indie\*-. Hedelberg 10U0.\
+Weisheit der Indie\*-. Hedelberg 10U0.
 3. Humboldt, Karl Wilheim von. elder brother of Alexander von\
 Humboldt. (1767-1035). Became first Minister of Public\
 Instruction, Prussia, 1000. The Berlin University owed its\
@@ -2647,7 +2647,7 @@ Parthia. Mithradates VI of Pontus is known as Mithradates\
 the Great. During his reign he was involved in three wars,\
 and was defeated finally by Pompey 56 B.C. He had received\
 a Greek education and spoke twenty-two languages. Committed\
-suicide.\
+suicide.
 5. VATEH, Johann Severin. He probably was referring to his\
 Untersuchungen uber Amerika's Bevolkerung aus dem alten\
 Kontinente. Leipsig 101u.\
@@ -2666,7 +2666,7 @@ The sun was then excluded by letting down the Venetian blind.\
 43 75 05\
 W 73 k 03\
 45 72 Olf\
-lb 71 79t\
+lb 71 79t
 - v o —\
 \<+7\
 Sunday April jUth 102U\
@@ -2683,7 +2683,7 @@ to the reasonings of Mr Ricardo; for the most part wearisome, as\
 containing little or no new matter and I think not very successful.\
 This week I nave copied fair the accounts of the Savings Bank for\
 Last year.\
-Footnote -\
+Footnote -
 1. Published 1020.\
 Rev. T. R. Maithus (1766-1030;.\
 He had previously pub. -\
@@ -2726,11 +2726,11 @@ at hand, no one doubts, I believe, that we should have succeeded in\
 dislodging Mr Huskisson from his station. Your Lordship will theretore\
 I hope pardon the trouble I have given you^on the subject. A\
 gentleman who is acquainted with Dr. Lushington\
-Footnotes-\
-1. William Stephen Poyntz of Cowdray Park.\
+Footnotes-
+1. William Stephen Poyntz of Cowdray Park.
 2. Maj.-Gen. J. Gustavus Crosbie oi Watergate H°use; husband of\
 Frances daughter of George White Thomas M.P.lor Chichester\
-1704-1012.\
+1704-1012.
 3. George White Tnomas M.P. for Chichester 1704-1012.\
 4-. Stephen Lushington LL.D.\
 Mezzoianti\
@@ -2763,9 +2763,9 @@ Mr Scott had with him a Mr House who had resided some years among the\
 North American Indians, and speaks several of their languages. He was\
 very much surprised to find that Mezzofanti understood them as well as\
 himself. They sat up all night talking of the subject.\
-Footnotes -\
+Footnotes -
 1. William Coxe (1747-1020) historian. Compiled memoirs of the\
-House of Austria 1007.\
+House of Austria 1007.
 2. Voltaire, Francois Marie Arouet dei Le Siecle de Louis XIV\
 2 vols. Berlin 1751- Nine editions listed up to and incl.1816,\
 another in 1847-\
@@ -2806,10 +2806,10 @@ observed that the reverses of France were of two kinds, quite distinct\
 and separable, viz., financial and military. Louis still maintained\
 armies to the last equal in number to those of the allies, though with\
 great difficulty. But instead of beating\
-Footnobes-\
+Footnobes-
 1. Perhaps to see James Hack, one of the principal land proprietors\
 of Fagham. One of the most fertile parishes in the south of\
-England. John Barton also otmed a farm there.\
+England. John Barton also otmed a farm there.
 2. Dr. Thomas SANDER (1751-1840) of South pallant, Chichester,\
 joint founder Chichester Infirmary (later R. West Sussex\
 Hospital).\
@@ -2848,7 +2848,7 @@ been an able Commander, with manners unsuited to a court, after a very\
 successful campaign in Germany, wearied out with "les petits intrigues\
 d'une cours orageuse et interesse des irresolutions de 1'eLecteur (of\
 Bavaria) et plus encore^dg^l^ttres du ministre d'etat Chamillart, plein\
-_de prevention_£ontre_Jui 'lj_demat^i^Ms_r^trec^t. This\
+_de prevention_£ontre_Jui 'lj_demat^i^Ms_r^trec^t. This
 + P-^5\
 Decline of Louis lath's power. Cauvln •\
 request was granted; and he was sent against the resurgents in the\
@@ -2879,7 +2879,7 @@ good young Abb§. I scarcely know whether you will on the whole be most\
 pleased or vexed with the information it contains. Not having heard the\
 other side of the question, I do not venture to pronounce any condemnation\
 on the Aobe de Cassole; but if Cauvin's account is to be relied\
-on, the grounds of their dissention are such as cannot fail to interest\
+on, the grounds of their dissention are such as cannot fail to interest
 - 7 4"\
 Englishman and a Protestant in his favour. I am sure\
 CauviQ\
@@ -2989,7 +2989,7 @@ Rees Cyclopaedia and in Hume's Essay on the Populousness of Ancient\
 Nations. Perhaps it would be going too far to assert that the Climate\
 of India, three thousand years ago, was no warmer than that of England\
 at present, tut it appears certain that the temperature was very inferior\
-of the Southern climate then to what it is at this day.\
+of the Southern climate then to what it is at this day.
 - 7C\
 56-\
 It is wonderful to observe within how very small a compass of\
@@ -3044,14 +3044,14 @@ It is to be observed that these observatiofos apply to the topography\
 of refined taste and original talent alone. The useful arts may\
 and sometimes do make advances while those nobler and more spiritual\
 faculties appear to be stationary. This seems to\
-Footnote -\
+Footnote -
 1. Ann Laetitia Barauld "Eighteen Hundred and Eleven" - a poem.\
 J. Johnson, London 1812.\
 B. Constant's Works 38.\
 have been the case in Europe during the middle ages. Many of our\
 modern improvements in the arts (clock making for instance) may be traced\
 back to that period. This I think has never been properlj noticed by the\
-writers who treat of those times. It was not in the mechanical arts,\
+writers who treat of those times. It was not in the mechanical arts,
 - 7 7 -\
 5-3.\
 "but in genius, sentiment, taste, and feeling that our Gothic Ancestors were\
@@ -3073,10 +3073,10 @@ to be considered are so uncertain and our knowledge is so limited, that the\
 extreme vagueness and unsatisfactoriness of the reasoning becomes wearisome.\
 Where a new Constitution is to be established, as in France, such discussions\
 seem necessary, but there\
-Footnotes-\
+Footnotes-
 1. Pisistratus, tyrant of Athens (540-523 B.C.) Athenian manufacturers\
 and Commerce flourished as never before under his rule. He\
-laid the foundations for the later greatness of Athens.\
+laid the foundations for the later greatness of Athens.
 2. Constant de Rebeque, Benjamin Henri: "Reflexions sur Los constitutions,\
 la distribution des pouvoirs, et les garnnties, dans une monarchic\
 cons titu tionnelle". Paris, 1314.\
@@ -3087,7 +3087,7 @@ Edinburgh. 1795 settled in Paris as a publicist. Entered Tribunate\
 Hapoleon. After travelling in Germany and Italy with Madame de Stae\*L,\
 settled Gottingen. 1314 on Napoleon's fall returned to Paris.\
 Returned to Chamber of Deputies 1319, becoming leader of the liberal\
-Opposition.\
+Opposition.
 3. Sir Samuel Romilly. (1757-1813). B. Constant's "Eloge" probably\
 pub. 13.13 or 1819. Romilly was a law reformer; barrister. Exposed\
 several anomalies of criminal law in anonymous "Observations on\
@@ -3166,7 +3166,7 @@ Parks's Travel^\
 The Monastery\
 June 15th. Too,late for the London coach in the morning. Set off on\
 horseback after an early dinner. Slept at Godalmin. Reached Clapham next\
-morning by 11.\
+morning by 11.
 2. 16th. Attended a meeting of the Exrs. at Smith & Rickards's\
 17th. At Clapham. Posted Exrs. half yearly accounts. Called at\
 Mr Inglis's.\
@@ -3203,9 +3203,9 @@ Lieut. Martyn were drowned. The. letters and journals of Park had\
 -\
 .61\
 been sent to Gambia prior to embarkation, from which a narrative\
-of his journey was pub. 1815•\
+of his journey was pub. 1815•
 2. The Monastery.\
-One of Walter Scott's tiaverley Novels, pub. 1320.\
+One of Walter Scott's tiaverley Novels, pub. 1320.
 3. Smith & Rickards, solicitors, practised at 83 Basinghall Street,\
 London E.G. from 1310-1825. They moved then to 4 Basinghall\
 Street and later became known as Janson, Pearson & Co., now\
@@ -3240,11 +3240,11 @@ Alpes" and Rees Cyclopoedia, article Lakes.\
 "At some distance from the shore" (of the Caspian) "We in vain\
 endeavoured to find a bottom with a line of 450 fathoms". Hanway's\
 : Travels-5' Vol. 1. p. 103, London quarto 1762.\
-Footnotes -\
+Footnotes -
 1. Account of the life and writings of William Robertson, D.D., F.R.S.E.,\
 late Principal of the University of Edinburgh. By Professor Dugald\
 Stewart. London 1801.\
-Edinburgh Rpview, April 1803 p.229-249.\
+Edinburgh Rpview, April 1803 p.229-249.
 2. Emma, by Jane Austen (I775-I8I7) pub. 1816.\
 Jane Austen had asked leave of the Prince Regent to dedicate this\
 novel to him, and he stated that she might dedicate any number of\
@@ -3255,16 +3255,16 @@ Sense and Sensibility and Mansfield Park, did not bear the\
 name of the author when published.\
 (htimund Blunden - in his introduction\
 to the edition printed\
-by Aval on Press, London I9'l4. )\
+by Aval on Press, London I9'l4. )
 3. Dr. 15. D. Clarke (1769-1822). 1st professor of mineralogy\
 Camb. University. 1799 journey with Maithus among the\
 northern nations - 31 years - S. of Russia, part of Asia,\
 Turkey, Egypt, Palestine. 1st Volume of Travels pub.1810,\
-2nd vol.1812. Three other vols. pub. before I8I9.\
+2nd vol.1812. Three other vols. pub. before I8I9.
 4. Saussure, Horace Benedict de (1740-1799) professor of\
 physiques in Geneva I762-I786. Traversed the Alps in\
 nearly all directions. Wrote "Voyages dans les ALpes"\
-(1779-96).\
+(1779-96).
 5. Hanway, Jonas.\
 An historical account of the British Trade over the Caspian\
 Sea; with a Journal of Travels from London tlirough Russia\
@@ -3384,7 +3384,7 @@ of their faces; the littleness of their parts; and the absence of that\
 majestic singleness of design which presents a whole at once to the eye.\
 This is particularly remarkable in the long facade of the Louvres and\
 Tuilleries fronting the river,\
-Footnote -\
+Footnote -
 1. Francois Joseph Talma (1763-1826) French tragedian.\
 which appears like a row of houses rather than like a palace. The 66.\
 splendid effect of the interior of the Pantheon seemed to me to arise\
@@ -3418,12 +3418,12 @@ as the meeting with two men of great^celebrity, whom I had long wished\
 to see, Mr. Malthus^'and M. Humboldt \* I took an early opportunity of\
 calling on M . Say5" (No. 92 Rue Fauxbourg St. Martin) with whom\
 Claude Lorraine. See: footnote to page 83.\
-3- Rev. T. R.. Malthus (1766-I836)\
+3- Rev. T. R.. Malthus (1766-I836)
 4. Alexander von Humboldt (I769-I859), the great scientist.\
 5- SAY, Jean Baptiste. Author of "Traite d'Economie Politique" and\
 see footnote to p.73.\
-Footnotes-\
-1. Vernet, A.C.H. (French School) (1758-I836)\
+Footnotes-
+1. Vernet, A.C.H. (French School) (1758-I836)
 2. CLAUDE GELLEE, (French School) (1600-82). Usually known as\
 far is Mr. Halthus\
 I had picked up an acquaintance when at Paris before, and he told me\
@@ -3461,7 +3461,7 @@ M. Denon sent a very polite note, lamenting that being confined to his\
 bed by rheumatism, he was unable at present to receive us, and assuring\
 us that he would let us know if he should be well enough to see us\
 while we remained at Paris, which unfortunately was not the case.\
-Footnote -\
+Footnote -
 1. Probably DENOH, Dominique Vivant, Baron - and artist and traveller\
 who wrote and illustrated books on Egypt, Sicily and Malta (among\
 others) c.1770-1030.\
@@ -3531,7 +3531,7 @@ from Paris, because he thought they ripened better in France than in\
 England. M. H. displayed the most exemplary and admirable politeness -\
 said he would most gladly occupy himself in Sir Charles's service, but\
 doubted whether the seeds from the Jardin des PLantes\
-Footnote -\
+Footnote -
 1. Probably Sir William Herschel (1753-1822) born at Hanover; probably\
 later naturalised British. Exhibited his telescope to George III\
 and appointed court astronomer 1782. Knighted 1816. The Daily\
@@ -3676,18 +3676,18 @@ the posthouses, contained simply an account of the assassination of\
 the Due du Berry, in very sentimental style. This sentimentality in\
 their official papers forms a marked line of distinction between France\
 and England.\
-Footenotes -\
+Footenotes -
 1. BiOT, Jean Bapstiste (1774-1862) physicist and astronomer.\
 1800 Professor of Physics at College de France. Made researches\
-on polarisation of light, and into ancient astronomy.\
+on polarisation of light, and into ancient astronomy.
 2. DAVY, Sir Humphrey (1778-1829) discovered sodium and. potassium.\
-Invented the miners' safety lamp.\
+Invented the miners' safety lamp.
 3. LESLIE, Sir John (1766-I832); natural philosopher, studied at\
 St. Andrews and Edinburgh, invented a differential thermometer,\
-a hygrometer and a photometer; wrote "Inquiry into Hea.t" l304.\
+a hygrometer and a photometer; wrote "Inquiry into Hea.t" l304.
 4. BREWSTER, Sir David (178I-I868); chiefly remembered for his work\
 in optics. From 1859 Principal of Edinburgh University.\
-Invented the kaleidoscope, I8l6.\
+Invented the kaleidoscope, I8l6.
 5. SAY, Jean Baptiste (I767-I832); political economist; 1794-1800\
 edited "La. Decade" and in it expounded views of Adam Smith.\
 1803 his "Traite d'economie politique". 1812 studied England's\
@@ -3785,18 +3785,18 @@ S5 '.gjwortli's Memoirs-''\
 Bride ,-of Abydos "\
 BepiO-" ^\
 •3-rtrude of Wyoming\
-Toot! l.Ototi-\
+Toot! l.Ototi-
 1. Ml^ronr.nr, Frie-lrich Ileiiiricli Ale:.au-1\<.r /ou Humboldt.\
 Des Lignes ioithormes uu do la distribution de la chalour\
 /\
 sur la gl.ob.-'. '.ruueil, Mem. do Phyr;. H T , 1117. PP'K;2~!j02;\
 Thomson. .'r.n. Phil. XI. 1310 n> 177-19'!-. (Royal Society Catalogue\
-of Scientific Papers lnOO-l36j (T,otidon 13\<\<9).\
+of Scientific Papers lnOO-l36j (T,otidon 13\<\<9).
 2. Des LLnitos dos M"igcs Porpetuelli;;:-. Sur la limits inferieure\
 des neiges perpetuelles dans les montagnes de 1 \*Himalaya et\
 les regions equitorialeo (Ann.chim.phys. XIV, 1320. Kandworterbuch,\
 Dor Rrracten tfin»enr,chaften lesa-.vsolt von J. C. Poggendorff.\
-T.'-ip™i - V'.; ).\
+T.'-ip™i - V'.; ).
 3. jtgouorth's ilomoiie\
 Maria Rlgeuorfch j") - "me of our best painters of national\
 '•-aimers, wlioje work utimulafcyd tin genius of Scott, and havo\
@@ -3819,14 +3819,14 @@ But she is extremely good} and to have two of her novels "Belinda" and\
 "Patronage" among the reprints for this year is a wonderful bonus for\
 addictive novel-readers. And there are many more as well that promise\
 pleasure, and a Good Read". Mary Warnock, in Sunday Telegraph of\
-25 May lo36.\
-4. Pride of Abydos - poem by Byron; one of his best works. Pub. 1313.\
+25 May lo36.
+4. Pride of Abydos - poem by Byron; one of his best works. Pub. 1313.
 - q i -\
 76.\
 1?03)\
 5- Boppo. A humourous poen by Byron pub. 1113i\
 written in Venice whore he went bo live\
-in la be 1316.\
+in la be 1316.
 6. Gertrude of Wyoming. Poem by Thomas Campbell (1777-13'Vl)\
 First pub. 1309. 9 edns by 1323.\
 llams/jate French Population\
@@ -3872,7 +3872,7 @@ I 1.04\
 1637 20,400) ; 1 o.il\
 1766 23,500j\
 1 0.2\
-1320 26,000) 1\
+1320 26,000) 1
 - 3 2\
 This statement, if to be depended en, proves a wonderful similarity between\
 the movements of the population in Paris and London. The result is indeed\
@@ -3918,14 +3918,14 @@ should be remembered however that the North Americans had grown up underfree\
 governments, and. little more was necessary than to declare their\
 independence and transfer the authority from a governor to a president to\
 put them at once in possession of the blessings of\
-Footnotes-\
+Footnotes-
 1. Brackenridge, Henry Maries Voyage to South America, performed\
 by order of the American government in the years 1317 and 1313\
 in the frigate Congress (with a map). 2 Vols. Pub. Baltimore,\
 1319.\
 Another edn. 2 vols. John Miller, London 1320. (Without map)\
-" " in issue. T. & J. Allman, London 1320.\
-- 9 3 -\
+" " in issue. T. & J. Allman, London 1320.
+- 9 3 -
 2. Madame de Stael's CORINNE, a romance, which at once brought\
 her European fame. Chambers B.D., I056.\
 It was written while she was "M.ving in Italy and pub. 1305•\
@@ -3973,7 +3973,7 @@ and Wednesday I rode down to Chichester, and returned by the stage on\
 Saturday, so that I have had Jittle leisure. I read Creevey's Guide to\
 the Electors of Great Britain 'and looked at some of the chapters in\
 Henry's History of England i which seems to be a valuable work, written\
-in the genuine spirit of philosophy.\
+in the genuine spirit of philosophy.
 3. 4.\
 September 4th. Today I met with Luke Howard , in Arch's shop, and spoke\
 to him of my experiments on the temperature produced by the direct rays\
@@ -3984,7 +3984,7 @@ solid content, compared with the radiating surface. If so the differences\
 will be found as the diameters. M. Biot suggested the same explanation.\
 L. Howard promises to lend me Klrwan'S Essay on Climates, and to point out\
 to me any other works which he thinks may throw light on the subject.\
-Footnotes-\
+Footnotes-
 1. Creevey, Thomas. (I768-I838), Whig politician 1802 till just\
 before 1830; remembered for Greevey Papers, a journal important as\
 a source of Georgian social history, which were issued as the\
@@ -3993,16 +3993,16 @@ the late Thomas Greevey M.P. Edited by the Rt.Hon. Sir Herbert\
 Maxwell Bart. 2 vol. London. John Murray, pub. I903.\
 An anonymous book or booklet entitled Guide to the Electors of\
 Great Britain upon the Accession of a new King and the immediate\
-prospect of a new Parliament. Third edn. pp.viii, 48. J. Ridgway\
+prospect of a new Parliament. Third edn. pp.viii, 48. J. Ridgway
 1820. It looks as if the reference is to the first edition, John\
 Barton knowing who in fact was the author.\
-Political Constitutions Luke Howard\
+Political Constitutions Luke Howard
 2. Henry of Huntingdon (10847-1155) - Historia Anglorum - compiled at request\
-of Bishop Alexander (d.1148) of Lincoln.\
+of Bishop Alexander (d.1148) of Lincoln.
 3. Luke Howard (1772-1864) pioneer in meteorology; pub. Climate of London 1820;\
-edited "Yorkshireman" (Quaker Journal) I833-37).\
+edited "Yorkshireman" (Quaker Journal) I833-37).
 4. John and Arthur Arch were Quaker booksellers and publishers of 61 Cornhill,\
-I805-I838. Besides Quaker material they produced works on fine arts.\
+I805-I838. Besides Quaker material they produced works on fine arts.
 5. Kirwan, Richard K.(1733-1812), chemist and natural philosopher.\
 Angerstein's Fajntlngs. Mr. Foster 82.\
 September 7th 1820. Having agreed with J.J.to read together Lord Bacon's Novum\
@@ -4031,14 +4031,14 @@ shooting through a misty atmosphere, are incomparably fine. All these are very\
 striking in a large picture of Loch Katrine and Ben Venue. He perfectly understands\
 the colouring suited to our climate, but he almost always fails in attempting to\
 represent that\
-Footnotes-\
+Footnotes-
 1. Lord Bacon. Francis Bacon (156l-k626) Novum Organum pub. in 2 parts or vols,\
 in 1620, being the second part of his great work "Instauratio Scientarum", and\
-is the work on which his high reputation as a philosopher is based.\
+is the work on which his high reputation as a philosopher is based.
 2. Simonde de Sismondi, Jean Charles Leonard (1773~1842) historian and economist,\
 born Geneva. 1804/5 accompanied Madame de Stael on her voyage to Italy.\
 (1809-1818). 1815-1818 "Histoire des republiques italiennes du moyen age".\
-2nd ed. 16 vols. Parisj Treuttel.\
+2nd ed. 16 vols. Parisj Treuttel.
 3. ROYAL INSTITUTION of Great Britain\
 The earliest of the kind in London, founded 9 March I799 by Count Rumford,\
 Sir Joseph Banks, Earls Spencer and Morton, and several others. Incorporated\
@@ -4048,22 +4048,22 @@ mechanical inventions and improvements, and for teaching, by\
 .98\
 course of philosophical lectures and experiments, the application\
 of science to the common purpose of life."\
-The HOUSE (in Albemarle Street, Piccadilly) was purchased\
+The HOUSE (in Albemarle Street, Piccadilly) was purchased
 1799) the lecture theatre erected 1803} the Laboratory estab.\
-1800} the Library commenced 1803\*\
+1800} the Library commenced 1803\*
 4. Angerstein, John Julius (1735-1823), merchant, philanthropist\
 and amateur of fine art, acquired collection of pictures, which\
-formed nucleus of National Gallery.\
+formed nucleus of National Gallery.
 5. RUBENS R.P. (Flemish School) 1577-1640. Raphael Italian sch.\
 1483-1520. Sebastian del Piombo (Venetian School) 1485-1547\
 Michelangele, It. Sch. 1475-1564\
 Gorregio, Lombardian sch. 1494-1534.\
-N. Poussin, French sch. 1594-1665.\
+N. Poussin, French sch. 1594-1665.
 6. CLAUDE GELLEE (1600-82) usually known as CLAUDE LORRAINE. Painted\
 only landscapes, elaborately and sometimes rather artificially.\
 Believed to have stated, "I sell my landscapes, but I give away\
 the figures in them". His figure drawings are considered rather\
-incompetent.\
+incompetent.
 7. GLOVER,John. (I767-I849). President of Water Colour Society\
 1815; exhibited at Paris "Landscape Composition". Sketched in\
 Italy and Switzerland. Exhibition in Old Bond Street, 1821.\
@@ -4109,7 +4109,7 @@ I afterwards dined at Easthope's house at Finchley with Mr. Foster.\
 I succeeded in drawing him forth a little. He asked me many questions\
 about his old acquaintance at Chichester. I suspect his powers of\
 application are small.\
-Footnote-\
+Footnote-
 1. But see his opinion of Rubens later - recorded on 6th July 1821\
 after visiting Blenheim.\
 Lord Bacon's Instauratio Magna 84.\
@@ -4196,7 +4196,7 @@ it appears that Geologists have no name at all; in other cases the\
 distinctions establish ed by custom appear to be purely fanciful; thus\
 granite consists of quartz, felspar and mica; but if the same materials\
 are disposed in a. streaky form they are gneiss. In Scinito the felspar\
-is always red; if of any other colour the rock changes its denomination.\
+is always red; if of any other colour the rock changes its denomination.
 - q q -\
 I think therefore it will be better to confine our attentions to such general\
 views as we can occasionally pick up, then to make a study of geology at\
@@ -4230,11 +4230,11 @@ well, it was a shilling book, as large as they now sell for 2/6, but never sold\
 well. He has still the woodcuts, and would sell them for £8. But J.J. wishes\
 to entice me into composing a new and improved work on a similar plan. Such\
 woodcuts might be done, S.D. says, for 15/~ each, or less.\
-Footnotes-\
-1. Rev. John Foster (1770-1843) - pastor of a Baptist congregation.\
+Footnotes-
+1. Rev. John Foster (1770-1843) - pastor of a Baptist congregation.
 2. Probably the Kingsland and Newington Sunday and Day School on the British\
 System (opposite Shackwell Lane) for boys and girls; estab. 1808 and\
-became British in 1815.\
+became British in 1815.
 3. Orbis Pictus - first picture book for children; illustrated with 150 woodcuts\
 in I658; pub. at Nuremberg. By John Amos Gomenius. The title is more\
 fully Orbis Sensualium Pictus. First English edition pub. I659. By 1777\
@@ -4270,11 +4270,11 @@ gains of one party in commercial transactions are attended with an equivalent\
 loss on the part or the other party; and entertaining of course that\
 narrow jealousy, which such an opinion is calculated to create, failed not\
 to attribute etc. -\
-Footnote-\
+Footnote-
 1. "Novum Organun" was the second part of Lord Bacon's great work ,\
 chiefly, entitled "Tnstauratio Scientificarun", pub. 1620. - "on\
 which his high reputation as a philospher is grounded".\
-Chambers Literature 1354.\
+Chambers Literature 1354.
 2. STAUNTOH, Sir George Leonard. "An authentic account of an embassy\
 from the King of Great Britain to the Emperor of China". 2 Vol.\
 g. Nicol. London 1797.\
@@ -4336,7 +4336,7 @@ M. Cauvin at Nice. There has evidently been a good deal of heat and party\
 feeling, which, if not left to subside, will I fear settle into a confirmed\
 animosity, and what is worst of all, a religious animosity. This is of\
 itself an evil of such magnitude that I would forgo doing much\
-Footnote -\
+Footnote -
 1. William Allen (1770-1843) Quaker| Scientist; philanthropist, Fellow\
 of Linnean Society 1801. Lecturer Guy's Hospital 1802-26. Entered Sevan's\
 Chemical Establishment at Plough Court, which from 1795 be carried on.\
@@ -4422,7 +4422,7 @@ Vol. 3 p.I96 and on the temperature produced by the rays of the Sun on\
 a thermometer enclosed in a box lined with cork, S.932, Vol.2, p.308.\
 —1 0 3 -\
 Footnote-\
-.105\
+.105
 1. SAUSSURE, Horace Benedict de (1740-1799), professor of physics Geneva\
 I762-I786. "In I768 commenced his epoch-making investigations in the\
 Alps, Jura, and Vosges, Germany, England, Italy, Switzerland, Sicily\
@@ -4455,18 +4455,18 @@ Kirwan ' on the Variations of the atmosphere.\
 During the last four weeks I„have also read a good many of the papers in the\
 Hermite du Chaussin d'Autin.\
 October 3rd. Returned home from Clapham.\
-Footnotes-\
+Footnotes-
 1. Analecta (Collectanea) Graeca Minora.\
 Adapted for the use of beginners with notes partly collected and partly\
 written by Andrew Dalzel M.A. Cadel Edinburgh 9th edn. 1814.\
 Ex HIEROCLIS FACETIIS is the title of one of the extracts in the\
 collection; it means "from the jokes of H".\
 Part I of Collectanea Minora contains extracts from prose writers;\
-Part 2 extracts from the poets.\
+Part 2 extracts from the poets.
 2. KIRWAN, Richard (1733-18.12) Chemist and natural philosopher. Pub. "Elements\
-of Mineralogy" 1784.\
+of Mineralogy" 1784.
 - / O f -\
-j j\
+j j
 3. L'Hermite de la Ghaussee - d'Antin, ou Obeervations sur les moeurs\
 et les usages Parisians au commencement du XIX6 siecle. (Signed\
 E. J. l'Hermite de la Ghaussee d'Antin, i.e. Victor Joseph\
@@ -4527,7 +4527,7 @@ in other situations. This is the more difficult to explain, because of\
 the natural tendency of heated air to ascend. One can hardly understand\
 how a stratum of colder, and therefore heavier air can remain superincumbent\
 on a stratum of warmer and lighter air. This difficulty\
-presses equally on all theories yet proposed.\
+presses equally on all theories yet proposed.
 - I O S T —\
 Causes of the Gold prevailing in the higher regions of the\
 Atmosphere\
@@ -4568,8 +4568,7 @@ he found that a thermometer inclosed in a box lined with cork, and\
 furnished with a double glass window, being exposed to the sun's rays\
 on the top of a mountain, was somewhat more heated than when so\
 exposed in the plain. (See page 126).\
-Footnote -\
-\\
+Footnote -
 1. MONT SALEVE, about 12 miles south of Geneva and just in France.\
 October 7th 1820 Yesterday evening, I tried the experiment suggested\
 above, with such instruments as I have. A glass jar, 8 inches high and\
@@ -4595,7 +4594,7 @@ with which fluids of different specific 11.00 72 74\
 gravities pass through one another, see\
 Dalton's Experiments on the transfusion of gases in Manchester Memoirs.\
 Observe too that smoke seldom if ever rises to any great height inihe\
-atmosphere.\
+atmosphere.
 - IOC—\
 Origin of the Greek Language and Alphabet\
 Monastic Orders, Benedictines established 529\
@@ -4624,7 +4623,7 @@ B.10, I believe) - "In what all men are found to agree", and this universal\
 agreement is in the use of the Phenician alphabet. Did the European\
 migration take place previous to the use of letters in India, or was the\
 invention forgotten after the migration.\
-Footnotes-\
+Footnotes-
 1. This is the heading in Greek of Part 1 III of Collectanea Minora.\
 The ending OU is the Greek genetive. S2 to 7 refers to the extracts.\
 Palaephatos (possibly a pseudonym) wrote probably in the late\
@@ -4632,32 +4631,32 @@ Palaephatos (possibly a pseudonym) wrote probably in the late\
 "Unbelieving speak-of-old"; he rationalised old myths. Only an\
 exerpt of this work survives. The title of this work, which is\
 actually "peri apiston historion" would mean "concerning untrustworthy\
-tales" or something to that, effect.\
+tales" or something to that, effect.
 2. The Elder GAIUS PINIUS SECUNDUS. A.D. 23 or 24-79.\
 Cardinal Numbers\
-Sanscrit Greek Latin German Gaelic Welch\
+Sanscrit Greek Latin German Gaelic Welch
 1. ec en unum ein aon pronounced like\
 the French une\
-un\
+un
 2. dwan duo duo zwey da,dis a as in fall dau. f.\
-3- tray a tria tria drey tri i as in fill tri\
+3- tray a tria tria drey tri i as in fill tri
 4. chatur tessares quatuor vier ceithar pronounced\
 kathar pedwar\
 5- pancha pente quinque funf coig The Sanscrit from\
 the Edinburgh\
 Review\
-pump\
+pump
 6. shat ex sex sechs sia No. 26. Art. 6 cfowech\
-7- sapta epta septem sieben seachd 7.and No.66 Art. saith\
+7- sapta epta septem sieben seachd 7.and No.66 Art. saith
 - ( G 7 -\
-Sanscrit Greek Latin German Gaelic\
-8. ashta\
+Sanscrit Greek Latin German Gaelic
+8. ashta
 9. nova\
-10 dasa\
-20. vinsati\
-100. Sat\
+10 dasa
+20. vinsati
+100. Sat
 1. aham\
-ac.man\
+ac.man
 2. twan\
 3- cah\
 okto\
@@ -4706,7 +4705,7 @@ chavati 5" fuit\
 Andiugh. today. Anochd, tonight\
 matutinus\
 Anns an lyhaiddin.in the morning.\
-Footnote-\
+Footnote-
 1. Feminine - dwy.\
 erist is e\
 ich bin is mi\
@@ -4742,9 +4741,9 @@ for their commerce, wealth and population, exhibited under his reign the\
 first symptoms of decline, and the Bohemians began to lose that military fame\
 which had rendered them the example and the turn of Europe. While, therefore,\
 we applaud his conduct in suppressing the mischief of unbridled liberty, we\
-cannot avoid regretting\
+cannot avoid regretting
 - I O S\
-Footnote -\
+Footnote -
 1. Lucian, of Samosata, Syria (c.125-180 A.D.). Greek writer\
 whose various Dialogues were translated into many languages\
 and of which there were many different English edns.\
@@ -4774,7 +4773,7 @@ the nature of their surfaces. If of polished metal, from which the\
 radiation is trifling, the smaller sphere should be the warmest 1 if of\
 paper, lampblack etc. the larger should be the warmest; see an observation\
 made at Malvern August 19, 1821.\
-Footnote -\
+Footnote -
 1. WELLS, William Charles, M.D. I793 Elected Fellow of the Royal\
 Society. 1814 awarded the Royal Society Rumford Medal. Letter\
 on Dew. Thomson, Annal. Hiil. V, 1815, pp251-259; Journ. des Mines\
@@ -4796,7 +4795,7 @@ was successively exposed", during the late war, "and the vicissitudes\
 to which all have been equally subject, have had a very perceptible\
 effect in amalgamating the different classes of society". That "the\
 nobles, unless gifted with higher acquirements than their rude\
-predecessors, have ceased to create awe by their appearance; their\
+predecessors, have ceased to create awe by their appearance; their
 - m q -\
 J-Vt- .\
 feudal privileges are rapidly disappearing, and can seldom now be legally\
@@ -4831,10 +4830,10 @@ Sismondi's Italian Republics C27 and 28.\
 First 63 Theorems in Geometry - Button's Mathematics.\
 1st Vol. Hobhouse's 'Letters from France during the hundred days.\
 Quarterly Review No. 46.\
-yootnotes-\
+yootnotes-
 1. VALFY, Abraham John; printer, bookseller and publisher of 4 Red Lion Court,\
 Fleet Street, London 1820-1838; previously at 21 Tooke's Court, Chancery\
-Lane from I809.\
+Lane from I809.
 2. Hobhouse, John, Cam. Baron Broughton de Gifford (I786-I869)\
 "Letters from France" written from personal observation. Bonapartist\
 account of the hundred days. (1816).\
@@ -4867,7 +4866,7 @@ As a proof that the arts do not always flourish best under free\
 governments, Hume says that Raphael established his school of painting\
 at Rome, not at Florence. But Rome was republican till very near the\
 time of Raphael.\
-Footnote -\
+Footnote -
 1. Civil wars of the FRONDE, in France, in the minority of Louis XIV.\
 (1648-52), during the government of Queen Anne of Austria and\
 Cardinal Mazarin, between the followers of the court and the nobility,\
@@ -4901,7 +4900,7 @@ had engaged Dr. Williams to go to Mr C. Smith 'and persuade him to head\
 the requisition, to which Mr Smith consented. In the course of the day\
 we obtained above fifty signatures, mostly very respectable, Dr. Sandan\
 and W.and S.Hack were included. Friday morning Mr. Williams signed.\
-Footnote -\
+Footnote -
 1. Probably Charles Hewitt SMITH, Alderman of Chichester; later of\
 NYTON HOUSE, ALDINGBOURNE.\
 We called on Col. Brereton1; by the desire of Mr. Smith, who said 106\
@@ -4909,7 +4908,7 @@ he thought it only a proper mark of respect. Col. B. said he was\
 surprised that Mr Smith should send us, knowing as he did his sentiments.\
 We have since learned that Col. B. has represented us as having attempted\
 to pass a scurvy trick upon him, in having applied for his support in\
-106\
+106
 3. 4.\
 favour of a meeting to thank the Duke of Richmond, Lord Egremont and\
 Lord Selsey^for their votes (which was the first object specified in\
@@ -4934,13 +4933,13 @@ on the comfortable appearance of the labouring classes in this\
 country. These observations are scattered and not easy to collectj but\
 some may be found in Vol. 1st at p.184, 221, 256, Vol. 2nd p.62, 86, 213,\
 283, 297.\
-Footnotes-\
-1. Col. Wm. BRERETON (1752-1830) of Chichester.\
-2. SMITH, Charles Hewitt, Alderman of Chichester.\
+Footnotes-
+1. Col. Wm. BRERETON (1752-1830) of Chichester.
+2. SMITH, Charles Hewitt, Alderman of Chichester.
 3. Charles Gordon Lennox, 5th Duke of Richmond (I79I-I860) High\
-Steward of Chichester. Minister for Ordnance Dept. 1820-34.\
+Steward of Chichester. Minister for Ordnance Dept. 1820-34.
 4. George O'Brien (Wyndham) 3rd E^l of Egremont (I763-I837) F.R.S.\
-S.A. Lord Lieut, of Sussex.\
+S.A. Lord Lieut, of Sussex.
 5. Henry John (Peachey) 3rd Baron Selsey of Selsey (I787-I838).\
 Capt. R.N. (1811). F.R.S. (1817). A Whig.\
 Simond's Travels in England 107.\
@@ -4965,7 +4964,7 @@ constitution Anglaise dans laquelle ils entrent comme elements, sont ce\
 qui trompe le plus les etrangers sur l'etat de 1'Angleterre. Quand on lit\
 certains pamphlets, ou qu'on entend parler de certaines scene tumultueuses,\
 on s'imagine, au dela des mers, que tous les proprietaires des •\
-trois royaumes sont en emoi, et se regardent conune les victimes prochaines\
+trois royaumes sont en emoi, et se regardent conune les victimes prochaines
 - 1 1 2 , '\
 119.\
 de la ferveur populairej on se trompe etrangement. lis voient passer\
@@ -5014,7 +5013,7 @@ native tongue, pub. in 1822 a work in two volumes - Switzerland;\
 or a Journal of a Tour and Residence in that Country in the\
 years 1817, 1818 and I8I9. M. Simond had previously written a\
 similar work on Great Britain, and both are far superior to the\
-style of ordinary tourists".\
+style of ordinary tourists".
 2. Sowton, William, attorney.\
 — 1 1 —\
 luy.\
@@ -5049,8 +5048,8 @@ evening. I was glad to find, however, that either from the report of my\
 adventure in the street, or from other causes, the tories did not\
 appear to look on me as at all implicated in the blame attached to the\
 people.\
-Footnote-\
-1. Robert RAPER, solicitor, partner of J. B. Freeland\
+Footnote-
+1. Robert RAPER, solicitor, partner of J. B. Freeland
 2. William GRUGGEN, Surgeon and apothecary.\
 Simond's Travels in England 110.\
 An answer was received on Saturday from the Mayor, saying that\
@@ -5079,7 +5078,7 @@ the exports of the United States were, in value 24 millions - in tonnage\
 tonnage, less than the American. He .adds, "Since 1801 the United States\
 have had a philosophical administration", which however "under pretence\
 of securing to trade an abstract freedom, sacrificed the real and substantial\
-freedom it enjoyed", by declaring war against England. Then\
+freedom it enjoyed", by declaring war against England. Then
 - I I / , -\
 119.\
 follows a curious anecdote of Genl. Jackson, in a debate 20 years before\
@@ -5136,11 +5135,11 @@ meeting at the Swan on Tuesday week.\
 The article in the Edinburgh Review mentioned above is very curious\
 and important. I think I must have passed it over when first published,\
 as I do not remember to have read it before.\
-Footnote-\
+Footnote-
 1. Page title "Foreign Policy of England" but article entitled -\
 "Interesting facts relating to the fall and death of Joachim Murat,\
 King of Naples - the capitulation of Paris in 1815 - and the second\
-Restoration of the Bourbons - original letters from King Joachim to\
+Restoration of the Bourbons - original letters from King Joachim to
 - l i C -\
 the author, and of his persecution by the French Government.\
 Second edition.\
@@ -5178,7 +5177,7 @@ Went as soon as the procession had past to call on G. Long. Returning,\
 it was some time before I could get out of the Temple, all the gates being\
 locked but in. It was said some 5000 special constables were sworn\
 in on the occasion. Happily all passed off very quietly.\
-Footnote-\
+Footnote-
 1. William Godwin (I756-I836). A dissenting minister and prolific\
 writer; a zealous political reformer; Pub. "Enquiry concerning\
 Political Justice and its Influences on General Virtue and\
@@ -5217,7 +5216,7 @@ fatigue you by entering into any examination of the mass of disgusting\
 evidence taken before the House of Lords; disgusting, not to persons\
 entertaining any particular class of political sentiments alone, but to\
 well meaning persons of all parties, and all descriptions.\
-Footnote-\
+Footnote-
 1. Wm. Godwin's an "Inquiry Concerning the Power of the Increase in\
 the Numbers of Mankind". Chambers Literature 1854 calls it "A\
 treatise very unworthy of the author of "Caleb Williams".\
@@ -5284,7 +5283,7 @@ not erased the Queen's name from the liturgy, she would have been, at\
 this moment many hundred miles distant, and it passes my comprehension\
 how the example of the Queen of England, while residing at Milan or\
 Naples,\
-Footnote-\
+Footnote-
 1. Sir William Blackstone (I723-I780) Lawyer and poet. Pub.\
 "Commentaries on the Laws of England"1765.\
 could affect the state of morals at home more than the example of any\
@@ -5303,7 +5302,7 @@ everyone's notice, but there are other mischiefs, of no less magnitude,\
 I think, which have been less commented on, Bills of Pains and Penalties\
 are remedies never to be resorted to but in cases of the most pressing\
 necessity, because they violate some of those fundamental rules of\
-jurisprudence on which the security of our lives and liberties and\
+jurisprudence on which the security of our lives and liberties and
 - i I S -\
 119.\
 properties essentially depend - those great rules of jurisprudence\
@@ -5371,7 +5370,7 @@ the attempt without giving rise to :a great deal of recrimination. Indeed\
 the language which has been employed by both sides on the late occasion\
 is such as must shock every lover of his country. Here = those persons\
 who apply to persons of the highest rank epithets too gross for repetition,\
-have they considered the tendency of such language? If we are to have an\
+have they considered the tendency of such language? If we are to have an
 - U S -\
 119.\
 hereditary monarchy, it is not possible that our sovereigns or their\
@@ -5413,7 +5412,7 @@ truth by examining any of the rest of the CJueen's suite? Why did they\
 inundate us with indecency day after day, when they might have ascertained\
 that the greater part of those alleged indecencies had no\
 foundation in fact? How could they allow an agent of\
-Footnote-\
+Footnote-
 1. Jacobins, the original name of the Dominicans, formerly a powerful\
 religious order (called in France, Jacobins, and in England, Black\
 Friars) founded to put down the Albigenses and other heretics\
@@ -5550,14 +5549,14 @@ Two articles in Journal de Physique, viz. Flangergues '\
 on the Heat of the Solar Rays, and Dulong and PetiP'\
 on the Measure of Temperature and Communication of Heat.\
 Mills's British India ' G 1 and 2. Book 1.\
-Footnotes-\
-1. Dr. SANDEN (1751-1840) joint founder of Chichester Infirmary.\
+Footnotes-
+1. Dr. SANDEN (1751-1840) joint founder of Chichester Infirmary.
 2. FLANGERGUES, Honorei "Memoire sur le mouvement et la figure\
-des oudes" (I789).\
+des oudes" (I789).
 - | 2 1\
 3- DULONG and PETTITi Dulong, Pierre Louis and Petit, Alexis Therese, ,\
 who jointly pub. "Rescherches sur la mesure des temperatures et\
-sur les lois de la communication de la chaleur" (Paris 1818)\
+sur les lois de la communication de la chaleur" (Paris 1818)
 4. Mill, James (1773-1836)1 History of India, 6 Vols. I8I9.\
 "Mr. James Mill's History of India" is, indeed, of a higher\
 (than Charles Mills's histories of Chivalry and of the Crusades)\
@@ -5627,9 +5626,9 @@ Re-perused the two articles in the Journal de Physique,\
 extracting the greater part of the tables and most\
 important of the general laws resulting from the various\
 experiments.\
-Footnotes-\
+Footnotes-
 1. Presumably his sister-in-law Maria Woodrouffe Smith who married\
-George Head in I833.\
+George Head in I833.
 2. Keats, John (1796-1820)1 his second vol. "Lamia, Isabella, The\
 Eve of St. Agnes and other Poems", pub. 1820.\
 Time Employed in studying Greek\
@@ -5690,7 +5689,7 @@ Sismondi's Italian Republics C54 to 59\
 Mill's British India CI, B34.\
 Report of the American Secretary of the Treasury, Relative to\
 the Situation of the Chartered Banks in the United States.\
-Footnotes-\
+Footnotes-
 1. Rumford, Count von (Sir Benjamin Thompson) (1753~l8l4). Born Massachusetts.\
 Harvard schoolmaster. Major in a provincial regiment. Imprisoned for\
 lukewarmness in the cause of liberty 1775\* Sailed for England. Employed\
@@ -5706,9 +5705,9 @@ cooking and fuel. £1000 to the R. Society for the purchase of medals\
 his Will. Founded R. Institution London 1799. pub. essays. Died at\
 Auteuil. Pub. "Principles of Bridges" 1772. "Math. Tables" 1785 and\
 similar works. abridged "Philosophical Transactions" I809.\
-No doubt a misspelling f°r Selsey.\
+No doubt a misspelling f°r Selsey.
 3. George William, 6th Duke of Argyll (I766-I830). Perhaps staying\
-with Duke of nichmond.\
+with Duke of nichmond.
 4. James Hill (1773-1836). Pub. History of India I8I9. Elements\
 of Economy 1921.\
 Hill'3 History of British India\
@@ -5740,7 +5739,7 @@ of simply comprising a sketch of the manners and institutions of the\
 Hindus, as it professes, is thrown into the form of a disputation,^in\
 which the author's purpose is to show how exceedingly Sir W. Jones-'and\
 other writers have overrated.\
-Footnote-\
+Footnote-
 1. Sir William Jones (1746-1794) Oriental scholar, poet, lawyer.\
 1793 embarked for India as a judge of the Supreme Court at Fort\
 William, Bengal, and knighted. 1.784 toured India and wrote The\
@@ -5820,7 +5819,7 @@ it. As a proof that the high premiums afford no more than a moderate\
 compensation for the risk, see Robertson (Chas. V. Vol. 1. p.l62) who says\
 that at the time of the League of Cambray, the Venetians, whose credit\
 was good, borrowed whatever amount they desired at 5 per ct., while the\
-King of France paid 42 p.Ct. (p.l4o). In note 30, Dr. R. enters\
+King of France paid 42 p.Ct. (p.l4o). In note 30, Dr. R. enters
 - | 27-\
 somewhat at large intothis subject; but his conclusions are not verysatisfactory\
 , or even intelligible. At p.402 he ascribes the high rate\
@@ -5847,8 +5846,8 @@ distinguished for delicacy of taste, and display a gentle, joyous\
 sensibility to the beauties of nature, utterly inconsistent with the\
 character of a debaucher. See in particular his address to the grasshopper,\
 which on the whole I think pleases me most.\
-Footnotes-\
-1. Anacreon. Greek poet; lived in 6th Cent. B.C.\
+Footnotes-
+1. Anacreon. Greek poet; lived in 6th Cent. B.C.
 2. J.B. Say (see footnote p.73)\
 State of the Arts in the Middle Ages\
 That period of darkness which followed the destruction of the Western\
@@ -5873,7 +5872,7 @@ pursuing further.\
 January 18th 1821 It is curious to trace the similarity of the\
 metaphors employed by different nations to express abstract notions.\
 I do not know a more remarkable instance than in the etymology of the word\
-First in different languages.\
+First in different languages.
 - 12V3 -\
 Greek f l p O Superlative/I T W / X l O 5 or /I PtO T O f\
 Latin prae primus\
@@ -5909,7 +5908,7 @@ prior in point of time; and lastly, for, because - i.e. what precedes\
 the effect. I should be inclined to trace them, with the corresponding\
 German words, Vor. Fur and Fort to the verb Fuhren, to lead, or rather,\
 I should conceive them to be cognate with the verb FXihren.\
-Footnote -\
+Footnote -
 1. John Home Tooke (1736-1812), politician and philologist.\
 Sismondi's Nouveaux Principes d'Economie Politique\
 Sunday, January 21st 1821\
@@ -5939,12 +5938,12 @@ satisfaction, from its accordance with my own sentiments on a very\
 important subject - "Plus le pauvre est denu? de tout, plus 11 est\
 disposJf £ former une famille. Ceux qui ont vecu au jour le jour\
 comptent que leurs enfants vivront de meme". p.263» 264.\
-Footnotes-\
+Footnotes-
 1. Bion; one of three Greek bucolic poets; flourished about 100 B.C.\
-Little of his work has survived except "Lament of Adonis".\
-2. Means "Choice of Greek Opinions".\
+Little of his work has survived except "Lament of Adonis".
+2. Means "Choice of Greek Opinions".
 3. Professor Dugald Stewart 1 wrote memoirs of Robertson, the historian,\
-and of Dr. Reid, his distinguished teacher.\
+and of Dr. Reid, his distinguished teacher.
 4. J. C. L. Simonde de Sismondi (1773-1842) - see footnote to p.82.\
 Pub. 1819, Nouveaux Principes deconomie politiquej ou, de la\
 richess dans ses rapports avec la population. Jd. ed. 2 vols.\
@@ -5985,7 +5984,7 @@ Dinner at Mr. Ricardo's I38.\
 Thursday, February 8th 1821\
 Yesterday I returned from London, whither,! went by Monday's coach\
 29th Jan. Tues. morning I called on Mr Ricardo \*, who told me he had\
-been thinking of me; for he had lately seen reason to accede to an\
+been thinking of me; for he had lately seen reason to accede to an
 - t S O -\
 opinion contained in my first pamphlet - that the employment of machinery sometimes\
 may lessen the demand for labour. He read me part of an additional\
@@ -6011,8 +6010,8 @@ between Vansittart and Lord Castlereagh, and entered into conversation with the\
 latter. On returning to his own side of the house, Mr. Ricardo asked him, "What\
 could you find to say to Lord Castlereagh just then?". "Oh", he replied, "I\
 said to him - My Lord, nothing will do but to get you out".\
-Footnotes-\
-1. David Ricardo (1772-1823) the economist.\
+Footnotes-
+1. David Ricardo (1772-1823) the economist.
 2. Robert Owen (1771-1858)\
 Instrumental in bringing about F'actory Act I8I9. G .M .Trevelyan in his\
 English History 1944 wrote:\
@@ -6026,8 +6025,8 @@ the conditions of working class life to an average level that could never1\
 have been attained under the domestic system. Let the State, said Owen,\
 enforce similar arrangements in all factories".\
 He propounded his scheme of "villages of unity and co-operation" to a great\
-meeting at City of London Tavern 1817-\
-3. Col. Robert TORRENS (1780-1864), economist.\
+meeting at City of London Tavern 1817-
+3. Col. Robert TORRENS (1780-1864), economist.
 4. WISHART - perhaps WISHART BELSCHES (afterwards Stuart) Sir John, 3rd or 4th\
 Bt. (?1752-1821) of Fettercairn, Kincardine.\
 R.G. Thome The History of Parliament: the House of Commons, 1790-1820\
@@ -6035,8 +6034,8 @@ R.G. Thome The History of Parliament: the House of Commons, 1790-1820\
 right of the baronetcy which he assumed in 1777 on the death of his mother's\
 maternal uncle".\
 Member for Kincardineshire 8 June I797-I806. Clerk for admission of nottars\
-(S) until 1807; baron of Exchequer (S) 1807 - to his death. Died 4 Dec.1821.\
-5. James Mill (1773~1836), historian and economist.\
+(S) until 1807; baron of Exchequer (S) 1807 - to his death. Died 4 Dec.1821.
+5. James Mill (1773~1836), historian and economist.
 6. BODDINGTON, Samuel (1766-1843) of St- Helen's Place, London and 31 Upper\
 Brook Street, Mdx.\
 Member for Tralee 17 Jan.1807 - I815. Membership of the King of Clubs\
@@ -6048,10 +6047,10 @@ History of Parliament: the House of Commons, 1790-1820 (London I986).\
 .138\
 7- DYSON - possibly either J. Dyson Esq., of 11 New Palace Yard, Westminster\
 or Samuel Dyson Esq., of 28 Leicester Square, both listed in Boyle's Court\
-Guides 1820-1.\
+Guides 1820-1.
 8. HUME, James Deacon (1774-1842) Free Trader; consolidated customs laws into\
 ten acts 1825. Member Political Economy Club 1834-1841. Joint Sec.\
-Board of Trade 1828-40.\
+Board of Trade 1828-40.
 9. Viscount Castlereagh. Foreign Sec. 1812-1822. Castlereagh was Irish\
 Secretary in 1798, at the time of the Irish Republic, and perhaps largely\
 responsible for it.\
@@ -6104,12 +6103,12 @@ the returns of rain and sunshine. He said, "Take care, thou\*It be\
 dished" and truly he was right, for the whole of this week has been\
 beautifully fine, though the moon has been returning from the South\
 ever since the 30th January.\
-Footnotes-\
+Footnotes-
 1. Sir Robert Harry Inglis (I786-I855). He had succeeded\
 as 2nd Baronet on 21st August 1820; he has been\
 previously referred to in this Journal as Mr. Inglis.\
 He was called to the Bar on 8th June 1818, but did not\
-practise.\
+practise.
 2. Stamford Hill was where Joseph Janson lived. Halsey\
 Janson lived there later.\
 ~ I —\
@@ -6148,8 +6147,8 @@ in England. He thinks that the fall in the last two years has been\
 general in all parts of Europe, but the same was not the case with the\
 fall in 1814 and 1815- Wednesday morning walked over to Ewell to meet\
 the Stage. Rode outside with\
-Footnotes -\
-1. Elizabeth (b.l?98) a daughter of Wm. Foster Reynolds.\
+Footnotes -
+1. Elizabeth (b.l?98) a daughter of Wm. Foster Reynolds.
 2. William Foster Reynolds, Quaker Merchant and owner of Carshalton\
 House.\
 Mr. Grant Ricardo Plan of New Works\
@@ -6170,7 +6169,7 @@ another.\
 Sunday, February 11th 1821\
 Dilectus Graecarum Sententiarum S 8 and 9\
 Sismondi's Italian Republics C72\
-Edinburgh Review No. 68.\
+Edinburgh Review No. 68.
 - 1 3 4 -\
 141.\
 The reading of Say's and Sismondi's new works has awakened an inclination\
@@ -6236,7 +6235,7 @@ States that nearly one half of the population of France may be computed to\
 belong to the class of landed proprietors p.5. We are apt to attribute\
 this great subdivision of property to the sale of national domains, and\
 emigrant estates during the revolution. But A. Young says in his Travels\
-Mai thus and Godwin Constitution of Finance 142.\
+Mai thus and Godwin Constitution of Finance 142.
 - —\
 .142\
 in France, that previous to the revolution the land was very much sub-divided,\
@@ -6268,7 +6267,7 @@ Mathematics, but either from the absurdity of the author, or from my own\
 stupidity, or want of previous knowledge of his mode of reasoning, I find them\
 mostly beyond my comprehension. I have, however, succeeded in working the\
 problems arithmetically, not a very scientific mode.\
-Footnotes-\
+Footnotes-
 1. Collectana Graeca Majora - designed for the use of academic youth with\
 philosophical notes partly collected, partly written by Andrew Dalzel, M.A.\
 Pub. by Cadell Edinburgh 1826. The first preface is undated; the preface to\
@@ -6278,13 +6277,13 @@ It seems to have been a popular work with fairly frequent editions and\
 several people contributing to the notes.\
 The 1826 edition is in two volumes. The first contains Historical Extracts,\
 Speeches, Philosophy, Miscellaneous and Critical; the second Heroic,\
-Trajedy, Bucolic, Lyrics, Hymns, Sententiae and Selected Epigrams.\
+Trajedy, Bucolic, Lyrics, Hymns, Sententiae and Selected Epigrams.
 2. Demosthenes lived 384-322 B.B. He left a large number of speeches\
 of which the "Philippics" are the most famous; they were delivered\
-during the years 35I-340 B.C.\
+during the years 35I-340 B.C.
 - I ?>G -\
 143\
-Homer; probably his "Iliad" and his "Odyssey".\
+Homer; probably his "Iliad" and his "Odyssey".
 3. Belzoni, Giovani Battista: Narrative of his Operations and Recent\
 Discoveries within the pyramids, temples, tombs and excavations\
 in Egypt and Nubiaj pub. John Murray, London 1820. (See also\
@@ -6299,7 +6298,7 @@ language.\
 Yesterday in investigating the 10th Theorem, I discovered, or\
 fancied that I discovered, a fallacy in Hutton's reasoning, and made out to\
 my own satisfaction, that the Proposition (viz. that "all the Parallelograms\
-circumscribed about an ellipse are equal to each other") is true in only one\
+circumscribed about an ellipse are equal to each other") is true in only one
 - / - ^ V —\
 out of the innumerable cases which the terms of the proposition admit.\
 Surely this is a strange thing if I am right, a mistake in so elementary\
@@ -6356,7 +6355,7 @@ whether any, and what increase has taken place in the rate of policy stamps\
 during this period, it will furnish a view of the increase of property\
 insured, and if the property insured be supposed to bear the same\
 proportion as formerly to the property insurable, it will give a pretty\
-correct view of the increase of National Wealth.\
+correct view of the increase of National Wealth.
 - i\
 146.\
 Long on Sales of Personal Property\
@@ -6388,11 +6387,11 @@ as described in the contract, or as shown in the sample produced, vitiates\
 the argument altogether. See Hibbert v. Shee p.128 and Yates v. Pym p.126.\
 Now in the sale of sugar by sample, which was the first of these cases, it\
 is impossible that the colour of the sample should accurately\
-Footnotes-\
+Footnotes-
 1. George Long (1780-1868). Police magistrate. Barrister\
 Grays Inn 1811. Magistrate Great Marlborough Street police court\
 1839-41. Recorder of Coventry 1840-42. Magistrate Marylebone\
-Police Court 1841-59. Pub. legal works.\
+Police Court 1841-59. Pub. legal works.
 2. Maria Etigworth (I767-I849); "one of our best painters of national\
 manners". Started writing approx. 1800. According to Chambers\
 Literature, "In 1822 she returned to her course of moral\
@@ -6409,7 +6408,7 @@ Accordingly, the custom of the dealers in those trades had established\
 the very equitable and rational arrangements, that a fair allowance\
 should be made to the purchaser for any accidental defect of this kind\
 which might be discovered after the bargain was completed, and that he\
-should not be permitted to avail himself of subsequent fluctuations in\
+should not be permitted to avail himself of subsequent fluctuations in
 - I 3 C ) -\
 14?.\
 the market to rid himself, by chicaning on the quality, of a disadvantageous\
@@ -6473,7 +6472,7 @@ the calculations which I may choose to make, particularly those\
 relating to the communication of Heat, and for this purpose Conic Sections\
 do not appear to be exactly required. My chief aim is to acquire a\
 knowledge of Fluxions. But then I doubt whether I should easily comprehend\
-the rules for performing Fluctional operations without a previous knowledge\
+the rules for performing Fluctional operations without a previous knowledge
 - U f O -\
 1^9\
 of the more elementary parts of the science. And I am also desirous of\
@@ -6497,7 +6496,7 @@ carried into execution my plan of throwing the Italian History into the\
 form of a chart. It was very laborious,and consumed more time than I\
 liked to bestow on it. But something much shorter and easier might be\
 contrived on the same principle.\
-Footnote-\
+Footnote-
 1. Actually he does not appear to have remembered it exactly as it\
 was written, which was as followsj "Basima eacabasa enaa irraurista\
 diarba da caeoraba fobor camelanthi". Irenaeus Lib.l. C.18.\
@@ -6533,7 +6532,7 @@ Remaining half of Long on Sales of Personal Property\
 More instances of the absurtj: decisions of the Judges in Long,. on Payments to\
 Agents having a Del Credere 'Commission p.242. At p.245 a curious proof\
 how far Commercial law deserves the name of a system.\
-Footnote-\
+Footnote-
 1. Del Credere - "An agent for the sale of goods who, in consideration\
 of a higher reward than is usually given, guarantees the due payment\
 of the price of all goods sold by him". OSBORN. The Concise Law\
@@ -6568,13 +6567,13 @@ and Holstein. These new alluvial lands are of astonishing fertility. In\
 the department of Landes, it is stated that several villages have been\
 overwhelmed by downs or sand hills thrown up by the sea, which gradually\
 encroach on the land and drive before them pools of water.\
-Footnotes-\
-1. HOGG, James. "Pilgrims of the Sun", a poem. Edinburgh I8I5.\
+Footnotes-
+1. HOGG, James. "Pilgrims of the Sun", a poem. Edinburgh I8I5.
 2. CUVIER, Baron Georges (Jean-Leopold-Nicolas-Frederic-Dagobert)\
 French naturalist (1769-1832) Professor natural history Coll. de\
 France I799. Discours sur la theorie de la ferre, 1825. Wrote\
 many other works. Chancellor U. Paris 1821-27; pres. com. interior\
-1819-1332.\
+1819-1332.
 3. MAREOTIS, a salt lake in Nile delta, cut off by narrow strip of\
 land on which Alexandria stands.\
 Character of the Medici\
@@ -6583,7 +6582,7 @@ I cannot quite agree in opinion with you and Sismondi respecting-the\
 Medici. Indeed his account of the Conspiracy of the Pazzi, including his\
 open apology for assassination, appears to me more objectionable than\
 anything I have before met with in his work. To promulgate the doctrjne\
-that private individuals may justifiably employ the dagger to ria their\
+that private individuals may justifiably employ the dagger to ria their
 - I\
 country of a tyrant, seems to me no less impolitic than the doctrine\
 itself is unchristian; for it tends to convert every absolute sovereign\
@@ -6642,9 +6641,9 @@ archery was in use, for I think I remember to have read of an ordinance of\
 William the Conqueror, commanding yew trees to be planted in church yards,\
 for the purpose of supplying bows to the people. In Lord Holland's park\
 at Ampthill, I learn from Anna R. are some oaks known to be upwards of\
-900 years old.\
+900 years old.
 - I l+lb —\
-Footnotes-\
+Footnotes-
 1. Brougham, Henry. 18th Baron Brougham and Vaux (1778-1868).\
 Galled to Bar. M.P. 1810. Defended Queen Caroline 1820.\
 Championed the cause of a scheme for National education. The\
@@ -6667,7 +6666,7 @@ InQabout a quarter of an hour, the larger stood at gO ; the smaller at\
 78q. In twenty minutes more the larger stood at 78 ; the smaller at\
 73 • In the meantime the wire guard had been put on, which accounts\
 for the reduction of temperature.\
-Footnote-\
+Footnote-
 1. William TITCHEINER, linen draper, silk merchant and mercer. City\
 Councillor.\
 Burgess on the Spirit of the Times\
@@ -6705,11 +6704,11 @@ threatening much, and receiving much; until at length, feeling its\
 ground and perceiving how the deluded world is gone after it, it at\
 once reposeth in its strength and its impudence, and petitions nothing\
 and demands everything". p.40.\
-Footnotes-\
+Footnotes-
 1. BURGES, George; Vicar of Halvergate who wrote; "Reflections on\
 the nature and tendency of the present spirit of the times, in a\
 letter to the freeholders of the County of Norfolk", pp.iv. 362.\
-Norwich I8I9 (2nd ed. 1820).\
+Norwich I8I9 (2nd ed. 1820).
 2. SOLON. Born 6th Cent. B.C. In Athens by 750 B.C. the office of\
 king was, as in some other states, nothing more than a name. The\
 nobles appointed a noble to be leader in war, while another was\
@@ -6787,7 +6786,7 @@ found my recollection of them very distinct.\
 April 16th. Went over to Hampstead, to see A.W. who wishes to enter into\
 a new business, that of a sugar cooper.-^ Overdrawn Mr Buckhead £100, owes\
 surgeon £16. Drank tea at Wm. Home's.\
-Footnots-\
+Footnots-
 1. William Home (b.1785), third son of Anthony Home, so a first\
 cousin of John Barton's.\
 1.\
@@ -6816,18 +6815,18 @@ Shakespeare's Coriolanus\
 April 29th Sunday\
 Mathew C26 to 28 in Greek\
 Sismondi's Italian Republics C101\
-Footnotes-\
+Footnotes-
 1. Haydon's Exhibition. Haydon, (Benjamin Robert) (1786-1846), son of a bookseller;\
 his perusal of Sir Joshua Reynolds's Discourses rendered him an enthusiast in high\
 art. His work "Dentatus" did not receive fair play in its placing in the exhibition\
 which set him at enmity with the Royal Academicians. Several of his pictures were,\
 however, purchased by amateurs at liberal prices. His debts at length consigned him\
 to the King's Bench prison, where he painted his celebrated works of the "Mock\
-Election".\
+Election".
 2. Belshazzar's Feast by John Martin (1789-1854), historical and landscape artist;\
 exhibited R.A. 1812. Belshazzar's Feast 1821. Elected member of Belgian Academy\
-and given Order of Leopold.\
-3. Elizabeth Reynolds (b.1798) a daughter of William Foster Reynolds.\
+and given Order of Leopold.
+3. Elizabeth Reynolds (b.1798) a daughter of William Foster Reynolds.
 4. Joanna BAILLIE (1762-1851); Scottish poetess and playwright. In 1804 pub.\
 "Miscellaneous Plays" including "Rayner", "The Country Inn" and "Constantine Palaeologus".\
 "Constantine Palaeologus"was staged under the title "Constantine and\
@@ -6854,8 +6853,8 @@ It is thirtytwo davs since I came down last from London. It has been rather\
 ary^'idle time, owing to our visitors. I have however read\
 13 Chaps in the Greek Testament\
 9 Chaps of Sismondi\
-Footnotes-\
-1. Probably William Foster Reynolds, brother of Anne Barton's mother.\
+Footnotes-
+1. Probably William Foster Reynolds, brother of Anne Barton's mother.
 2. Esther Reynolds b.l?99 and Marianne Reynolds b.1802, daughters of\
 William Foster Reynolds (I767-I838) younger brother of Anne\
 Reynolds, mother of Anne Barton.\
@@ -6889,8 +6888,8 @@ Mark CIO and 11 in Greek\
 Sismondi's Italian Republics C108 to 110\
 69th No. Edinburgh Review.\
 Agriculture of Holkham by Dr. Rigby '\
-Footenotes-\
-1. Thomas Bigg of Swansea married Susannah Home (I767-I852).\
+Footenotes-
+1. Thomas Bigg of Swansea married Susannah Home (I767-I852).
 2. Belzoni; Giovanni Battista (I778-I823), Italian explorer and archaeologist;\
 born at Padua. Came to England I803. 6'7" tall; lived by\
 exhibiting feats of strength and models of hydraulic engines.\
@@ -6903,16 +6902,16 @@ figures and hieroglyphics. The figures represented a\
 procession, including Ethiopians, Jews and Persians. This is\
 explained in Chron. XXXV. 2 and in Herodotus, who calls\
 Jerusalem, Gadytis, a large city of Syria. (A Million of\
-Facts by Sir Richard Phillips. I859).\
-3. G. Bigg - perhaps brother of Thomas Bigg.\
+Facts by Sir Richard Phillips. I859).
+3. G. Bigg - perhaps brother of Thomas Bigg.
 4. Parry, Edward, Gapt. (later Sir E.); carried out expeditions\
 to find N.W. passage 1818, 1319, 1824 and I827. Although he\
 failed, he discovered much of interest, including much of the\
 Esquimaux. Described his 4 expeditions in separate vols, "which\
 were read with great avidity". ('Die N.W. passage was discovered\
-1847-48 by Sir John Franklin). Chambers Literature 1854.\
+1847-48 by Sir John Franklin). Chambers Literature 1854.
 5. Grampound, Cornwall was defranchised in 1821 for bribery and\
-corrupt practices in I8I9.\
+corrupt practices in I8I9.
 6. Probably Etiward Rigby (1747-1821) physician; practised in\
 Norwich. Mayor Norwich I8I5.\
 Sunday June 10th 1821\
@@ -6936,7 +6935,7 @@ yet printed).\
 Lord Byron's letter on "the invariable principles\
 of poetry".\
 On Monday I returned from Chichester. On Thursday we went to Carshalton\
-House to dinner and returned\
+House to dinner and returned
 - uf.q160.\
 Saturday morning. There I met with a paper of Halley's^'in the abridgement\
 of the Philosophical Transactions' which contained what I have long been\
@@ -6947,17 +6946,17 @@ am not at present master; but hope to make myself so in the course of the ensuin
 winter.\
 I have been many times to Bate's,^'pressing him to finish the apparatus which\
 I ordered in September last, that I might try some experiments on the power of the\
-Footnotes-\
+Footnotes-
 1. Mathew's Diary of an Invalid. Probably John Mathews (1755-1826) physician\
-and poet.\
+and poet.
 2. Lord John Russell, 1st Earl (I792-I878;. An essay on the history of the\
 English Government and Constitution from the reign of Henry VII to the\
-present time. London 1821.\
+present time. London 1821.
 3. Scott John; (Editor of the "Champion" newspaper;: Paris revisited in\
 1815 by way of Brussels, including a walk over the field of battle at\
-Waterloo. London 1816.\
+Waterloo. London 1816.
 4. Lord Byron's Doge of Venice.\
-Marino Faliero of the Doge of Venice - written in Venice after Don Juan.\
+Marino Faliero of the Doge of Venice - written in Venice after Don Juan.
 5. Rev. Wm. Lisle Bowles produced a critical edition of Pope early in the\
 century;later he fell into controversy with Thomas Campbell and in I8I9\
 pub. a pamphlet "Invariable Principles of Poetry". Byron wrote, from abroad,\
@@ -6965,17 +6964,17 @@ to his publishers John Murray a letter which Murray pub. 1821, under the title\
 "Letter to XXX on the R«v. W. L.Bowles' Strictures on the life and writings\
 of Pope." Bowles wrote two more letters and Byron one more; however, as\
 Bowles had written again in a conciliatory manner, Byron asked Murray not to\
-pub. his second letter.\
+pub. his second letter.
 6. Hal ley, almond (1656-!742 _). Discovered proper motions of the stars and\
 periodicity of comets. He financed publication of Newton's "Principia" and\
 saw it through the press. His study of comets published in his "Synopsis\
 Astronomiae Cometicae" in 1705- Discovered the aurora borealis is magnetic\
-in origin.\
+in origin.
 7. Philosophical Transactions of the Royal Society of London (Abridged) Vol.Ill\
 I683-I694 p.576-580. The paper was "On the proportional heat of the sun in\
-all Latitudes, with the Method of Collecting the Same."\
+all Latitudes, with the Method of Collecting the Same."
 8. BATE, Robert Bretsell, 0. and MIM. (fl.1807-43); 17 (later 20/21) Poultry,\
-London. Started business approx..I8I5. 1840 firm became Bate & Son.\
+London. Started business approx..I8I5. 1840 firm became Bate & Son.
 1822. "Bartlett" Bate (possibly Brestsell), optician of the Poultry, took out\
 a patent for improvements in hydrometers and saccharometers....He was celebrated\
 for his nautical instruments, and made an artificial horizon (also made by\
@@ -6984,7 +6983,7 @@ longitude scale designed by D. Thomson (1446;, and in 1840 published the\
 well-known Practice of Navigation by Henry Raper (1681).\
 In I832 his firm was appointed by the Lords Commissioners of Admiralty as\
 their agent for the sale of charts, plans, views, and sailing directions,\
-published under their Lordships' orders. An announcement of this appointment\
+published under their Lordships' orders. An announcement of this appointment
 - h o -\
 LOU.\
 appeared in the first number of the Nautical Magazine, March 1832.\
@@ -7028,9 +7027,9 @@ On Monday I received a note from Joseph Woods, saying that on returning to\
 Newington he found his mother so alarmingly ill that he must give up all\
 thoughts of going with me into Wales. We might therefore have set off on our\
 journey before.\
-Footnotes-\
+Footnotes-
 1. Abernethy, John (1764-1831) Surgeon. F.R.S. 1796. Lecturer on anatomy\
-and physiology College of Surgeons 1814.\
+and physiology College of Surgeons 1814.
 2. Leslie (see footnote for p.73).\
 Departure for Wales\
 the intended time, but Bate had not yet finished the apparatus; keeping me in\
@@ -7057,7 +7056,7 @@ or Turner,^or Glover. I recognised the style of Claude, and Reubens and Sir\
 Peter Lely.' I think too I can generally distinguish the portraits of Vandyck\
 and Holbein. There is in this gallery a very fine portrait of Charles the\
 Twelfth of Sweden, which I remember\
-Footnotes-\
+Footnotes-
 1. Claude French School 1600-1682\
 Vernet French School 1789-1863\
 Turner Eng. School 1775-1851\
@@ -7070,7 +7069,7 @@ Oxford\
 struck me ten years ago; and just by, one of Frederick William of Prussia, which\
 forms a fine contrast to it. One a stupid, unfeeling German in buckram; the other\
 all fire and genius and romance. Revisited also New College, Chapel, Christ Church\
-Hall and Cathedral.\
+Hall and Cathedral.
 - I \< 2 -\
 6th July 1821 Oxford to Woodstock (Marlborough Arms). Visited Blenheim,\
 worse than I supposed, either from report or from recollection. Nothing can\
@@ -7092,7 +7091,7 @@ Shipston (the George).\
 7th July Shipston to Birmingham. Passing through Stratford went to look at\
 the house where Shakespeare lived. The late occupier, said to be a relative\
 of the poet's, was only a renter and has\
-Footnote-\
+Footnote-
 1. Sir John Vanbrugh (1664-1726)\
 been turned out of the house by the landlady, who it seems was covetous of the 164\
 profit which arose from the numerous visitants, and the late tenant has now\
@@ -7196,11 +7195,11 @@ opposite the Inn, on the western side of the river, is a small flour mill,\
 turned by a stream of water so diminutive, that the iron pipe in which it is\
 conveyed cannot I think exceed six inches in diameter. But to compensate for\
 the smallness of the supply of water, „the water wheel is of an enormous size,\
-upwards of 40 ft. across.\
+upwards of 40 ft. across.
 - 1 H —\
-Footnotes -\
+Footnotes -
 1. Soho. N.W. Birmingham? still recognisable area; British Rail's multiple\
-unit servicing point is called Soho Sidings.\
+unit servicing point is called Soho Sidings.
 2. A sale of the furniture in Taw fork, Oxfordshire, was held in May I987,\
 much of which was made for Mathew Robinson Boulton, by the regency craftsman\
 George Bullock, in Boulton\*s workshop, at Soho. Mr. Boulton\*s father,\
@@ -7209,10 +7208,10 @@ engine. The furniture sold for very high prices.\
 3- Tbntine Inn was built by the same group of people who constructed the Iron\
 Bridge; it was opened in 1783 or 1784, 3 °r 4 years after the bridge. The\
 principal inn in the area, it was a staging post for coaches serving the\
-area. It is now known as the Tontine Hotel.\
+area. It is now known as the Tontine Hotel.
 4. The site of the Bedlam Furnaces, constructed in 1757, is incorporated in\
 the Ironbridge Gorge Museum, and the furnaces are at present being\
-excavated.\
+excavated.
 5. The Ironbridge Gorge was the scene of the remarkable breakthrough which\
 led Britain to become the first industrial nation and workshop of the\
 world. Today a most interesting museum, organised by the Ironbridge\
@@ -7254,7 +7253,7 @@ Lord Rodyney's victories, have a majestic appearance.\
 Dined at Oswestry - Winstay Arms - Good and Reasonable. In passing from\
 Oswestry to Llangollen, I looked for traces of Wat's Dike, both which appear by the\
 maps to cross the road. Of the former I\
-Footnotes-\
+Footnotes-
 1. In 1709 Abraham Darby's coke-smelting technique for making iron at Ironbridge\
 led to Britain becoming the world's first industrial nation. Part of the old\
 Woolwich Arsenal wrought iron manufacturing building has been rebuilt at Ironbridge\
@@ -7263,11 +7262,11 @@ which was first perfected in approx. 1749, is starting there in 1987\* This\
 process became obsolete late in the 19th Century when mild steel, produced more\
 cheaply, was used in place of wrought iron. They already have orders for\
 replacement plates for the s.s. Great Britain steamship, originally built with\
-materials produced at Ironbridge in the 19th Century.\
+materials produced at Ironbridge in the 19th Century.
 2. This was the Coalport china works at Broseley, which moved to Staffordshire in\
 I926, now restored as a museum of Coalport. Unfortunately the water wheel did\
-not survive long after 1821.\
-3. He obviously meant BUILDWAS and not Bridgnorth.\
+not survive long after 1821.
+3. He obviously meant BUILDWAS and not Bridgnorth.
 4. The site has been associated with its Roman name, URICONIUM since its foundation\
 as a legionary fortress in AD 57\* the name appears in Claudii Ptolemaie Geographica,\
 ed. C. Muller 2 vols. (Paris I883-I9OI) in ii, 3, 11? the Antonine\
@@ -7377,7 +7376,7 @@ valley between Moel Shiabod and the two Gliders to Snowdon, two lakes\
 just above the house. On arriving, we found there had recently been\
 a good deal of rain, none of which reached us on the road, though we\
 observed the clouds hanging heavily over some of the mountains.\
-Foobnote-\
+Foobnote-
 1. Spelt thus - Gapel Curig - later corrected.\
 Gapel Curig Experiments on Glider Fach 172\
 Saturday, July 14th 1821 The evening yesterday promising fine\
@@ -7419,7 +7418,7 @@ Sunday, July 15th Attended service at the little church just by.\
 The prayers were read in Welch. Mo sermon. The congregation was very\
 small; sometimes, the clergyman told me, as many as I50 attend; but today\
 they were gone to "a school", which I found is held at a neighbouring\
-Methodist meeting. I was a little after time, and the service had\
+Methodist meeting. I was a little after time, and the service had
 - l & l ' -\
 commenced when I entered; the old parish clerk came forward to open\
 for me the door of the only pew in the church - the hour was nine\
@@ -7540,7 +7539,7 @@ Llanberis. Y. Wishfa. Bangor. Carnarvon I77\
 Saturday July 21st To Llanberis, a temperature of a copious spring\
 which issues from the rocks on the north side, near the bottom of the\
 pass of Llanberis - 46 .\
-Monday July 23rd To Llanberis, whence I ascended the back of Snowdon.\
+Monday July 23rd To Llanberis, whence I ascended the back of Snowdon.
 - U p -\
 Tuesday, July 24th Received a letter from Jos. Janson, announcing\
 his arrival, and a few minutes after discovered he was actually in the\
@@ -7569,7 +7568,7 @@ Plas Newydd, numerous crows were perched on the trees or wheeling about\
 in the air. From there J.J. and myself walked to Caer Leb "to see\
 the reported remains of the principal seat of Druid superstition. We\
 x See July\
-Footnote-\
+Footnote-
 1. CASR LEB LLANIDAN\
 An archaeological authority describes it as "an impressive\
 embanked enclosure close to the River Briant". The same authority states\
@@ -7643,8 +7642,8 @@ of which time I renewed the mention of my attachment to Mrs. P.^ ' It\
 is too painfully fresh to record the particulars of our conversation -\
 the result however was that I might write to Susan, and wait in the\
 Highlands for her reply - I therefore wrote as follows -\
-Footnotes-\
-1. Susan Parker\
+Footnotes-
+1. Susan Parker
 2. Mrs. Parker\
 It is with feelings beyond the power of language to express that\
 I once more address the object of my undiminished warmest and tenderest\
@@ -7735,7 +7734,7 @@ the last time, and when I have said all, would willingly begin to say it\
 over again that I might serve to prolong an intercourse henceforth to •\
 cease, perhaps for ever. But if so never in this world, at least I hope\
 to meet you in another, where we shall look back on the cares and troubles\
-of mortality as on a dream. Think of me sometimes with tenderness - and\
+of mortality as on a dream. Think of me sometimes with tenderness - and
 - / 6 a -\
 let me have the satisfaction of believing that your thoughts are sometimes\
 engaged with mine in that mutual intercession by which alone\
@@ -7780,34 +7779,34 @@ blessed promises of pardon and sandtification to penitent mortals, I\
 cease to feel that sickening sensation of weariness and disgust which at\
 other times the contemplation of this world of guilt and misery, and\
 particularly the humiliating consciousness of my own unworthiness, is apt\
-to excite. Let me then meditate a few rules for my future observance.\
+to excite. Let me then meditate a few rules for my future observance.
 1. Let me every morning solemnly renew the dedication of myself»-\
 of all my faculties and all my possessions to the service of God,\
 praying that he would be pleased to direct me how best to employ\
 them, and give me a heart to obey the intimations of his will\
 when discovered.\
-J.B.\
+J.B.
 - the heavy and the weary weight\
 of all this unintelligible world.\
 of pure intelligence and lofty thought\
 Tempered with maiden softness".\
-8\
+8
 2. Let me not be too ambitious or too hasty to do great and visible\
 things in the cause of religion, but carefully to watch and pray\
 for the sanctification of my own heart, trusting that God will\
 in his own time make known to me how I may best employ myself\
 for his seivice. Yet let me closely examine myself that when an\
 opening for usefulness do^s occur, I may not from false shame or\
-mildness, or other like cause, neglect to avail myself of it.\
+mildness, or other like cause, neglect to avail myself of it.
 3. Let me see that I do not neglect the little acts of charity and\
 duty that lie daily in my path, remembering that God measures\
 not our actions by the greatness of their efforts, but by the\
-motive from which they spring.\
+motive from which they spring.
 4. Let me from the beginning commence the good habit of setting\
 apart an hour or two daily for religious reading, prayer and\
 meditation, and at this period and again on the Sabbath, let me\
 examine whether I have made any suitable progress towards a\
-nearer union with God.\
+nearer union with God.
 5. While I would endeavour to avoid the error of indulging in vast 9\
 and magnificent projects, to the neglect of little and hourly\
 duties, I would seek so to arrange the plan of my studies and\
@@ -7821,12 +7820,12 @@ The works which I propose to read and study in the evening autumn\
 and winter are\
 2,\
 1, Newton's Principia. ' ^\
-2, Euler - Introductio in Analysia Infinitorum.\
-3. La Groix Calcul Differential ot Tntegrale\
+2, Euler - Introductio in Analysia Infinitorum.
+3. La Groix Calcul Differential ot Tntegrale
 4. Letters of an American Lady 4"\
-5.. Malthe Bruun's Geography\
-6. Hortus Gramineus Wobumousis ® „\
-7. Mignet, Hirvtoire de la Revolution Franchise\
+5.. Malthe Bruun's Geography
+6. Hortus Gramineus Wobumousis ® „
+7. Mignet, Hirvtoire de la Revolution Franchise
 8. Thucydides ' „\
 9» Young's Farmer's Calendar\
 The formation of this list brings strongly to my mind how far religion is\
@@ -7837,22 +7836,22 @@ difficult to meet with works of this kiyd which engage my attention.\
 Sheppards Thoughts on Private Devotion which I bought accidentally at\
 Chalmers and Collins's shop and which I read at the Bridge of Earn,\
 proved a treasure.\
-Footnotes-\
+Footnotes-
 1. EULER, Leonhard. Introductio in analysia Infinitorum. 2 Vols.\
-Lausanne 1748.\
+Lausanne 1748.
 2. Newton, Sir Isaac (1642-1727) "holds by universal consent the\
 highest rank among the natural philosophers of ancient and\
 modern times". Discovered the law of gravitation, which he\
 showed to affect the vast orbs that revolve around the sun, not\
 less than the smallest objects on our own globe. He explained\
 this in his work in Latin entitled "Philosophia Naturalis\
-Pri- lathematica" pub. I687.\
+Pri- lathematica" pub. I687.
 - I C C —\
 3- La Croix, Silvastre Francois (I765-I843) mathematician, noted\
-for his works on the Calculus.\
-4. Letters of an American Lady - unbraced.\
+for his works on the Calculus.
+4. Letters of an American Lady - unbraced.
 5. BRUUN, Maithe Conrad« Universal Geography 10 Vols. A. Black\
-Edinburgh 1822-1833.\
+Edinburgh 1822-1833.
 6. HORTUS GRAMINEUS W0BURNEHSI3 or an account of the Results of\
 Experiments on the produce and nutritive qualities of different\
 grasses and other plants usnd as the food of the more valuable\
@@ -7870,9 +7869,9 @@ of Edinburgh.\
 London. Printed by B. M'millan, Bow Street Covent Garden.\
 Printers to His Royal Highness the Prince Regent 1816.\
 (Described by the Curator of Woburn Abbey as a fine folio volume\
-bound in brown calf and in very good condition).\
+bound in brown calf and in very good condition).
 7. MIGNET, Frangois Auguste Marie 1 Histoire de la Revolution Franchise\
-depuis 1789 Jusqu'en 1814. Paris 1824.\
+depuis 1789 Jusqu'en 1814. Paris 1824.
 8. Thucydides. T^e first scientific writer of history. With an\
 insight like that of a modern historian, lie traced historical\
 events to their earthly causes in the world of men where they\
@@ -7884,11 +7883,11 @@ in the fall of the Athenian Finpire was received by the Greeks\
 with enthusiastic approval, and has been considered one of the\
 world's greatest classics ever since. Pericles died BC429 and\
 then soon after Herodotus published his .great workj »bout thirty\
-years later appeared Thucydides' work.\
+years later appeared Thucydides' work.
 9. Young's Farmer's Calendar. Arthur Young (T"4l~l820).\
-Ihe Farmers Kalendar. 215th ed. pub. 1862.\
+Ihe Farmers Kalendar. 215th ed. pub. 1862.
 10. Romaine's Life of Faith. Probably Wm. Romaine (173.4-1795),\
-divine, pub. religious treatise and pamphlets.\
+divine, pub. religious treatise and pamphlets.
 11. Sheppards Thoughts on Private Devotion. John Sheppard\
 (1 '85-I879) Thoughts preparative "r persuasive to Private\
 Devotion. (1823).\
@@ -7939,11 +7938,11 @@ land in the parish, so T trust there is little doubt of our succeeding.\
 Sopt. 10th Attended the magistrates meeting accordingly, when\
 General C. withdrew his intention, finding how strong an opposition it\
 was likely to encounter.\
-Footnotes-\
+Footnotes-
 1. Major General J. Gustavus CROSBIE m. Frances only daughter George White\
 Thomas Esq., M.P. for Chichester 178/1-1812, Lord of Manor of Donnington.\
 Resident Watergate House in the hamlet of Walderton within parish of\
-Stoughton, previously residence of G. White Thomas Esq.\
+Stoughton, previously residence of G. White Thomas Esq.
 2. John FINNIX of Stoughton, gentleman.\
 Sunday Sep. 11th 182 5 12.\
 Looking over Lavater's Journal of a Self Observer\*"'when I was at Tottenham\
@@ -7964,11 +7963,11 @@ have engaged my time not unpleasantly - but I lament to find that almost\
 in exact proportion as my attention is agreeably directed to other tilings my\
 capacity for religious exercise is diminished. How much ought I to rejoice that\
 my wishes have not in every instance been gratified and my plans successful.\
-Footnotes-\
+Footnotes-
 1. Johann Caspar LAVATER (1741-1801) author of "Essays in Physiognomy" wrotei-\
 "Secret Journal of a self-observer; or confessions and familiar letters of\
 J. C. Lavater" (Edited by A.P.R.) Translated from the German by P. Will.\
-2 vol. Cadell junior, 1795-\
+2 vol. Cadell junior, 1795-
 2. No doubt Biward Hack.\
 3- Joseph Freeland brother of J. B. Freeland the solicitor; perhaps Henry was\
 his son?\
@@ -8200,8 +8199,8 @@ throughout her illness, expressed an unvarying belief that it would\
 terminate fatally - and has been blessed with the ability to contemplate\
 that event with resignation, showing much calmness and patience, not\
 withstanding great constitutional irritability of temperament.\
-Footnotes-\
-1. Maria HACK\
+Footnotes-
+1. Maria HACK
 2. Thomas BIGG and his wife Susannah (nee Home) younger sister\
 of Elizabeth, mother of John Barton.\
 November 21st 1825\
@@ -8232,7 +8231,7 @@ a\
 The Ordinate GH = MF - CF = (a2-x2)| - (a-b)(a2-x2)| = b (a2-x2)§-\
 a a\
 which the equation for an ellipse\
-Footnote-\
+Footnote-
 1. TOWER ST. SCHOOL - LANCASTRIAN SCHOOL for boys.\
 Dec.5th 1825\
 i have met vrith a severe loss, in the death of my dear nephew\
@@ -8249,7 +8248,7 @@ mind to me on the subject of an attachment which he had formed. -The\
 next day he felt rather unwell - an^ before the end of the week his\
 disorder was pronounced to be Typhus fever, "till, no danger was\
 apprehended till yesterday week, wh^n he was attacked by a sort of\
-fainting fit, followed by violent delirium. Farly on t,b" following\
+fainting fit, followed by violent delirium. Farly on t,b" following
 - i y \ —\
 morning I received a note from his mother - and on going over to\
 Chichester found that he could not, in the opinion of his medical\
@@ -8277,7 +8276,7 @@ Bosanquet to this hour. I am a little amused by your half contemplative\
 way of speaking of our new fashioned liberal ministers, and a little\
 gratified, for in substance I agree with you. They have been led astray\
 by that monstrous utilistic assumption, that national wealth is\
-in itself good - the great sin of Political Economists of all denominations\
+in itself good - the great sin of Political Economists of all denominations
 - and I suspect they have fallen into a mistake of which, with\
 submission, you were once guilty, by supposing that the price of gold\
 affords a correct test of the existence and extent of an over issue of\
@@ -8309,7 +8308,7 @@ of nauseous utilism.\
 But it is not fair to write you a whole letter on subjects which\
 savour so strongly of\
 "The smoke and stir of this dim spot\
-"Which men call Earth"\
+"Which men call Earth"
 - \ ~7 lf~\
 25.\
 Let ine tell you of the occupations pleasures of my peaceful solitude,\
@@ -8319,10 +8318,10 @@ who is almost wild with delight when T. unloose him to take a walk or a\
 ride. Then I have been working great alterations (improvements, I call\
 them), by throwing my garden and orchard into one, and am at present\
 planting a little meadow adjoining, which 1\
-Footnotes-\
+Footnotes-
 1. Dr. Mam Smith (1723-1796). In 1776 pub. his great work on\
 political economy - "An Inquiry into the Nature and Causes of\
-the '.fealth of Nations".\
+the '.fealth of Nations".
 2. John Ramsay McCulloch (1789~1«64) Statistician and political\
 economist. Pub. "Principles of Political Economy" I825.\
 Prof, of Political Economy at London University 1828-1.332.\
@@ -8397,7 +8396,7 @@ foe A-A^zil JXL'\
 V\
 EG - L 4 ^ i n ) and since S\
 V ( V\
-fall to require the velocity of the projectile at E\
+fall to require the velocity of the projectile at E
 - KH + HE = KE\
 the space through which a body must\
 ILf, - K T f J X ^ + x;\
@@ -8421,7 +8420,7 @@ Investigation\
 12 to 3 History and first\
 Mignet Revolution Franchise\
 After dinner\
-After tea\
+After tea
 - Ride 1.\
 Mair 'and Xenaphon' 2.\
 If any letters to write, or accounts to settle, let it be done at twelve o' c l o c k ,\
@@ -8433,10 +8432,10 @@ to prove that d^v + d^v = o, if v = acnX Cos. ny - ^ as stated in\
 dx2 dy 2\
 2 2\
 5? I did not at this time understand the notations confusing dx with d.x.\
-Footnotes-\
+Footnotes-
 1. Mair John (1810-1802). Orientalist. Founded Sanskrit and Comparative Philosophy\
 professorship, Edinburgh 1862. Pub. an Introduction to Latin Syntax $\
-a new edition with additions by Alex. Stewart pub. Edinburgh I83I.\
+a new edition with additions by Alex. Stewart pub. Edinburgh I83I.
 2. Xenophon. (c.435"354 B.C.) Greek historian and essayist and military\
 commander. He has left some 14 works including "Anabasis", and works on\
 hunting and horsemanship. He commanded the Greeks in many campaigns,\
@@ -8465,15 +8464,15 @@ refuge in prayer, at first with little relief, but after a time my feelings\
 became more calm, and more intelligible. I was able to pass the greater part\
 of the evening in serenity, and to arrange some plans for a more systematic\
 division of my time than I have followed of late.\
-Footnotes-\
+Footnotes-
 1. Hazlitt, William (1778-1830); pub. a metaphysical treatise on\
 "The Principles of Human Action"; "Characters of Shakespeare's Plays";\
 "A view of the English Stage"; 2 vols of "Table Talk"\
 (182.1-1822) in which he attacked Shelley; "Spirit of the Age",\
-besides others, and his most elaborate work a "Life of Napoleon".\
+besides others, and his most elaborate work a "Life of Napoleon".
 - ( 7 7 —\
 Chambers Literature 1854 - "One of the most remarkable of\
-the miscellaneous writers of this period".\
+the miscellaneous writers of this period".
 2. Seat of Sir Harry Featherstonehaugh, Bart.\
 I have been rather elated by discovering, or fancying that I have\
 discovered, within these few weeks, the true expression for the central\
@@ -8498,9 +8497,9 @@ with Mr. and Mrs. Freeland, told me that Dr. Sanden intends to argue\
 this point with me. I have this morning made some calculations\
 respecting the force of attraction of a mountain as compared with the\
 force of the wind. See next page -\
-Footnotes-\
+Footnotes-
 1. FOURIER, Jean Baptiste Joseph, Baron de (I768-I830), French\
-mathematician.\
+mathematician.
 2. Halsey Janson.\
 Let G be the position of a cloud,\
 suspended at an uniform elevation\
@@ -8537,7 +8536,7 @@ V 32-\
 Force of attraction towards D " »^ - j , U.\
 4 1 s T t r\
 .v-\
-Force of attraction towards A = 3 2 I? 6 ^ x \J - K V 4\
+Force of attraction towards A = 3 2 I? 6 ^ x \J - K V 4
 - i l V 32- 3\
 Now if we take the semi diameter of the Earth ^ V , its solid content = 33«\
 h hv \*\
@@ -8548,7 +8547,7 @@ Thence the attraction of the mountain is to that of the I&rth\
 as " X I I ' oras X v / T ^ > V.\
 51 A V \* 27^\
 Now if we assume that the height of the mountain = 1 milej its half Base = 1 mile\
-and y , the semi diameter of the Earth = 4,000 milesj\
+and y , the semi diameter of the Earth = 4,000 milesj
 - n c i -\
 Thence-the attraction of the mountain is that of the Earth as 1 to 46770•\
 Now the attraction of the Earth is measured by the initial velocity of a\
@@ -8603,9 +8602,9 @@ Lacroix 1 Vol.1 p.l to 64 of introduction\
 Xenophon Cyropaedia' p.l to 76.\
 Some of Muir's Latin Exercises - about a page a day, ending p.100.\
 Gilpin's Life of Latimer SI to 7.\
-Footnotes-\
+Footnotes-
 1. Xenophon. "The Cyropedia or Institution of Cyprus". Many editions in\
-English from 1552.\
+English from 1552.
 2. Rev. Wm. GILPIN (1724-1804) Vicar of Boldrei in the New Forest,'Hants.\
 Author; advanced educationalist. Life of Latimer pub. 1755.\
 Jir\
@@ -8630,7 +8629,7 @@ any particular mode of worship, but in attention to that which is, as\
 ought to be, the end of them all, and that the spirit of formality consists\
 in attaching an undue importance to the means of grace. and in\
 particular in the wish to impose on others what we find or imagine to be\
-best for ourselves. It is not very certain, I think,\
+best for ourselves. It is not very certain, I think,
 1. TUKE, Samuel (1734-135?)\
 Son of Henry (1755-1814)and Mary Maria Tuke of York. In 1810 he\
 married Priscilla Hack (1786-1323) daughter of James (I758-I829)\
@@ -8653,7 +8652,7 @@ spiritual guide, and those who stressed the importance of the\
 Scriptures. Crewdson declared the doctrine of the "Inner Light"\
 to be unscriptural and a "delusive notion", and said that it was\
 a great "error" to believe that silence and stillness were essential\
-to true worship.\
+to true worship.
 - 1 S t -\
 37.\
 that the same spiritual regimen suits every mental constitution, any\
@@ -8731,9 +8730,9 @@ in, were I not conscious that I do in fact represent the sentiments of a\
 great majority of the freeholders of Sussex. (Cries of no. no.) - with\
 regard to those resident in the City of Chichester, this sufficiently\
 appears from the Poll Book. For of those freeholders\
-Footnotes-\
+Footnotes-
 1. Sir Godfrey Vassal Webster of Battle Abbey, Sussex.\
-6th Baronet, d. 1353-\
+6th Baronet, d. 1353-
 2. William Stephen POYNTZ, II.P. for Chichester I823-30.\
 three fourths voted for Mr. Cavendish1""and three fourths of that three\
 fourths gave plumpers. With regard to the freeholders in the neighbouring\
@@ -8761,7 +8760,7 @@ Country, what name shall I give to such a man? What name softer than\
 that of traitor? Is there anyone who seriously believes, that the\
 national welfare can be truly promoted by such a system of organised\
 dishonesty as this? Never will I\
-Footnote-\
+Footnote-
 1. Probably Charles Compton CAVFJiiWSH, son of Lord George CAVENDISH.\
 believe such a slander upon the author of our being as that he has made\
 the deliberate violation of those principles of rectitude which he has\
@@ -8776,7 +8775,7 @@ the higher or more influential class of society, must tend to foster the\
 growth of that great moral disease, that leprosy of selfishness,, with\
 which we are already but too deeply taintedt and in so doing inflict a\
 deeper and more incurable wound on the national prosperity, than all the\
-wars, and all the taxes, and all the other national calamities which can\
+wars, and all the taxes, and all the other national calamities which can
 - I\
 115.\
 occur in three centuries together. For if there is one thing which\
@@ -8861,12 +8860,12 @@ me vrhere to find the Orchis Oonoosea and Api^era. ^'on Bow Hill '. In\
 the evening we looked over my collection of foreign dried plants. I felt\
 relieved in some measure by retiring into these simple pleasures.\
 Footnotes-\
-_ ^ ) 1 •\
-1. He presumably mistook the date.' It must have been 17th June.\
+_ ^ ) 1 •
+1. He presumably mistook the date.' It must have been 17th June.
 2. CORBYN JANSON. Presumably offspring of Thos. Home Janson (b.1735)\
-and Sarah Corbyn.\
+and Sarah Corbyn.
 3. Anne Pratt in "Flowering Plants of Great Britain" names them as\
-Gymnadenia Conopsea and Orchis Apifera.\
+Gymnadenia Conopsea and Orchis Apifera.
 4. Horsfield's History of Sussex includes Appx. No. II on BOTANY\
 (19 large pages) by Thomas Henry Cooper F.L.S. He states that\
 the plants of the lower parts of the country correspond to those\
@@ -8897,13 +8896,13 @@ night by the Telegraph to London.\
 25th. Meeting of Executors at Acre Lane. In the evening walked to look\
 at some houses lately erected on the Copyhold land at Stockwell.\
 Met E. florae in my way and called on his mother.\
-Footnotes-\
-1. William Foster Reynolds and hie daughter Elizabeth.\
+Footnotes-
+1. William Foster Reynolds and hie daughter Elizabeth.
 2. Thomas and Susannah Bigg - see footnote to page 21 of this vol. of his\
-Journal.\
-3. Joseph Janson\
-4. Alex Jeseup - probably Bernard Barton's father-in-law.\
-5. Bernard Barton and daughter Lucy.\
+Journal.
+3. Joseph Janson
+4. Alex Jeseup - probably Bernard Barton's father-in-law.
+5. Bernard Barton and daughter Lucy.
 6. Mward Home, nephew of John Barton's mother.\
 July 35th 1826. In London - Visited the paintings from Carlton House, now\
 exhibiting at the British Gallery. I do not remember to have seen a less\
@@ -8926,11 +8925,11 @@ Spring's early smile had waked a flower\
 That drank with joy her fragrant breathj\
 But winter soon resumed his power,\
 And doomed its opening scents to death\
-Footnotes-\
-1. L.L. - probably Little London, Chichester.\
+Footnotes-
+1. L.L. - probably Little London, Chichester.
 2. T.S. - presumably Thomas Smith\
-3« Maria Hack's second son, John Barton Hack.\
-4. J.B.H. - John Barton Hack\
+3« Maria Hack's second son, John Barton Hack.
+4. J.B.H. - John Barton Hack
 5. Belly Taylor (1795-1872), authoress» Sister of Edgar Taylor.\
 That flower its head no more can raise\
 And though its foliage still is green,\
@@ -8955,12 +8954,12 @@ September 2nd 1826 48\
 I have been thinking that instead of employing the general term of an\
 infinite series, it might be convenient sometimes to make use of the expression\
 which denotes the relation between two Consecutive terms - thus\
-General Term Proposed Expression Generating Function\
+General Term Proposed Expression Generating Function
 - ,T\
 -4-t / —-X_\
 -f-\
 / , -Z. , y-^\
-A\ 1\
+A\ 1
 + X " ^ - 2-X . CcS\
 /. Z .3. . H sH / /H— '\
 2- L\
@@ -8980,7 +8979,7 @@ X\
 I\
 Now the general term of this Series is and the relation between the Several\
 Consecutive terms = I X\
--ti\
+-ti
 - IS 7 —\
 Also X - J E + -XZ-\
 3 4-\
@@ -9017,12 +9016,12 @@ Generating P n ^ ? "\
 (\
 September 4th 1826\
 In addition to the preceding expressions, I may set down the following\
-Qengral Terms Ratio of SimnesBive Terms\
+Qengral Terms Ratio of SimnesBive Terms
 - / • 2 . 3., .\
 --frw ^ " t — 1 3 • • ^ ~ ~ I ^\
 / . -2- .'2,, r ^\
 ^ ^ — . > ^ - ^\
-C ' ^ y\
+C ' ^ y
 - (\
 •X\
 a\
@@ -9031,7 +9030,7 @@ o .\
 / - ^ )X\
 (W^ - -a- ) • » - s u . ^ i\
 50.\
-/. Z .7 0 -4-H — 2—\
+/. Z .7 0 -4-H — 2—
 2. 3> » , A\
 4^-h/\
 I\
@@ -9099,7 +9098,7 @@ powers of application progressively increased and I hoped they would go on\
 increasing} but since that time I fear I must say they have been progressively\
 diminishing. If the vexation of my recent loss, together with the\
 deliverance from a subject of uneasiness, should have the effect of\
-restoring those powers, it will prove a blessing indeed.\
+restoring those powers, it will prove a blessing indeed.
 - i g q —\
 Phenomena of Springs\
 Nov. 28th 1826\
@@ -9147,7 +9146,7 @@ November to the end of March, does not exceed about 5k inches. To say\
 nothing then of the evaporation during the same period, is it credible that\
 5i inches of water poured on the surface can raise the level of the springs\
 below 45 or 46 feet.\
-footnotg-\
+footnotg-
 1. Luke Howard (1772-1864) Pioneer in Meteorology. Pub. "Climate of\
 London" 1818-1820 and enlarged 1830.\
 3rd. The same theory will furnish a solution of the wetness of the surface 56.\
@@ -9157,7 +9156,7 @@ springs never cease to flow, even in the driest seasons. This phenomenon\
 has long excited my admiration, and I formerly supposed that the summits of\
 mountains must be habitually colder than the surrounding air - causing a\
 perpetual condensation of moisture upon them - and during my stay in Carnarvonshire\
-made many trials to discover if this is really the case, but was\
+made many trials to discover if this is really the case, but was
 - n o -\
 disappointed in my expectations as my Journal shows - and the fact remained\
 a mystery til] this hypothesis suggested itself to my mind, as it is well\
@@ -9195,7 +9194,7 @@ the day by reading, meditation, and prayer.\
 It is a depressing situation in which I am placed. With regard to\
 spiritual sympathy and society I am almost as much alone as Henry Martyn\
 in the centre of India.\
-Footnote-\
+Footnote-
 1. Henry Martyn (1781-1812) Missionary. Translated New Testament and\
 Prayer Book into Hindustani.\
 This is perhaps the consequence of my own blamable fastidiousness.\
@@ -9223,7 +9222,7 @@ Is it not possible that the taste may be revolted by the littleness of\
 irreligion, when the heart is not pained by it? And may not the very\
 same fastidiousness lead me to dislike the company of sincere Christians,\
 if they happen to be narrow in their views? But\
-Footnote-\
+Footnote-
 1. Rhoda Hack, wife of Thomas Hack, see footnote to p.137 of this Vol.\
 of his Journal.\
 if I find myself fretted and thrown out of composure by intercourse with 59•\
@@ -9250,7 +9249,7 @@ of the Mechanics Institute of Chichester about the beginning of last month.\
 I found this an interesting employment and I think it has done me good by\
 contributing to revive ray love of study. Jan 4th 1827 - Twenty three feet\
 of water in the well today. Feb 5th. The very same height.\
-Footnote-\
+Footnote-
 1. Hannah More (I745-I853). Religious writer. Issued series of cheap\
 tracts called "Cheap Repository Tracts" led (1795) to formation of\
 Religious Tracts Society.\
@@ -9270,7 +9269,7 @@ Brown's Observations on the distribution of plants.\
 Wildenow's Observations on the difference between the Vegetation of Extratropical\
 Regions in the Northern ^cd Southern Hemispheres.9'\
 De (Jandolle's Memoir on the Geography of the Plants of France. j|\
-Boue's Ihesis on the Geography of plants, particularly those of Scotland".\
+Boue's Ihesis on the Geography of plants, particularly those of Scotland".
 - I l l\
 Linnaeus or Linne, Carl (1707-1778), a Swede; founder of modern\
 botany.\
@@ -9306,11 +9305,11 @@ of Scientific Biography I972 U.S.A.)\
 Brown, Robert (1773~1858), botanist, educated Aberdeen and Edinburgh;\
 naturalist to Capt. Mathew Flinder's (1774-1814) Australasian expedition\
 I8OI-5. Commissioned to circumnavigate Australia pub. "A voyage\
-to Terra Australis 1801-1803", 1814.\
+to Terra Australis 1801-1803", 1814.
 9. Wildenow, Carl Ludwig, German naturalist. (176.5-1812). prof, natural\
 h'.otory Berlin 1798. Held that plant geography reveals hictory of\
 plants. 1st to appreciate essential unity of Hydropterldeae\
-(Fllicineae).\
+(Fllicineae).
 10. Gandolle, Augustin Pyramus dej wrote several works, including with\
 Jean Baptiste Pierre Antoine de MONET DE LAMARCK - "Synopsis plantarum\
 in flora Galllea descriptarum", Paris I806, and another edition\
@@ -9385,7 +9384,7 @@ in 1810 - 3091\
 He finds the proportion of births in the last ten years J1.6 and of\
 1\
 marriage 232.\
-Footnote-\
+Footnote-
 1. Abram Rawlinson BARCLAY (1793-1845). Edited Letters of E^rly Friends\
 1841| Letters of John Barclay (A.R.B.'s brother - I797-I838), 1841f\
 and an edition of William Penn's A Testimony to the Truth of God and\
@@ -9478,9 +9477,9 @@ a good plan 1 only taking care to leave him just a maintenance at all events.\
 W.A. asked me how much I thought he might like, I named 10/- per week. He\
 said he would undertake to make it 15/-• I thought myself very fortunate in\
 finding such a situation for my poor laddy.\
-Footnotes-\
+Footnotes-
 1. Robert Forster of Tottenham; a prominent member of the British ard Foreign\
-School Society.\
+School Society.
 2. William Al l e n w a s treasurer of the BFSS; a great philanthropist.\
 115.\
 "Geography of Plants" - Mr. Hughes - Irvino\
@@ -9507,22 +9506,22 @@ of far inferior character. Of his manner I would only say that it is fitter\
 for the theatre than the pulpit. As to the matter of the discourse, it\
 appeared to me very fantastical, and not very scriptural. The principal\
 subject was the suffering of our Saviour during the time of his\
-Foo Lnotes-\
+Foo Lnotes-
 1. Friedrich H. Alexander Baron von Humboldt. Humboldt de Distributione\
 Geographica Plantarum, secundum coeli temperiem et altitudinem montium\
 Prolegomena, 8°, Paris 1817. (Handwbrterbuch zur Geschichte Der Exacten\
-Wissenschaften, gesammelt von. J.C. Poggendorff, Leipzig I863)•\
+Wissenschaften, gesammelt von. J.C. Poggendorff, Leipzig I863)•
 2. Expedition to the Congo 1816, commanded by James Kingston Tuckey\
 (1776-1316) Cdr. R.N. and explorer. Died of exhaustion but left a\
 narrative. R. Brown wrote Appendix III to the report which deals with\
-botany. Ref. R. Brown see footnote 3 to p. 60.\
+botany. Ref. R. Brown see footnote 3 to p. 60.
 3. Linnaean Society of London pub. Transactions S e r . l . 1791-1875\* Vols. 1-30.\
-and other serials later.\
+and other serials later.
 4. Horticultural Society(of London), pub. Transactions 1810-1848. (See\
-British Union Catalogue of Periodicals).\
+British Union Catalogue of Periodicals).
 5. Loddiges' Nursery. Conrad Loddiges & Sons at Hackney. Run by Conrad\
 Loddiges (c,1739"\*l826) until his death when taken over by his eon George\
-Loddiges (1734-1846). It folded in 1860.\
+Loddiges (1734-1846). It folded in 1860.
 6. IRVING, Edward (1792-1834), Scottish divine and mystic. I8I9 appointed\
 assistant to Dr. Thos. Chalmers at St. John's Glasgow. 1322 called to\
 Caledonian Cburch, Hatton Garden. The title of Catholic Apostolic\
@@ -9577,9 +9576,9 @@ quietly till Monday, this being Sat. evening.\
 Sunday March 18th After breakfast walked with Gilpin to the school,\
 passing in our way through the village, which has a sweet tranquil air of old\
 fashioned simplicity,\
-Footnotes-\
+Footnotes-
 1. This space was left blank.\
-\*\
+\*
 2. From a Description of the Plan and Objects of the Rural Colony at\
 Lindfield pub, in 1814.\
 This experiment was started in |.825 by John Smith and Wm. Allen, "with a
@@ -9675,7 +9674,7 @@ behind - no expense spared - as may be supposed from Green's saying that the\
 establishment has cost £7000, and stands the philanthropic undertaker in £500\
 per annum, a great part of this sum however is said to have been squandered\
 unnecessarily by the builder.\
-Footnote-\
+Footnote-
 1. Ann Maria Bradshaw (1001-1862). Actress .and vocalist, nee Tree.\
 Retired 1825.\
 March 19th, 1827 -After breakfast went again to the School with Gilpin,\
@@ -9710,7 +9709,7 @@ sixteen, with no other recommendation, that I could discover, for such a post,\
 except that he happens to be the son of Wm. Allen's coachman. In fact, the\
 number of boys has declined - as Green told me, from about 90 to 60. On\
 neither of the days which I was there did the number present exceed 40.\
-Footnote-\
+Footnote-
 1. Gilpin no doubt proved his worth, for in the Description of the Plan and\
 Objects of the Rural Colony at Lindfield pub. in 1834 is noted - "These\
 schools, which have now been in operation about eight years, have\
@@ -9720,7 +9719,7 @@ Sunday April 8 Every succeeding Sunday have I to lament my dulness of heart;\
 my insensibility to spiritual things; yet, blessed be God, when the period of\
 evening prayer arrives I have very seldom failed to experience the divine\
 influence on my soul. But I make no progress. My last return from Scotland\
-vwas an era of good - which was confirmed and sealed, as it were, by the\
+vwas an era of good - which was confirmed and sealed, as it were, by the
 - 2 o l —\
 adoption of my present plan of having the children from the neighbouring\
 cottages on Sunday evenings, exhorting them and praying with them, notwithstanding\
@@ -9733,7 +9732,7 @@ some little good, either temporally or spiritually - Another, to provide\
 diligently a succession,of religious reading. A month or two ago I read\
 some of Mrs. Sherwood's 'and her sister's little tales with edification\
 and with pleasure.\
-Footnote-\
+Footnote-
 1. Mrs. Mary Martha Sherwood (I775-I85I) daughter of George Butt.\
 Married Gapt. H. Sherwood I803.\
 Good Friday April 13th 1827\
@@ -9757,7 +9756,7 @@ fire to some heaps of furze and bushes on the top of Bow Hill, near the\
 tunnel - and as I came out from Stoke Park, I saw the smoke pouring down\
 the steep face of the hill into Kingly Bottom in a well defined stream\
 which reminded me of the appearance of the Staubach in the Valley of Lauterbrunnen.\*\
-Footnotc-\
+Footnotc-
 1. Switzerland near the Jungfrau, waterfall dropping 980 ft. in the\
 Canton of Bern.\
 April 24 1827 In the 1st and 2nd numbers of a Revue Modicale. published\
@@ -9790,7 +9789,7 @@ exhibition in 1019 des produits de\
 107 36\
 48 17\
 293 107\
-Footnobe-\
+Footnobe-
 1. Probably DUPIN, Francois Pierre Charles (1784-1873) who wrote\
 extensively " on economics, mathematics, science and military\
 and naval matters. He was created Baron in 1824.\
@@ -9822,7 +9821,7 @@ she remained motionless till she again heard the sound of the scythe, when\
 she flew up and I discovered she had 12 eggs under her. Thinking there would\
 be no chance of her hatching them in such a situation, I took the eggs and\
 put them under a hen, which however did not sit on them and they were all\
-spoiled. Two partridges haunted the spot every evening for sometime afterwards\
+spoiled. Two partridges haunted the spot every evening for sometime afterwards
 - the unfortunate parents as I suppose of the intended birds.\
 Three young starlings were taken about the same time by my gardener\
 from a nest under the eaves of his cottage; two of them he kept in a cage\
@@ -9835,7 +9834,7 @@ abiding conviction, founded on long experience, that an industrious application\
 to philanthropic pursuits or to the improvement of the mind, goes\
 hand in hand with tranquillity and happiness, yet do I suffer lassitude and\
 inactivity almost daily to creep over me. I cannot think without grief of\
-the manner in which this last three or four years of my life have been wasted.\
+the manner in which this last three or four years of my life have been wasted.
 - z 0 3 -\
 Sunday 22 July\
 115.\
@@ -9852,7 +9851,7 @@ Ho is just now on a three weeks excursion to Scotland. I have sent by him\
 a copy of Miss Taylor's "Sabbath Recreations to Ann Chalmers and the same to\
 Janet Gordon, two little girls, daughters of the doctors, with a letter to\
 each of the\
-Footnote-\
+Footnote-
 1. Helen Taylor (1818-1855) writer of religious works for children.\
 doctors themselve. I have ordered a third copy for the purpose of sending 79-\
 it to Susan Parker on the lSth August and last night composed the following\
@@ -9918,7 +9917,7 @@ of truth, and prepare the way for an indefinite progress in the investigation\
 of this inberesting subject. His inquiries concerning the derivation of\
 particular words in our own or in other languages arc chiefly valuable as\
 illustrations of those general principles which form the essential part of\
-his work; and those writers who imagine\
+his work; and those writers who imagine
 1. The "Diversions of Purley" by John Home Tooke (1736-1812) the son of a\
 poulterer named Home who had added the name of his friend William\
 Tooke to his own in 1732. He published E/T6C\* TTT^POC VT(& or the\
@@ -9972,7 +9971,7 @@ which goes before.\
 There is a curious chapter in Aulus GeLlius"1",' where the author, after\
 ffuncrating various significations of the Latin pro, concludes by saying\
 thai in hi3 opinion "whoever imagines these words to be altogether\
-rjKjtootej-\
+rjKjtootej-
 1. Avlus Gellius b. c.A.D.130. Latin author and grammarian j composod\
 nilsoellany entitled "Moctes Atticae" in which are preserved many\
 fragments of lost works.\
@@ -10061,7 +10060,7 @@ home to Ann Gravely to be reared, thinking it would be trodden on by the\
 cattle or killed by some mischievous boy if it remained on the grotuid\
 unfledged. Burton assured us it would end by "devouring its feeder", viz.\
 the titlark stepmother.\
-Footnote-\
+Footnote-
 1. BOWLEY Farm,SOUTH MUNDHAft, PAGHAM, which belonged to James Hack.\
 Iiorsfield's History of Sussex lists James Hack as one of the\
 principal land proprietors of Pagham parish.\
@@ -10326,14 +10325,14 @@ Avowal of Daubuisson\
 800 square miles of Trap in Ireland\
 Trap rocks in Hebrides, Perth,\
 Edinburgh.\
-Foot.notes-\
+Foot.notes-
 1. T'rap Rocks.\
 Werner (1750-1817) founder of Mineralogy and Geology as modern sciences, in\
 about I78O classed rocks into primitive (as granite, mica-slate and clay-slate);\
 transition, highly inclined like the primitive; secondary (floetz or flat strata)\
 more horizontal. Trap-rocks, which resemble lava, were referred to Volcanoes,\
 but in general Werner referred to water.\
-(A Million of Facts by Sir Richard Phillips I859).\
+(A Million of Facts by Sir Richard Phillips I859).
 2. Cave at Staffa.\
 Staffa is a very small island (circum. approx. miles) off the West Coast of\
 Scotland between Mull and Tiree Island. Geologically it is composed of Volcanic\
@@ -10344,7 +10343,7 @@ Trustees of the Tate Gallery 1974). On 30 Bee. I986 the Daily Telegraph reported
 that Staffa has been presented to the National Trust for Scotland by its American\
 owner Mr. Jock Elliott, who has often in the past raised money for the trust, and\
 that "Mendelssohn was moved to write the Hebridean Overture and its haunting\
-melody after a visit to Fingal's Cave, a cathedral-like cavern on the island".\
+melody after a visit to Fingal's Cave, a cathedral-like cavern on the island".
 3. Sir James Hall Bart. (I76I-I832); Scottish Geologist. Founded experimental\
 geology.\
 Mostly parallel - Sixty in the North\
@@ -10380,9 +10379,9 @@ Their extent and depth unknown, never\
 having been worked to the sides or\
 bottom. p\
 Daleoath the deepest mine in Cornwall\
-worked to 228 fathoms from the surface.\
-- 2~ d~\
-115.\
+worked to 228 fathoms from the surface.
+- 2~ d~
+115.
 4. Werner (1775) ascribed all rocks to an aqueous origin, and even denied\
 existence of volcanoes in primitive geological times, and had many\
 followers, Kirwan, De Luc etc. - HUTTON (1788) supported by Playfair\
@@ -10392,7 +10391,7 @@ parties are hence termed Neptunists and Vulcanists. In 1807 the\
 Geological Society of London was established. By collecting a great\
 mass of new facts, it greatly tended to check the disposition of\
 theories, and led to the introduction of viewd midway between those of\
-Werner and Hutton. (Haydn's Dictionary of Dates I876).\
+Werner and Hutton. (Haydn's Dictionary of Dates I876).
 5. DQlcoath.\
 DOlcoath mine stretches upwards of a mile from east to west, penetrated\
 by innumerable shafts. Its depth is 1200 feet. Five large engines are\
@@ -10448,7 +10447,7 @@ and at 60 ft but of hard quality. A\
 well sunk in the Dock Yard, about 30\
 years ago, to the depth of 202 feet,\
 yields abundance of excellent water.\
-Footnotes-\
+Footnotes-
 1. Guanaxuato.\
 It appears that he was referring to silver in Peru - Sir Richard Phillips\
 in A Million of Facts I859 writes - "The mines in the Cordilleros, in\
@@ -10462,9 +10461,9 @@ mines of Guantajaya, famous for the large lumps of solid silver, which they\
 formerly furnished, and of which one weighed 800 lbs. In Peru, there are\
 40 districts particularly famous for their gold and silver mines. Gold\
 is found especially in the provinces of Guailas and Pataz, and silver in\
-thedistricts of Guantajaya, Pasco and Chota".\
+thedistricts of Guantajaya, Pasco and Chota".
 2. Upmarden.\
-Situated in West Sussex, 7 miles S.W. of Midhurst.\
+Situated in West Sussex, 7 miles S.W. of Midhurst.
 - 2 I 3 > -\
 115.\
 Sat. Evening - Aug 4th 1827\
@@ -10489,12 +10488,12 @@ letter from Millard informing me of the sale of my Horsford farm for\
 1,000 guineas.\
 Enable me, Oh Heavenly Father! to turn my heart from all these\
 things and to devote thy Sabbath to the worship of thee uninterruptedly.\
-Footnotes-\
+Footnotes-
 1. FOURIER, Jean Baptists Joseph, Baron de (I768-I830) French\
 mathematician, accompanied Bonaparte to Egypt in 1798, and\
 contributed largely to the "Description de l'E&ypte". Created\
-Baron in 1808. His chief work - "Theorie Analatique de la Chaleur"\
-1822.\
+Baron in 1808. His chief work - "Theorie Analatique de la Chaleur"
+1822.
 2. LA PLACE, Pierre Simon de, Marquis (I749-I827), mathematician and\
 astronomer. "Traite de Mecanique Celeste" 5 vol (I798-I827)\
 (stands alone amongst works on mathematical astronomy" - Chambers\
@@ -10570,17 +10569,17 @@ fall in the market rate of interest: secondly a speculative rise of prices:\
 thirdly an unfavourable balance of payments, exhibiting itself in the\
 depression of the exchanges; fourthly an exportation of Gold; lastly\
 consternation and ruin. The inference to be drawn from this research might\
-be\
+be
 - ^ / - D -\
 101.\
-Footnote-\
+Footnote-
 1. Hon. Frederick John Robinson, First Lord of Treasury 1827-8; created\
 Viscount Goderich 1827; Earl of Ripon 1833 (his son created Marquess\
 of Ripon 1871).\
 strengthened by showing that so far as records have been preserved of the circumstances\
 attendant on a depreciated currency in other times and in other\
 countries, the very same progress appears to have taken placei in our own\
-country, for instance, at the time of the suspension of Bank payments in 1797i\
+country, for instance, at the time of the suspension of Bank payments in 1797i
 - in Scotland, at the time of the formation of the Ayr Bank; in 1769, and in\
 France, at the time of the celebrated Mississippi Scheme. Everyone who takes\
 the pains to institute for himself such a comparison will, I am persuaded, be\
@@ -10590,7 +10589,7 @@ This letter was not inserted in the Times 1 perhaps the Editor did not like\
 to give currency to anything reflecting on the judgment or abilities of the\
 present Ministers. At Mr. W. Brownrequest, I wrote from Memory while in\
 town an imperfect copy for the Luis 'paper.\
-Footnote-\
+Footnote-
 1. The spelling appears as such - perhaps an old spelling for Lewis?\
 (NOTE1 The next page is numbered 109 - some of the pages having been removed.)\
 November 11th 1827 I09.\
@@ -10612,10 +10611,10 @@ such as to give scope for the pleasure of hope on New Years day, and the Pleasur
 of Memory at Christmas. Life is never thoroughly enjoyed unless there is a\
 sensible progress, an object in which all our pursuits may centre. This is one\
 principal ingredient of happiness, and it is admirably described\
-Footnotes-\
+Footnotes-
 1. De Vere. This must have been "De Veres or, The Man of Independence"\
 by the author of "Tremaine", who was R. Plumer Ward; it was\
-published in 1827, so it was a new work.\
+published in 1827, so it was a new work.
 2. "Rasselas, Prince of Abyssinia" by Dr. Samuel Johnson, fist pub.\
 1759\* A didactic romance - "Rasselas thinks that "surely happiness\
 is somewhere to be found\*; but he finds it nowhere".\
@@ -10624,7 +10623,7 @@ there must be an exercise of the affections - connected with this great\
 scheme of employment. Newton was undoubtedly a happy man while occupied in\
 investigating the laws whicij regulate the motions of the planets; but it is\
 equally certain that Howard "was a still happier man (caeteris paribus)\
-wiiile occupied in his researches among Prisons and Hospitals.\
+wiiile occupied in his researches among Prisons and Hospitals.
 - 2 - 1\
 110.\
 Now religion furnishes a great scheme of action to which all other\
@@ -10642,16 +10641,16 @@ Susan. Let me not however repine. Again and again I prayed that God would\
 bring me to himself by whatever means he sees best, and however low my\
 present spiritual condition. I cannot help feeling, when I look back, that\
 my disappointment and consequent suffering have been blessed to me.\
-Footnotes-\
+Footnotes-
 1. He meant FOSTER, John (1770-1043), Baptist minister and essayist; a\
 republican and severe critic of ecclesiastical institutions. Son of\
 a weaver and farmer of Halifax. Was Baptist minister at Chichester\
 1797-1799• Wrote "Essays, in a series of letters to a friend, on\
-the following subjects« 1. On a man's writing memoirs to himself.\
+the following subjects« 1. On a man's writing memoirs to himself.
 11. On decision of character, ill iv (3rd edition.\
 Longman 1006.) In 1074 his book was published as "Decision of\
-Character and other essays".\
-2. John Howard (1726-1790) Philanthropist. High Sheriff of Bedfordshire\
+Character and other essays".
+2. John Howard (1726-1790) Philanthropist. High Sheriff of Bedfordshire
 1773. Pub. "State of Prisons" 1777 and made 3rd Inspection of\
 British Prisons 1733.\
 December 2nd 1327 111.\
@@ -10674,10 +10673,10 @@ On the whole I am by no means unhappy now, a little depression at\
 times, but generally cheerful. The art of bending the attention to\
 difficult subjects, as it is a species of self denial, has a very beneficial\
 operation on the spirits. How wonderful is that arrangement of our Creator\
-which decrees that the direct pursuit of present pleasure should infallibly\
+which decrees that the direct pursuit of present pleasure should infallibly
 - 2 1 7 -\
 lead to satiety and nauseai while self denial leads to tranquillity and joy.\
-Footnote-\
+Footnote-
 1. FEBRAND Antoine Francois Claude - "Histoires des Troi demembreinens\
 de la Pologne": 1820.\
 On reflexion I find I have been unusually remiss since my return\
@@ -10746,32 +10745,32 @@ combined with each other".\
 N.B. - I presume that (Si) in the above formula signifies Silex -\
 Pyroxene, according to Daubuisson is an Augite and volcanic -\
 Amphibole is Hornblende.\
-Footnotes-\
+Footnotes-
 1. This space was left blank. Probably the article on the consolidation of\
 the strata of the earth in Vol. XII, 1826, pp 299-310. Sir James Hall\
 Bart. (I76I-I832) Scottish Geologist, sought to prove theories of his\
 friend and master BUTTON in the laboratory, and so founded experimental\
-geology.\
+geology.
 2. Hutton, Charles (I737-I823) mathematician; prof.maths Woolwich Academy\
 1773-1807. F.R.S. 1774. LL.D. Edin. 1779 - Computed mean density of\
 earth - I778. pub. "Principles of Bridges" 1772; "Mathematical Tales" 1785\
-and similar works; abridged "Philosophical Transactions" I809.\
+and similar works; abridged "Philosophical Transactions" I809.
 3. Annals of Philosophy, New Series, Vll, 1826. BERZELIUS, Jons Jakob,\
 Baron (1779-1848) Swedish. One of the greatest chemists. Discovered\
-several elements, produced our system of chemical symbols.\
+several elements, produced our system of chemical symbols.
 4. Mitscherlich, Eilhard, German chemist - (1794-1863) studied with BERZELIUS\
 in Stockholm 1820-21. F.R.S. 1828. Discovered isomorphism I8I9, dimorphism\
 1826, besides making other discoveries. One of the first chemists to\
-recognise contact action (now called catalysis).\
+recognise contact action (now called catalysis).
 5. ROSE, Gustav (I798-I873). Started as a mining engineer but owing to\
 inflammation gave this up to become a scientist. Worked under Berzelius\
 in Stockholm. 1826 Extraordinary Professor of Mineralogy and in I839\
 Ordinary Professor at Berlin, later Director of the Royal Mineralogical\
 Museum in Berlin. Travelled extensively and in 1829 with von Humboldt\
 and Ehrenberg to the Ural, the Altai, Caspian Sea and boundary of China.\
-Helped Mitscherlich discover isomorphism.\
+Helped Mitscherlich discover isomorphism.
 6. Trolle-Wachtmeister, Hans Gabriel, Count 1 See TEGNER (E.) Anteckningar\
-och Minnen af H.G. Trolle-Wachtmeister.\
+och Minnen af H.G. Trolle-Wachtmeister.
 7. D'AUBUISSON DE VOISINS, Jean Francois, French geologist (1769-1841)\
 Traite de geognoise (at the time most complete book on geology in\
 France) I8I9.\
@@ -10792,7 +10791,7 @@ the room - Not long after, we went up to the drawing-room, where he soon came\
 in, and began to talk to me of his feelings and his sufferings. On two\
 clergymen of the city coming in he lit a chamber candle and by signs\
 entreated\
-Footnote-\
+Footnote-
 1. This must have been Rev. DR. JOHN JOHNSON of Petworth, Sussex.\
 Matriculated at Queen's College on 29 June 1793 aged 17 and awarded\
 BA in 1797. Between 1800 and 1827 fellow of Magdalen College.\
@@ -10820,11 +10819,11 @@ understand Lacroix ^pretty completely. The more so as I remember a remark\
 of Henry Thornton's.' Speaking of his own mathematical studies at c dlege,\
 that his tutor had given him the essence of Lacroix, which proved a great\
 advantage, as the style renders the work itself\
-Footnotes-\
+Footnotes-
 1. LA CROIX, Silvestre Francois (1765-1843) mathematician, noted for his\
-works on the Calculus.\
+works on the Calculus.
 2. lIEHar THORNTON (I76O-I8I5) philanthropist and economist. Governor of V-i\
-Bank of England. Wrote on effects of paper credit of Great Britain in\
+Bank of England. Wrote on effects of paper credit of Great Britain in
 1802. One of the Clapham Sect who did so much to stop the Slave Trade.\
 Z ' ZO\
 LX, .\
@@ -10851,11 +10850,11 @@ South West, and it occurred to me as possible that the descending current,\
 which I had just observed might be only an affect of this general\
 direction of the wind, though the smoke of the village in the valley below\
 still pointed from the North Bast.\
-Footnote-\
+Footnote-
 1. William Dealtry (1775-1847) Archdeacon of Surrey. Fellow Trinity\
 Camb. 1798-1814. D.D.I829. Prof. Maths at E. India College,\
 Haileybury. Chancellor diocese Winchester I83O. pub. "The\
-Principles of Fluxions" 1810.\
+Principles of Fluxions" 1810.
 2. Bow Hill - 702 ft.\
 I hope to repeat the experiment some morning before sunrise, 118.\
 trying it successively on each side of the valley. Should the smoke\
@@ -10902,7 +10901,7 @@ the hills and woods between them. I thought I could distinguish the process\
 of their formation on the ridge of Stoke Downs five films of fleecy vapour\
 seemed to be gathering on the turf, and rolling down towards the South,\
 whence by another current they wore wafted up King ley Bottom\
-r'oolenotgs-\
+r'oolenotgs-
 1. Verse XXI of Book I of "The Minstrel; or the Progress of Genius",\
 which\
 which according to Thomas Miller in "The Poetical Works of James\
@@ -10915,7 +10914,7 @@ And view tli'enormous waste of vapour, tost\
 In billows, lengthening to th'horizon round,\
 Now scoop'd in gulfs, with mountains now emboss'd!\
 And hear the voice of mirth and song rebound,\
-Flocks, herds, and waterfalls, along the hoar profound!\
+Flocks, herds, and waterfalls, along the hoar profound!
 2. Horsfield's History of Sussex relates that the principal house in West\
 Stoke is the residence of Charles Scrace Dickins Esq.. - "In the\
 beautiful valley below, now called King-lye Bottom is a grove of yew\
@@ -10929,7 +10928,7 @@ undoubtedly owing to the abundance of evaporation at the surface of the\
 earth, caused by the late copious warm rains, and now followed by a gentle\
 wind from the north, sufficient to lower the temperature of the atmosphere,\
 but not sufficient to disturb the natural tendency of the cooled air to\
-settle in the lower grounds.\
+settle in the lower grounds.
 - 2.-2-\
 115.\
 I have found my Gaelic Grammar and W«lch Dictionary, and think I have\
@@ -10958,14 +10957,14 @@ Scott's Napoleon Vol. 8 and 9 -\
 Quarterly Review No..73\
 On 11th I delivered a Lecture before the Members of the Mechanics'\
 Institute "On the Moral Influence of Intellectual Cultivation".\
-Footnotcs-\
+Footnotcs-
 1. Powell, Baden (1796-1360). Savilian professor of Geometry;\
 F.R.S. 1824; Savilian professor at Oxford (l327~6o) and\
 known for his researches on optics and radiation; active\
 in University reform; engaged in theological controversy\
-from a latitudinarian stand point.\
+from a latitudinarian stand point.
 2. Lacroix, Silvestre Fran?ois (1765-1843) mathematician,\
-noted for his works on the Calculus.\
+noted for his works on the Calculus.
 3. Sir Walter Scott (1771-1331?) pub. "Life of Napoleon" in\
 9 vols. 1327.\
 Facing p.120\
@@ -11046,7 +11045,7 @@ interest in the prudent and vigilant administration of the society's\
 affairs.\
 JOHN BARTON\
 Stoughton Jan 14.\
-«\
+«
 - 2\
 115.\
 Read in the month of Feb. 1823\
@@ -11070,12 +11069,12 @@ till towards evening; often up to the moment when the children assemble for\
 our accustomed devotions. At that time I scarcely ever fail to obtain a\
 suitable flow of devotional feeling - and it is generally followed by a\
 sweet season of thankfulness and peace.\
-Footnotes-\
+Footnotes-
 1. Madame dc Stael in 1797 (approx.) published her famous "Literature\
-et sa influence avec les Institution Sociales".\
+et sa influence avec les Institution Sociales".
 2. Henry Hallan.\
 Pub. "The Constitutional History of England from the Accession of\
-Henry VII to the death of Georgo II" 2 Vols. 1327.\
+Henry VII to the death of Georgo II" 2 Vols. 1327.
 3. Dr. S. - Doctor SANDEN.\
 I have comfort in reflecting that though much beset with wandering thoughts 123\
 in the early part of the day, I have never so far given way to them, since\
@@ -11110,8 +11109,8 @@ the neighbourhood of London, that I found today more than usual difficulty\
 in effectual prayer or devout reflexion. But as usual the season of\
 evening prayer was blessed. Oh may this continued forbearance and Goodness\
 of God not lead me to presuntion.\
-Footnotes-\
-1. Bishop n9ginald Heber (1733-1826) Bishop of Calcutta.\
+Footnotes-
+1. Bishop n9ginald Heber (1733-1826) Bishop of Calcutta.
 2. 3C0RESBY, Rev. William (1789-1857), son of William 3coresby (I76OI829).\
 The son served with his father, an arctic navigator (1300-\
 1006). Captain in Greenland fishery, made scientific observations\
@@ -11157,11 +11156,11 @@ interval, I began to feel that any disappointment would be heavier than I\
 haxl imagined. His letter was, however, satisfactory on all points but\
 one - he says Fanny has been an invalids for some months, a trouble of which\
 I had. no apprehension. As Mrs Hughes said she had. hardly ever been .unwell.\
-Mr. H. talks of coming this week, if the debate on the Corn T.aws should be\
+Mr. H. talks of coming this week, if the debate on the Corn T.aws should be
 - ZZ v115.\
 deferred.. This has put me completely to the rout, as I am in the midst\
 of papering, painting, etc.\
-Footnote-\
+Footnote-
 1. ILr. Postlethwaite was married to Ellen daughter of James Ilickman\
 and is listed in Horsfield's History of Sussex as one of the\
 principal land proprietors of Harting (South) parish.\
@@ -11273,7 +11272,7 @@ labouri but whoever wishes for more direct evidence on the subject, will find\
 it abundantly in looking over the numerous statutes passed during Elizabeth's\
 reign for relieving the necessities of the indigent, and for the punishment\
 of beggars.\
-Footnote-\
+Footnote-
 1. Sir Frederick Morton Eden (I766-I809; wrote "The State of the Poor" I797\
 115.\
 The severe and general distress of the labouring classes was followed,\
@@ -11320,8 +11319,8 @@ had its origin chiefly in the distress of the labouring part of the\
 community, scarcely, I think, can be disputed. "That deficiency gf nutriment\
 is the principal source of epidemic fever", says Dr. Bateman '"will\
 scarcely admit of dispute - "On Contagious Fever p.4.\
-Footnotes-\
-1. STRYPE, John. "Annals of the Reformation" 4 vol. London 1725-31.\
+Footnotes-
+1. STRYPE, John. "Annals of the Reformation" 4 vol. London 1725-31.
 2. Thomas Bateman - "A succinct account of the Contagious Fever of this\
 Country".\
 Let us not then shut our eyes to the consequences of the existing state of\
@@ -11385,7 +11384,7 @@ forget the exact number sold - but I think less than 100 of each, out of\
 500 printed, and this although the latter of them was well spoken of in\
 the Monthly and Eclectic Reviews, and at some length - also by Sismondi\
 in the Annales de Economic Politique et de Legislation, published at Geneva.\
-Footnote-\
+Footnote-
 1. Samuel Darton (1785-1840) Son of William Darton (I755-I8I9) and\
 father of Thomas Gates Darton - all of the pub. firm of Darton &\
 Harvey, Gracechurch Street.\
@@ -11413,7 +11412,7 @@ what I have heard at other times from Mr. and Mrs. H. prove to me that her\
 heart has been effectually touched by the Holy Spirit.\
 Footnotes-\
 1 . Probably Rev. John KIRBY who bought his house at West Street,\
-Chichester.\
+Chichester.
 2. Rev. Robert HARDY, Vicar of STOUGHTON 1792-18^3?\
 May I not consider this a direct answer to the prayers which I have\
 almost daily offered for her? Oh what an encouragement s t i l l to redouble\
@@ -11448,13 +11447,13 @@ and the Needles - returned to Newport to sleep.\
 Wed. 21st. To breakfast at Sand Rock - whence we walked to Blackgang Chine\
 and Mrs. Hughes and myself, leaving the ladies below, ascended to the summit\
 of St. Catherine's Hill. Afterwards by way of the Undercliff to Bonchurch\
-and Shanklin where we slept.\
+and Shanklin where we slept.
 - 2. 3 "ZThursday\
 22 From Shanklin to Ride - crossed in the steampacket to\
 Portsmouth. Visited a ship of war in the harbour, and in the evening rode\
 home to Stoughton.\
 During this excursion I was continually led to compare my present\
-feelings with those on a previous visit to the same places in the year 1817\
+feelings with those on a previous visit to the same places in the year 1817
 - and found reason to be thankful that I am happier than at that time -\
 which was a period of gloom and anxiety respecting my dear Ann's health and\
 about pecuniary concerns, etc. It is striking to reflect how the lapse of\
@@ -11506,9 +11505,9 @@ for a seat in parliament, or the approbation of a guardian as candidate for\
 the hand of a young woman, he stands a chance of hearing things which he\
 might not otherwise hear, and so it proves in the present case. For J.R.\
 gives me a wipe which I did not anticipate.\
-Footnotes-\
-1. Etoily Hughes - step sister of Fanny.\
-2. Maria Woodrouffe Smith, William Foster Reynolds and Halsey Janson.\
+Footnotes-
+1. Etoily Hughes - step sister of Fanny.
+2. Maria Woodrouffe Smith, William Foster Reynolds and Halsey Janson.
 - 3 ^ -\
 115.\
 "Except the difference of age" he says"of which inconvenience you must be\
@@ -11611,7 +11610,7 @@ Sunday 6th July Went over with my brother and his daughter to Aldborough and\
 Leiston Abbey - attended friends meeting at the latter.\
 July 7th With Lucy to town.\
 July 14th To Smeethe, where I remained t i l l the 28th the day of my marriage -\
-proceeded that night as far as Dover - the next day crossed from Dover to Boulogne\
+proceeded that night as far as Dover - the next day crossed from Dover to Boulogne
 - the 30th from Boulogne to Amiens - 31st Amiens to Beaumont.\
 1 s t August Beaumont to Paris.\
 Aug. 5th To Versailles to sleep - 6th to Louviere 7th to Dieppe - 8th crossed\
@@ -11691,7 +11690,7 @@ John Barton\
 Sep. 8th 1828 Dr. Sanden gave me on Saturday a copy of a mathematical formula 15I.\
 which Mr. D. Gilbert, the President of the Royal Society carries in his seal.\
 I t i s as follows -\
-1 Q 4_ 9 j±L- ^ . 2 o 7 % 7 ? £\
+1 Q 4_ 9 j±L- ^ . 2 o 7 % 7 ? £
 - e \* =\
 -h _\
 1 .2- '2.3.\
@@ -11740,7 +11739,7 @@ the whole is gone, the salt S.S. at the same time gradually dissolving and\
 the copper trough sinking down.\
 Proposed apparatus for the decomposition of Sea Salt.\
 ;•• II f I, IfI! R V V.. i'\
-'••••-. O >\< • \ . v \ . _ \* X . » x ^ v\
+'••••-. O >\< • \ . v \ . _ \* X . » x ^ v
 - - - - - - \* ^ .., _ . _ j !\
 ay\ ' 1 3\
 If the proportions of the different parts are properly arranged, the\
@@ -11772,7 +11771,7 @@ them but pure muriate of soda. This might be done perhaps by making the\
 copper trough in last diagram to fit closely to the containing vessel, so\
 that no fluid could pass up by the sides. By the weight of the copper,\
 the solution would then be pressed up through the Tube R, and fill the\
-trough, which in that case must not be pierced with holes at the bottom.\
+trough, which in that case must not be pierced with holes at the bottom.
 - Z V 3 -\
 Proposed Apparatus for the Decomposition of Sea Salt\
 If)\
@@ -11989,13 +11988,13 @@ which it has been fulfilled.\
 I have the honour to be\
 Yours very obedient Servant,\
 John Barton\
-Footnotes-\
+Footnotes-
 1. BEER-HOUSES -\
 the last bill respecting them\
-passed before his letter was in I830.\
+passed before his letter was in I830.
 2. GAME LAWS -\
 The Game Act (1 and 2 Will. IV C.32) greatly modifying all\
 previous laws was passed in I83I, legalising the sale of\
-game at certain seasons.\
-166.\
+game at certain seasons.
+166.
 - Z —
