@@ -337,19 +337,59 @@ export function applyImageMetadata(
     if (!parent) {
       continue;
     }
-    if (parent.nodeName === 'A' && parent.parentNode) {
+
+    // Find the nearest block-level ancestor that can contain a <figure>.
+    // <figure> is flow content and cannot be inside <p>, so if the image
+    // is wrapped in a <p>, we insert the figure before the <p> instead.
+    let container = parent;
+    let blockAncestor: Element | null = null;
+    let ancestorNode: Node | null = parent;
+    while (ancestorNode && ancestorNode.nodeType === 1 && ancestorNode.nodeName !== 'BODY') {
+      const tagName = (ancestorNode as Element).tagName;
+      if (tagName === 'P' || tagName === 'LI' || tagName === 'TD' || tagName === 'TH') {
+        blockAncestor = ancestorNode as Element;
+        break;
+      }
+      ancestorNode = ancestorNode.parentNode;
+    }
+
+    if (blockAncestor) {
+      // Image is inside a block element that cannot contain <figure>.
+      // Move the image (and its link wrapper) into the figure, insert the
+      // figure before the block ancestor, then clean up the now-empty block.
+      const linkWrapper = parent.nodeName === 'A' ? parent : image;
+      blockAncestor.parentNode?.insertBefore(figure, blockAncestor);
+      figure.appendChild(linkWrapper);
+
+      // Remove the token from the text node before checking if the block
+      // ancestor is now empty.
+      node.data = node.data.slice(match[0].length);
+
+      // If the block ancestor only contained the image (now moved), remove it.
+      // Otherwise keep it with the remaining content.
+      const remaining = Array.from(blockAncestor.childNodes).filter((n) => {
+        if (n.nodeType === 3) {
+          return n.textContent?.trim();
+        }
+        return n.nodeType === 1;
+      });
+      if (remaining.length === 0) {
+        blockAncestor.remove();
+      }
+    } else if (parent.nodeName === 'A' && parent.parentNode) {
       parent.parentNode.insertBefore(figure, parent);
       figure.appendChild(parent);
+      node.data = node.data.slice(match[0].length);
     } else {
       parent.insertBefore(figure, image);
       figure.appendChild(image);
+      node.data = node.data.slice(match[0].length);
     }
 
     const caption = createFigureCaption(document, imageMetadata);
     if (caption) {
       figure.appendChild(caption);
     }
-    node.data = node.data.slice(match[0].length);
   }
 
   for (const node of textNodes) {
