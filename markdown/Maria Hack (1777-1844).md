@@ -39,7 +39,7 @@ The following record is Public Record Office reference number RG 6/543:\
 <u>*Stephen Hack*</u>\
 <u>*Mary Barton*</u>"
 
-**Portrait**\
+**Portrait**
 :::figure license="TODO"
 
 ![Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg](../files/Maria%20Hack%20nee%20Mary%20Barton%201777-1844%20from%20Iola%20Mathews.jpg "Maria Hack nee Mary Barton 1777-1844 from Iola Mathews.jpg")

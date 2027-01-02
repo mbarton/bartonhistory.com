@@ -56,7 +56,7 @@ Barnard Barton's will is available from the [\*Cumbria archive service](_Cumbria
 *Robert Fidler R Mark*\
 *[signed by] Barnard Barton*"
 
-![BarnardBartonSignature.jpg](../files/BarnardBartonSignature.jpg "BarnardBartonSignature.jpg") {credit="Cumbria archive service" license="TODO"}\
+![BarnardBartonSignature.jpg](../files/BarnardBartonSignature.jpg "BarnardBartonSignature.jpg") {credit="Cumbria archive service" license="TODO"}
 
 Bernard's signature is certainly a match to one on a 1682 document relating to the restoration of [High Head chapel](High%20Head%20Chapel.md):\
 ![HighHeadChapelDocumentPartial.jpg](../files/HighHeadChapelDocumentPartial.jpg "HighHeadChapelDocumentPartial.jpg"){license="TODO"}\
